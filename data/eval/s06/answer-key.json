@@ -1,0 +1,34 @@
+[
+  {
+    "id": "P1",
+    "kind": "campaign_roas_up",
+    "label": "ROAS în creștere puternică: PMax_Carti",
+    "factIds": [
+      "campaign.g2.roas.delta",
+      "campaign.g2.roas.prev"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "campaign_roas_down",
+    "label": "ROAS în scădere puternică: Search_Carti_Generic",
+    "factIds": [
+      "campaign.g3.roas.delta",
+      "campaign.g3.roas.prev"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "device_cr_drop",
+    "label": "Rata de conversie pe mobil scade din 16 noiembrie",
+    "factIds": [
+      "anomaly.mobile-cr-drop",
+      "anomaly.mobile-cr-drop.revenue-at-risk",
+      "anomaly.mobile-cr-drop.before",
+      "anomaly.mobile-cr-drop.after",
+      "anomaly.mobile-cr-drop.pp",
+      "device.mobile.cr.delta",
+      "device.mobile.cr.delta-rel"
+    ]
+  }
+]

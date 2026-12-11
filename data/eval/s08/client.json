@@ -1,0 +1,22 @@
+{
+  "id": "s08",
+  "name": "Bebe Mic",
+  "pseudonym": "Clientul I",
+  "brandVariants": [
+    "BebeMic",
+    "bebemic.ro"
+  ],
+  "industry": "Magazin online pentru copii și bebeluși",
+  "audience": "Directorul de marketing al clientului",
+  "goal": "Mai multe comenzi, la un cost de achiziție stabil.",
+  "current": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "previous": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "windows": [],
+  "seed": 2026121107
+}

@@ -1,0 +1,1648 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1498,752,35,2940.60
+2026-10-01,Organic Search,desktop,(not set),488,342,14,1323.77
+2026-10-01,Organic Search,tablet,(not set),42,25,2,152.26
+2026-10-01,Direct,mobile,(not set),852,481,18,1705.14
+2026-10-01,Direct,desktop,(not set),318,239,12,1422.02
+2026-10-01,Direct,tablet,(not set),21,13,1,106.82
+2026-10-01,Paid Search,mobile,GadgetNod_Brand_Search,175,95,5,460.89
+2026-10-01,Paid Search,desktop,GadgetNod_Brand_Search,64,43,6,613.74
+2026-10-01,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-01,Paid Search,mobile,Search_Huse_Generic,370,182,5,611.48
+2026-10-01,Paid Search,desktop,Search_Huse_Generic,113,73,3,252.13
+2026-10-01,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Huse,345,138,2,156.43
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Huse,82,48,4,283.83
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-01,Paid Social,mobile,GadgetNod_Retargeting,221,91,5,415.18
+2026-10-01,Paid Social,desktop,GadgetNod_Retargeting,55,29,1,89.82
+2026-10-01,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-01,Email,mobile,(not set),204,128,4,330.36
+2026-10-01,Email,desktop,(not set),117,100,5,449.81
+2026-10-01,Email,tablet,(not set),7,5,0,0.00
+2026-10-01,Referral,mobile,(not set),162,81,1,63.83
+2026-10-01,Referral,desktop,(not set),70,47,2,141.51
+2026-10-01,Referral,tablet,(not set),5,3,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Huse,507,258,13,1153.97
+2026-10-01,Cross-network,desktop,PMax_Huse,117,72,3,271.13
+2026-10-01,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1570,837,16,1306.45
+2026-10-02,Organic Search,desktop,(not set),521,360,19,2376.46
+2026-10-02,Organic Search,tablet,(not set),41,24,0,0.00
+2026-10-02,Direct,mobile,(not set),831,459,26,2324.31
+2026-10-02,Direct,desktop,(not set),293,208,9,849.95
+2026-10-02,Direct,tablet,(not set),24,15,1,86.95
+2026-10-02,Paid Search,mobile,GadgetNod_Brand_Search,191,103,8,582.14
+2026-10-02,Paid Search,desktop,GadgetNod_Brand_Search,57,39,3,309.52
+2026-10-02,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,97.29
+2026-10-02,Paid Search,mobile,Search_Huse_Generic,373,191,4,339.56
+2026-10-02,Paid Search,desktop,Search_Huse_Generic,110,77,3,368.40
+2026-10-02,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Huse,336,136,2,147.42
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Huse,81,42,0,0.00
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Huse,8,4,1,119.39
+2026-10-02,Paid Social,mobile,GadgetNod_Retargeting,239,100,3,181.14
+2026-10-02,Paid Social,desktop,GadgetNod_Retargeting,55,31,2,233.74
+2026-10-02,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-02,Email,mobile,(not set),225,138,8,775.18
+2026-10-02,Email,desktop,(not set),90,73,5,601.87
+2026-10-02,Email,tablet,(not set),7,5,1,81.15
+2026-10-02,Referral,mobile,(not set),163,81,0,0.00
+2026-10-02,Referral,desktop,(not set),63,42,0,0.00
+2026-10-02,Referral,tablet,(not set),5,3,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Huse,439,208,1,68.57
+2026-10-02,Cross-network,desktop,PMax_Huse,130,78,4,325.70
+2026-10-02,Cross-network,tablet,PMax_Huse,10,5,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1343,693,20,1527.11
+2026-10-03,Organic Search,desktop,(not set),498,339,10,1195.30
+2026-10-03,Organic Search,tablet,(not set),40,24,3,278.27
+2026-10-03,Direct,mobile,(not set),860,458,13,1244.25
+2026-10-03,Direct,desktop,(not set),258,178,4,600.43
+2026-10-03,Direct,tablet,(not set),19,12,0,0.00
+2026-10-03,Paid Search,mobile,GadgetNod_Brand_Search,190,101,6,513.60
+2026-10-03,Paid Search,desktop,GadgetNod_Brand_Search,61,40,1,112.04
+2026-10-03,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-03,Paid Search,mobile,Search_Huse_Generic,356,182,9,770.10
+2026-10-03,Paid Search,desktop,Search_Huse_Generic,118,76,3,270.11
+2026-10-03,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Huse,332,143,2,138.79
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Huse,74,41,1,60.90
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-03,Paid Social,mobile,GadgetNod_Retargeting,215,91,4,426.33
+2026-10-03,Paid Social,desktop,GadgetNod_Retargeting,50,28,0,0.00
+2026-10-03,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-03,Email,mobile,(not set),209,130,2,184.28
+2026-10-03,Email,desktop,(not set),116,93,3,336.65
+2026-10-03,Email,tablet,(not set),7,5,0,0.00
+2026-10-03,Referral,mobile,(not set),174,90,3,277.58
+2026-10-03,Referral,desktop,(not set),63,46,0,0.00
+2026-10-03,Referral,tablet,(not set),5,3,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Huse,420,201,8,661.95
+2026-10-03,Cross-network,desktop,PMax_Huse,124,85,2,205.53
+2026-10-03,Cross-network,tablet,PMax_Huse,9,5,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1649,795,24,2140.20
+2026-10-04,Organic Search,desktop,(not set),535,365,18,1973.91
+2026-10-04,Organic Search,tablet,(not set),51,30,0,0.00
+2026-10-04,Direct,mobile,(not set),924,519,15,1657.03
+2026-10-04,Direct,desktop,(not set),333,252,16,1758.90
+2026-10-04,Direct,tablet,(not set),25,16,0,0.00
+2026-10-04,Paid Search,mobile,GadgetNod_Brand_Search,224,111,7,737.72
+2026-10-04,Paid Search,desktop,GadgetNod_Brand_Search,76,53,7,821.69
+2026-10-04,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-04,Paid Search,mobile,Search_Huse_Generic,425,220,5,403.35
+2026-10-04,Paid Search,desktop,Search_Huse_Generic,124,85,2,152.90
+2026-10-04,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Huse,431,178,3,294.16
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Huse,94,53,0,0.00
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-04,Paid Social,mobile,GadgetNod_Retargeting,277,116,3,246.54
+2026-10-04,Paid Social,desktop,GadgetNod_Retargeting,59,34,0,0.00
+2026-10-04,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-04,Email,mobile,(not set),276,172,6,630.10
+2026-10-04,Email,desktop,(not set),138,110,12,1223.17
+2026-10-04,Email,tablet,(not set),8,6,0,0.00
+2026-10-04,Referral,mobile,(not set),212,106,1,86.14
+2026-10-04,Referral,desktop,(not set),77,50,1,93.96
+2026-10-04,Referral,tablet,(not set),6,4,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Huse,583,296,7,587.54
+2026-10-04,Cross-network,desktop,PMax_Huse,132,82,9,815.73
+2026-10-04,Cross-network,tablet,PMax_Huse,12,7,1,74.63
+2026-10-05,Organic Search,mobile,(not set),1798,949,27,2474.18
+2026-10-05,Organic Search,desktop,(not set),503,341,12,1198.31
+2026-10-05,Organic Search,tablet,(not set),45,28,2,302.12
+2026-10-05,Direct,mobile,(not set),876,486,12,1273.67
+2026-10-05,Direct,desktop,(not set),325,226,19,1920.21
+2026-10-05,Direct,tablet,(not set),27,16,2,157.20
+2026-10-05,Paid Search,mobile,GadgetNod_Brand_Search,215,105,6,498.19
+2026-10-05,Paid Search,desktop,GadgetNod_Brand_Search,70,48,5,667.56
+2026-10-05,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-10-05,Paid Search,mobile,Search_Huse_Generic,406,211,6,655.95
+2026-10-05,Paid Search,desktop,Search_Huse_Generic,126,87,6,650.02
+2026-10-05,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Huse,398,160,1,137.41
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Huse,79,43,1,81.43
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-05,Paid Social,mobile,GadgetNod_Retargeting,251,109,5,381.65
+2026-10-05,Paid Social,desktop,GadgetNod_Retargeting,57,30,2,186.29
+2026-10-05,Paid Social,tablet,GadgetNod_Retargeting,5,2,1,58.59
+2026-10-05,Email,mobile,(not set),263,163,8,830.72
+2026-10-05,Email,desktop,(not set),121,98,6,628.31
+2026-10-05,Email,tablet,(not set),9,7,0,0.00
+2026-10-05,Referral,mobile,(not set),165,90,2,191.16
+2026-10-05,Referral,desktop,(not set),69,44,0,0.00
+2026-10-05,Referral,tablet,(not set),6,4,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Huse,498,240,6,671.71
+2026-10-05,Cross-network,desktop,PMax_Huse,143,88,1,82.55
+2026-10-05,Cross-network,tablet,PMax_Huse,12,6,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1318,690,17,1647.81
+2026-10-06,Organic Search,desktop,(not set),517,354,13,1389.93
+2026-10-06,Organic Search,tablet,(not set),44,26,1,93.01
+2026-10-06,Direct,mobile,(not set),863,502,12,1172.61
+2026-10-06,Direct,desktop,(not set),333,235,20,2079.56
+2026-10-06,Direct,tablet,(not set),22,15,0,0.00
+2026-10-06,Paid Search,mobile,GadgetNod_Brand_Search,202,101,6,483.44
+2026-10-06,Paid Search,desktop,GadgetNod_Brand_Search,67,42,4,445.33
+2026-10-06,Paid Search,tablet,GadgetNod_Brand_Search,6,4,1,61.90
+2026-10-06,Paid Search,mobile,Search_Huse_Generic,344,180,4,291.72
+2026-10-06,Paid Search,desktop,Search_Huse_Generic,139,90,3,294.67
+2026-10-06,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Huse,344,149,2,188.56
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Huse,94,52,0,0.00
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-10-06,Paid Social,mobile,GadgetNod_Retargeting,253,107,2,160.70
+2026-10-06,Paid Social,desktop,GadgetNod_Retargeting,63,35,0,0.00
+2026-10-06,Paid Social,tablet,GadgetNod_Retargeting,6,3,1,88.07
+2026-10-06,Email,mobile,(not set),245,144,8,787.88
+2026-10-06,Email,desktop,(not set),110,88,8,1056.45
+2026-10-06,Email,tablet,(not set),7,5,0,0.00
+2026-10-06,Referral,mobile,(not set),174,89,1,90.55
+2026-10-06,Referral,desktop,(not set),74,52,1,145.73
+2026-10-06,Referral,tablet,(not set),6,4,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Huse,479,228,8,692.40
+2026-10-06,Cross-network,desktop,PMax_Huse,154,101,3,242.12
+2026-10-06,Cross-network,tablet,PMax_Huse,10,6,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1564,793,26,2450.41
+2026-10-07,Organic Search,desktop,(not set),525,360,18,1509.36
+2026-10-07,Organic Search,tablet,(not set),43,24,1,78.11
+2026-10-07,Direct,mobile,(not set),877,459,23,2015.64
+2026-10-07,Direct,desktop,(not set),322,238,10,967.10
+2026-10-07,Direct,tablet,(not set),25,17,0,0.00
+2026-10-07,Paid Search,mobile,GadgetNod_Brand_Search,177,89,4,438.77
+2026-10-07,Paid Search,desktop,GadgetNod_Brand_Search,69,46,6,569.22
+2026-10-07,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-07,Paid Search,mobile,Search_Huse_Generic,376,197,5,393.55
+2026-10-07,Paid Search,desktop,Search_Huse_Generic,126,82,2,189.09
+2026-10-07,Paid Search,tablet,Search_Huse_Generic,10,6,1,87.94
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Huse,343,142,4,252.08
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Huse,84,48,1,65.44
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Huse,9,5,0,0.00
+2026-10-07,Paid Social,mobile,GadgetNod_Retargeting,266,108,5,384.19
+2026-10-07,Paid Social,desktop,GadgetNod_Retargeting,52,28,2,220.62
+2026-10-07,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-07,Email,mobile,(not set),220,136,7,846.90
+2026-10-07,Email,desktop,(not set),120,98,4,415.91
+2026-10-07,Email,tablet,(not set),7,5,0,0.00
+2026-10-07,Referral,mobile,(not set),169,91,1,103.42
+2026-10-07,Referral,desktop,(not set),75,51,1,114.62
+2026-10-07,Referral,tablet,(not set),5,3,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Huse,484,224,4,404.87
+2026-10-07,Cross-network,desktop,PMax_Huse,137,86,3,383.97
+2026-10-07,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1476,741,23,1881.49
+2026-10-08,Organic Search,desktop,(not set),474,317,15,1545.64
+2026-10-08,Organic Search,tablet,(not set),38,25,1,42.42
+2026-10-08,Direct,mobile,(not set),829,460,19,1740.87
+2026-10-08,Direct,desktop,(not set),291,203,16,1648.66
+2026-10-08,Direct,tablet,(not set),19,12,0,0.00
+2026-10-08,Paid Search,mobile,GadgetNod_Brand_Search,180,90,9,853.11
+2026-10-08,Paid Search,desktop,GadgetNod_Brand_Search,69,45,2,137.89
+2026-10-08,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,129.26
+2026-10-08,Paid Search,mobile,Search_Huse_Generic,359,180,5,426.88
+2026-10-08,Paid Search,desktop,Search_Huse_Generic,111,77,3,368.21
+2026-10-08,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Huse,340,140,4,341.40
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Huse,90,49,1,104.79
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-08,Paid Social,mobile,GadgetNod_Retargeting,230,98,3,202.95
+2026-10-08,Paid Social,desktop,GadgetNod_Retargeting,63,33,2,185.06
+2026-10-08,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-08,Email,mobile,(not set),240,149,7,730.28
+2026-10-08,Email,desktop,(not set),98,82,7,750.86
+2026-10-08,Email,tablet,(not set),7,5,0,0.00
+2026-10-08,Referral,mobile,(not set),174,91,1,106.63
+2026-10-08,Referral,desktop,(not set),68,47,3,427.50
+2026-10-08,Referral,tablet,(not set),5,3,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Huse,441,210,8,890.08
+2026-10-08,Cross-network,desktop,PMax_Huse,121,72,0,0.00
+2026-10-08,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1398,716,17,1335.37
+2026-10-09,Organic Search,desktop,(not set),506,344,14,1449.04
+2026-10-09,Organic Search,tablet,(not set),36,21,1,73.62
+2026-10-09,Direct,mobile,(not set),771,428,19,1662.17
+2026-10-09,Direct,desktop,(not set),281,200,6,712.10
+2026-10-09,Direct,tablet,(not set),22,14,0,0.00
+2026-10-09,Paid Search,mobile,GadgetNod_Brand_Search,203,107,5,426.94
+2026-10-09,Paid Search,desktop,GadgetNod_Brand_Search,54,35,6,679.66
+2026-10-09,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-09,Paid Search,mobile,Search_Huse_Generic,333,173,7,661.16
+2026-10-09,Paid Search,desktop,Search_Huse_Generic,106,69,4,446.37
+2026-10-09,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Huse,343,142,1,86.23
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Huse,77,43,1,127.74
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-09,Paid Social,mobile,GadgetNod_Retargeting,257,111,1,144.59
+2026-10-09,Paid Social,desktop,GadgetNod_Retargeting,55,31,1,114.69
+2026-10-09,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-09,Email,mobile,(not set),204,130,2,238.50
+2026-10-09,Email,desktop,(not set),101,81,5,471.10
+2026-10-09,Email,tablet,(not set),8,6,1,88.74
+2026-10-09,Referral,mobile,(not set),178,92,4,375.88
+2026-10-09,Referral,desktop,(not set),66,45,2,188.97
+2026-10-09,Referral,tablet,(not set),5,3,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Huse,436,210,5,389.99
+2026-10-09,Cross-network,desktop,PMax_Huse,126,80,2,266.28
+2026-10-09,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1230,661,14,1116.91
+2026-10-10,Organic Search,desktop,(not set),482,314,19,1970.87
+2026-10-10,Organic Search,tablet,(not set),34,20,0,0.00
+2026-10-10,Direct,mobile,(not set),651,350,22,2152.92
+2026-10-10,Direct,desktop,(not set),305,222,20,2223.66
+2026-10-10,Direct,tablet,(not set),21,14,1,127.48
+2026-10-10,Paid Search,mobile,GadgetNod_Brand_Search,173,87,7,766.14
+2026-10-10,Paid Search,desktop,GadgetNod_Brand_Search,55,38,5,555.47
+2026-10-10,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-10,Paid Search,mobile,Search_Huse_Generic,375,184,7,664.38
+2026-10-10,Paid Search,desktop,Search_Huse_Generic,114,77,4,479.42
+2026-10-10,Paid Search,tablet,Search_Huse_Generic,8,5,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Huse,314,126,2,156.71
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Huse,77,42,0,0.00
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Huse,6,3,1,114.89
+2026-10-10,Paid Social,mobile,GadgetNod_Retargeting,233,101,3,261.50
+2026-10-10,Paid Social,desktop,GadgetNod_Retargeting,49,26,0,0.00
+2026-10-10,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-10,Email,mobile,(not set),205,130,8,806.25
+2026-10-10,Email,desktop,(not set),86,66,2,190.52
+2026-10-10,Email,tablet,(not set),7,5,1,63.63
+2026-10-10,Referral,mobile,(not set),148,77,1,69.71
+2026-10-10,Referral,desktop,(not set),66,45,1,134.25
+2026-10-10,Referral,tablet,(not set),5,3,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Huse,421,221,9,730.14
+2026-10-10,Cross-network,desktop,PMax_Huse,117,74,4,328.29
+2026-10-10,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1596,829,23,2210.59
+2026-10-11,Organic Search,desktop,(not set),571,373,22,2371.26
+2026-10-11,Organic Search,tablet,(not set),41,25,0,0.00
+2026-10-11,Direct,mobile,(not set),923,510,19,1665.97
+2026-10-11,Direct,desktop,(not set),354,252,15,1496.03
+2026-10-11,Direct,tablet,(not set),30,19,1,113.56
+2026-10-11,Paid Search,mobile,GadgetNod_Brand_Search,225,120,9,796.58
+2026-10-11,Paid Search,desktop,GadgetNod_Brand_Search,71,49,4,434.66
+2026-10-11,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-11,Paid Search,mobile,Search_Huse_Generic,415,211,2,200.32
+2026-10-11,Paid Search,desktop,Search_Huse_Generic,145,96,3,360.85
+2026-10-11,Paid Search,tablet,Search_Huse_Generic,11,6,1,81.31
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Huse,427,175,3,296.87
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Huse,103,56,1,55.76
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Huse,10,5,0,0.00
+2026-10-11,Paid Social,mobile,GadgetNod_Retargeting,290,115,7,525.66
+2026-10-11,Paid Social,desktop,GadgetNod_Retargeting,63,33,0,0.00
+2026-10-11,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-11,Email,mobile,(not set),271,174,11,914.46
+2026-10-11,Email,desktop,(not set),117,95,6,622.80
+2026-10-11,Email,tablet,(not set),9,7,0,0.00
+2026-10-11,Referral,mobile,(not set),214,112,3,285.31
+2026-10-11,Referral,desktop,(not set),81,57,0,0.00
+2026-10-11,Referral,tablet,(not set),6,4,1,53.70
+2026-10-11,Cross-network,mobile,PMax_Huse,510,237,5,418.14
+2026-10-11,Cross-network,desktop,PMax_Huse,155,98,6,611.89
+2026-10-11,Cross-network,tablet,PMax_Huse,14,7,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1551,787,32,2781.87
+2026-10-12,Organic Search,desktop,(not set),588,407,17,1694.83
+2026-10-12,Organic Search,tablet,(not set),41,24,0,0.00
+2026-10-12,Direct,mobile,(not set),902,493,14,1320.24
+2026-10-12,Direct,desktop,(not set),371,267,6,709.06
+2026-10-12,Direct,tablet,(not set),24,15,1,82.49
+2026-10-12,Paid Search,mobile,GadgetNod_Brand_Search,205,110,4,290.19
+2026-10-12,Paid Search,desktop,GadgetNod_Brand_Search,68,47,4,475.71
+2026-10-12,Paid Search,tablet,GadgetNod_Brand_Search,6,3,1,99.87
+2026-10-12,Paid Search,mobile,Search_Huse_Generic,434,220,10,820.49
+2026-10-12,Paid Search,desktop,Search_Huse_Generic,115,75,4,451.62
+2026-10-12,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Huse,374,158,1,71.88
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Huse,90,51,1,129.10
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Huse,10,5,0,0.00
+2026-10-12,Paid Social,mobile,GadgetNod_Retargeting,270,116,2,133.88
+2026-10-12,Paid Social,desktop,GadgetNod_Retargeting,66,36,1,67.93
+2026-10-12,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-12,Email,mobile,(not set),265,167,4,363.75
+2026-10-12,Email,desktop,(not set),116,93,3,307.89
+2026-10-12,Email,tablet,(not set),8,6,1,92.25
+2026-10-12,Referral,mobile,(not set),177,91,5,472.70
+2026-10-12,Referral,desktop,(not set),78,53,1,143.83
+2026-10-12,Referral,tablet,(not set),5,3,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Huse,448,217,2,229.09
+2026-10-12,Cross-network,desktop,PMax_Huse,138,86,1,71.96
+2026-10-12,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1559,839,25,2000.09
+2026-10-13,Organic Search,desktop,(not set),469,324,21,2274.41
+2026-10-13,Organic Search,tablet,(not set),37,22,2,165.52
+2026-10-13,Direct,mobile,(not set),764,418,15,1603.06
+2026-10-13,Direct,desktop,(not set),309,204,11,1139.45
+2026-10-13,Direct,tablet,(not set),22,14,1,132.49
+2026-10-13,Paid Search,mobile,GadgetNod_Brand_Search,212,111,6,522.66
+2026-10-13,Paid Search,desktop,GadgetNod_Brand_Search,73,48,5,517.45
+2026-10-13,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,76.03
+2026-10-13,Paid Search,mobile,Search_Huse_Generic,415,215,7,745.46
+2026-10-13,Paid Search,desktop,Search_Huse_Generic,119,81,8,883.51
+2026-10-13,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Huse,395,162,7,503.29
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Huse,97,55,0,0.00
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-13,Paid Social,mobile,GadgetNod_Retargeting,249,102,4,427.68
+2026-10-13,Paid Social,desktop,GadgetNod_Retargeting,55,31,1,61.12
+2026-10-13,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-13,Email,mobile,(not set),243,149,2,167.41
+2026-10-13,Email,desktop,(not set),107,88,5,496.58
+2026-10-13,Email,tablet,(not set),7,5,0,0.00
+2026-10-13,Referral,mobile,(not set),178,92,2,211.44
+2026-10-13,Referral,desktop,(not set),76,52,2,246.17
+2026-10-13,Referral,tablet,(not set),5,3,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Huse,453,220,1,75.37
+2026-10-13,Cross-network,desktop,PMax_Huse,146,85,4,344.30
+2026-10-13,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1600,827,25,2115.84
+2026-10-14,Organic Search,desktop,(not set),540,384,19,1825.90
+2026-10-14,Organic Search,tablet,(not set),43,27,2,199.96
+2026-10-14,Direct,mobile,(not set),862,457,12,1180.22
+2026-10-14,Direct,desktop,(not set),263,180,9,873.47
+2026-10-14,Direct,tablet,(not set),24,15,1,78.23
+2026-10-14,Paid Search,mobile,GadgetNod_Brand_Search,198,101,8,686.68
+2026-10-14,Paid Search,desktop,GadgetNod_Brand_Search,71,48,1,130.30
+2026-10-14,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-14,Paid Search,mobile,Search_Huse_Generic,408,197,4,434.26
+2026-10-14,Paid Search,desktop,Search_Huse_Generic,130,87,3,427.85
+2026-10-14,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Huse,359,152,2,167.62
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Huse,88,48,3,254.02
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-10-14,Paid Social,mobile,GadgetNod_Retargeting,264,112,2,186.97
+2026-10-14,Paid Social,desktop,GadgetNod_Retargeting,61,32,1,74.94
+2026-10-14,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-14,Email,mobile,(not set),220,140,9,865.49
+2026-10-14,Email,desktop,(not set),109,92,5,592.08
+2026-10-14,Email,tablet,(not set),7,5,0,0.00
+2026-10-14,Referral,mobile,(not set),210,110,4,346.96
+2026-10-14,Referral,desktop,(not set),73,49,0,0.00
+2026-10-14,Referral,tablet,(not set),6,4,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Huse,418,201,5,536.49
+2026-10-14,Cross-network,desktop,PMax_Huse,143,91,2,264.86
+2026-10-14,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1702,900,32,2825.11
+2026-10-15,Organic Search,desktop,(not set),468,312,18,1837.17
+2026-10-15,Organic Search,tablet,(not set),42,26,0,0.00
+2026-10-15,Direct,mobile,(not set),825,474,12,956.46
+2026-10-15,Direct,desktop,(not set),297,215,9,933.65
+2026-10-15,Direct,tablet,(not set),23,15,1,69.72
+2026-10-15,Paid Search,mobile,GadgetNod_Brand_Search,175,94,8,799.25
+2026-10-15,Paid Search,desktop,GadgetNod_Brand_Search,63,44,1,88.14
+2026-10-15,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-15,Paid Search,mobile,Search_Huse_Generic,323,161,5,438.84
+2026-10-15,Paid Search,desktop,Search_Huse_Generic,121,79,4,520.94
+2026-10-15,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Huse,391,160,3,227.76
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Huse,79,41,1,64.33
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-15,Paid Social,mobile,GadgetNod_Retargeting,236,99,1,90.04
+2026-10-15,Paid Social,desktop,GadgetNod_Retargeting,54,30,2,244.34
+2026-10-15,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-15,Email,mobile,(not set),221,139,8,644.24
+2026-10-15,Email,desktop,(not set),110,88,3,275.91
+2026-10-15,Email,tablet,(not set),7,5,0,0.00
+2026-10-15,Referral,mobile,(not set),155,79,2,192.18
+2026-10-15,Referral,desktop,(not set),67,46,3,307.74
+2026-10-15,Referral,tablet,(not set),5,3,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Huse,498,239,8,620.21
+2026-10-15,Cross-network,desktop,PMax_Huse,118,72,2,172.90
+2026-10-15,Cross-network,tablet,PMax_Huse,10,5,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1461,732,25,2108.73
+2026-10-16,Organic Search,desktop,(not set),393,256,18,2044.71
+2026-10-16,Organic Search,tablet,(not set),38,23,3,297.43
+2026-10-16,Direct,mobile,(not set),737,405,11,943.03
+2026-10-16,Direct,desktop,(not set),267,195,11,1081.73
+2026-10-16,Direct,tablet,(not set),22,13,0,0.00
+2026-10-16,Paid Search,mobile,GadgetNod_Brand_Search,181,91,8,726.95
+2026-10-16,Paid Search,desktop,GadgetNod_Brand_Search,61,41,8,907.10
+2026-10-16,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-16,Paid Search,mobile,Search_Huse_Generic,360,175,5,467.67
+2026-10-16,Paid Search,desktop,Search_Huse_Generic,114,78,2,218.72
+2026-10-16,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Huse,353,143,6,378.19
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Huse,78,42,2,209.90
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Huse,7,3,1,64.91
+2026-10-16,Paid Social,mobile,GadgetNod_Retargeting,216,87,4,336.75
+2026-10-16,Paid Social,desktop,GadgetNod_Retargeting,49,26,0,0.00
+2026-10-16,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-16,Email,mobile,(not set),229,142,4,377.46
+2026-10-16,Email,desktop,(not set),101,83,4,405.16
+2026-10-16,Email,tablet,(not set),8,6,0,0.00
+2026-10-16,Referral,mobile,(not set),176,92,2,161.78
+2026-10-16,Referral,desktop,(not set),61,43,2,328.87
+2026-10-16,Referral,tablet,(not set),5,3,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Huse,412,193,3,239.11
+2026-10-16,Cross-network,desktop,PMax_Huse,126,83,2,248.30
+2026-10-16,Cross-network,tablet,PMax_Huse,12,6,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1540,780,26,2110.42
+2026-10-17,Organic Search,desktop,(not set),384,259,15,1715.18
+2026-10-17,Organic Search,tablet,(not set),37,21,0,0.00
+2026-10-17,Direct,mobile,(not set),729,403,15,1413.19
+2026-10-17,Direct,desktop,(not set),267,189,10,1018.87
+2026-10-17,Direct,tablet,(not set),20,13,0,0.00
+2026-10-17,Paid Search,mobile,GadgetNod_Brand_Search,170,86,7,553.05
+2026-10-17,Paid Search,desktop,GadgetNod_Brand_Search,60,38,4,405.49
+2026-10-17,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-17,Paid Search,mobile,Search_Huse_Generic,280,138,6,535.87
+2026-10-17,Paid Search,desktop,Search_Huse_Generic,104,69,2,224.39
+2026-10-17,Paid Search,tablet,Search_Huse_Generic,10,6,1,61.16
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Huse,322,134,1,89.95
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Huse,81,44,2,176.08
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-10-17,Paid Social,mobile,GadgetNod_Retargeting,205,84,2,182.24
+2026-10-17,Paid Social,desktop,GadgetNod_Retargeting,50,27,4,403.73
+2026-10-17,Paid Social,tablet,GadgetNod_Retargeting,5,3,0,0.00
+2026-10-17,Email,mobile,(not set),222,140,8,620.18
+2026-10-17,Email,desktop,(not set),97,80,5,473.01
+2026-10-17,Email,tablet,(not set),7,5,1,74.37
+2026-10-17,Referral,mobile,(not set),171,89,1,73.52
+2026-10-17,Referral,desktop,(not set),61,41,1,67.62
+2026-10-17,Referral,tablet,(not set),5,3,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Huse,413,197,7,684.52
+2026-10-17,Cross-network,desktop,PMax_Huse,124,82,3,305.53
+2026-10-17,Cross-network,tablet,PMax_Huse,9,5,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1629,831,27,2561.04
+2026-10-18,Organic Search,desktop,(not set),529,365,16,1794.81
+2026-10-18,Organic Search,tablet,(not set),44,26,0,0.00
+2026-10-18,Direct,mobile,(not set),865,467,16,1488.65
+2026-10-18,Direct,desktop,(not set),347,250,14,1791.67
+2026-10-18,Direct,tablet,(not set),26,16,2,167.13
+2026-10-18,Paid Search,mobile,GadgetNod_Brand_Search,203,101,8,674.15
+2026-10-18,Paid Search,desktop,GadgetNod_Brand_Search,77,51,4,399.80
+2026-10-18,Paid Search,tablet,GadgetNod_Brand_Search,6,4,1,133.16
+2026-10-18,Paid Search,mobile,Search_Huse_Generic,421,203,4,385.97
+2026-10-18,Paid Search,desktop,Search_Huse_Generic,139,93,5,503.27
+2026-10-18,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Huse,421,175,2,170.61
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Huse,90,48,0,0.00
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-18,Paid Social,mobile,GadgetNod_Retargeting,286,121,2,208.50
+2026-10-18,Paid Social,desktop,GadgetNod_Retargeting,67,36,2,160.48
+2026-10-18,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-18,Email,mobile,(not set),282,170,9,786.82
+2026-10-18,Email,desktop,(not set),130,106,3,260.54
+2026-10-18,Email,tablet,(not set),8,6,0,0.00
+2026-10-18,Referral,mobile,(not set),201,101,4,439.69
+2026-10-18,Referral,desktop,(not set),77,51,2,180.07
+2026-10-18,Referral,tablet,(not set),6,4,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Huse,506,242,8,688.53
+2026-10-18,Cross-network,desktop,PMax_Huse,168,106,3,293.33
+2026-10-18,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1631,826,20,1810.87
+2026-10-19,Organic Search,desktop,(not set),484,306,20,2160.76
+2026-10-19,Organic Search,tablet,(not set),45,27,0,0.00
+2026-10-19,Direct,mobile,(not set),982,555,20,1857.86
+2026-10-19,Direct,desktop,(not set),354,241,15,1638.08
+2026-10-19,Direct,tablet,(not set),25,16,0,0.00
+2026-10-19,Paid Search,mobile,GadgetNod_Brand_Search,177,91,6,605.60
+2026-10-19,Paid Search,desktop,GadgetNod_Brand_Search,70,47,8,864.85
+2026-10-19,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-19,Paid Search,mobile,Search_Huse_Generic,371,187,3,258.98
+2026-10-19,Paid Search,desktop,Search_Huse_Generic,119,79,3,394.74
+2026-10-19,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Huse,366,148,1,91.60
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Huse,90,50,0,0.00
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-19,Paid Social,mobile,GadgetNod_Retargeting,252,114,6,550.97
+2026-10-19,Paid Social,desktop,GadgetNod_Retargeting,62,34,2,163.77
+2026-10-19,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-19,Email,mobile,(not set),245,147,5,491.45
+2026-10-19,Email,desktop,(not set),108,86,6,547.55
+2026-10-19,Email,tablet,(not set),8,6,0,0.00
+2026-10-19,Referral,mobile,(not set),186,96,3,288.96
+2026-10-19,Referral,desktop,(not set),79,52,3,297.70
+2026-10-19,Referral,tablet,(not set),5,3,1,67.09
+2026-10-19,Cross-network,mobile,PMax_Huse,541,265,9,864.95
+2026-10-19,Cross-network,desktop,PMax_Huse,145,90,5,423.35
+2026-10-19,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1522,794,33,2729.29
+2026-10-20,Organic Search,desktop,(not set),513,345,15,1623.59
+2026-10-20,Organic Search,tablet,(not set),40,24,3,299.90
+2026-10-20,Direct,mobile,(not set),814,456,13,1283.68
+2026-10-20,Direct,desktop,(not set),274,182,5,569.69
+2026-10-20,Direct,tablet,(not set),23,14,0,0.00
+2026-10-20,Paid Search,mobile,GadgetNod_Brand_Search,171,90,5,418.01
+2026-10-20,Paid Search,desktop,GadgetNod_Brand_Search,68,45,1,125.93
+2026-10-20,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-20,Paid Search,mobile,Search_Huse_Generic,361,181,8,846.04
+2026-10-20,Paid Search,desktop,Search_Huse_Generic,102,71,5,512.00
+2026-10-20,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Huse,360,153,3,196.10
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Huse,90,50,1,168.12
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-20,Paid Social,mobile,GadgetNod_Retargeting,250,107,3,315.85
+2026-10-20,Paid Social,desktop,GadgetNod_Retargeting,51,27,0,0.00
+2026-10-20,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-20,Email,mobile,(not set),236,149,6,555.33
+2026-10-20,Email,desktop,(not set),119,98,2,238.48
+2026-10-20,Email,tablet,(not set),8,5,1,51.08
+2026-10-20,Referral,mobile,(not set),180,94,3,263.32
+2026-10-20,Referral,desktop,(not set),63,43,1,75.61
+2026-10-20,Referral,tablet,(not set),5,3,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Huse,446,223,6,509.67
+2026-10-20,Cross-network,desktop,PMax_Huse,134,86,1,79.17
+2026-10-20,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-21,Organic Search,mobile,(not set),1384,716,23,2184.21
+2026-10-21,Organic Search,desktop,(not set),488,331,16,1720.94
+2026-10-21,Organic Search,tablet,(not set),44,27,0,0.00
+2026-10-21,Direct,mobile,(not set),871,474,20,1898.58
+2026-10-21,Direct,desktop,(not set),330,245,16,1730.98
+2026-10-21,Direct,tablet,(not set),23,14,1,85.08
+2026-10-21,Paid Search,mobile,GadgetNod_Brand_Search,210,101,7,547.43
+2026-10-21,Paid Search,desktop,GadgetNod_Brand_Search,64,42,3,276.53
+2026-10-21,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-21,Paid Search,mobile,Search_Huse_Generic,368,189,4,356.27
+2026-10-21,Paid Search,desktop,Search_Huse_Generic,128,87,3,248.80
+2026-10-21,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Huse,376,158,2,185.24
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Huse,100,53,0,0.00
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-21,Paid Social,mobile,GadgetNod_Retargeting,241,102,2,127.05
+2026-10-21,Paid Social,desktop,GadgetNod_Retargeting,52,28,4,346.51
+2026-10-21,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-21,Email,mobile,(not set),279,177,6,611.99
+2026-10-21,Email,desktop,(not set),110,91,2,226.24
+2026-10-21,Email,tablet,(not set),9,6,0,0.00
+2026-10-21,Referral,mobile,(not set),169,89,2,186.27
+2026-10-21,Referral,desktop,(not set),64,43,2,204.25
+2026-10-21,Referral,tablet,(not set),5,3,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Huse,500,236,7,575.10
+2026-10-21,Cross-network,desktop,PMax_Huse,139,85,3,239.90
+2026-10-21,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1524,771,22,1997.81
+2026-10-22,Organic Search,desktop,(not set),517,356,14,1475.46
+2026-10-22,Organic Search,tablet,(not set),34,20,3,270.15
+2026-10-22,Direct,mobile,(not set),773,414,19,2072.43
+2026-10-22,Direct,desktop,(not set),324,227,10,1062.26
+2026-10-22,Direct,tablet,(not set),23,14,0,0.00
+2026-10-22,Paid Search,mobile,GadgetNod_Brand_Search,214,106,7,733.52
+2026-10-22,Paid Search,desktop,GadgetNod_Brand_Search,67,46,9,963.48
+2026-10-22,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-22,Paid Search,mobile,Search_Huse_Generic,390,198,1,143.50
+2026-10-22,Paid Search,desktop,Search_Huse_Generic,114,75,6,582.44
+2026-10-22,Paid Search,tablet,Search_Huse_Generic,8,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Huse,365,147,1,59.24
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Huse,79,44,2,229.80
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Huse,7,4,0,0.00
+2026-10-22,Paid Social,mobile,GadgetNod_Retargeting,239,101,3,289.63
+2026-10-22,Paid Social,desktop,GadgetNod_Retargeting,58,32,3,224.81
+2026-10-22,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-22,Email,mobile,(not set),230,137,13,1118.30
+2026-10-22,Email,desktop,(not set),113,94,8,832.45
+2026-10-22,Email,tablet,(not set),7,5,0,0.00
+2026-10-22,Referral,mobile,(not set),155,81,2,192.11
+2026-10-22,Referral,desktop,(not set),61,42,1,158.64
+2026-10-22,Referral,tablet,(not set),5,3,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Huse,440,215,4,319.08
+2026-10-22,Cross-network,desktop,PMax_Huse,137,83,3,208.32
+2026-10-22,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1341,673,19,1867.24
+2026-10-23,Organic Search,desktop,(not set),462,310,11,1200.56
+2026-10-23,Organic Search,tablet,(not set),42,26,0,0.00
+2026-10-23,Direct,mobile,(not set),669,370,16,1504.34
+2026-10-23,Direct,desktop,(not set),268,196,10,1077.12
+2026-10-23,Direct,tablet,(not set),22,14,0,0.00
+2026-10-23,Paid Search,mobile,GadgetNod_Brand_Search,164,81,4,269.19
+2026-10-23,Paid Search,desktop,GadgetNod_Brand_Search,62,41,3,246.17
+2026-10-23,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-23,Paid Search,mobile,Search_Huse_Generic,349,182,5,502.77
+2026-10-23,Paid Search,desktop,Search_Huse_Generic,117,80,2,209.55
+2026-10-23,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Huse,342,141,2,177.29
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Huse,84,44,3,236.20
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-23,Paid Social,mobile,GadgetNod_Retargeting,242,101,4,311.59
+2026-10-23,Paid Social,desktop,GadgetNod_Retargeting,54,29,0,0.00
+2026-10-23,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-23,Email,mobile,(not set),211,130,7,602.75
+2026-10-23,Email,desktop,(not set),109,90,5,511.25
+2026-10-23,Email,tablet,(not set),7,5,0,0.00
+2026-10-23,Referral,mobile,(not set),148,78,2,215.76
+2026-10-23,Referral,desktop,(not set),72,50,1,146.48
+2026-10-23,Referral,tablet,(not set),5,3,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Huse,397,194,4,355.16
+2026-10-23,Cross-network,desktop,PMax_Huse,123,76,4,330.66
+2026-10-23,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1275,699,16,1515.74
+2026-10-24,Organic Search,desktop,(not set),492,315,14,1488.53
+2026-10-24,Organic Search,tablet,(not set),36,21,0,0.00
+2026-10-24,Direct,mobile,(not set),754,418,13,1243.15
+2026-10-24,Direct,desktop,(not set),262,180,9,978.37
+2026-10-24,Direct,tablet,(not set),22,14,1,105.61
+2026-10-24,Paid Search,mobile,GadgetNod_Brand_Search,194,99,7,740.39
+2026-10-24,Paid Search,desktop,GadgetNod_Brand_Search,59,40,2,198.15
+2026-10-24,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-24,Paid Search,mobile,Search_Huse_Generic,313,164,10,983.30
+2026-10-24,Paid Search,desktop,Search_Huse_Generic,115,79,2,223.39
+2026-10-24,Paid Search,tablet,Search_Huse_Generic,9,5,1,86.06
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Huse,365,159,2,156.78
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Huse,72,40,2,182.57
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-10-24,Paid Social,mobile,GadgetNod_Retargeting,219,87,3,177.35
+2026-10-24,Paid Social,desktop,GadgetNod_Retargeting,46,25,0,0.00
+2026-10-24,Paid Social,tablet,GadgetNod_Retargeting,4,2,0,0.00
+2026-10-24,Email,mobile,(not set),218,142,1,65.19
+2026-10-24,Email,desktop,(not set),95,78,4,406.91
+2026-10-24,Email,tablet,(not set),7,5,1,157.91
+2026-10-24,Referral,mobile,(not set),168,85,3,206.50
+2026-10-24,Referral,desktop,(not set),59,41,0,0.00
+2026-10-24,Referral,tablet,(not set),5,3,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Huse,398,181,3,212.29
+2026-10-24,Cross-network,desktop,PMax_Huse,115,68,5,493.12
+2026-10-24,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1668,834,32,2716.50
+2026-10-25,Organic Search,desktop,(not set),593,398,20,2196.52
+2026-10-25,Organic Search,tablet,(not set),44,27,0,0.00
+2026-10-25,Direct,mobile,(not set),985,523,20,1683.11
+2026-10-25,Direct,desktop,(not set),270,185,13,1218.60
+2026-10-25,Direct,tablet,(not set),27,17,1,94.30
+2026-10-25,Paid Search,mobile,GadgetNod_Brand_Search,224,115,9,793.65
+2026-10-25,Paid Search,desktop,GadgetNod_Brand_Search,81,55,2,187.74
+2026-10-25,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-10-25,Paid Search,mobile,Search_Huse_Generic,415,215,4,363.03
+2026-10-25,Paid Search,desktop,Search_Huse_Generic,127,85,3,294.27
+2026-10-25,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Huse,456,191,3,260.50
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Huse,91,49,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-25,Paid Social,mobile,GadgetNod_Retargeting,252,102,5,320.41
+2026-10-25,Paid Social,desktop,GadgetNod_Retargeting,60,33,0,0.00
+2026-10-25,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-25,Email,mobile,(not set),253,151,7,609.30
+2026-10-25,Email,desktop,(not set),118,96,3,346.34
+2026-10-25,Email,tablet,(not set),9,6,0,0.00
+2026-10-25,Referral,mobile,(not set),184,93,2,161.58
+2026-10-25,Referral,desktop,(not set),76,52,6,724.63
+2026-10-25,Referral,tablet,(not set),6,4,1,93.64
+2026-10-25,Cross-network,mobile,PMax_Huse,544,259,7,678.78
+2026-10-25,Cross-network,desktop,PMax_Huse,158,95,5,564.89
+2026-10-25,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1661,840,25,2126.55
+2026-10-26,Organic Search,desktop,(not set),476,344,13,1345.24
+2026-10-26,Organic Search,tablet,(not set),40,25,2,151.68
+2026-10-26,Direct,mobile,(not set),914,515,15,1451.48
+2026-10-26,Direct,desktop,(not set),323,243,14,1474.54
+2026-10-26,Direct,tablet,(not set),27,17,1,137.77
+2026-10-26,Paid Search,mobile,GadgetNod_Brand_Search,202,106,8,680.26
+2026-10-26,Paid Search,desktop,GadgetNod_Brand_Search,67,49,3,247.54
+2026-10-26,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-10-26,Paid Search,mobile,Search_Huse_Generic,407,217,2,180.40
+2026-10-26,Paid Search,desktop,Search_Huse_Generic,128,87,5,623.56
+2026-10-26,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Huse,402,178,0,0.00
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Huse,87,46,0,0.00
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Huse,9,4,1,91.10
+2026-10-26,Paid Social,mobile,GadgetNod_Retargeting,253,106,4,273.40
+2026-10-26,Paid Social,desktop,GadgetNod_Retargeting,54,29,2,175.47
+2026-10-26,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-26,Email,mobile,(not set),245,145,3,284.46
+2026-10-26,Email,desktop,(not set),142,116,5,601.21
+2026-10-26,Email,tablet,(not set),9,6,0,0.00
+2026-10-26,Referral,mobile,(not set),194,104,3,324.37
+2026-10-26,Referral,desktop,(not set),71,46,3,258.93
+2026-10-26,Referral,tablet,(not set),5,3,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Huse,471,224,5,390.00
+2026-10-26,Cross-network,desktop,PMax_Huse,144,92,3,297.62
+2026-10-26,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1643,883,29,2489.84
+2026-10-27,Organic Search,desktop,(not set),568,388,34,3796.12
+2026-10-27,Organic Search,tablet,(not set),40,24,1,74.09
+2026-10-27,Direct,mobile,(not set),778,414,12,1174.42
+2026-10-27,Direct,desktop,(not set),311,223,6,666.61
+2026-10-27,Direct,tablet,(not set),28,18,1,107.97
+2026-10-27,Paid Search,mobile,GadgetNod_Brand_Search,170,90,4,393.37
+2026-10-27,Paid Search,desktop,GadgetNod_Brand_Search,67,43,4,415.88
+2026-10-27,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-10-27,Paid Search,mobile,Search_Huse_Generic,373,190,3,223.21
+2026-10-27,Paid Search,desktop,Search_Huse_Generic,123,77,4,449.50
+2026-10-27,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Huse,377,155,3,278.92
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Huse,80,41,1,149.53
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-27,Paid Social,mobile,GadgetNod_Retargeting,252,104,3,258.34
+2026-10-27,Paid Social,desktop,GadgetNod_Retargeting,52,28,1,100.52
+2026-10-27,Paid Social,tablet,GadgetNod_Retargeting,5,2,1,68.82
+2026-10-27,Email,mobile,(not set),231,141,7,607.00
+2026-10-27,Email,desktop,(not set),98,81,8,894.97
+2026-10-27,Email,tablet,(not set),8,5,0,0.00
+2026-10-27,Referral,mobile,(not set),149,77,3,245.34
+2026-10-27,Referral,desktop,(not set),65,42,0,0.00
+2026-10-27,Referral,tablet,(not set),6,4,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Huse,483,229,5,399.10
+2026-10-27,Cross-network,desktop,PMax_Huse,135,85,5,453.89
+2026-10-27,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1559,808,29,2733.21
+2026-10-28,Organic Search,desktop,(not set),547,376,26,2397.95
+2026-10-28,Organic Search,tablet,(not set),44,27,1,118.68
+2026-10-28,Direct,mobile,(not set),877,477,15,1388.75
+2026-10-28,Direct,desktop,(not set),330,235,18,2068.15
+2026-10-28,Direct,tablet,(not set),23,14,1,94.81
+2026-10-28,Paid Search,mobile,GadgetNod_Brand_Search,193,98,6,640.46
+2026-10-28,Paid Search,desktop,GadgetNod_Brand_Search,71,47,7,806.98
+2026-10-28,Paid Search,tablet,GadgetNod_Brand_Search,6,3,1,55.63
+2026-10-28,Paid Search,mobile,Search_Huse_Generic,410,202,10,918.55
+2026-10-28,Paid Search,desktop,Search_Huse_Generic,125,87,5,473.69
+2026-10-28,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Huse,308,130,3,247.44
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Huse,80,43,2,215.80
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-10-28,Paid Social,mobile,GadgetNod_Retargeting,260,106,3,242.99
+2026-10-28,Paid Social,desktop,GadgetNod_Retargeting,52,28,0,0.00
+2026-10-28,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-10-28,Email,mobile,(not set),249,156,9,783.02
+2026-10-28,Email,desktop,(not set),104,84,5,492.72
+2026-10-28,Email,tablet,(not set),7,5,0,0.00
+2026-10-28,Referral,mobile,(not set),172,90,3,250.52
+2026-10-28,Referral,desktop,(not set),70,48,5,432.63
+2026-10-28,Referral,tablet,(not set),5,3,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Huse,490,235,7,563.83
+2026-10-28,Cross-network,desktop,PMax_Huse,138,92,1,116.22
+2026-10-28,Cross-network,tablet,PMax_Huse,11,6,1,86.72
+2026-10-29,Organic Search,mobile,(not set),1681,859,29,2596.49
+2026-10-29,Organic Search,desktop,(not set),483,338,17,1841.20
+2026-10-29,Organic Search,tablet,(not set),40,24,2,142.18
+2026-10-29,Direct,mobile,(not set),838,458,12,1188.86
+2026-10-29,Direct,desktop,(not set),330,241,8,914.65
+2026-10-29,Direct,tablet,(not set),25,17,0,0.00
+2026-10-29,Paid Search,mobile,GadgetNod_Brand_Search,189,95,4,374.78
+2026-10-29,Paid Search,desktop,GadgetNod_Brand_Search,63,41,8,899.07
+2026-10-29,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-29,Paid Search,mobile,Search_Huse_Generic,308,163,4,332.92
+2026-10-29,Paid Search,desktop,Search_Huse_Generic,119,84,2,178.09
+2026-10-29,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Huse,356,152,3,196.73
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Huse,78,43,1,104.19
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-10-29,Paid Social,mobile,GadgetNod_Retargeting,232,93,3,334.09
+2026-10-29,Paid Social,desktop,GadgetNod_Retargeting,56,32,0,0.00
+2026-10-29,Paid Social,tablet,GadgetNod_Retargeting,5,3,0,0.00
+2026-10-29,Email,mobile,(not set),227,138,0,0.00
+2026-10-29,Email,desktop,(not set),105,87,10,1162.59
+2026-10-29,Email,tablet,(not set),8,6,1,110.32
+2026-10-29,Referral,mobile,(not set),188,108,1,108.86
+2026-10-29,Referral,desktop,(not set),68,43,2,244.50
+2026-10-29,Referral,tablet,(not set),5,3,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Huse,481,233,7,606.66
+2026-10-29,Cross-network,desktop,PMax_Huse,135,88,6,587.35
+2026-10-29,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1332,708,18,1619.89
+2026-10-30,Organic Search,desktop,(not set),519,353,24,2706.88
+2026-10-30,Organic Search,tablet,(not set),40,24,1,94.33
+2026-10-30,Direct,mobile,(not set),661,359,18,1622.05
+2026-10-30,Direct,desktop,(not set),281,189,11,1203.90
+2026-10-30,Direct,tablet,(not set),22,14,0,0.00
+2026-10-30,Paid Search,mobile,GadgetNod_Brand_Search,205,104,6,490.71
+2026-10-30,Paid Search,desktop,GadgetNod_Brand_Search,71,47,1,96.51
+2026-10-30,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-10-30,Paid Search,mobile,Search_Huse_Generic,343,180,6,475.59
+2026-10-30,Paid Search,desktop,Search_Huse_Generic,121,84,0,0.00
+2026-10-30,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Huse,316,129,4,248.05
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Huse,89,47,3,289.67
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-10-30,Paid Social,mobile,GadgetNod_Retargeting,231,97,5,413.28
+2026-10-30,Paid Social,desktop,GadgetNod_Retargeting,56,30,2,194.82
+2026-10-30,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-30,Email,mobile,(not set),207,130,4,365.23
+2026-10-30,Email,desktop,(not set),100,83,5,492.75
+2026-10-30,Email,tablet,(not set),7,5,0,0.00
+2026-10-30,Referral,mobile,(not set),153,79,4,317.27
+2026-10-30,Referral,desktop,(not set),71,48,3,286.44
+2026-10-30,Referral,tablet,(not set),5,3,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Huse,436,218,5,441.91
+2026-10-30,Cross-network,desktop,PMax_Huse,142,86,3,250.71
+2026-10-30,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1318,699,19,1728.38
+2026-10-31,Organic Search,desktop,(not set),405,261,17,1847.07
+2026-10-31,Organic Search,tablet,(not set),32,20,0,0.00
+2026-10-31,Direct,mobile,(not set),773,433,14,1248.15
+2026-10-31,Direct,desktop,(not set),295,211,12,1441.08
+2026-10-31,Direct,tablet,(not set),20,13,1,70.05
+2026-10-31,Paid Search,mobile,GadgetNod_Brand_Search,211,106,13,1305.16
+2026-10-31,Paid Search,desktop,GadgetNod_Brand_Search,66,44,2,183.81
+2026-10-31,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,67.55
+2026-10-31,Paid Search,mobile,Search_Huse_Generic,380,190,3,320.88
+2026-10-31,Paid Search,desktop,Search_Huse_Generic,109,75,1,66.12
+2026-10-31,Paid Search,tablet,Search_Huse_Generic,8,4,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Huse,283,115,0,0.00
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Huse,71,39,1,88.64
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Huse,7,4,0,0.00
+2026-10-31,Paid Social,mobile,GadgetNod_Retargeting,238,103,5,416.28
+2026-10-31,Paid Social,desktop,GadgetNod_Retargeting,50,28,1,150.38
+2026-10-31,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-10-31,Email,mobile,(not set),246,149,2,142.58
+2026-10-31,Email,desktop,(not set),100,83,4,493.88
+2026-10-31,Email,tablet,(not set),6,4,0,0.00
+2026-10-31,Referral,mobile,(not set),162,82,0,0.00
+2026-10-31,Referral,desktop,(not set),58,38,2,279.41
+2026-10-31,Referral,tablet,(not set),5,3,1,104.28
+2026-10-31,Cross-network,mobile,PMax_Huse,388,182,1,89.11
+2026-10-31,Cross-network,desktop,PMax_Huse,114,74,3,280.89
+2026-10-31,Cross-network,tablet,PMax_Huse,10,5,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1745,947,36,3288.60
+2026-11-01,Organic Search,desktop,(not set),617,411,20,2172.27
+2026-11-01,Organic Search,tablet,(not set),53,31,0,0.00
+2026-11-01,Direct,mobile,(not set),1018,544,15,1435.78
+2026-11-01,Direct,desktop,(not set),353,239,11,1152.63
+2026-11-01,Direct,tablet,(not set),29,18,2,157.57
+2026-11-01,Paid Search,mobile,GadgetNod_Brand_Search,214,111,9,815.21
+2026-11-01,Paid Search,desktop,GadgetNod_Brand_Search,69,46,3,286.45
+2026-11-01,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-01,Paid Search,mobile,Search_Huse_Generic,391,205,5,529.36
+2026-11-01,Paid Search,desktop,Search_Huse_Generic,131,85,4,472.81
+2026-11-01,Paid Search,tablet,Search_Huse_Generic,11,6,1,94.58
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Huse,415,171,1,61.96
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Huse,94,51,1,64.48
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-01,Paid Social,mobile,GadgetNod_Retargeting,284,122,6,474.86
+2026-11-01,Paid Social,desktop,GadgetNod_Retargeting,67,36,5,504.17
+2026-11-01,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-01,Email,mobile,(not set),314,189,9,906.35
+2026-11-01,Email,desktop,(not set),114,93,4,357.93
+2026-11-01,Email,tablet,(not set),9,6,0,0.00
+2026-11-01,Referral,mobile,(not set),209,109,4,338.32
+2026-11-01,Referral,desktop,(not set),84,56,3,281.85
+2026-11-01,Referral,tablet,(not set),7,4,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Huse,487,232,5,419.54
+2026-11-01,Cross-network,desktop,PMax_Huse,163,104,3,266.64
+2026-11-01,Cross-network,tablet,PMax_Huse,14,8,1,110.75
+2026-11-02,Organic Search,mobile,(not set),1576,809,31,2727.45
+2026-11-02,Organic Search,desktop,(not set),554,378,22,2523.96
+2026-11-02,Organic Search,tablet,(not set),46,27,0,0.00
+2026-11-02,Direct,mobile,(not set),989,526,23,2096.75
+2026-11-02,Direct,desktop,(not set),320,227,17,1774.90
+2026-11-02,Direct,tablet,(not set),28,17,1,51.08
+2026-11-02,Paid Search,mobile,GadgetNod_Brand_Search,193,95,8,736.22
+2026-11-02,Paid Search,desktop,GadgetNod_Brand_Search,75,49,6,567.15
+2026-11-02,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-02,Paid Search,mobile,Search_Huse_Generic,401,212,6,393.75
+2026-11-02,Paid Search,desktop,Search_Huse_Generic,125,83,5,528.13
+2026-11-02,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Huse,404,166,1,65.10
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Huse,92,51,0,0.00
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-02,Paid Social,mobile,GadgetNod_Retargeting,230,97,4,295.92
+2026-11-02,Paid Social,desktop,GadgetNod_Retargeting,62,34,3,255.33
+2026-11-02,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-02,Email,mobile,(not set),270,168,6,693.76
+2026-11-02,Email,desktop,(not set),119,96,8,888.35
+2026-11-02,Email,tablet,(not set),9,6,0,0.00
+2026-11-02,Referral,mobile,(not set),174,94,2,144.91
+2026-11-02,Referral,desktop,(not set),70,51,0,0.00
+2026-11-02,Referral,tablet,(not set),6,4,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Huse,537,257,2,120.67
+2026-11-02,Cross-network,desktop,PMax_Huse,147,89,1,73.03
+2026-11-02,Cross-network,tablet,PMax_Huse,12,6,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1537,739,21,1892.68
+2026-11-03,Organic Search,desktop,(not set),457,311,13,1255.88
+2026-11-03,Organic Search,tablet,(not set),42,24,0,0.00
+2026-11-03,Direct,mobile,(not set),850,474,12,1122.40
+2026-11-03,Direct,desktop,(not set),330,262,18,2013.70
+2026-11-03,Direct,tablet,(not set),26,17,1,151.09
+2026-11-03,Paid Search,mobile,GadgetNod_Brand_Search,197,102,4,323.89
+2026-11-03,Paid Search,desktop,GadgetNod_Brand_Search,67,45,2,191.85
+2026-11-03,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-03,Paid Search,mobile,Search_Huse_Generic,341,172,2,161.99
+2026-11-03,Paid Search,desktop,Search_Huse_Generic,103,69,3,302.23
+2026-11-03,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Huse,369,151,3,189.08
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Huse,87,47,2,211.05
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-11-03,Paid Social,mobile,GadgetNod_Retargeting,216,89,3,256.77
+2026-11-03,Paid Social,desktop,GadgetNod_Retargeting,53,29,2,171.58
+2026-11-03,Paid Social,tablet,GadgetNod_Retargeting,5,2,1,80.26
+2026-11-03,Email,mobile,(not set),235,153,6,525.12
+2026-11-03,Email,desktop,(not set),119,99,2,166.85
+2026-11-03,Email,tablet,(not set),8,6,1,120.81
+2026-11-03,Referral,mobile,(not set),174,93,1,89.12
+2026-11-03,Referral,desktop,(not set),83,58,1,97.49
+2026-11-03,Referral,tablet,(not set),6,4,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Huse,465,214,10,831.84
+2026-11-03,Cross-network,desktop,PMax_Huse,136,81,3,291.61
+2026-11-03,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1632,805,19,1685.29
+2026-11-04,Organic Search,desktop,(not set),504,330,11,1287.01
+2026-11-04,Organic Search,tablet,(not set),40,24,1,93.20
+2026-11-04,Direct,mobile,(not set),846,483,11,1045.88
+2026-11-04,Direct,desktop,(not set),301,223,12,1392.44
+2026-11-04,Direct,tablet,(not set),28,18,1,106.08
+2026-11-04,Paid Search,mobile,GadgetNod_Brand_Search,209,107,4,275.44
+2026-11-04,Paid Search,desktop,GadgetNod_Brand_Search,66,43,3,331.88
+2026-11-04,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-04,Paid Search,mobile,Search_Huse_Generic,346,175,5,471.63
+2026-11-04,Paid Search,desktop,Search_Huse_Generic,128,85,1,117.30
+2026-11-04,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Huse,356,148,2,203.31
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Huse,83,44,1,84.98
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-04,Paid Social,mobile,GadgetNod_Retargeting,279,115,4,294.93
+2026-11-04,Paid Social,desktop,GadgetNod_Retargeting,65,35,0,0.00
+2026-11-04,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-04,Email,mobile,(not set),238,142,5,567.94
+2026-11-04,Email,desktop,(not set),113,93,2,136.57
+2026-11-04,Email,tablet,(not set),8,6,0,0.00
+2026-11-04,Referral,mobile,(not set),184,100,1,113.87
+2026-11-04,Referral,desktop,(not set),74,52,2,248.70
+2026-11-04,Referral,tablet,(not set),5,3,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Huse,465,228,4,375.26
+2026-11-04,Cross-network,desktop,PMax_Huse,160,104,4,415.15
+2026-11-04,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1708,923,40,3657.51
+2026-11-05,Organic Search,desktop,(not set),543,355,14,1557.29
+2026-11-05,Organic Search,tablet,(not set),41,24,0,0.00
+2026-11-05,Direct,mobile,(not set),795,431,13,1063.66
+2026-11-05,Direct,desktop,(not set),291,218,10,1069.86
+2026-11-05,Direct,tablet,(not set),25,16,0,0.00
+2026-11-05,Paid Search,mobile,GadgetNod_Brand_Search,213,108,8,748.52
+2026-11-05,Paid Search,desktop,GadgetNod_Brand_Search,61,39,4,514.78
+2026-11-05,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-05,Paid Search,mobile,Search_Huse_Generic,323,165,4,392.81
+2026-11-05,Paid Search,desktop,Search_Huse_Generic,134,83,6,533.33
+2026-11-05,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Huse,363,160,2,147.23
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Huse,74,40,2,233.63
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-05,Paid Social,mobile,GadgetNod_Retargeting,239,102,3,202.61
+2026-11-05,Paid Social,desktop,GadgetNod_Retargeting,56,30,2,151.45
+2026-11-05,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-05,Email,mobile,(not set),255,161,5,452.22
+2026-11-05,Email,desktop,(not set),118,93,7,911.42
+2026-11-05,Email,tablet,(not set),9,6,0,0.00
+2026-11-05,Referral,mobile,(not set),170,88,6,467.76
+2026-11-05,Referral,desktop,(not set),67,42,0,0.00
+2026-11-05,Referral,tablet,(not set),5,3,1,100.04
+2026-11-05,Cross-network,mobile,PMax_Huse,476,213,7,751.91
+2026-11-05,Cross-network,desktop,PMax_Huse,122,75,4,457.87
+2026-11-05,Cross-network,tablet,PMax_Huse,12,6,1,98.23
+2026-11-06,Organic Search,mobile,(not set),1519,820,30,2714.53
+2026-11-06,Organic Search,desktop,(not set),434,295,12,1283.73
+2026-11-06,Organic Search,tablet,(not set),43,26,0,0.00
+2026-11-06,Direct,mobile,(not set),827,445,9,853.38
+2026-11-06,Direct,desktop,(not set),296,202,12,1364.63
+2026-11-06,Direct,tablet,(not set),25,16,0,0.00
+2026-11-06,Paid Search,mobile,GadgetNod_Brand_Search,189,95,4,357.70
+2026-11-06,Paid Search,desktop,GadgetNod_Brand_Search,66,46,3,275.59
+2026-11-06,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-06,Paid Search,mobile,Search_Huse_Generic,347,174,9,886.26
+2026-11-06,Paid Search,desktop,Search_Huse_Generic,123,84,3,288.40
+2026-11-06,Paid Search,tablet,Search_Huse_Generic,9,5,1,66.71
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Huse,320,137,2,159.29
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Huse,84,46,3,313.79
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-06,Paid Social,mobile,GadgetNod_Retargeting,248,95,3,327.99
+2026-11-06,Paid Social,desktop,GadgetNod_Retargeting,62,34,4,457.31
+2026-11-06,Paid Social,tablet,GadgetNod_Retargeting,5,3,0,0.00
+2026-11-06,Email,mobile,(not set),240,152,8,698.71
+2026-11-06,Email,desktop,(not set),108,91,4,410.19
+2026-11-06,Email,tablet,(not set),8,6,0,0.00
+2026-11-06,Referral,mobile,(not set),157,81,5,523.26
+2026-11-06,Referral,desktop,(not set),72,49,4,384.09
+2026-11-06,Referral,tablet,(not set),6,4,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Huse,441,212,9,757.13
+2026-11-06,Cross-network,desktop,PMax_Huse,112,69,5,610.54
+2026-11-06,Cross-network,tablet,PMax_Huse,10,6,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1458,746,16,1477.87
+2026-11-07,Organic Search,desktop,(not set),494,332,18,1882.54
+2026-11-07,Organic Search,tablet,(not set),42,26,2,194.47
+2026-11-07,Direct,mobile,(not set),710,397,17,1484.24
+2026-11-07,Direct,desktop,(not set),296,217,12,1315.79
+2026-11-07,Direct,tablet,(not set),23,14,3,299.57
+2026-11-07,Paid Search,mobile,GadgetNod_Brand_Search,167,88,1,113.08
+2026-11-07,Paid Search,desktop,GadgetNod_Brand_Search,53,36,2,197.72
+2026-11-07,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-07,Paid Search,mobile,Search_Huse_Generic,344,176,6,705.66
+2026-11-07,Paid Search,desktop,Search_Huse_Generic,100,69,2,181.51
+2026-11-07,Paid Search,tablet,Search_Huse_Generic,10,6,2,189.37
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Huse,337,142,2,183.00
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Huse,69,39,1,135.71
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-07,Paid Social,mobile,GadgetNod_Retargeting,241,102,4,242.66
+2026-11-07,Paid Social,desktop,GadgetNod_Retargeting,53,30,2,281.01
+2026-11-07,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-07,Email,mobile,(not set),222,139,9,942.07
+2026-11-07,Email,desktop,(not set),112,89,2,220.16
+2026-11-07,Email,tablet,(not set),8,6,0,0.00
+2026-11-07,Referral,mobile,(not set),167,90,3,198.81
+2026-11-07,Referral,desktop,(not set),61,39,1,139.32
+2026-11-07,Referral,tablet,(not set),5,3,1,78.66
+2026-11-07,Cross-network,mobile,PMax_Huse,427,197,4,332.60
+2026-11-07,Cross-network,desktop,PMax_Huse,137,88,5,409.42
+2026-11-07,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1630,848,25,2603.53
+2026-11-08,Organic Search,desktop,(not set),649,440,21,2132.34
+2026-11-08,Organic Search,tablet,(not set),45,27,2,207.38
+2026-11-08,Direct,mobile,(not set),994,548,20,1862.39
+2026-11-08,Direct,desktop,(not set),356,261,10,969.79
+2026-11-08,Direct,tablet,(not set),26,16,0,0.00
+2026-11-08,Paid Search,mobile,GadgetNod_Brand_Search,192,98,6,471.87
+2026-11-08,Paid Search,desktop,GadgetNod_Brand_Search,77,52,2,266.43
+2026-11-08,Paid Search,tablet,GadgetNod_Brand_Search,7,4,1,101.43
+2026-11-08,Paid Search,mobile,Search_Huse_Generic,367,191,6,553.88
+2026-11-08,Paid Search,desktop,Search_Huse_Generic,133,87,1,57.77
+2026-11-08,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Huse,414,169,0,0.00
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Huse,109,61,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-08,Paid Social,mobile,GadgetNod_Retargeting,253,102,3,307.12
+2026-11-08,Paid Social,desktop,GadgetNod_Retargeting,73,41,1,91.37
+2026-11-08,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-08,Email,mobile,(not set),293,190,5,472.81
+2026-11-08,Email,desktop,(not set),131,107,6,598.16
+2026-11-08,Email,tablet,(not set),9,7,0,0.00
+2026-11-08,Referral,mobile,(not set),229,118,8,650.99
+2026-11-08,Referral,desktop,(not set),81,56,5,485.52
+2026-11-08,Referral,tablet,(not set),6,4,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Huse,572,284,7,494.83
+2026-11-08,Cross-network,desktop,PMax_Huse,154,99,4,428.07
+2026-11-08,Cross-network,tablet,PMax_Huse,15,8,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1533,756,31,2718.11
+2026-11-09,Organic Search,desktop,(not set),558,371,14,1451.65
+2026-11-09,Organic Search,tablet,(not set),54,33,0,0.00
+2026-11-09,Direct,mobile,(not set),880,487,18,1578.16
+2026-11-09,Direct,desktop,(not set),417,320,14,1452.37
+2026-11-09,Direct,tablet,(not set),28,18,1,54.62
+2026-11-09,Paid Search,mobile,GadgetNod_Brand_Search,204,104,6,598.87
+2026-11-09,Paid Search,desktop,GadgetNod_Brand_Search,76,50,5,463.87
+2026-11-09,Paid Search,tablet,GadgetNod_Brand_Search,6,3,1,81.57
+2026-11-09,Paid Search,mobile,Search_Huse_Generic,355,180,3,361.67
+2026-11-09,Paid Search,desktop,Search_Huse_Generic,116,79,2,188.13
+2026-11-09,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Huse,379,161,4,381.20
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Huse,89,46,0,0.00
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-09,Paid Social,mobile,GadgetNod_Retargeting,254,106,5,405.96
+2026-11-09,Paid Social,desktop,GadgetNod_Retargeting,64,36,1,68.32
+2026-11-09,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-09,Email,mobile,(not set),291,179,7,691.39
+2026-11-09,Email,desktop,(not set),109,89,6,721.75
+2026-11-09,Email,tablet,(not set),9,7,1,88.94
+2026-11-09,Referral,mobile,(not set),197,106,5,524.71
+2026-11-09,Referral,desktop,(not set),78,53,2,280.63
+2026-11-09,Referral,tablet,(not set),6,4,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Huse,494,233,7,691.58
+2026-11-09,Cross-network,desktop,PMax_Huse,131,80,5,431.82
+2026-11-09,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1659,865,25,2143.02
+2026-11-10,Organic Search,desktop,(not set),520,358,21,2014.95
+2026-11-10,Organic Search,tablet,(not set),41,26,1,164.92
+2026-11-10,Direct,mobile,(not set),907,539,20,1906.30
+2026-11-10,Direct,desktop,(not set),321,224,12,1169.04
+2026-11-10,Direct,tablet,(not set),27,18,2,261.83
+2026-11-10,Paid Search,mobile,GadgetNod_Brand_Search,196,100,7,575.10
+2026-11-10,Paid Search,desktop,GadgetNod_Brand_Search,65,42,5,448.13
+2026-11-10,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-11-10,Paid Search,mobile,Search_Huse_Generic,371,193,3,233.31
+2026-11-10,Paid Search,desktop,Search_Huse_Generic,126,84,2,236.66
+2026-11-10,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Huse,360,151,1,35.59
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Huse,87,45,1,103.75
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-10,Paid Social,mobile,GadgetNod_Retargeting,244,103,3,256.36
+2026-11-10,Paid Social,desktop,GadgetNod_Retargeting,57,30,2,197.17
+2026-11-10,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-10,Email,mobile,(not set),261,152,5,461.37
+2026-11-10,Email,desktop,(not set),124,104,4,473.93
+2026-11-10,Email,tablet,(not set),8,6,0,0.00
+2026-11-10,Referral,mobile,(not set),196,98,4,480.88
+2026-11-10,Referral,desktop,(not set),79,52,1,93.01
+2026-11-10,Referral,tablet,(not set),6,4,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Huse,420,193,4,258.55
+2026-11-10,Cross-network,desktop,PMax_Huse,138,84,4,352.91
+2026-11-10,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1641,835,0,0.00
+2026-11-11,Organic Search,desktop,(not set),534,367,0,0.00
+2026-11-11,Organic Search,tablet,(not set),41,25,0,0.00
+2026-11-11,Direct,mobile,(not set),966,526,0,0.00
+2026-11-11,Direct,desktop,(not set),321,223,0,0.00
+2026-11-11,Direct,tablet,(not set),28,17,0,0.00
+2026-11-11,Paid Search,mobile,GadgetNod_Brand_Search,217,109,0,0.00
+2026-11-11,Paid Search,desktop,GadgetNod_Brand_Search,68,47,0,0.00
+2026-11-11,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-11,Paid Search,mobile,Search_Huse_Generic,350,173,0,0.00
+2026-11-11,Paid Search,desktop,Search_Huse_Generic,122,82,0,0.00
+2026-11-11,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Huse,373,159,0,0.00
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Huse,90,49,0,0.00
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-11,Paid Social,mobile,GadgetNod_Retargeting,257,107,0,0.00
+2026-11-11,Paid Social,desktop,GadgetNod_Retargeting,62,34,0,0.00
+2026-11-11,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-11,Email,mobile,(not set),223,139,0,0.00
+2026-11-11,Email,desktop,(not set),120,99,0,0.00
+2026-11-11,Email,tablet,(not set),9,6,0,0.00
+2026-11-11,Referral,mobile,(not set),171,93,0,0.00
+2026-11-11,Referral,desktop,(not set),84,58,0,0.00
+2026-11-11,Referral,tablet,(not set),6,4,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Huse,477,217,0,0.00
+2026-11-11,Cross-network,desktop,PMax_Huse,145,89,0,0.00
+2026-11-11,Cross-network,tablet,PMax_Huse,10,5,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1614,832,27,2181.22
+2026-11-12,Organic Search,desktop,(not set),568,408,20,2062.27
+2026-11-12,Organic Search,tablet,(not set),37,22,0,0.00
+2026-11-12,Direct,mobile,(not set),757,385,12,1148.44
+2026-11-12,Direct,desktop,(not set),320,227,12,1231.14
+2026-11-12,Direct,tablet,(not set),25,16,0,0.00
+2026-11-12,Paid Search,mobile,GadgetNod_Brand_Search,194,104,7,646.36
+2026-11-12,Paid Search,desktop,GadgetNod_Brand_Search,66,44,2,191.48
+2026-11-12,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-12,Paid Search,mobile,Search_Huse_Generic,333,164,1,103.93
+2026-11-12,Paid Search,desktop,Search_Huse_Generic,112,73,4,455.58
+2026-11-12,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Huse,398,164,3,191.44
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Huse,80,43,0,0.00
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Huse,9,4,1,122.76
+2026-11-12,Paid Social,mobile,GadgetNod_Retargeting,222,90,1,60.25
+2026-11-12,Paid Social,desktop,GadgetNod_Retargeting,54,30,2,171.74
+2026-11-12,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-12,Email,mobile,(not set),257,172,8,662.92
+2026-11-12,Email,desktop,(not set),121,96,3,319.14
+2026-11-12,Email,tablet,(not set),9,7,0,0.00
+2026-11-12,Referral,mobile,(not set),184,96,1,75.39
+2026-11-12,Referral,desktop,(not set),75,52,5,445.23
+2026-11-12,Referral,tablet,(not set),5,3,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Huse,451,220,3,167.34
+2026-11-12,Cross-network,desktop,PMax_Huse,133,85,3,359.43
+2026-11-12,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1634,849,17,1482.45
+2026-11-13,Organic Search,desktop,(not set),522,342,19,2152.75
+2026-11-13,Organic Search,tablet,(not set),34,20,0,0.00
+2026-11-13,Direct,mobile,(not set),813,443,20,1916.59
+2026-11-13,Direct,desktop,(not set),299,204,7,790.59
+2026-11-13,Direct,tablet,(not set),23,14,0,0.00
+2026-11-13,Paid Search,mobile,GadgetNod_Brand_Search,195,99,6,515.85
+2026-11-13,Paid Search,desktop,GadgetNod_Brand_Search,62,42,5,536.44
+2026-11-13,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-13,Paid Search,mobile,Search_Huse_Generic,372,194,8,713.54
+2026-11-13,Paid Search,desktop,Search_Huse_Generic,118,75,3,356.50
+2026-11-13,Paid Search,tablet,Search_Huse_Generic,9,6,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Huse,361,149,4,299.52
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Huse,85,47,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-11-13,Paid Social,mobile,GadgetNod_Retargeting,211,86,3,247.51
+2026-11-13,Paid Social,desktop,GadgetNod_Retargeting,51,28,0,0.00
+2026-11-13,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-13,Email,mobile,(not set),227,142,2,145.63
+2026-11-13,Email,desktop,(not set),96,76,4,461.49
+2026-11-13,Email,tablet,(not set),8,6,1,77.03
+2026-11-13,Referral,mobile,(not set),173,90,4,368.79
+2026-11-13,Referral,desktop,(not set),68,45,1,143.87
+2026-11-13,Referral,tablet,(not set),5,3,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Huse,475,228,5,297.06
+2026-11-13,Cross-network,desktop,PMax_Huse,136,84,3,310.83
+2026-11-13,Cross-network,tablet,PMax_Huse,12,6,1,86.51
+2026-11-14,Organic Search,mobile,(not set),1330,670,25,2183.18
+2026-11-14,Organic Search,desktop,(not set),487,318,14,1488.30
+2026-11-14,Organic Search,tablet,(not set),35,23,0,0.00
+2026-11-14,Direct,mobile,(not set),718,390,15,1430.26
+2026-11-14,Direct,desktop,(not set),323,227,13,1374.05
+2026-11-14,Direct,tablet,(not set),22,14,0,0.00
+2026-11-14,Paid Search,mobile,GadgetNod_Brand_Search,167,81,6,580.97
+2026-11-14,Paid Search,desktop,GadgetNod_Brand_Search,60,37,3,329.26
+2026-11-14,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-14,Paid Search,mobile,Search_Huse_Generic,344,184,7,712.87
+2026-11-14,Paid Search,desktop,Search_Huse_Generic,110,74,1,74.82
+2026-11-14,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Huse,324,132,1,82.90
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Huse,73,39,1,66.63
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-11-14,Paid Social,mobile,GadgetNod_Retargeting,203,84,5,480.75
+2026-11-14,Paid Social,desktop,GadgetNod_Retargeting,51,27,2,184.32
+2026-11-14,Paid Social,tablet,GadgetNod_Retargeting,5,3,0,0.00
+2026-11-14,Email,mobile,(not set),256,156,1,104.01
+2026-11-14,Email,desktop,(not set),108,90,4,481.90
+2026-11-14,Email,tablet,(not set),8,6,1,105.65
+2026-11-14,Referral,mobile,(not set),187,95,3,267.84
+2026-11-14,Referral,desktop,(not set),68,44,3,241.12
+2026-11-14,Referral,tablet,(not set),5,3,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Huse,401,193,6,457.20
+2026-11-14,Cross-network,desktop,PMax_Huse,116,71,3,242.85
+2026-11-14,Cross-network,tablet,PMax_Huse,12,6,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1538,769,24,2084.74
+2026-11-15,Organic Search,desktop,(not set),599,387,12,1222.12
+2026-11-15,Organic Search,tablet,(not set),46,26,0,0.00
+2026-11-15,Direct,mobile,(not set),1009,550,23,2145.19
+2026-11-15,Direct,desktop,(not set),390,274,15,1785.24
+2026-11-15,Direct,tablet,(not set),29,18,0,0.00
+2026-11-15,Paid Search,mobile,GadgetNod_Brand_Search,216,110,8,765.09
+2026-11-15,Paid Search,desktop,GadgetNod_Brand_Search,63,41,5,569.37
+2026-11-15,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-11-15,Paid Search,mobile,Search_Huse_Generic,401,207,9,921.24
+2026-11-15,Paid Search,desktop,Search_Huse_Generic,137,95,4,402.51
+2026-11-15,Paid Search,tablet,Search_Huse_Generic,11,6,1,99.55
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Huse,418,168,0,0.00
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Huse,97,55,2,177.40
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-15,Paid Social,mobile,GadgetNod_Retargeting,275,115,2,138.39
+2026-11-15,Paid Social,desktop,GadgetNod_Retargeting,65,35,0,0.00
+2026-11-15,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-15,Email,mobile,(not set),246,147,5,465.20
+2026-11-15,Email,desktop,(not set),124,98,6,433.00
+2026-11-15,Email,tablet,(not set),10,7,1,89.54
+2026-11-15,Referral,mobile,(not set),208,105,5,410.32
+2026-11-15,Referral,desktop,(not set),80,55,3,308.16
+2026-11-15,Referral,tablet,(not set),7,4,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Huse,571,266,2,143.74
+2026-11-15,Cross-network,desktop,PMax_Huse,139,88,2,172.45
+2026-11-15,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1589,827,30,2774.41
+2026-11-16,Organic Search,desktop,(not set),555,357,15,1721.11
+2026-11-16,Organic Search,tablet,(not set),45,27,2,187.91
+2026-11-16,Direct,mobile,(not set),906,501,16,1411.17
+2026-11-16,Direct,desktop,(not set),331,231,13,1267.90
+2026-11-16,Direct,tablet,(not set),25,16,0,0.00
+2026-11-16,Paid Search,mobile,GadgetNod_Brand_Search,208,108,8,735.97
+2026-11-16,Paid Search,desktop,GadgetNod_Brand_Search,57,40,2,189.68
+2026-11-16,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-11-16,Paid Search,mobile,Search_Huse_Generic,413,212,1,82.02
+2026-11-16,Paid Search,desktop,Search_Huse_Generic,120,80,0,0.00
+2026-11-16,Paid Search,tablet,Search_Huse_Generic,10,6,1,79.54
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Huse,375,157,1,147.50
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Huse,87,48,0,0.00
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Huse,10,5,0,0.00
+2026-11-16,Paid Social,mobile,GadgetNod_Retargeting,279,113,5,554.57
+2026-11-16,Paid Social,desktop,GadgetNod_Retargeting,61,35,1,80.73
+2026-11-16,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-16,Email,mobile,(not set),271,171,4,389.27
+2026-11-16,Email,desktop,(not set),110,91,6,619.50
+2026-11-16,Email,tablet,(not set),9,6,1,131.28
+2026-11-16,Referral,mobile,(not set),187,104,6,445.73
+2026-11-16,Referral,desktop,(not set),79,54,1,113.83
+2026-11-16,Referral,tablet,(not set),6,4,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Huse,530,267,12,1101.48
+2026-11-16,Cross-network,desktop,PMax_Huse,153,93,5,585.42
+2026-11-16,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1533,831,29,2861.54
+2026-11-17,Organic Search,desktop,(not set),458,301,6,746.60
+2026-11-17,Organic Search,tablet,(not set),48,29,0,0.00
+2026-11-17,Direct,mobile,(not set),855,450,20,1825.59
+2026-11-17,Direct,desktop,(not set),290,214,7,780.37
+2026-11-17,Direct,tablet,(not set),26,17,0,0.00
+2026-11-17,Paid Search,mobile,GadgetNod_Brand_Search,206,110,9,819.27
+2026-11-17,Paid Search,desktop,GadgetNod_Brand_Search,63,42,1,93.97
+2026-11-17,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-17,Paid Search,mobile,Search_Huse_Generic,341,173,7,752.31
+2026-11-17,Paid Search,desktop,Search_Huse_Generic,126,86,2,164.76
+2026-11-17,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Huse,363,146,2,113.49
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Huse,85,46,0,0.00
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-17,Paid Social,mobile,GadgetNod_Retargeting,272,113,5,408.93
+2026-11-17,Paid Social,desktop,GadgetNod_Retargeting,59,31,1,84.00
+2026-11-17,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-17,Email,mobile,(not set),261,157,8,736.25
+2026-11-17,Email,desktop,(not set),116,101,1,119.77
+2026-11-17,Email,tablet,(not set),7,5,0,0.00
+2026-11-17,Referral,mobile,(not set),163,85,3,265.24
+2026-11-17,Referral,desktop,(not set),87,60,0,0.00
+2026-11-17,Referral,tablet,(not set),6,4,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Huse,472,224,7,646.46
+2026-11-17,Cross-network,desktop,PMax_Huse,143,86,4,493.05
+2026-11-17,Cross-network,tablet,PMax_Huse,12,6,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1402,722,23,1952.08
+2026-11-18,Organic Search,desktop,(not set),532,367,9,895.31
+2026-11-18,Organic Search,tablet,(not set),44,27,0,0.00
+2026-11-18,Direct,mobile,(not set),841,483,10,1012.74
+2026-11-18,Direct,desktop,(not set),310,216,5,751.40
+2026-11-18,Direct,tablet,(not set),26,17,0,0.00
+2026-11-18,Paid Search,mobile,GadgetNod_Brand_Search,201,107,3,417.73
+2026-11-18,Paid Search,desktop,GadgetNod_Brand_Search,67,44,1,105.92
+2026-11-18,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-18,Paid Search,mobile,Search_Huse_Generic,341,178,7,554.34
+2026-11-18,Paid Search,desktop,Search_Huse_Generic,118,78,1,74.94
+2026-11-18,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Huse,413,177,2,144.37
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Huse,97,54,1,112.52
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-18,Paid Social,mobile,GadgetNod_Retargeting,267,108,3,258.96
+2026-11-18,Paid Social,desktop,GadgetNod_Retargeting,64,35,0,0.00
+2026-11-18,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-18,Email,mobile,(not set),267,165,11,968.54
+2026-11-18,Email,desktop,(not set),107,89,1,138.21
+2026-11-18,Email,tablet,(not set),8,6,1,142.96
+2026-11-18,Referral,mobile,(not set),166,86,3,259.42
+2026-11-18,Referral,desktop,(not set),80,56,1,112.32
+2026-11-18,Referral,tablet,(not set),5,3,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Huse,453,215,5,374.90
+2026-11-18,Cross-network,desktop,PMax_Huse,136,87,1,75.25
+2026-11-18,Cross-network,tablet,PMax_Huse,14,8,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1542,844,34,3255.26
+2026-11-19,Organic Search,desktop,(not set),481,322,9,986.40
+2026-11-19,Organic Search,tablet,(not set),40,25,2,247.37
+2026-11-19,Direct,mobile,(not set),885,485,13,1185.16
+2026-11-19,Direct,desktop,(not set),280,199,6,605.82
+2026-11-19,Direct,tablet,(not set),24,16,1,86.72
+2026-11-19,Paid Search,mobile,GadgetNod_Brand_Search,210,111,5,384.81
+2026-11-19,Paid Search,desktop,GadgetNod_Brand_Search,61,42,2,198.21
+2026-11-19,Paid Search,tablet,GadgetNod_Brand_Search,6,4,0,0.00
+2026-11-19,Paid Search,mobile,Search_Huse_Generic,384,193,4,378.75
+2026-11-19,Paid Search,desktop,Search_Huse_Generic,115,77,2,170.66
+2026-11-19,Paid Search,tablet,Search_Huse_Generic,11,7,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Huse,378,156,1,136.04
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Huse,102,55,0,0.00
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-19,Paid Social,mobile,GadgetNod_Retargeting,240,98,5,409.10
+2026-11-19,Paid Social,desktop,GadgetNod_Retargeting,56,31,1,59.82
+2026-11-19,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-19,Email,mobile,(not set),227,137,6,615.67
+2026-11-19,Email,desktop,(not set),106,84,5,552.29
+2026-11-19,Email,tablet,(not set),8,6,0,0.00
+2026-11-19,Referral,mobile,(not set),175,90,0,0.00
+2026-11-19,Referral,desktop,(not set),67,46,2,233.89
+2026-11-19,Referral,tablet,(not set),6,4,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Huse,437,218,4,392.49
+2026-11-19,Cross-network,desktop,PMax_Huse,115,69,1,119.70
+2026-11-19,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1405,758,14,1316.54
+2026-11-20,Organic Search,desktop,(not set),511,341,7,687.95
+2026-11-20,Organic Search,tablet,(not set),40,24,0,0.00
+2026-11-20,Direct,mobile,(not set),751,427,10,979.64
+2026-11-20,Direct,desktop,(not set),268,186,7,808.07
+2026-11-20,Direct,tablet,(not set),20,13,0,0.00
+2026-11-20,Paid Search,mobile,GadgetNod_Brand_Search,176,84,6,557.23
+2026-11-20,Paid Search,desktop,GadgetNod_Brand_Search,62,40,3,262.69
+2026-11-20,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-20,Paid Search,mobile,Search_Huse_Generic,322,172,3,294.84
+2026-11-20,Paid Search,desktop,Search_Huse_Generic,117,77,0,0.00
+2026-11-20,Paid Search,tablet,Search_Huse_Generic,8,5,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Huse,416,168,2,179.44
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Huse,83,46,1,99.69
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-11-20,Paid Social,mobile,GadgetNod_Retargeting,215,91,4,322.88
+2026-11-20,Paid Social,desktop,GadgetNod_Retargeting,54,29,2,232.17
+2026-11-20,Paid Social,tablet,GadgetNod_Retargeting,5,3,0,0.00
+2026-11-20,Email,mobile,(not set),242,148,7,610.86
+2026-11-20,Email,desktop,(not set),100,84,3,289.13
+2026-11-20,Email,tablet,(not set),8,6,1,100.74
+2026-11-20,Referral,mobile,(not set),152,83,2,139.75
+2026-11-20,Referral,desktop,(not set),75,53,1,98.98
+2026-11-20,Referral,tablet,(not set),5,3,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Huse,444,214,6,499.81
+2026-11-20,Cross-network,desktop,PMax_Huse,145,97,2,250.30
+2026-11-20,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1477,743,16,1570.07
+2026-11-21,Organic Search,desktop,(not set),518,375,12,1253.64
+2026-11-21,Organic Search,tablet,(not set),37,22,1,52.70
+2026-11-21,Direct,mobile,(not set),725,402,16,1578.98
+2026-11-21,Direct,desktop,(not set),279,203,8,788.75
+2026-11-21,Direct,tablet,(not set),22,14,0,0.00
+2026-11-21,Paid Search,mobile,GadgetNod_Brand_Search,175,90,6,589.84
+2026-11-21,Paid Search,desktop,GadgetNod_Brand_Search,62,42,2,195.35
+2026-11-21,Paid Search,tablet,GadgetNod_Brand_Search,4,2,0,0.00
+2026-11-21,Paid Search,mobile,Search_Huse_Generic,340,172,4,234.71
+2026-11-21,Paid Search,desktop,Search_Huse_Generic,104,68,0,0.00
+2026-11-21,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Huse,297,126,3,206.30
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Huse,79,40,3,279.83
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Huse,7,3,0,0.00
+2026-11-21,Paid Social,mobile,GadgetNod_Retargeting,267,115,3,320.45
+2026-11-21,Paid Social,desktop,GadgetNod_Retargeting,49,26,1,152.18
+2026-11-21,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-21,Email,mobile,(not set),241,164,3,246.91
+2026-11-21,Email,desktop,(not set),104,86,3,289.63
+2026-11-21,Email,tablet,(not set),8,6,0,0.00
+2026-11-21,Referral,mobile,(not set),152,80,2,174.29
+2026-11-21,Referral,desktop,(not set),69,49,0,0.00
+2026-11-21,Referral,tablet,(not set),5,3,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Huse,476,230,5,426.24
+2026-11-21,Cross-network,desktop,PMax_Huse,108,70,1,108.64
+2026-11-21,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1792,888,37,3617.65
+2026-11-22,Organic Search,desktop,(not set),532,378,10,995.37
+2026-11-22,Organic Search,tablet,(not set),47,29,0,0.00
+2026-11-22,Direct,mobile,(not set),1111,621,27,2743.49
+2026-11-22,Direct,desktop,(not set),413,298,3,432.57
+2026-11-22,Direct,tablet,(not set),26,16,0,0.00
+2026-11-22,Paid Search,mobile,GadgetNod_Brand_Search,195,104,6,586.88
+2026-11-22,Paid Search,desktop,GadgetNod_Brand_Search,70,48,0,0.00
+2026-11-22,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-11-22,Paid Search,mobile,Search_Huse_Generic,397,207,3,261.86
+2026-11-22,Paid Search,desktop,Search_Huse_Generic,135,92,2,176.26
+2026-11-22,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Huse,373,161,1,70.33
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Huse,115,59,1,99.38
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-22,Paid Social,mobile,GadgetNod_Retargeting,288,125,2,219.01
+2026-11-22,Paid Social,desktop,GadgetNod_Retargeting,71,39,0,0.00
+2026-11-22,Paid Social,tablet,GadgetNod_Retargeting,6,3,1,84.52
+2026-11-22,Email,mobile,(not set),283,178,8,755.32
+2026-11-22,Email,desktop,(not set),126,104,2,206.08
+2026-11-22,Email,tablet,(not set),9,6,0,0.00
+2026-11-22,Referral,mobile,(not set),183,92,6,511.09
+2026-11-22,Referral,desktop,(not set),91,63,3,381.73
+2026-11-22,Referral,tablet,(not set),7,4,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Huse,601,302,8,636.41
+2026-11-22,Cross-network,desktop,PMax_Huse,152,93,2,223.99
+2026-11-22,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1955,1004,28,2307.81
+2026-11-23,Organic Search,desktop,(not set),524,384,8,926.06
+2026-11-23,Organic Search,tablet,(not set),45,25,2,134.82
+2026-11-23,Direct,mobile,(not set),940,509,17,1844.83
+2026-11-23,Direct,desktop,(not set),347,250,4,383.99
+2026-11-23,Direct,tablet,(not set),23,14,1,105.40
+2026-11-23,Paid Search,mobile,GadgetNod_Brand_Search,220,111,5,497.11
+2026-11-23,Paid Search,desktop,GadgetNod_Brand_Search,64,42,5,660.56
+2026-11-23,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-23,Paid Search,mobile,Search_Huse_Generic,384,189,8,668.34
+2026-11-23,Paid Search,desktop,Search_Huse_Generic,122,86,6,534.44
+2026-11-23,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Huse,338,140,5,407.77
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Huse,97,55,1,164.13
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-23,Paid Social,mobile,GadgetNod_Retargeting,291,122,1,72.24
+2026-11-23,Paid Social,desktop,GadgetNod_Retargeting,61,32,2,182.39
+2026-11-23,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-23,Email,mobile,(not set),280,179,7,567.64
+2026-11-23,Email,desktop,(not set),140,121,3,290.11
+2026-11-23,Email,tablet,(not set),9,7,0,0.00
+2026-11-23,Referral,mobile,(not set),171,91,3,435.20
+2026-11-23,Referral,desktop,(not set),82,57,0,0.00
+2026-11-23,Referral,tablet,(not set),5,3,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Huse,524,250,6,489.85
+2026-11-23,Cross-network,desktop,PMax_Huse,166,102,1,130.61
+2026-11-23,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1571,830,29,2869.30
+2026-11-24,Organic Search,desktop,(not set),495,330,10,1124.27
+2026-11-24,Organic Search,tablet,(not set),43,26,0,0.00
+2026-11-24,Direct,mobile,(not set),781,447,11,899.51
+2026-11-24,Direct,desktop,(not set),264,185,3,352.99
+2026-11-24,Direct,tablet,(not set),23,14,0,0.00
+2026-11-24,Paid Search,mobile,GadgetNod_Brand_Search,175,88,8,714.00
+2026-11-24,Paid Search,desktop,GadgetNod_Brand_Search,68,46,4,401.82
+2026-11-24,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,47.73
+2026-11-24,Paid Search,mobile,Search_Huse_Generic,327,168,4,370.62
+2026-11-24,Paid Search,desktop,Search_Huse_Generic,124,82,5,582.78
+2026-11-24,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Huse,386,166,0,0.00
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Huse,91,49,0,0.00
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-24,Paid Social,mobile,GadgetNod_Retargeting,223,95,5,489.50
+2026-11-24,Paid Social,desktop,GadgetNod_Retargeting,52,29,1,92.72
+2026-11-24,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-24,Email,mobile,(not set),290,178,8,853.02
+2026-11-24,Email,desktop,(not set),115,92,3,356.54
+2026-11-24,Email,tablet,(not set),9,6,0,0.00
+2026-11-24,Referral,mobile,(not set),201,106,4,286.19
+2026-11-24,Referral,desktop,(not set),72,49,0,0.00
+2026-11-24,Referral,tablet,(not set),6,4,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Huse,478,239,6,548.16
+2026-11-24,Cross-network,desktop,PMax_Huse,142,88,2,207.38
+2026-11-24,Cross-network,tablet,PMax_Huse,13,7,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1683,883,33,3024.06
+2026-11-25,Organic Search,desktop,(not set),543,359,12,1009.01
+2026-11-25,Organic Search,tablet,(not set),41,25,0,0.00
+2026-11-25,Direct,mobile,(not set),897,497,12,1130.48
+2026-11-25,Direct,desktop,(not set),354,257,5,541.98
+2026-11-25,Direct,tablet,(not set),25,16,0,0.00
+2026-11-25,Paid Search,mobile,GadgetNod_Brand_Search,192,93,2,184.78
+2026-11-25,Paid Search,desktop,GadgetNod_Brand_Search,66,43,0,0.00
+2026-11-25,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-25,Paid Search,mobile,Search_Huse_Generic,369,194,7,725.69
+2026-11-25,Paid Search,desktop,Search_Huse_Generic,133,92,3,275.79
+2026-11-25,Paid Search,tablet,Search_Huse_Generic,8,5,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Huse,359,150,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Huse,98,55,1,90.66
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-25,Paid Social,mobile,GadgetNod_Retargeting,247,102,4,252.09
+2026-11-25,Paid Social,desktop,GadgetNod_Retargeting,62,35,1,96.69
+2026-11-25,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-25,Email,mobile,(not set),279,176,7,676.63
+2026-11-25,Email,desktop,(not set),108,88,2,288.59
+2026-11-25,Email,tablet,(not set),9,6,2,252.79
+2026-11-25,Referral,mobile,(not set),172,89,2,195.46
+2026-11-25,Referral,desktop,(not set),68,48,0,0.00
+2026-11-25,Referral,tablet,(not set),6,4,1,110.51
+2026-11-25,Cross-network,mobile,PMax_Huse,441,219,5,350.21
+2026-11-25,Cross-network,desktop,PMax_Huse,136,84,1,79.40
+2026-11-25,Cross-network,tablet,PMax_Huse,11,6,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1549,853,25,2210.46
+2026-11-26,Organic Search,desktop,(not set),477,324,6,552.71
+2026-11-26,Organic Search,tablet,(not set),42,25,2,132.23
+2026-11-26,Direct,mobile,(not set),852,465,16,1482.14
+2026-11-26,Direct,desktop,(not set),306,211,9,943.02
+2026-11-26,Direct,tablet,(not set),24,16,1,62.99
+2026-11-26,Paid Search,mobile,GadgetNod_Brand_Search,178,91,4,370.87
+2026-11-26,Paid Search,desktop,GadgetNod_Brand_Search,69,47,3,404.50
+2026-11-26,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-26,Paid Search,mobile,Search_Huse_Generic,334,166,4,352.83
+2026-11-26,Paid Search,desktop,Search_Huse_Generic,122,82,2,170.51
+2026-11-26,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Huse,381,163,4,285.87
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Huse,79,42,1,123.06
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-26,Paid Social,mobile,GadgetNod_Retargeting,222,96,1,51.05
+2026-11-26,Paid Social,desktop,GadgetNod_Retargeting,66,37,2,152.23
+2026-11-26,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-26,Email,mobile,(not set),243,157,8,1027.67
+2026-11-26,Email,desktop,(not set),110,89,3,460.70
+2026-11-26,Email,tablet,(not set),8,6,0,0.00
+2026-11-26,Referral,mobile,(not set),174,85,2,152.32
+2026-11-26,Referral,desktop,(not set),72,48,0,0.00
+2026-11-26,Referral,tablet,(not set),5,3,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Huse,419,196,2,220.67
+2026-11-26,Cross-network,desktop,PMax_Huse,127,80,0,0.00
+2026-11-26,Cross-network,tablet,PMax_Huse,14,8,1,85.71
+2026-11-27,Organic Search,mobile,(not set),1606,836,28,2537.11
+2026-11-27,Organic Search,desktop,(not set),451,298,9,999.64
+2026-11-27,Organic Search,tablet,(not set),38,22,1,63.65
+2026-11-27,Direct,mobile,(not set),708,399,18,1807.46
+2026-11-27,Direct,desktop,(not set),314,227,6,663.18
+2026-11-27,Direct,tablet,(not set),23,14,0,0.00
+2026-11-27,Paid Search,mobile,GadgetNod_Brand_Search,191,97,7,597.13
+2026-11-27,Paid Search,desktop,GadgetNod_Brand_Search,67,43,2,190.98
+2026-11-27,Paid Search,tablet,GadgetNod_Brand_Search,5,3,0,0.00
+2026-11-27,Paid Search,mobile,Search_Huse_Generic,370,184,2,209.49
+2026-11-27,Paid Search,desktop,Search_Huse_Generic,109,71,2,156.65
+2026-11-27,Paid Search,tablet,Search_Huse_Generic,9,5,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Huse,350,151,2,170.46
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Huse,91,52,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-27,Paid Social,mobile,GadgetNod_Retargeting,267,112,2,107.26
+2026-11-27,Paid Social,desktop,GadgetNod_Retargeting,52,27,1,112.41
+2026-11-27,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-27,Email,mobile,(not set),246,152,3,262.99
+2026-11-27,Email,desktop,(not set),112,97,0,0.00
+2026-11-27,Email,tablet,(not set),7,5,1,86.48
+2026-11-27,Referral,mobile,(not set),180,93,6,485.05
+2026-11-27,Referral,desktop,(not set),64,45,0,0.00
+2026-11-27,Referral,tablet,(not set),5,3,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Huse,452,222,7,545.01
+2026-11-27,Cross-network,desktop,PMax_Huse,144,89,0,0.00
+2026-11-27,Cross-network,tablet,PMax_Huse,12,7,1,76.51
+2026-11-28,Organic Search,mobile,(not set),1423,751,32,2861.31
+2026-11-28,Organic Search,desktop,(not set),504,315,7,682.35
+2026-11-28,Organic Search,tablet,(not set),36,21,0,0.00
+2026-11-28,Direct,mobile,(not set),762,429,13,1457.47
+2026-11-28,Direct,desktop,(not set),285,218,10,1022.85
+2026-11-28,Direct,tablet,(not set),21,12,0,0.00
+2026-11-28,Paid Search,mobile,GadgetNod_Brand_Search,179,93,6,435.41
+2026-11-28,Paid Search,desktop,GadgetNod_Brand_Search,59,41,1,85.41
+2026-11-28,Paid Search,tablet,GadgetNod_Brand_Search,5,3,1,140.75
+2026-11-28,Paid Search,mobile,Search_Huse_Generic,321,163,4,324.17
+2026-11-28,Paid Search,desktop,Search_Huse_Generic,102,68,1,80.30
+2026-11-28,Paid Search,tablet,Search_Huse_Generic,8,5,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Huse,310,126,1,59.36
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Huse,73,41,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-28,Paid Social,mobile,GadgetNod_Retargeting,236,97,3,302.36
+2026-11-28,Paid Social,desktop,GadgetNod_Retargeting,48,26,1,115.57
+2026-11-28,Paid Social,tablet,GadgetNod_Retargeting,5,2,0,0.00
+2026-11-28,Email,mobile,(not set),243,160,6,545.80
+2026-11-28,Email,desktop,(not set),102,83,2,257.91
+2026-11-28,Email,tablet,(not set),6,4,0,0.00
+2026-11-28,Referral,mobile,(not set),163,84,3,237.66
+2026-11-28,Referral,desktop,(not set),58,41,1,95.10
+2026-11-28,Referral,tablet,(not set),5,3,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Huse,412,192,5,502.00
+2026-11-28,Cross-network,desktop,PMax_Huse,123,75,0,0.00
+2026-11-28,Cross-network,tablet,PMax_Huse,10,5,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1810,931,31,2802.21
+2026-11-29,Organic Search,desktop,(not set),542,374,10,1208.72
+2026-11-29,Organic Search,tablet,(not set),48,28,4,389.87
+2026-11-29,Direct,mobile,(not set),942,492,17,1692.47
+2026-11-29,Direct,desktop,(not set),345,267,7,688.36
+2026-11-29,Direct,tablet,(not set),26,16,1,113.26
+2026-11-29,Paid Search,mobile,GadgetNod_Brand_Search,226,120,3,280.46
+2026-11-29,Paid Search,desktop,GadgetNod_Brand_Search,77,51,1,80.10
+2026-11-29,Paid Search,tablet,GadgetNod_Brand_Search,6,3,1,67.47
+2026-11-29,Paid Search,mobile,Search_Huse_Generic,416,210,5,478.37
+2026-11-29,Paid Search,desktop,Search_Huse_Generic,140,96,4,480.25
+2026-11-29,Paid Search,tablet,Search_Huse_Generic,11,6,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Huse,372,157,1,66.30
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Huse,89,49,0,0.00
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Huse,9,4,0,0.00
+2026-11-29,Paid Social,mobile,GadgetNod_Retargeting,301,128,5,305.79
+2026-11-29,Paid Social,desktop,GadgetNod_Retargeting,66,36,2,218.40
+2026-11-29,Paid Social,tablet,GadgetNod_Retargeting,6,3,0,0.00
+2026-11-29,Email,mobile,(not set),297,186,5,383.46
+2026-11-29,Email,desktop,(not set),126,100,1,139.90
+2026-11-29,Email,tablet,(not set),9,7,0,0.00
+2026-11-29,Referral,mobile,(not set),183,93,3,314.10
+2026-11-29,Referral,desktop,(not set),88,59,1,125.42
+2026-11-29,Referral,tablet,(not set),6,4,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Huse,592,288,6,570.20
+2026-11-29,Cross-network,desktop,PMax_Huse,143,91,0,0.00
+2026-11-29,Cross-network,tablet,PMax_Huse,12,7,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1790,964,26,2169.69
+2026-11-30,Organic Search,desktop,(not set),551,373,9,1061.07
+2026-11-30,Organic Search,tablet,(not set),43,25,2,204.08
+2026-11-30,Direct,mobile,(not set),804,433,15,1415.91
+2026-11-30,Direct,desktop,(not set),299,217,7,757.88
+2026-11-30,Direct,tablet,(not set),28,18,2,213.88
+2026-11-30,Paid Search,mobile,GadgetNod_Brand_Search,189,99,7,737.62
+2026-11-30,Paid Search,desktop,GadgetNod_Brand_Search,60,39,1,98.80
+2026-11-30,Paid Search,tablet,GadgetNod_Brand_Search,6,3,0,0.00
+2026-11-30,Paid Search,mobile,Search_Huse_Generic,433,224,4,298.28
+2026-11-30,Paid Search,desktop,Search_Huse_Generic,118,75,3,387.94
+2026-11-30,Paid Search,tablet,Search_Huse_Generic,10,6,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Huse,344,147,2,150.77
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Huse,95,51,1,93.30
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Huse,8,4,0,0.00
+2026-11-30,Paid Social,mobile,GadgetNod_Retargeting,250,101,4,348.25
+2026-11-30,Paid Social,desktop,GadgetNod_Retargeting,64,34,1,47.81
+2026-11-30,Paid Social,tablet,GadgetNod_Retargeting,6,3,1,89.33
+2026-11-30,Email,mobile,(not set),263,170,8,792.17
+2026-11-30,Email,desktop,(not set),111,97,0,0.00
+2026-11-30,Email,tablet,(not set),9,7,1,168.27
+2026-11-30,Referral,mobile,(not set),204,104,3,362.08
+2026-11-30,Referral,desktop,(not set),72,48,0,0.00
+2026-11-30,Referral,tablet,(not set),5,3,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Huse,523,248,8,523.79
+2026-11-30,Cross-network,desktop,PMax_Huse,144,86,0,0.00
+2026-11-30,Cross-network,tablet,PMax_Huse,13,7,0,0.00

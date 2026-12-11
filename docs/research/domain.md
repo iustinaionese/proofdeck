@@ -1,0 +1,68 @@
+# ProofDeck: domain research
+
+Checked on 10 Dec 2026. **[A]** = my assumption or arithmetic; **[?]** = weak source (snippet, paywall, old or unclear method).
+
+## 1. The monthly e-commerce report
+
+**Slide order:** title, executive summary, KPI tiles, 4–6 insights with one chart each, recommendations, next steps with client questions, sources and method.
+
+- **Executive summary:** wins, challenges, top 3 recommendations. Conclusion first, then evidence, then next steps ([Improvado](https://improvado.io/blog/monthly-marketing-report-template)).
+- **KPIs:** orders, AOV, lifetime value, repeat purchase rate. Outcomes, not vanity metrics like impressions or likes ([Improvado](https://improvado.io/blog/monthly-marketing-report-template)).
+- **Action titles:** the slide's main point as a full sentence, under 15 words, two lines at most. If it does not fit, split the slide ([Slideworks](https://slideworks.io/resources/how-to-write-action-titles-like-mckinsey)).
+- **What / So what / Now what:** report results, not activities ([Penn](https://www.christopherspenn.com/2021/06/the-three-whats-of-marketing-reporting/)) [?]. Kaushik: ask "so what" three times; if no action follows, drop the metric ([Kaushik](https://www.kaushik.net/avinash/kill-useless-web-metrics-apply-so-what-test/)).
+- **Mistakes:** vanity metrics; data without interpretation ([Improvado](https://improvado.io/blog/monthly-marketing-report-template)); causation claimed from correlation. Google measures causal ad impact with holdout experiments ([Google Ads Help](https://support.google.com/google-ads/answer/12003020)). [A] ProofDeck rule: without a lift-test fact, write "a coincis cu" or "ipoteză", never "a cauzat".
+
+## 2. Numbers for "Demo Living" (furniture and decor)
+
+No GPeC or ARMO shop-level KPIs found; DWF's data comes from GA4.
+
+| Metric | Anchor | Source |
+|---|---|---|
+| AOV | about €57 in H1 2026 (+5% y/y), about 305 RON at the ECB rate of 5.3490 on 9 Dec [A] | [ZF](https://www.zf.ro/business-hi-tech/analiza-merchantpro-primul-semestru-2026-piata-locala-e-commerce-stagnat-numar-comenzi-crescut-4-valoric-electronicele-au-avansat-42-timp-sectorul-beauty-scazut-20-23199770), [ECB](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-ron.en.html) |
+| AOV, Black Friday | 361 RON (DWF, 162 stores); about €73, or 390 RON [A] (MerchantPro) | [Quasa/DWF](https://quasa.io/ro/media/studiul-dwf-arata-ca-black-friday-s-a-mutat-inainte-de-vineri), [ZF](https://www.zf.ro/business-hi-tech/analiza-merchantpro-vanzarile-black-week-2026-au-crescut-9-2-sustinute-avansul-8-cosului-mediu-aproape-73-euro-iar-numarul-comenzilor-urcat-1-1-electronicele-farma-plus-zi-campaniei-23279178) |
+| Conversion rate | 2.44% in the 2026 Black Friday window (2.61% in 2025); AI-referred traffic 2.70%; 1.53% average in 2018 [?] | [Quasa/DWF](https://quasa.io/ro/media/studiul-dwf-arata-ca-black-friday-s-a-mutat-inainte-de-vineri), [Financiarul](https://financiarul.ro/comunicate-de-presa/de-unde-vine-traficul-online-in-romania-in-2026-ce-arata-datele-de-pe-799-de-site-uri-masurate-direct-pe-trafic-dwf-ro/), [Wall-Street](https://www.wall-street.ro/articol/eCommerce/238357/cat-de-performante-au-fost-magazinele-online-din-romania-in-2018.html) |
+| Sessions | 784 sites: 145.7M sessions and 829k transactions in Aug 2026, about 186k sessions per site [A], all site types | [Wall-Street](https://www.wall-street.ro/articol/ecommerce/studiu-zona-in-care-ai-ul-creste-puternic-in-romania-de-la-o-luna-la-alta) |
+| Channels (sessions, Aug 2026) | paid 30%, organic search 27%, direct 19%, social 2.4%, AI 0.7%, other 21% [A]; organic search −18.3% y/y [?] | [Wall-Street](https://www.wall-street.ro/articol/ecommerce/studiu-zona-in-care-ai-ul-creste-puternic-in-romania-de-la-o-luna-la-alta) |
+| Paid CPC | 0.77 RON on average | [Financiarul](https://financiarul.ro/comunicate-de-presa/de-unde-vine-traficul-online-in-romania-in-2026-ce-arata-datele-de-pe-799-de-site-uri-masurate-direct-pe-trafic-dwf-ro/) |
+| Mobile | 56.6% of Romanian page views (Nov 2026, all sites); 87.75% of eMAG Genius customers came via mobile in the first 3 Black Friday hours (2025); 88% of Romanians surveyed bought by smartphone within 3 months | [Statcounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/romania), [Economica](https://www.economica.net/?p=886480), [Revista Biz](https://www.revistabiz.ro/studiu-visa-romania-lider-regional-la-cumparaturile-cu-telefonul/) |
+| Mobile share of orders | 73.85% in 2025 [?] (paywalled report) | [Mordor](https://www.mordorintelligence.com/industry-reports/romania-ecommerce-market) |
+| ROAS, 2025 medians, not Romanian [?] | Home & Garden: Google 3.90, Meta 2.60; Electronics 3.76 / 2.95; Fashion 4.07 / 2.65 | [Landingi/Varos](https://landingi.com/digital-advertising/good-roas/) |
+
+**Suggested profile [A]:** October about 180k sessions; devices 70/28/2 (mobile/desktop/tablet); CR 1.3% mobile, 2.6% desktop, 1.8% blended; AOV about 480 RON (furniture lifts the basket; no vertical source); ROAS 3.5–4.5 on Google Ads, 1.5–3 on Meta. November: sessions +15–25%, CR about 2.4% in Black Friday week, basket +5–8%.
+
+### November 2026
+
+- **eMAG Black Friday: Friday 6 Nov 2026.** The US date is Friday 27 Nov ([Financiarul](https://financiarul.ro/utile/emag-are-black-friday-pe-6-noiembrie-dar-flanco-si-notino-au-campanii-pana-pe-30-noiembrie/), [Wall-Street](https://www.wall-street.ro/articol/retail/black-friday-2026-in-romania-calendarul-magazinelor.html)). eMAG took orders over 1.041 bn RON (+55M), from 714k customers ([StartupCafe](https://startupcafe.ro/black-friday-2026-la-emag-valoarea-totala-a-comenzilor-a-sarit-de-1-miliard-de-lei-peste-editia-din-2025-ce-au-cumparat-romanii-109896)).
+- **Others:** Altex and Media Galaxy 29 Oct–18 Nov; Flanco 22 Oct–30 Nov; Notino 26 Oct–30 Nov; Dedeman 6–15 Nov ([Financiarul](https://financiarul.ro/utile/emag-are-black-friday-pe-6-noiembrie-dar-flanco-si-notino-au-campanii-pana-pe-30-noiembrie/)).
+- **MerchantPro, 2–9 Nov:** sales +9.2% y/y, orders +1.1%, basket +8%; Friday about 18% of the week's value ([ZF](https://www.zf.ro/business-hi-tech/analiza-merchantpro-vanzarile-black-week-2026-au-crescut-9-2-sustinute-avansul-8-cosului-mediu-aproape-73-euro-iar-numarul-comenzilor-urcat-1-1-electronicele-farma-plus-zi-campaniei-23279178), [Curs de guvernare](https://cursdeguvernare.ro/vanzarile-magazinelor-online-black-week-2026-au-crescut-cosul-mediu.html)).
+- **DWF, 162 stores, 15 days:** revenue 193.7M RON (−3.6%); Friday 6 Nov −16.5%; Monday to Thursday 42.2% of the week's revenue (34.7% in 2025); sessions +4.3%, orders −2.5% ([Quasa/DWF](https://quasa.io/ro/media/studiul-dwf-arata-ca-black-friday-s-a-mutat-inainte-de-vineri)).
+- No source gives a November multiplier. [A] Black Friday week at 2–3x an October day, peak on 6 Nov, a small bump on 27–30 Nov.
+
+## 3. Compliance
+
+**GDPR**
+- Aggregated GA4 rows (day × channel × device) are not personal data when no one is identifiable. Anonymous and statistical data falls outside the GDPR ([Recital 26](https://gdpr-info.eu/recitals/no-26/)), and GA4 thresholds stop viewers from inferring identities ([GA Help](https://support.google.com/analytics/answer/9383630)). Event-level exports with client or user IDs are pseudonymous personal data ([Recital 30](https://gdpr-info.eu/recitals/no-30/)); keep them out of prompts.
+- CJEU *EDPS v SRB* (C-413/23 P, 4 Sep 2025): pseudonymised data may not be personal data for a recipient that cannot re-identify it. The EDPB is revising its guidance, so don't rely on it yet ([Inside Privacy](https://www.insideprivacy.com/eu-data-protection/eu-court-of-justice-clarifies-the-concept-of-personal-data-in-the-context-of-a-transfer-of-pseudonymized-data-to-third-parties/), [EDPB](https://www.edpb.europa.eu/system/files/2025-12/stakeholder-event-20251212-discussion-paper_en.pdf)).
+- **Client and campaign names:** data about legal persons, company names included, is outside the GDPR ([Recital 14](https://gdpr-info.eu/recitals/no-14/)). [A] Pseudonymise them for confidentiality and minimisation ([Art. 5(1)(c)](https://gdpr-info.eu/art-5-gdpr/)); a person's name in a campaign (an influencer, a PFA) is personal data. Keep the mapping local ([Art. 4(5)](https://gdpr-info.eu/art-4-gdpr/)).
+
+**DPAs**
+- **Anthropic:** the DPA is part of the Commercial Terms; no training on customer content ([Anthropic](https://www.anthropic.com/legal/commercial-terms)).
+- **OpenAI:** DPA for business and API; no training by default; EU data residency for eligible API projects ([OpenAI](https://openai.com/business-data/), [OpenAI EU](https://openai.com/index/introducing-data-residency-in-europe/)).
+- **Google:** Workspace Gemini prompts are customer data under the Cloud Data Processing Addendum and are not used for training ([Privacy Hub](https://support.google.com/a/answer/15706919)).
+- **Microsoft:** Claude in Microsoft 365 Copilot falls under Microsoft's Product Terms and DPA, with Anthropic as a subprocessor. "Anthropic models with Data Retention" use Anthropic's terms and are off by default ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor)).
+- **OpenRouter** (the demo's transport): signed DPA on the enterprise tier only [?]; zero-data-retention routing with `provider.zdr: true` ([OpenRouter help](https://openrouter.zendesk.com/hc/en-us/articles/47828437697051), [OpenRouter ZDR](https://openrouter.ai/docs/guides/privacy/zero-data-retention)).
+
+**EU AI Act**
+- **Risk class:** report generation is neither prohibited nor high-risk, so it is minimal risk with "no rules", apart from Art. 50 transparency ([Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)).
+- **Art. 50(2)**, from 2 Aug 2026: providers of generative systems mark outputs in a machine-readable way; systems already on the market had until 2 Dec 2026. Whoever builds on someone else's model keeps the duty ([DLA Piper](https://www.dlapiper.com/en-be/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency)), and putting a tool into service yourself makes you its provider ([Art. 3](https://artificialintelligenceact.eu/article/3/)). [A] Write "AI-generated" metadata into the exported file; the voluntary Code of Practice (final on 10 Jun 2026) lists techniques ([Commission](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content)).
+- **Art. 50(4)**, AI text published to inform the public: [A] it should not cover a private client deck. Its human-review exemption needs real power to approve, change or reject; a rubber stamp fails, and AI edits after sign-off void it ([DLA Piper](https://www.dlapiper.com/en-be/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency)). ProofDeck's approval step should meet this bar.
+- **Digital Omnibus on AI:** Regulation (EU) 2026/1744, in force since 27 Jul 2026 ([Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), [Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)). High-risk rules apply from 2 Dec 2027 (Annex III) and 2 Aug 2028 (Annex I) ([Orrick](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)).
+- **Art. 4 AI literacy** (since 2 Feb 2025) survives in revised form: providers and deployers must take measures that support staff AI literacy, with no required level ([Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), [Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)). Official Journal wording not checked [?].
+
+## 4. AI in Google Workspace and Microsoft 365 (December 2026)
+
+- **Gemini Enterprise:** Workflow Builder (formerly Agent Designer) GA on 3 Sep 2026. SharePoint, Outlook and OneDrive connectors GA since Dec 2025; Microsoft 365 data store GA on 19 Nov 2026; Data Insights agent for BigQuery, GA with allowlist ([release notes](https://docs.cloud.google.com/gemini/enterprise/docs/release-notes)). **Canvas** (GA on 24 Jul 2026) makes documents and slides and exports them to Google Slides, PowerPoint or PDF ([Canvas docs](https://docs.cloud.google.com/gemini/enterprise/docs/assistant-canvas)).
+- **Gemini in Slides:** a full deck from one prompt, grounded in Drive files, in an existing deck's style; launched on 30 Jun 2026 in English (US) only ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/06/create-fully-native-and-editable-presentations-with-Gemini-in-Google-Slides.html)). I found no Romanian support [?].
+- **Gemini in Sheets:** builds and edits whole spreadsheets with pivot tables, charts and formulas; Romanian since 18 Jun 2026 ([Workspace Updates](https://workspaceupdates.googleblog.com/2026/06/expanded-language-support-for-gemini-in-sheets.html)).
+- **Microsoft 365 Copilot:** Claude is on by default for most commercial tenants in Copilot, Researcher, Copilot Studio and the apps. Since 9 Dec 2026, eligible tenants can run Claude Opus 5.5 and Sonnet 5.5 inside the EU Data Boundary ([Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor)).
+- **Claude for Excel and PowerPoint:** GA on Pro, Max, Team and Enterprise. PowerPoint builds from the client's slide master with native charts; Excel cites cells. Both can run through Bedrock, Vertex AI or Foundry. Anthropic advises human review before client delivery ([PowerPoint](https://claude.com/docs/office-agents/powerpoint), [Excel](https://claude.com/docs/office-agents/excel)).

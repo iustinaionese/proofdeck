@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P1",
+    "kind": "channel_traffic_rise",
+    "label": "Sesiunile din canalul E-mail cresc față de octombrie",
+    "factIds": [
+      "channel.email.sessions.delta",
+      "channel.email.revenue.delta"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "campaign_roas_up",
+    "label": "ROAS în creștere puternică: PMax_Ceasuri",
+    "factIds": [
+      "campaign.g2.roas.delta",
+      "campaign.g2.roas.prev"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "campaign_roas_down",
+    "label": "ROAS în scădere puternică: Meta_Prospecting_Ceasuri",
+    "factIds": [
+      "campaign.m2.roas.delta",
+      "campaign.m2.roas.prev"
+    ]
+  }
+]

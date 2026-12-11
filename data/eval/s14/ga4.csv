@@ -1,0 +1,2014 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),2020,1260,27,6828.26
+2026-10-01,Organic Search,desktop,(not set),1169,825,41,13562.30
+2026-10-01,Organic Search,tablet,(not set),57,35,0,0.00
+2026-10-01,Direct,mobile,(not set),857,549,15,3975.48
+2026-10-01,Direct,desktop,(not set),629,442,20,6795.08
+2026-10-01,Direct,tablet,(not set),28,18,0,0.00
+2026-10-01,Paid Search,mobile,VinotecaDealu_Brand_Search,308,167,9,2346.08
+2026-10-01,Paid Search,desktop,VinotecaDealu_Brand_Search,144,93,9,2916.66
+2026-10-01,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,1,324.14
+2026-10-01,Paid Search,mobile,Search_Vinuri_Generic,556,331,9,2253.99
+2026-10-01,Paid Search,desktop,Search_Vinuri_Generic,304,197,8,2411.22
+2026-10-01,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Vinuri,578,272,3,616.62
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Vinuri,194,110,2,691.62
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-10-01,Paid Social,mobile,VinotecaDealu_Retargeting,353,163,5,1044.00
+2026-10-01,Paid Social,desktop,VinotecaDealu_Retargeting,139,75,4,1456.11
+2026-10-01,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-01,Email,mobile,(not set),372,270,11,2809.83
+2026-10-01,Email,desktop,(not set),269,215,13,4193.25
+2026-10-01,Email,tablet,(not set),16,12,1,121.54
+2026-10-01,Referral,mobile,(not set),310,176,2,610.48
+2026-10-01,Referral,desktop,(not set),225,159,15,4145.32
+2026-10-01,Referral,tablet,(not set),11,7,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Vinuri,543,306,5,1077.16
+2026-10-01,Cross-network,desktop,PMax_Vinuri,303,188,7,1920.68
+2026-10-01,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-10-01,Organic Social,mobile,(not set),219,112,2,416.64
+2026-10-01,Organic Social,desktop,(not set),90,54,2,606.72
+2026-10-01,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-01,AI Assistant,mobile,(not set),25,18,1,287.82
+2026-10-01,AI Assistant,desktop,(not set),24,21,0,0.00
+2026-10-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1639,970,38,9459.99
+2026-10-02,Organic Search,desktop,(not set),901,602,20,5557.00
+2026-10-02,Organic Search,tablet,(not set),52,32,2,756.49
+2026-10-02,Direct,mobile,(not set),810,494,11,2824.73
+2026-10-02,Direct,desktop,(not set),498,364,20,5917.72
+2026-10-02,Direct,tablet,(not set),30,19,1,308.80
+2026-10-02,Paid Search,mobile,VinotecaDealu_Brand_Search,275,161,6,1902.28
+2026-10-02,Paid Search,desktop,VinotecaDealu_Brand_Search,159,114,12,2984.03
+2026-10-02,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-10-02,Paid Search,mobile,Search_Vinuri_Generic,532,299,9,1928.72
+2026-10-02,Paid Search,desktop,Search_Vinuri_Generic,309,206,9,2168.34
+2026-10-02,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Vinuri,501,234,1,330.64
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Vinuri,179,96,2,568.31
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Vinuri,11,5,0,0.00
+2026-10-02,Paid Social,mobile,VinotecaDealu_Retargeting,303,149,5,1073.68
+2026-10-02,Paid Social,desktop,VinotecaDealu_Retargeting,136,70,2,562.30
+2026-10-02,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-02,Email,mobile,(not set),334,231,11,2946.12
+2026-10-02,Email,desktop,(not set),285,240,17,4905.25
+2026-10-02,Email,tablet,(not set),13,9,1,280.72
+2026-10-02,Referral,mobile,(not set),276,168,5,1215.84
+2026-10-02,Referral,desktop,(not set),209,139,6,1907.56
+2026-10-02,Referral,tablet,(not set),11,6,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Vinuri,520,278,8,1980.17
+2026-10-02,Cross-network,desktop,PMax_Vinuri,286,183,11,3542.93
+2026-10-02,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-10-02,Organic Social,mobile,(not set),207,109,1,245.89
+2026-10-02,Organic Social,desktop,(not set),86,50,1,247.24
+2026-10-02,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-02,AI Assistant,mobile,(not set),23,18,1,238.41
+2026-10-02,AI Assistant,desktop,(not set),22,19,1,282.24
+2026-10-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1725,1038,32,8291.92
+2026-10-03,Organic Search,desktop,(not set),940,640,25,7086.19
+2026-10-03,Organic Search,tablet,(not set),59,37,2,474.60
+2026-10-03,Direct,mobile,(not set),803,507,18,5069.06
+2026-10-03,Direct,desktop,(not set),498,338,19,5539.91
+2026-10-03,Direct,tablet,(not set),24,14,1,228.23
+2026-10-03,Paid Search,mobile,VinotecaDealu_Brand_Search,267,156,7,1758.41
+2026-10-03,Paid Search,desktop,VinotecaDealu_Brand_Search,127,86,8,2392.43
+2026-10-03,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-10-03,Paid Search,mobile,Search_Vinuri_Generic,475,282,9,2365.66
+2026-10-03,Paid Search,desktop,Search_Vinuri_Generic,298,203,5,1405.06
+2026-10-03,Paid Search,tablet,Search_Vinuri_Generic,14,9,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Vinuri,475,235,4,858.69
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Vinuri,191,98,5,1456.88
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Vinuri,11,5,0,0.00
+2026-10-03,Paid Social,mobile,VinotecaDealu_Retargeting,287,139,3,755.91
+2026-10-03,Paid Social,desktop,VinotecaDealu_Retargeting,131,70,4,1244.35
+2026-10-03,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-03,Email,mobile,(not set),338,243,13,4047.38
+2026-10-03,Email,desktop,(not set),274,214,18,5252.95
+2026-10-03,Email,tablet,(not set),12,9,1,291.85
+2026-10-03,Referral,mobile,(not set),314,181,1,290.71
+2026-10-03,Referral,desktop,(not set),183,125,1,383.22
+2026-10-03,Referral,tablet,(not set),10,6,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Vinuri,463,272,3,769.52
+2026-10-03,Cross-network,desktop,PMax_Vinuri,275,180,5,1691.22
+2026-10-03,Cross-network,tablet,PMax_Vinuri,16,9,1,222.73
+2026-10-03,Organic Social,mobile,(not set),217,109,2,588.14
+2026-10-03,Organic Social,desktop,(not set),80,48,1,204.69
+2026-10-03,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-03,AI Assistant,mobile,(not set),25,18,1,311.70
+2026-10-03,AI Assistant,desktop,(not set),21,17,1,166.79
+2026-10-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-04,Organic Search,mobile,(not set),2159,1218,35,9076.40
+2026-10-04,Organic Search,desktop,(not set),1043,716,29,8272.93
+2026-10-04,Organic Search,tablet,(not set),60,36,2,434.10
+2026-10-04,Direct,mobile,(not set),1022,628,30,7250.45
+2026-10-04,Direct,desktop,(not set),597,398,25,7552.74
+2026-10-04,Direct,tablet,(not set),31,20,2,674.50
+2026-10-04,Paid Search,mobile,VinotecaDealu_Brand_Search,364,211,10,2945.91
+2026-10-04,Paid Search,desktop,VinotecaDealu_Brand_Search,193,126,18,5605.82
+2026-10-04,Paid Search,tablet,VinotecaDealu_Brand_Search,11,7,0,0.00
+2026-10-04,Paid Search,mobile,Search_Vinuri_Generic,663,381,11,3057.32
+2026-10-04,Paid Search,desktop,Search_Vinuri_Generic,327,206,10,3153.32
+2026-10-04,Paid Search,tablet,Search_Vinuri_Generic,18,11,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Vinuri,530,248,0,0.00
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Vinuri,197,104,3,1053.83
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,1,196.92
+2026-10-04,Paid Social,mobile,VinotecaDealu_Retargeting,390,180,3,551.53
+2026-10-04,Paid Social,desktop,VinotecaDealu_Retargeting,154,84,3,701.12
+2026-10-04,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-10-04,Email,mobile,(not set),386,271,11,3055.50
+2026-10-04,Email,desktop,(not set),344,276,17,4994.64
+2026-10-04,Email,tablet,(not set),15,11,1,414.08
+2026-10-04,Referral,mobile,(not set),328,195,6,1610.49
+2026-10-04,Referral,desktop,(not set),242,172,6,1488.34
+2026-10-04,Referral,tablet,(not set),12,7,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Vinuri,671,351,10,2798.29
+2026-10-04,Cross-network,desktop,PMax_Vinuri,318,197,7,1935.99
+2026-10-04,Cross-network,tablet,PMax_Vinuri,17,10,0,0.00
+2026-10-04,Organic Social,mobile,(not set),286,141,1,193.93
+2026-10-04,Organic Social,desktop,(not set),105,61,3,897.50
+2026-10-04,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-04,AI Assistant,mobile,(not set),31,24,1,200.20
+2026-10-04,AI Assistant,desktop,(not set),25,21,2,497.70
+2026-10-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1861,1053,32,8274.52
+2026-10-05,Organic Search,desktop,(not set),970,696,32,10195.23
+2026-10-05,Organic Search,tablet,(not set),54,32,1,282.22
+2026-10-05,Direct,mobile,(not set),940,596,25,7249.63
+2026-10-05,Direct,desktop,(not set),553,381,19,5974.35
+2026-10-05,Direct,tablet,(not set),31,19,1,183.69
+2026-10-05,Paid Search,mobile,VinotecaDealu_Brand_Search,296,170,14,3428.24
+2026-10-05,Paid Search,desktop,VinotecaDealu_Brand_Search,198,125,13,4121.17
+2026-10-05,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-10-05,Paid Search,mobile,Search_Vinuri_Generic,583,331,7,1434.70
+2026-10-05,Paid Search,desktop,Search_Vinuri_Generic,344,223,12,2841.64
+2026-10-05,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Vinuri,531,257,2,527.28
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Vinuri,185,97,1,289.23
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,1,261.89
+2026-10-05,Paid Social,mobile,VinotecaDealu_Retargeting,338,173,4,918.01
+2026-10-05,Paid Social,desktop,VinotecaDealu_Retargeting,141,75,1,138.68
+2026-10-05,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-05,Email,mobile,(not set),397,286,8,2528.80
+2026-10-05,Email,desktop,(not set),283,227,12,3274.78
+2026-10-05,Email,tablet,(not set),13,9,1,363.40
+2026-10-05,Referral,mobile,(not set),323,201,4,949.76
+2026-10-05,Referral,desktop,(not set),208,145,6,1478.05
+2026-10-05,Referral,tablet,(not set),11,7,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Vinuri,565,307,5,1159.03
+2026-10-05,Cross-network,desktop,PMax_Vinuri,298,189,8,2049.39
+2026-10-05,Cross-network,tablet,PMax_Vinuri,17,10,0,0.00
+2026-10-05,Organic Social,mobile,(not set),238,120,3,1013.41
+2026-10-05,Organic Social,desktop,(not set),90,52,1,270.91
+2026-10-05,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-05,AI Assistant,mobile,(not set),28,21,0,0.00
+2026-10-05,AI Assistant,desktop,(not set),23,19,1,269.88
+2026-10-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-06,Organic Search,mobile,(not set),2080,1273,31,7771.78
+2026-10-06,Organic Search,desktop,(not set),945,662,36,10969.67
+2026-10-06,Organic Search,tablet,(not set),64,38,0,0.00
+2026-10-06,Direct,mobile,(not set),851,551,13,3371.31
+2026-10-06,Direct,desktop,(not set),542,371,15,4781.94
+2026-10-06,Direct,tablet,(not set),32,20,0,0.00
+2026-10-06,Paid Search,mobile,VinotecaDealu_Brand_Search,292,163,14,3678.88
+2026-10-06,Paid Search,desktop,VinotecaDealu_Brand_Search,177,122,9,2730.87
+2026-10-06,Paid Search,tablet,VinotecaDealu_Brand_Search,11,6,0,0.00
+2026-10-06,Paid Search,mobile,Search_Vinuri_Generic,559,322,8,1932.06
+2026-10-06,Paid Search,desktop,Search_Vinuri_Generic,304,203,18,4248.25
+2026-10-06,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Vinuri,563,283,2,392.65
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Vinuri,189,102,4,927.37
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-06,Paid Social,mobile,VinotecaDealu_Retargeting,340,157,5,1013.69
+2026-10-06,Paid Social,desktop,VinotecaDealu_Retargeting,133,73,4,1329.85
+2026-10-06,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-06,Email,mobile,(not set),353,243,6,1225.61
+2026-10-06,Email,desktop,(not set),301,236,14,4166.85
+2026-10-06,Email,tablet,(not set),15,11,0,0.00
+2026-10-06,Referral,mobile,(not set),333,190,10,2515.85
+2026-10-06,Referral,desktop,(not set),230,166,4,855.05
+2026-10-06,Referral,tablet,(not set),11,7,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Vinuri,595,314,6,1463.88
+2026-10-06,Cross-network,desktop,PMax_Vinuri,272,170,10,2797.47
+2026-10-06,Cross-network,tablet,PMax_Vinuri,16,9,1,154.01
+2026-10-06,Organic Social,mobile,(not set),253,125,6,1611.38
+2026-10-06,Organic Social,desktop,(not set),86,49,0,0.00
+2026-10-06,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-06,AI Assistant,mobile,(not set),28,21,1,231.23
+2026-10-06,AI Assistant,desktop,(not set),21,17,3,658.71
+2026-10-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-07,Organic Search,mobile,(not set),2084,1247,21,5686.73
+2026-10-07,Organic Search,desktop,(not set),925,615,28,7783.01
+2026-10-07,Organic Search,tablet,(not set),61,38,1,435.03
+2026-10-07,Direct,mobile,(not set),923,569,24,5949.44
+2026-10-07,Direct,desktop,(not set),529,371,23,6080.67
+2026-10-07,Direct,tablet,(not set),31,19,0,0.00
+2026-10-07,Paid Search,mobile,VinotecaDealu_Brand_Search,298,181,8,1853.07
+2026-10-07,Paid Search,desktop,VinotecaDealu_Brand_Search,177,112,14,4462.07
+2026-10-07,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-07,Paid Search,mobile,Search_Vinuri_Generic,496,281,9,2586.74
+2026-10-07,Paid Search,desktop,Search_Vinuri_Generic,298,191,7,2465.55
+2026-10-07,Paid Search,tablet,Search_Vinuri_Generic,18,11,1,201.41
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Vinuri,460,222,1,267.11
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Vinuri,195,100,1,207.17
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-07,Paid Social,mobile,VinotecaDealu_Retargeting,333,159,4,732.49
+2026-10-07,Paid Social,desktop,VinotecaDealu_Retargeting,120,64,3,1116.20
+2026-10-07,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,1,146.54
+2026-10-07,Email,mobile,(not set),351,241,8,2252.79
+2026-10-07,Email,desktop,(not set),266,212,7,2391.02
+2026-10-07,Email,tablet,(not set),15,10,1,184.23
+2026-10-07,Referral,mobile,(not set),326,198,3,697.89
+2026-10-07,Referral,desktop,(not set),204,135,6,1882.01
+2026-10-07,Referral,tablet,(not set),10,6,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Vinuri,619,351,8,2228.14
+2026-10-07,Cross-network,desktop,PMax_Vinuri,295,178,7,2663.14
+2026-10-07,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-10-07,Organic Social,mobile,(not set),220,114,0,0.00
+2026-10-07,Organic Social,desktop,(not set),90,52,3,946.00
+2026-10-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-07,AI Assistant,mobile,(not set),26,20,2,575.64
+2026-10-07,AI Assistant,desktop,(not set),21,18,1,208.47
+2026-10-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1765,1066,26,6372.49
+2026-10-08,Organic Search,desktop,(not set),1005,664,28,8014.36
+2026-10-08,Organic Search,tablet,(not set),64,38,1,128.91
+2026-10-08,Direct,mobile,(not set),882,567,19,5410.94
+2026-10-08,Direct,desktop,(not set),567,401,24,7076.16
+2026-10-08,Direct,tablet,(not set),32,21,0,0.00
+2026-10-08,Paid Search,mobile,VinotecaDealu_Brand_Search,316,180,12,3274.90
+2026-10-08,Paid Search,desktop,VinotecaDealu_Brand_Search,178,121,11,2651.53
+2026-10-08,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-08,Paid Search,mobile,Search_Vinuri_Generic,613,349,4,1220.05
+2026-10-08,Paid Search,desktop,Search_Vinuri_Generic,317,189,8,2494.00
+2026-10-08,Paid Search,tablet,Search_Vinuri_Generic,20,12,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Vinuri,558,259,3,621.94
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Vinuri,201,107,2,473.64
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-08,Paid Social,mobile,VinotecaDealu_Retargeting,336,161,7,1856.97
+2026-10-08,Paid Social,desktop,VinotecaDealu_Retargeting,127,70,6,1375.66
+2026-10-08,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-08,Email,mobile,(not set),348,263,5,1159.35
+2026-10-08,Email,desktop,(not set),349,268,15,4348.72
+2026-10-08,Email,tablet,(not set),14,10,0,0.00
+2026-10-08,Referral,mobile,(not set),290,174,3,668.40
+2026-10-08,Referral,desktop,(not set),207,145,5,1759.82
+2026-10-08,Referral,tablet,(not set),11,7,1,348.71
+2026-10-08,Cross-network,mobile,PMax_Vinuri,585,305,14,3317.54
+2026-10-08,Cross-network,desktop,PMax_Vinuri,259,165,8,2112.68
+2026-10-08,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-10-08,Organic Social,mobile,(not set),230,115,2,447.80
+2026-10-08,Organic Social,desktop,(not set),83,50,1,324.55
+2026-10-08,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-08,AI Assistant,mobile,(not set),28,21,2,417.96
+2026-10-08,AI Assistant,desktop,(not set),21,17,1,276.79
+2026-10-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1795,1047,34,8914.05
+2026-10-09,Organic Search,desktop,(not set),965,611,41,11681.69
+2026-10-09,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-09,Direct,mobile,(not set),897,560,8,1899.01
+2026-10-09,Direct,desktop,(not set),573,407,27,7950.18
+2026-10-09,Direct,tablet,(not set),32,20,1,302.58
+2026-10-09,Paid Search,mobile,VinotecaDealu_Brand_Search,306,178,12,3293.56
+2026-10-09,Paid Search,desktop,VinotecaDealu_Brand_Search,158,104,11,2848.60
+2026-10-09,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-09,Paid Search,mobile,Search_Vinuri_Generic,539,320,8,1932.63
+2026-10-09,Paid Search,desktop,Search_Vinuri_Generic,279,190,13,4054.49
+2026-10-09,Paid Search,tablet,Search_Vinuri_Generic,16,9,1,338.78
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Vinuri,501,235,2,334.58
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Vinuri,202,108,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Vinuri,11,5,0,0.00
+2026-10-09,Paid Social,mobile,VinotecaDealu_Retargeting,332,157,6,1280.55
+2026-10-09,Paid Social,desktop,VinotecaDealu_Retargeting,126,63,0,0.00
+2026-10-09,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-09,Email,mobile,(not set),342,242,13,3397.04
+2026-10-09,Email,desktop,(not set),287,226,12,3714.98
+2026-10-09,Email,tablet,(not set),13,9,0,0.00
+2026-10-09,Referral,mobile,(not set),267,158,3,688.79
+2026-10-09,Referral,desktop,(not set),225,152,7,1754.60
+2026-10-09,Referral,tablet,(not set),12,7,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Vinuri,585,313,13,3315.50
+2026-10-09,Cross-network,desktop,PMax_Vinuri,260,165,7,2381.70
+2026-10-09,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-10-09,Organic Social,mobile,(not set),233,113,0,0.00
+2026-10-09,Organic Social,desktop,(not set),89,50,0,0.00
+2026-10-09,Organic Social,tablet,(not set),5,2,1,172.34
+2026-10-09,AI Assistant,mobile,(not set),25,19,1,214.73
+2026-10-09,AI Assistant,desktop,(not set),19,16,1,293.00
+2026-10-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1503,851,35,8873.86
+2026-10-10,Organic Search,desktop,(not set),896,618,35,10547.95
+2026-10-10,Organic Search,tablet,(not set),57,35,0,0.00
+2026-10-10,Direct,mobile,(not set),818,485,8,1871.26
+2026-10-10,Direct,desktop,(not set),459,323,18,5577.35
+2026-10-10,Direct,tablet,(not set),27,16,1,169.74
+2026-10-10,Paid Search,mobile,VinotecaDealu_Brand_Search,248,138,11,2629.19
+2026-10-10,Paid Search,desktop,VinotecaDealu_Brand_Search,130,84,7,1875.47
+2026-10-10,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,1,302.99
+2026-10-10,Paid Search,mobile,Search_Vinuri_Generic,495,277,6,1577.02
+2026-10-10,Paid Search,desktop,Search_Vinuri_Generic,273,173,14,4850.20
+2026-10-10,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Vinuri,416,200,5,1106.34
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Vinuri,168,91,1,258.82
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-10,Paid Social,mobile,VinotecaDealu_Retargeting,324,158,7,1769.23
+2026-10-10,Paid Social,desktop,VinotecaDealu_Retargeting,104,55,5,1117.29
+2026-10-10,Paid Social,tablet,VinotecaDealu_Retargeting,7,3,1,275.50
+2026-10-10,Email,mobile,(not set),360,256,11,2983.69
+2026-10-10,Email,desktop,(not set),267,212,12,3895.49
+2026-10-10,Email,tablet,(not set),11,8,0,0.00
+2026-10-10,Referral,mobile,(not set),287,178,5,1167.04
+2026-10-10,Referral,desktop,(not set),212,134,7,2326.75
+2026-10-10,Referral,tablet,(not set),10,6,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Vinuri,534,291,6,1223.38
+2026-10-10,Cross-network,desktop,PMax_Vinuri,301,188,6,1829.49
+2026-10-10,Cross-network,tablet,PMax_Vinuri,16,8,2,556.20
+2026-10-10,Organic Social,mobile,(not set),188,91,1,200.07
+2026-10-10,Organic Social,desktop,(not set),87,49,0,0.00
+2026-10-10,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-10,AI Assistant,mobile,(not set),21,15,2,483.63
+2026-10-10,AI Assistant,desktop,(not set),19,16,2,515.62
+2026-10-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-11,Organic Search,mobile,(not set),2226,1340,31,8031.64
+2026-10-11,Organic Search,desktop,(not set),1111,734,26,7435.04
+2026-10-11,Organic Search,tablet,(not set),57,34,3,878.69
+2026-10-11,Direct,mobile,(not set),978,635,16,4448.74
+2026-10-11,Direct,desktop,(not set),642,440,24,7677.16
+2026-10-11,Direct,tablet,(not set),32,20,1,283.72
+2026-10-11,Paid Search,mobile,VinotecaDealu_Brand_Search,304,177,6,1669.25
+2026-10-11,Paid Search,desktop,VinotecaDealu_Brand_Search,166,111,13,4477.32
+2026-10-11,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-10-11,Paid Search,mobile,Search_Vinuri_Generic,689,385,10,2337.68
+2026-10-11,Paid Search,desktop,Search_Vinuri_Generic,364,240,4,1075.95
+2026-10-11,Paid Search,tablet,Search_Vinuri_Generic,21,12,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Vinuri,533,249,2,347.69
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Vinuri,213,112,7,1808.75
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Vinuri,16,8,0,0.00
+2026-10-11,Paid Social,mobile,VinotecaDealu_Retargeting,398,186,7,1638.51
+2026-10-11,Paid Social,desktop,VinotecaDealu_Retargeting,168,90,4,623.40
+2026-10-11,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-11,Email,mobile,(not set),402,283,10,2486.77
+2026-10-11,Email,desktop,(not set),293,225,14,4677.52
+2026-10-11,Email,tablet,(not set),15,11,0,0.00
+2026-10-11,Referral,mobile,(not set),326,199,3,724.76
+2026-10-11,Referral,desktop,(not set),256,174,7,2013.94
+2026-10-11,Referral,tablet,(not set),13,7,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Vinuri,707,392,6,1322.79
+2026-10-11,Cross-network,desktop,PMax_Vinuri,317,195,12,3489.80
+2026-10-11,Cross-network,tablet,PMax_Vinuri,21,11,0,0.00
+2026-10-11,Organic Social,mobile,(not set),284,147,1,316.63
+2026-10-11,Organic Social,desktop,(not set),105,60,2,623.20
+2026-10-11,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-11,AI Assistant,mobile,(not set),29,20,0,0.00
+2026-10-11,AI Assistant,desktop,(not set),24,20,1,490.26
+2026-10-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1879,1080,22,5186.06
+2026-10-12,Organic Search,desktop,(not set),958,651,36,10482.70
+2026-10-12,Organic Search,tablet,(not set),56,35,1,164.14
+2026-10-12,Direct,mobile,(not set),877,534,21,4659.78
+2026-10-12,Direct,desktop,(not set),598,451,22,6453.06
+2026-10-12,Direct,tablet,(not set),31,19,1,293.21
+2026-10-12,Paid Search,mobile,VinotecaDealu_Brand_Search,306,180,10,2661.86
+2026-10-12,Paid Search,desktop,VinotecaDealu_Brand_Search,172,112,14,4805.96
+2026-10-12,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,2,460.73
+2026-10-12,Paid Search,mobile,Search_Vinuri_Generic,532,318,6,1350.43
+2026-10-12,Paid Search,desktop,Search_Vinuri_Generic,337,223,11,3231.10
+2026-10-12,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Vinuri,511,231,4,1053.45
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Vinuri,215,118,3,720.12
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-12,Paid Social,mobile,VinotecaDealu_Retargeting,334,159,3,673.19
+2026-10-12,Paid Social,desktop,VinotecaDealu_Retargeting,129,71,3,926.06
+2026-10-12,Paid Social,tablet,VinotecaDealu_Retargeting,9,5,0,0.00
+2026-10-12,Email,mobile,(not set),396,281,12,3431.69
+2026-10-12,Email,desktop,(not set),268,209,14,4138.85
+2026-10-12,Email,tablet,(not set),14,10,0,0.00
+2026-10-12,Referral,mobile,(not set),307,180,4,912.96
+2026-10-12,Referral,desktop,(not set),226,160,7,1839.81
+2026-10-12,Referral,tablet,(not set),10,6,1,341.72
+2026-10-12,Cross-network,mobile,PMax_Vinuri,643,345,11,2762.10
+2026-10-12,Cross-network,desktop,PMax_Vinuri,321,197,7,2060.95
+2026-10-12,Cross-network,tablet,PMax_Vinuri,17,9,1,311.78
+2026-10-12,Organic Social,mobile,(not set),266,130,4,937.31
+2026-10-12,Organic Social,desktop,(not set),91,54,2,859.08
+2026-10-12,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-12,AI Assistant,mobile,(not set),31,23,2,535.02
+2026-10-12,AI Assistant,desktop,(not set),23,18,0,0.00
+2026-10-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-13,Organic Search,mobile,(not set),2059,1291,28,6725.38
+2026-10-13,Organic Search,desktop,(not set),943,628,23,6680.30
+2026-10-13,Organic Search,tablet,(not set),59,35,2,541.54
+2026-10-13,Direct,mobile,(not set),840,539,19,4619.88
+2026-10-13,Direct,desktop,(not set),597,408,26,8180.54
+2026-10-13,Direct,tablet,(not set),31,20,0,0.00
+2026-10-13,Paid Search,mobile,VinotecaDealu_Brand_Search,305,181,9,2491.74
+2026-10-13,Paid Search,desktop,VinotecaDealu_Brand_Search,185,118,11,3149.60
+2026-10-13,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,2,549.43
+2026-10-13,Paid Search,mobile,Search_Vinuri_Generic,631,368,8,1653.86
+2026-10-13,Paid Search,desktop,Search_Vinuri_Generic,307,204,9,2553.05
+2026-10-13,Paid Search,tablet,Search_Vinuri_Generic,16,9,1,293.07
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Vinuri,475,236,2,508.32
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Vinuri,183,101,3,773.52
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Vinuri,16,8,0,0.00
+2026-10-13,Paid Social,mobile,VinotecaDealu_Retargeting,318,150,5,1436.23
+2026-10-13,Paid Social,desktop,VinotecaDealu_Retargeting,135,72,4,1118.91
+2026-10-13,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,1,150.27
+2026-10-13,Email,mobile,(not set),378,260,11,2754.42
+2026-10-13,Email,desktop,(not set),293,235,18,5712.43
+2026-10-13,Email,tablet,(not set),14,10,0,0.00
+2026-10-13,Referral,mobile,(not set),334,194,3,766.24
+2026-10-13,Referral,desktop,(not set),222,149,5,1333.70
+2026-10-13,Referral,tablet,(not set),10,6,1,248.85
+2026-10-13,Cross-network,mobile,PMax_Vinuri,654,366,17,4241.86
+2026-10-13,Cross-network,desktop,PMax_Vinuri,317,195,8,1829.65
+2026-10-13,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-10-13,Organic Social,mobile,(not set),243,119,2,427.11
+2026-10-13,Organic Social,desktop,(not set),86,49,0,0.00
+2026-10-13,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-13,AI Assistant,mobile,(not set),24,18,2,402.29
+2026-10-13,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-10-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1839,1106,26,6133.22
+2026-10-14,Organic Search,desktop,(not set),1017,715,30,8481.84
+2026-10-14,Organic Search,tablet,(not set),63,38,0,0.00
+2026-10-14,Direct,mobile,(not set),918,579,19,5565.41
+2026-10-14,Direct,desktop,(not set),541,382,16,5088.69
+2026-10-14,Direct,tablet,(not set),29,18,0,0.00
+2026-10-14,Paid Search,mobile,VinotecaDealu_Brand_Search,268,152,6,1611.82
+2026-10-14,Paid Search,desktop,VinotecaDealu_Brand_Search,168,116,12,3878.05
+2026-10-14,Paid Search,tablet,VinotecaDealu_Brand_Search,11,6,0,0.00
+2026-10-14,Paid Search,mobile,Search_Vinuri_Generic,569,323,12,3478.75
+2026-10-14,Paid Search,desktop,Search_Vinuri_Generic,299,201,8,2333.49
+2026-10-14,Paid Search,tablet,Search_Vinuri_Generic,17,10,1,236.72
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Vinuri,525,243,1,219.67
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Vinuri,183,98,2,642.24
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-10-14,Paid Social,mobile,VinotecaDealu_Retargeting,372,167,7,1304.36
+2026-10-14,Paid Social,desktop,VinotecaDealu_Retargeting,132,74,1,268.80
+2026-10-14,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-14,Email,mobile,(not set),381,266,8,2217.52
+2026-10-14,Email,desktop,(not set),297,244,11,3445.47
+2026-10-14,Email,tablet,(not set),16,11,0,0.00
+2026-10-14,Referral,mobile,(not set),305,175,3,874.76
+2026-10-14,Referral,desktop,(not set),222,148,3,1206.38
+2026-10-14,Referral,tablet,(not set),11,7,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Vinuri,597,329,6,1676.66
+2026-10-14,Cross-network,desktop,PMax_Vinuri,277,174,10,2781.55
+2026-10-14,Cross-network,tablet,PMax_Vinuri,20,11,1,171.87
+2026-10-14,Organic Social,mobile,(not set),210,109,1,165.86
+2026-10-14,Organic Social,desktop,(not set),83,48,0,0.00
+2026-10-14,Organic Social,tablet,(not set),6,3,1,220.30
+2026-10-14,AI Assistant,mobile,(not set),27,19,0,0.00
+2026-10-14,AI Assistant,desktop,(not set),23,20,2,491.40
+2026-10-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1804,1089,29,7226.63
+2026-10-15,Organic Search,desktop,(not set),1064,708,45,12832.83
+2026-10-15,Organic Search,tablet,(not set),58,35,1,231.74
+2026-10-15,Direct,mobile,(not set),941,598,20,5999.19
+2026-10-15,Direct,desktop,(not set),573,401,20,6008.70
+2026-10-15,Direct,tablet,(not set),29,19,1,227.30
+2026-10-15,Paid Search,mobile,VinotecaDealu_Brand_Search,316,181,12,2858.92
+2026-10-15,Paid Search,desktop,VinotecaDealu_Brand_Search,172,114,12,3437.52
+2026-10-15,Paid Search,tablet,VinotecaDealu_Brand_Search,11,6,1,346.65
+2026-10-15,Paid Search,mobile,Search_Vinuri_Generic,566,330,14,4234.13
+2026-10-15,Paid Search,desktop,Search_Vinuri_Generic,316,206,12,3157.42
+2026-10-15,Paid Search,tablet,Search_Vinuri_Generic,18,11,1,236.37
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Vinuri,592,289,9,1920.27
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Vinuri,183,97,3,735.06
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,2,463.35
+2026-10-15,Paid Social,mobile,VinotecaDealu_Retargeting,293,141,4,840.39
+2026-10-15,Paid Social,desktop,VinotecaDealu_Retargeting,131,68,4,1349.68
+2026-10-15,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-15,Email,mobile,(not set),414,305,14,3753.70
+2026-10-15,Email,desktop,(not set),309,240,12,3017.80
+2026-10-15,Email,tablet,(not set),14,10,1,508.60
+2026-10-15,Referral,mobile,(not set),276,168,3,1002.62
+2026-10-15,Referral,desktop,(not set),234,157,8,2456.81
+2026-10-15,Referral,tablet,(not set),12,8,1,226.80
+2026-10-15,Cross-network,mobile,PMax_Vinuri,600,321,7,1646.02
+2026-10-15,Cross-network,desktop,PMax_Vinuri,287,179,4,1190.49
+2026-10-15,Cross-network,tablet,PMax_Vinuri,20,11,1,238.95
+2026-10-15,Organic Social,mobile,(not set),244,121,2,368.01
+2026-10-15,Organic Social,desktop,(not set),99,56,4,823.09
+2026-10-15,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-15,AI Assistant,mobile,(not set),24,17,1,244.66
+2026-10-15,AI Assistant,desktop,(not set),20,17,0,0.00
+2026-10-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1659,980,22,5607.37
+2026-10-16,Organic Search,desktop,(not set),831,546,27,8560.66
+2026-10-16,Organic Search,tablet,(not set),50,30,0,0.00
+2026-10-16,Direct,mobile,(not set),846,544,19,4711.53
+2026-10-16,Direct,desktop,(not set),522,356,23,6433.34
+2026-10-16,Direct,tablet,(not set),25,15,0,0.00
+2026-10-16,Paid Search,mobile,VinotecaDealu_Brand_Search,260,153,6,1475.03
+2026-10-16,Paid Search,desktop,VinotecaDealu_Brand_Search,156,101,13,3878.02
+2026-10-16,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-16,Paid Search,mobile,Search_Vinuri_Generic,553,330,5,1214.56
+2026-10-16,Paid Search,desktop,Search_Vinuri_Generic,293,192,11,2667.09
+2026-10-16,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Vinuri,488,236,6,1235.62
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Vinuri,152,81,1,212.35
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-10-16,Paid Social,mobile,VinotecaDealu_Retargeting,320,155,8,1699.85
+2026-10-16,Paid Social,desktop,VinotecaDealu_Retargeting,127,73,4,1016.87
+2026-10-16,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,2,513.62
+2026-10-16,Email,mobile,(not set),343,234,7,2238.46
+2026-10-16,Email,desktop,(not set),262,213,15,5123.23
+2026-10-16,Email,tablet,(not set),14,10,0,0.00
+2026-10-16,Referral,mobile,(not set),323,199,8,2102.33
+2026-10-16,Referral,desktop,(not set),206,139,7,1930.13
+2026-10-16,Referral,tablet,(not set),10,6,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Vinuri,581,317,5,1298.50
+2026-10-16,Cross-network,desktop,PMax_Vinuri,255,160,7,2433.01
+2026-10-16,Cross-network,tablet,PMax_Vinuri,15,8,0,0.00
+2026-10-16,Organic Social,mobile,(not set),211,105,3,773.36
+2026-10-16,Organic Social,desktop,(not set),75,43,0,0.00
+2026-10-16,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-16,AI Assistant,mobile,(not set),26,19,0,0.00
+2026-10-16,AI Assistant,desktop,(not set),24,20,1,199.40
+2026-10-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1629,970,23,6187.27
+2026-10-17,Organic Search,desktop,(not set),868,598,33,10938.26
+2026-10-17,Organic Search,tablet,(not set),49,28,2,420.08
+2026-10-17,Direct,mobile,(not set),834,558,13,3808.47
+2026-10-17,Direct,desktop,(not set),487,339,23,6492.97
+2026-10-17,Direct,tablet,(not set),27,17,0,0.00
+2026-10-17,Paid Search,mobile,VinotecaDealu_Brand_Search,282,165,7,1859.79
+2026-10-17,Paid Search,desktop,VinotecaDealu_Brand_Search,153,107,16,4744.81
+2026-10-17,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-10-17,Paid Search,mobile,Search_Vinuri_Generic,572,333,13,2855.10
+2026-10-17,Paid Search,desktop,Search_Vinuri_Generic,263,178,7,1987.23
+2026-10-17,Paid Search,tablet,Search_Vinuri_Generic,15,9,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Vinuri,434,209,3,553.59
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Vinuri,170,93,1,213.74
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-17,Paid Social,mobile,VinotecaDealu_Retargeting,316,142,6,1234.96
+2026-10-17,Paid Social,desktop,VinotecaDealu_Retargeting,131,69,7,1862.04
+2026-10-17,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,1,220.23
+2026-10-17,Email,mobile,(not set),332,233,11,2727.44
+2026-10-17,Email,desktop,(not set),258,216,8,2507.18
+2026-10-17,Email,tablet,(not set),11,8,0,0.00
+2026-10-17,Referral,mobile,(not set),274,161,2,555.71
+2026-10-17,Referral,desktop,(not set),192,133,1,264.41
+2026-10-17,Referral,tablet,(not set),10,6,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Vinuri,538,287,5,1303.16
+2026-10-17,Cross-network,desktop,PMax_Vinuri,262,165,3,629.84
+2026-10-17,Cross-network,tablet,PMax_Vinuri,14,8,0,0.00
+2026-10-17,Organic Social,mobile,(not set),227,114,2,460.79
+2026-10-17,Organic Social,desktop,(not set),79,46,0,0.00
+2026-10-17,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-17,AI Assistant,mobile,(not set),24,18,1,385.62
+2026-10-17,AI Assistant,desktop,(not set),21,18,0,0.00
+2026-10-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1707,1026,30,7020.03
+2026-10-18,Organic Search,desktop,(not set),1183,773,34,10575.32
+2026-10-18,Organic Search,tablet,(not set),67,41,1,328.03
+2026-10-18,Direct,mobile,(not set),900,587,10,2623.86
+2026-10-18,Direct,desktop,(not set),611,456,25,7799.85
+2026-10-18,Direct,tablet,(not set),33,21,0,0.00
+2026-10-18,Paid Search,mobile,VinotecaDealu_Brand_Search,361,196,9,2376.69
+2026-10-18,Paid Search,desktop,VinotecaDealu_Brand_Search,179,123,11,2825.61
+2026-10-18,Paid Search,tablet,VinotecaDealu_Brand_Search,11,7,0,0.00
+2026-10-18,Paid Search,mobile,Search_Vinuri_Generic,603,341,11,2816.21
+2026-10-18,Paid Search,desktop,Search_Vinuri_Generic,352,233,14,3882.94
+2026-10-18,Paid Search,tablet,Search_Vinuri_Generic,18,11,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Vinuri,572,272,3,696.05
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Vinuri,216,122,4,932.33
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Vinuri,16,8,0,0.00
+2026-10-18,Paid Social,mobile,VinotecaDealu_Retargeting,367,189,5,1028.13
+2026-10-18,Paid Social,desktop,VinotecaDealu_Retargeting,136,71,5,1323.95
+2026-10-18,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-18,Email,mobile,(not set),379,274,12,3408.26
+2026-10-18,Email,desktop,(not set),287,228,11,3690.96
+2026-10-18,Email,tablet,(not set),15,11,0,0.00
+2026-10-18,Referral,mobile,(not set),301,182,5,1251.75
+2026-10-18,Referral,desktop,(not set),209,142,6,1756.54
+2026-10-18,Referral,tablet,(not set),11,7,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Vinuri,654,346,10,2239.82
+2026-10-18,Cross-network,desktop,PMax_Vinuri,322,198,9,2493.66
+2026-10-18,Cross-network,tablet,PMax_Vinuri,21,12,0,0.00
+2026-10-18,Organic Social,mobile,(not set),240,115,1,261.46
+2026-10-18,Organic Social,desktop,(not set),94,55,1,269.94
+2026-10-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-18,AI Assistant,mobile,(not set),31,23,0,0.00
+2026-10-18,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-10-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1787,1060,35,8833.03
+2026-10-19,Organic Search,desktop,(not set),980,628,28,8880.33
+2026-10-19,Organic Search,tablet,(not set),58,35,2,905.41
+2026-10-19,Direct,mobile,(not set),861,531,18,4834.76
+2026-10-19,Direct,desktop,(not set),483,353,16,5242.40
+2026-10-19,Direct,tablet,(not set),37,24,1,270.51
+2026-10-19,Paid Search,mobile,VinotecaDealu_Brand_Search,318,176,8,1758.22
+2026-10-19,Paid Search,desktop,VinotecaDealu_Brand_Search,161,111,10,3343.55
+2026-10-19,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-19,Paid Search,mobile,Search_Vinuri_Generic,626,361,7,1862.87
+2026-10-19,Paid Search,desktop,Search_Vinuri_Generic,314,212,10,3206.46
+2026-10-19,Paid Search,tablet,Search_Vinuri_Generic,18,11,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Vinuri,513,232,4,1039.76
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Vinuri,182,100,3,861.31
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,1,238.55
+2026-10-19,Paid Social,mobile,VinotecaDealu_Retargeting,336,158,3,784.13
+2026-10-19,Paid Social,desktop,VinotecaDealu_Retargeting,127,65,4,1466.86
+2026-10-19,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-19,Email,mobile,(not set),406,280,13,3588.87
+2026-10-19,Email,desktop,(not set),274,217,12,3486.64
+2026-10-19,Email,tablet,(not set),14,10,0,0.00
+2026-10-19,Referral,mobile,(not set),282,175,4,955.89
+2026-10-19,Referral,desktop,(not set),201,134,8,2132.01
+2026-10-19,Referral,tablet,(not set),10,6,2,436.04
+2026-10-19,Cross-network,mobile,PMax_Vinuri,553,292,5,1102.84
+2026-10-19,Cross-network,desktop,PMax_Vinuri,264,164,5,1578.92
+2026-10-19,Cross-network,tablet,PMax_Vinuri,17,10,0,0.00
+2026-10-19,Organic Social,mobile,(not set),247,130,2,394.46
+2026-10-19,Organic Social,desktop,(not set),87,50,0,0.00
+2026-10-19,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-19,AI Assistant,mobile,(not set),24,17,0,0.00
+2026-10-19,AI Assistant,desktop,(not set),23,20,0,0.00
+2026-10-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1720,1003,26,6198.07
+2026-10-20,Organic Search,desktop,(not set),939,631,35,9943.77
+2026-10-20,Organic Search,tablet,(not set),61,35,5,1253.50
+2026-10-20,Direct,mobile,(not set),920,586,21,5158.66
+2026-10-20,Direct,desktop,(not set),702,524,24,7552.11
+2026-10-20,Direct,tablet,(not set),29,19,2,674.11
+2026-10-20,Paid Search,mobile,VinotecaDealu_Brand_Search,317,180,11,2402.70
+2026-10-20,Paid Search,desktop,VinotecaDealu_Brand_Search,177,118,15,4707.71
+2026-10-20,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,3,832.94
+2026-10-20,Paid Search,mobile,Search_Vinuri_Generic,564,325,6,1426.77
+2026-10-20,Paid Search,desktop,Search_Vinuri_Generic,315,209,6,2355.48
+2026-10-20,Paid Search,tablet,Search_Vinuri_Generic,19,11,1,229.74
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Vinuri,500,239,3,696.07
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Vinuri,212,110,1,450.99
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-20,Paid Social,mobile,VinotecaDealu_Retargeting,355,166,6,1665.82
+2026-10-20,Paid Social,desktop,VinotecaDealu_Retargeting,142,75,1,226.77
+2026-10-20,Paid Social,tablet,VinotecaDealu_Retargeting,9,5,0,0.00
+2026-10-20,Email,mobile,(not set),371,255,11,2972.32
+2026-10-20,Email,desktop,(not set),284,227,16,4534.93
+2026-10-20,Email,tablet,(not set),13,9,0,0.00
+2026-10-20,Referral,mobile,(not set),314,177,1,215.65
+2026-10-20,Referral,desktop,(not set),225,148,6,1527.25
+2026-10-20,Referral,tablet,(not set),11,7,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Vinuri,611,342,9,2109.35
+2026-10-20,Cross-network,desktop,PMax_Vinuri,287,176,5,1556.27
+2026-10-20,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-10-20,Organic Social,mobile,(not set),269,139,2,497.12
+2026-10-20,Organic Social,desktop,(not set),90,52,4,1067.64
+2026-10-20,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-20,AI Assistant,mobile,(not set),25,18,0,0.00
+2026-10-20,AI Assistant,desktop,(not set),21,17,1,317.32
+2026-10-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-21,Organic Search,mobile,(not set),2026,1168,31,8017.29
+2026-10-21,Organic Search,desktop,(not set),925,607,29,8562.46
+2026-10-21,Organic Search,tablet,(not set),59,36,2,508.34
+2026-10-21,Direct,mobile,(not set),901,561,17,4181.09
+2026-10-21,Direct,desktop,(not set),561,395,16,4730.76
+2026-10-21,Direct,tablet,(not set),30,19,0,0.00
+2026-10-21,Paid Search,mobile,VinotecaDealu_Brand_Search,320,187,9,2206.59
+2026-10-21,Paid Search,desktop,VinotecaDealu_Brand_Search,171,112,9,2793.39
+2026-10-21,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-10-21,Paid Search,mobile,Search_Vinuri_Generic,546,308,6,1431.67
+2026-10-21,Paid Search,desktop,Search_Vinuri_Generic,295,192,7,1797.05
+2026-10-21,Paid Search,tablet,Search_Vinuri_Generic,19,11,1,279.32
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Vinuri,433,209,1,273.45
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Vinuri,188,99,2,422.34
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-21,Paid Social,mobile,VinotecaDealu_Retargeting,319,157,5,1169.01
+2026-10-21,Paid Social,desktop,VinotecaDealu_Retargeting,119,63,1,299.69
+2026-10-21,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-21,Email,mobile,(not set),414,295,17,4510.40
+2026-10-21,Email,desktop,(not set),268,221,16,3908.13
+2026-10-21,Email,tablet,(not set),15,11,0,0.00
+2026-10-21,Referral,mobile,(not set),316,187,2,620.09
+2026-10-21,Referral,desktop,(not set),214,141,6,1571.13
+2026-10-21,Referral,tablet,(not set),11,6,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Vinuri,543,309,10,2078.12
+2026-10-21,Cross-network,desktop,PMax_Vinuri,288,178,6,1790.70
+2026-10-21,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-10-21,Organic Social,mobile,(not set),237,115,3,731.46
+2026-10-21,Organic Social,desktop,(not set),92,53,1,275.26
+2026-10-21,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-21,AI Assistant,mobile,(not set),31,24,0,0.00
+2026-10-21,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-10-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1735,1049,44,11232.04
+2026-10-22,Organic Search,desktop,(not set),1199,780,54,15437.01
+2026-10-22,Organic Search,tablet,(not set),63,38,3,700.53
+2026-10-22,Direct,mobile,(not set),910,558,13,3481.59
+2026-10-22,Direct,desktop,(not set),579,396,19,5494.12
+2026-10-22,Direct,tablet,(not set),30,20,1,354.99
+2026-10-22,Paid Search,mobile,VinotecaDealu_Brand_Search,311,185,10,2390.50
+2026-10-22,Paid Search,desktop,VinotecaDealu_Brand_Search,178,116,11,3217.96
+2026-10-22,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-10-22,Paid Search,mobile,Search_Vinuri_Generic,555,319,10,2699.29
+2026-10-22,Paid Search,desktop,Search_Vinuri_Generic,361,237,11,3064.06
+2026-10-22,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Vinuri,475,216,3,784.69
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Vinuri,231,131,2,693.75
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-10-22,Paid Social,mobile,VinotecaDealu_Retargeting,329,161,5,1223.61
+2026-10-22,Paid Social,desktop,VinotecaDealu_Retargeting,117,62,2,508.05
+2026-10-22,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-10-22,Email,mobile,(not set),389,273,10,2550.60
+2026-10-22,Email,desktop,(not set),301,245,13,4181.46
+2026-10-22,Email,tablet,(not set),14,11,0,0.00
+2026-10-22,Referral,mobile,(not set),320,184,2,482.80
+2026-10-22,Referral,desktop,(not set),220,143,3,655.64
+2026-10-22,Referral,tablet,(not set),11,7,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Vinuri,573,309,4,1055.84
+2026-10-22,Cross-network,desktop,PMax_Vinuri,280,171,6,1693.52
+2026-10-22,Cross-network,tablet,PMax_Vinuri,18,10,1,328.16
+2026-10-22,Organic Social,mobile,(not set),255,130,1,181.75
+2026-10-22,Organic Social,desktop,(not set),86,49,1,199.68
+2026-10-22,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-22,AI Assistant,mobile,(not set),25,18,1,180.52
+2026-10-22,AI Assistant,desktop,(not set),22,19,0,0.00
+2026-10-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1948,1119,29,7653.35
+2026-10-23,Organic Search,desktop,(not set),930,616,30,9057.99
+2026-10-23,Organic Search,tablet,(not set),53,30,3,941.62
+2026-10-23,Direct,mobile,(not set),889,543,19,4523.74
+2026-10-23,Direct,desktop,(not set),558,407,16,4746.78
+2026-10-23,Direct,tablet,(not set),25,16,0,0.00
+2026-10-23,Paid Search,mobile,VinotecaDealu_Brand_Search,358,209,8,1643.37
+2026-10-23,Paid Search,desktop,VinotecaDealu_Brand_Search,163,110,6,1720.26
+2026-10-23,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-10-23,Paid Search,mobile,Search_Vinuri_Generic,518,290,4,1136.42
+2026-10-23,Paid Search,desktop,Search_Vinuri_Generic,333,216,17,5409.61
+2026-10-23,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Vinuri,436,204,5,1392.46
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Vinuri,180,93,1,380.80
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-23,Paid Social,mobile,VinotecaDealu_Retargeting,356,176,4,967.22
+2026-10-23,Paid Social,desktop,VinotecaDealu_Retargeting,128,68,7,2193.18
+2026-10-23,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-23,Email,mobile,(not set),371,270,8,1757.46
+2026-10-23,Email,desktop,(not set),278,217,12,3679.34
+2026-10-23,Email,tablet,(not set),13,9,1,411.91
+2026-10-23,Referral,mobile,(not set),284,166,1,228.45
+2026-10-23,Referral,desktop,(not set),218,141,10,2930.11
+2026-10-23,Referral,tablet,(not set),11,6,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Vinuri,553,293,5,1131.76
+2026-10-23,Cross-network,desktop,PMax_Vinuri,274,172,9,2698.46
+2026-10-23,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-10-23,Organic Social,mobile,(not set),203,97,2,375.17
+2026-10-23,Organic Social,desktop,(not set),91,52,3,603.57
+2026-10-23,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-23,AI Assistant,mobile,(not set),25,18,2,746.99
+2026-10-23,AI Assistant,desktop,(not set),24,20,1,334.72
+2026-10-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1435,792,18,4543.27
+2026-10-24,Organic Search,desktop,(not set),885,607,30,8505.60
+2026-10-24,Organic Search,tablet,(not set),55,34,1,229.27
+2026-10-24,Direct,mobile,(not set),813,506,15,4471.23
+2026-10-24,Direct,desktop,(not set),458,317,22,6924.77
+2026-10-24,Direct,tablet,(not set),30,20,1,261.74
+2026-10-24,Paid Search,mobile,VinotecaDealu_Brand_Search,244,140,8,1893.37
+2026-10-24,Paid Search,desktop,VinotecaDealu_Brand_Search,133,87,10,2748.30
+2026-10-24,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-24,Paid Search,mobile,Search_Vinuri_Generic,545,312,6,1255.55
+2026-10-24,Paid Search,desktop,Search_Vinuri_Generic,292,196,6,1334.37
+2026-10-24,Paid Search,tablet,Search_Vinuri_Generic,14,8,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Vinuri,449,209,3,685.37
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Vinuri,170,92,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-24,Paid Social,mobile,VinotecaDealu_Retargeting,328,149,6,1825.33
+2026-10-24,Paid Social,desktop,VinotecaDealu_Retargeting,114,62,4,1363.85
+2026-10-24,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,1,161.40
+2026-10-24,Email,mobile,(not set),308,211,11,3072.81
+2026-10-24,Email,desktop,(not set),257,203,8,2265.41
+2026-10-24,Email,tablet,(not set),12,9,0,0.00
+2026-10-24,Referral,mobile,(not set),290,172,2,752.49
+2026-10-24,Referral,desktop,(not set),184,129,2,606.73
+2026-10-24,Referral,tablet,(not set),11,7,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Vinuri,509,274,11,2316.18
+2026-10-24,Cross-network,desktop,PMax_Vinuri,242,142,4,1192.03
+2026-10-24,Cross-network,tablet,PMax_Vinuri,15,8,0,0.00
+2026-10-24,Organic Social,mobile,(not set),239,110,2,357.28
+2026-10-24,Organic Social,desktop,(not set),83,48,4,1144.36
+2026-10-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-24,AI Assistant,mobile,(not set),27,20,1,270.41
+2026-10-24,AI Assistant,desktop,(not set),20,17,1,174.95
+2026-10-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-25,Organic Search,mobile,(not set),2140,1309,45,10859.25
+2026-10-25,Organic Search,desktop,(not set),1144,782,38,10728.37
+2026-10-25,Organic Search,tablet,(not set),65,41,1,264.55
+2026-10-25,Direct,mobile,(not set),1049,670,18,5626.73
+2026-10-25,Direct,desktop,(not set),555,373,18,5533.47
+2026-10-25,Direct,tablet,(not set),34,21,1,280.15
+2026-10-25,Paid Search,mobile,VinotecaDealu_Brand_Search,394,237,5,1113.87
+2026-10-25,Paid Search,desktop,VinotecaDealu_Brand_Search,172,117,10,2671.10
+2026-10-25,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-10-25,Paid Search,mobile,Search_Vinuri_Generic,671,380,11,2925.57
+2026-10-25,Paid Search,desktop,Search_Vinuri_Generic,347,233,14,4315.83
+2026-10-25,Paid Search,tablet,Search_Vinuri_Generic,21,12,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Vinuri,533,263,3,755.63
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Vinuri,239,129,4,1120.58
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Vinuri,16,8,0,0.00
+2026-10-25,Paid Social,mobile,VinotecaDealu_Retargeting,324,151,3,557.57
+2026-10-25,Paid Social,desktop,VinotecaDealu_Retargeting,150,84,6,1322.12
+2026-10-25,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-25,Email,mobile,(not set),364,265,4,1030.00
+2026-10-25,Email,desktop,(not set),308,251,13,4036.06
+2026-10-25,Email,tablet,(not set),15,11,1,461.18
+2026-10-25,Referral,mobile,(not set),338,211,6,1527.23
+2026-10-25,Referral,desktop,(not set),272,170,4,1028.57
+2026-10-25,Referral,tablet,(not set),13,8,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Vinuri,686,379,7,1847.23
+2026-10-25,Cross-network,desktop,PMax_Vinuri,272,167,12,3419.06
+2026-10-25,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-10-25,Organic Social,mobile,(not set),248,123,3,562.38
+2026-10-25,Organic Social,desktop,(not set),108,65,2,440.90
+2026-10-25,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-25,AI Assistant,mobile,(not set),30,23,2,598.80
+2026-10-25,AI Assistant,desktop,(not set),28,25,0,0.00
+2026-10-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1808,1057,34,7679.09
+2026-10-26,Organic Search,desktop,(not set),1023,673,46,12997.68
+2026-10-26,Organic Search,tablet,(not set),57,34,2,382.74
+2026-10-26,Direct,mobile,(not set),911,550,18,4875.98
+2026-10-26,Direct,desktop,(not set),564,404,20,6160.56
+2026-10-26,Direct,tablet,(not set),35,22,0,0.00
+2026-10-26,Paid Search,mobile,VinotecaDealu_Brand_Search,296,166,5,1089.97
+2026-10-26,Paid Search,desktop,VinotecaDealu_Brand_Search,154,104,16,4331.46
+2026-10-26,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,1,278.91
+2026-10-26,Paid Search,mobile,Search_Vinuri_Generic,675,395,5,1231.53
+2026-10-26,Paid Search,desktop,Search_Vinuri_Generic,345,229,11,3078.16
+2026-10-26,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Vinuri,564,271,1,182.51
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Vinuri,213,113,2,358.12
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-10-26,Paid Social,mobile,VinotecaDealu_Retargeting,352,167,8,1935.40
+2026-10-26,Paid Social,desktop,VinotecaDealu_Retargeting,131,68,6,1725.97
+2026-10-26,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-26,Email,mobile,(not set),416,298,7,1753.99
+2026-10-26,Email,desktop,(not set),288,235,11,3597.52
+2026-10-26,Email,tablet,(not set),13,9,1,130.87
+2026-10-26,Referral,mobile,(not set),294,168,5,1347.38
+2026-10-26,Referral,desktop,(not set),236,155,5,1795.24
+2026-10-26,Referral,tablet,(not set),11,7,1,352.68
+2026-10-26,Cross-network,mobile,PMax_Vinuri,582,321,8,1879.45
+2026-10-26,Cross-network,desktop,PMax_Vinuri,323,196,8,2246.30
+2026-10-26,Cross-network,tablet,PMax_Vinuri,17,10,0,0.00
+2026-10-26,Organic Social,mobile,(not set),231,121,1,312.21
+2026-10-26,Organic Social,desktop,(not set),90,51,0,0.00
+2026-10-26,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-26,AI Assistant,mobile,(not set),26,20,0,0.00
+2026-10-26,AI Assistant,desktop,(not set),22,18,3,842.57
+2026-10-26,AI Assistant,tablet,(not set),1,1,1,328.56
+2026-10-27,Organic Search,mobile,(not set),1824,1041,26,6560.10
+2026-10-27,Organic Search,desktop,(not set),978,680,33,8677.97
+2026-10-27,Organic Search,tablet,(not set),57,37,3,886.92
+2026-10-27,Direct,mobile,(not set),867,517,22,6126.56
+2026-10-27,Direct,desktop,(not set),519,360,21,6168.94
+2026-10-27,Direct,tablet,(not set),31,20,1,260.17
+2026-10-27,Paid Search,mobile,VinotecaDealu_Brand_Search,335,197,18,4123.45
+2026-10-27,Paid Search,desktop,VinotecaDealu_Brand_Search,160,101,11,3636.56
+2026-10-27,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-27,Paid Search,mobile,Search_Vinuri_Generic,498,280,9,2559.87
+2026-10-27,Paid Search,desktop,Search_Vinuri_Generic,316,209,7,1803.83
+2026-10-27,Paid Search,tablet,Search_Vinuri_Generic,18,10,1,218.32
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Vinuri,582,286,2,442.75
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Vinuri,185,101,6,1586.94
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-10-27,Paid Social,mobile,VinotecaDealu_Retargeting,363,168,8,2060.79
+2026-10-27,Paid Social,desktop,VinotecaDealu_Retargeting,123,65,7,2118.10
+2026-10-27,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-27,Email,mobile,(not set),369,267,11,2799.99
+2026-10-27,Email,desktop,(not set),283,219,11,3175.68
+2026-10-27,Email,tablet,(not set),13,9,2,439.66
+2026-10-27,Referral,mobile,(not set),269,153,7,1667.45
+2026-10-27,Referral,desktop,(not set),197,135,4,1165.11
+2026-10-27,Referral,tablet,(not set),14,8,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Vinuri,619,343,4,842.89
+2026-10-27,Cross-network,desktop,PMax_Vinuri,289,176,1,229.49
+2026-10-27,Cross-network,tablet,PMax_Vinuri,19,10,1,202.09
+2026-10-27,Organic Social,mobile,(not set),245,124,3,536.17
+2026-10-27,Organic Social,desktop,(not set),92,49,1,320.39
+2026-10-27,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-27,AI Assistant,mobile,(not set),26,19,0,0.00
+2026-10-27,AI Assistant,desktop,(not set),23,18,1,189.92
+2026-10-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1674,1015,35,9436.63
+2026-10-28,Organic Search,desktop,(not set),909,608,27,8196.65
+2026-10-28,Organic Search,tablet,(not set),55,35,0,0.00
+2026-10-28,Direct,mobile,(not set),874,552,15,3372.66
+2026-10-28,Direct,desktop,(not set),552,398,24,7457.13
+2026-10-28,Direct,tablet,(not set),28,17,1,309.33
+2026-10-28,Paid Search,mobile,VinotecaDealu_Brand_Search,265,150,6,1290.41
+2026-10-28,Paid Search,desktop,VinotecaDealu_Brand_Search,168,116,14,4592.64
+2026-10-28,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,1,226.14
+2026-10-28,Paid Search,mobile,Search_Vinuri_Generic,514,292,3,825.62
+2026-10-28,Paid Search,desktop,Search_Vinuri_Generic,304,204,11,3383.10
+2026-10-28,Paid Search,tablet,Search_Vinuri_Generic,17,10,2,341.94
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Vinuri,501,244,2,504.98
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Vinuri,194,109,2,467.51
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-28,Paid Social,mobile,VinotecaDealu_Retargeting,371,187,3,717.08
+2026-10-28,Paid Social,desktop,VinotecaDealu_Retargeting,137,76,3,693.90
+2026-10-28,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-10-28,Email,mobile,(not set),392,277,9,2541.51
+2026-10-28,Email,desktop,(not set),275,219,16,4942.24
+2026-10-28,Email,tablet,(not set),13,10,0,0.00
+2026-10-28,Referral,mobile,(not set),334,198,4,1120.25
+2026-10-28,Referral,desktop,(not set),203,145,5,1285.90
+2026-10-28,Referral,tablet,(not set),12,7,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Vinuri,518,289,8,1612.72
+2026-10-28,Cross-network,desktop,PMax_Vinuri,290,177,13,3514.66
+2026-10-28,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-10-28,Organic Social,mobile,(not set),234,119,3,843.46
+2026-10-28,Organic Social,desktop,(not set),105,59,3,951.21
+2026-10-28,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-28,AI Assistant,mobile,(not set),29,22,1,268.33
+2026-10-28,AI Assistant,desktop,(not set),22,19,2,544.15
+2026-10-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1761,1048,36,9617.06
+2026-10-29,Organic Search,desktop,(not set),1106,767,29,9159.68
+2026-10-29,Organic Search,tablet,(not set),56,33,0,0.00
+2026-10-29,Direct,mobile,(not set),908,566,12,3019.17
+2026-10-29,Direct,desktop,(not set),493,337,16,4575.75
+2026-10-29,Direct,tablet,(not set),31,20,0,0.00
+2026-10-29,Paid Search,mobile,VinotecaDealu_Brand_Search,295,173,5,1291.39
+2026-10-29,Paid Search,desktop,VinotecaDealu_Brand_Search,157,107,13,3434.19
+2026-10-29,Paid Search,tablet,VinotecaDealu_Brand_Search,9,6,0,0.00
+2026-10-29,Paid Search,mobile,Search_Vinuri_Generic,546,316,9,2419.86
+2026-10-29,Paid Search,desktop,Search_Vinuri_Generic,318,209,11,3244.73
+2026-10-29,Paid Search,tablet,Search_Vinuri_Generic,15,9,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Vinuri,560,253,5,1158.63
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Vinuri,213,118,6,1729.76
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Vinuri,14,6,0,0.00
+2026-10-29,Paid Social,mobile,VinotecaDealu_Retargeting,318,151,5,890.36
+2026-10-29,Paid Social,desktop,VinotecaDealu_Retargeting,123,70,9,2179.08
+2026-10-29,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,1,179.35
+2026-10-29,Email,mobile,(not set),398,301,11,3006.86
+2026-10-29,Email,desktop,(not set),315,256,15,4804.05
+2026-10-29,Email,tablet,(not set),14,10,0,0.00
+2026-10-29,Referral,mobile,(not set),346,196,2,391.35
+2026-10-29,Referral,desktop,(not set),226,158,4,1058.30
+2026-10-29,Referral,tablet,(not set),12,7,1,165.98
+2026-10-29,Cross-network,mobile,PMax_Vinuri,597,314,6,1369.73
+2026-10-29,Cross-network,desktop,PMax_Vinuri,295,177,4,1083.42
+2026-10-29,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-10-29,Organic Social,mobile,(not set),242,118,2,383.12
+2026-10-29,Organic Social,desktop,(not set),86,50,3,884.65
+2026-10-29,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-29,AI Assistant,mobile,(not set),28,21,0,0.00
+2026-10-29,AI Assistant,desktop,(not set),23,19,2,820.20
+2026-10-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-30,Organic Search,mobile,(not set),2061,1170,33,8836.23
+2026-10-30,Organic Search,desktop,(not set),953,636,28,7899.32
+2026-10-30,Organic Search,tablet,(not set),54,31,1,302.94
+2026-10-30,Direct,mobile,(not set),866,533,17,4783.71
+2026-10-30,Direct,desktop,(not set),483,340,19,5720.60
+2026-10-30,Direct,tablet,(not set),30,19,1,162.44
+2026-10-30,Paid Search,mobile,VinotecaDealu_Brand_Search,267,153,7,1427.49
+2026-10-30,Paid Search,desktop,VinotecaDealu_Brand_Search,160,102,12,3300.86
+2026-10-30,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-30,Paid Search,mobile,Search_Vinuri_Generic,596,356,7,2150.70
+2026-10-30,Paid Search,desktop,Search_Vinuri_Generic,305,193,8,2253.84
+2026-10-30,Paid Search,tablet,Search_Vinuri_Generic,18,11,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Vinuri,493,224,1,219.08
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Vinuri,189,99,5,1274.63
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-30,Paid Social,mobile,VinotecaDealu_Retargeting,293,138,5,1412.32
+2026-10-30,Paid Social,desktop,VinotecaDealu_Retargeting,113,60,6,1585.22
+2026-10-30,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-30,Email,mobile,(not set),371,274,10,2493.48
+2026-10-30,Email,desktop,(not set),275,218,15,4708.39
+2026-10-30,Email,tablet,(not set),13,9,0,0.00
+2026-10-30,Referral,mobile,(not set),307,179,5,1229.76
+2026-10-30,Referral,desktop,(not set),212,140,7,1788.12
+2026-10-30,Referral,tablet,(not set),10,6,1,303.28
+2026-10-30,Cross-network,mobile,PMax_Vinuri,558,304,4,1182.65
+2026-10-30,Cross-network,desktop,PMax_Vinuri,285,172,6,1791.64
+2026-10-30,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-10-30,Organic Social,mobile,(not set),247,119,0,0.00
+2026-10-30,Organic Social,desktop,(not set),86,48,1,310.48
+2026-10-30,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-30,AI Assistant,mobile,(not set),31,22,2,698.48
+2026-10-30,AI Assistant,desktop,(not set),20,17,2,565.50
+2026-10-30,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1537,929,32,7621.08
+2026-10-31,Organic Search,desktop,(not set),965,624,35,10119.22
+2026-10-31,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-31,Direct,mobile,(not set),845,542,18,4951.61
+2026-10-31,Direct,desktop,(not set),468,331,13,3999.96
+2026-10-31,Direct,tablet,(not set),27,17,0,0.00
+2026-10-31,Paid Search,mobile,VinotecaDealu_Brand_Search,281,165,11,3041.82
+2026-10-31,Paid Search,desktop,VinotecaDealu_Brand_Search,166,114,9,2259.45
+2026-10-31,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-10-31,Paid Search,mobile,Search_Vinuri_Generic,488,296,10,2366.45
+2026-10-31,Paid Search,desktop,Search_Vinuri_Generic,265,174,5,1757.23
+2026-10-31,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Vinuri,485,229,5,1105.77
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Vinuri,165,86,1,272.17
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-10-31,Paid Social,mobile,VinotecaDealu_Retargeting,265,121,2,498.31
+2026-10-31,Paid Social,desktop,VinotecaDealu_Retargeting,117,65,2,449.59
+2026-10-31,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-10-31,Email,mobile,(not set),332,227,8,2235.76
+2026-10-31,Email,desktop,(not set),298,223,20,5493.90
+2026-10-31,Email,tablet,(not set),13,9,1,234.66
+2026-10-31,Referral,mobile,(not set),305,178,7,1696.14
+2026-10-31,Referral,desktop,(not set),189,126,7,2331.79
+2026-10-31,Referral,tablet,(not set),11,7,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Vinuri,526,294,4,907.17
+2026-10-31,Cross-network,desktop,PMax_Vinuri,266,167,7,2149.70
+2026-10-31,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-10-31,Organic Social,mobile,(not set),239,121,2,444.21
+2026-10-31,Organic Social,desktop,(not set),85,47,1,345.26
+2026-10-31,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-31,AI Assistant,mobile,(not set),22,16,0,0.00
+2026-10-31,AI Assistant,desktop,(not set),22,19,1,271.27
+2026-10-31,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1727,1031,26,6443.84
+2026-11-01,Organic Search,desktop,(not set),1237,865,41,11264.97
+2026-11-01,Organic Search,tablet,(not set),73,45,1,304.95
+2026-11-01,Direct,mobile,(not set),1065,637,26,6489.04
+2026-11-01,Direct,desktop,(not set),724,520,22,7917.23
+2026-11-01,Direct,tablet,(not set),35,22,2,523.29
+2026-11-01,Paid Search,mobile,VinotecaDealu_Brand_Search,310,183,10,2637.15
+2026-11-01,Paid Search,desktop,VinotecaDealu_Brand_Search,172,111,4,1209.44
+2026-11-01,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-01,Paid Search,mobile,Search_Vinuri_Generic,597,341,16,4344.61
+2026-11-01,Paid Search,desktop,Search_Vinuri_Generic,316,209,3,666.21
+2026-11-01,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Vinuri,535,265,1,258.85
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Vinuri,209,117,4,859.06
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Vinuri,17,8,0,0.00
+2026-11-01,Paid Social,mobile,VinotecaDealu_Retargeting,351,163,4,979.56
+2026-11-01,Paid Social,desktop,VinotecaDealu_Retargeting,145,80,3,761.24
+2026-11-01,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-01,Email,mobile,(not set),410,282,16,4213.69
+2026-11-01,Email,desktop,(not set),336,270,26,9075.47
+2026-11-01,Email,tablet,(not set),15,11,1,259.53
+2026-11-01,Referral,mobile,(not set),209,120,7,1752.17
+2026-11-01,Referral,desktop,(not set),149,102,2,800.14
+2026-11-01,Referral,tablet,(not set),8,5,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Vinuri,629,366,10,2817.90
+2026-11-01,Cross-network,desktop,PMax_Vinuri,312,191,9,3561.30
+2026-11-01,Cross-network,tablet,PMax_Vinuri,20,11,0,0.00
+2026-11-01,Organic Social,mobile,(not set),283,142,2,779.77
+2026-11-01,Organic Social,desktop,(not set),99,58,2,606.13
+2026-11-01,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-01,AI Assistant,mobile,(not set),32,22,1,441.44
+2026-11-01,AI Assistant,desktop,(not set),30,25,2,617.70
+2026-11-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1716,974,30,7681.18
+2026-11-02,Organic Search,desktop,(not set),1000,703,29,8794.35
+2026-11-02,Organic Search,tablet,(not set),58,33,1,527.85
+2026-11-02,Direct,mobile,(not set),895,551,18,4545.53
+2026-11-02,Direct,desktop,(not set),575,402,23,5884.30
+2026-11-02,Direct,tablet,(not set),30,19,0,0.00
+2026-11-02,Paid Search,mobile,VinotecaDealu_Brand_Search,247,156,8,1992.49
+2026-11-02,Paid Search,desktop,VinotecaDealu_Brand_Search,173,118,13,3364.83
+2026-11-02,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,1,278.01
+2026-11-02,Paid Search,mobile,Search_Vinuri_Generic,522,295,9,2188.18
+2026-11-02,Paid Search,desktop,Search_Vinuri_Generic,337,221,10,3031.98
+2026-11-02,Paid Search,tablet,Search_Vinuri_Generic,18,10,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Vinuri,515,236,4,1098.35
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Vinuri,207,109,3,671.48
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-11-02,Paid Social,mobile,VinotecaDealu_Retargeting,341,156,4,797.04
+2026-11-02,Paid Social,desktop,VinotecaDealu_Retargeting,126,67,4,1256.23
+2026-11-02,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-02,Email,mobile,(not set),424,304,8,1912.81
+2026-11-02,Email,desktop,(not set),307,236,22,6525.16
+2026-11-02,Email,tablet,(not set),14,9,1,178.12
+2026-11-02,Referral,mobile,(not set),190,113,5,1204.97
+2026-11-02,Referral,desktop,(not set),133,88,1,284.12
+2026-11-02,Referral,tablet,(not set),7,4,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Vinuri,551,299,17,4262.60
+2026-11-02,Cross-network,desktop,PMax_Vinuri,278,183,14,3768.48
+2026-11-02,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-02,Organic Social,mobile,(not set),206,107,1,293.73
+2026-11-02,Organic Social,desktop,(not set),94,54,1,287.13
+2026-11-02,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-02,AI Assistant,mobile,(not set),32,24,3,799.60
+2026-11-02,AI Assistant,desktop,(not set),27,23,3,593.61
+2026-11-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1883,1121,38,9806.10
+2026-11-03,Organic Search,desktop,(not set),1027,675,32,9623.45
+2026-11-03,Organic Search,tablet,(not set),66,38,0,0.00
+2026-11-03,Direct,mobile,(not set),981,632,10,2302.83
+2026-11-03,Direct,desktop,(not set),550,365,22,6252.13
+2026-11-03,Direct,tablet,(not set),30,19,0,0.00
+2026-11-03,Paid Search,mobile,VinotecaDealu_Brand_Search,295,167,12,2926.86
+2026-11-03,Paid Search,desktop,VinotecaDealu_Brand_Search,161,108,11,3506.07
+2026-11-03,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-03,Paid Search,mobile,Search_Vinuri_Generic,659,411,14,3350.37
+2026-11-03,Paid Search,desktop,Search_Vinuri_Generic,329,219,8,2401.34
+2026-11-03,Paid Search,tablet,Search_Vinuri_Generic,18,10,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Vinuri,501,234,7,1419.56
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Vinuri,200,103,4,1134.02
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-11-03,Paid Social,mobile,VinotecaDealu_Retargeting,368,171,4,786.99
+2026-11-03,Paid Social,desktop,VinotecaDealu_Retargeting,133,74,1,348.41
+2026-11-03,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-03,Email,mobile,(not set),397,274,17,4766.69
+2026-11-03,Email,desktop,(not set),295,238,11,3304.05
+2026-11-03,Email,tablet,(not set),14,10,0,0.00
+2026-11-03,Referral,mobile,(not set),210,130,1,125.84
+2026-11-03,Referral,desktop,(not set),133,88,5,1240.92
+2026-11-03,Referral,tablet,(not set),7,4,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Vinuri,572,310,11,2807.35
+2026-11-03,Cross-network,desktop,PMax_Vinuri,279,166,6,1848.57
+2026-11-03,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-03,Organic Social,mobile,(not set),249,124,3,816.22
+2026-11-03,Organic Social,desktop,(not set),102,58,1,228.93
+2026-11-03,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-03,AI Assistant,mobile,(not set),28,21,2,554.79
+2026-11-03,AI Assistant,desktop,(not set),28,24,2,470.42
+2026-11-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-04,Organic Search,mobile,(not set),2076,1212,30,7908.04
+2026-11-04,Organic Search,desktop,(not set),1051,724,26,7589.53
+2026-11-04,Organic Search,tablet,(not set),58,36,2,683.36
+2026-11-04,Direct,mobile,(not set),976,578,18,4901.65
+2026-11-04,Direct,desktop,(not set),497,346,19,5288.23
+2026-11-04,Direct,tablet,(not set),34,20,1,301.77
+2026-11-04,Paid Search,mobile,VinotecaDealu_Brand_Search,289,166,11,2828.67
+2026-11-04,Paid Search,desktop,VinotecaDealu_Brand_Search,168,112,8,2479.18
+2026-11-04,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,1,243.02
+2026-11-04,Paid Search,mobile,Search_Vinuri_Generic,564,336,4,1106.14
+2026-11-04,Paid Search,desktop,Search_Vinuri_Generic,315,217,7,2054.91
+2026-11-04,Paid Search,tablet,Search_Vinuri_Generic,20,12,3,698.23
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Vinuri,483,226,3,665.90
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Vinuri,202,113,3,780.09
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-04,Paid Social,mobile,VinotecaDealu_Retargeting,358,179,8,1811.69
+2026-11-04,Paid Social,desktop,VinotecaDealu_Retargeting,139,73,5,1342.18
+2026-11-04,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-04,Email,mobile,(not set),395,281,7,1910.17
+2026-11-04,Email,desktop,(not set),270,217,5,1558.90
+2026-11-04,Email,tablet,(not set),14,10,1,239.75
+2026-11-04,Referral,mobile,(not set),200,120,4,1063.90
+2026-11-04,Referral,desktop,(not set),134,89,7,2358.54
+2026-11-04,Referral,tablet,(not set),7,4,1,391.14
+2026-11-04,Cross-network,mobile,PMax_Vinuri,616,347,8,1584.88
+2026-11-04,Cross-network,desktop,PMax_Vinuri,256,156,8,2091.60
+2026-11-04,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-11-04,Organic Social,mobile,(not set),219,109,2,563.64
+2026-11-04,Organic Social,desktop,(not set),107,61,2,490.35
+2026-11-04,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-04,AI Assistant,mobile,(not set),29,22,0,0.00
+2026-11-04,AI Assistant,desktop,(not set),27,22,3,929.02
+2026-11-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-05,Organic Search,mobile,(not set),2200,1310,37,9618.74
+2026-11-05,Organic Search,desktop,(not set),971,629,30,9598.91
+2026-11-05,Organic Search,tablet,(not set),63,39,1,273.26
+2026-11-05,Direct,mobile,(not set),979,616,14,3402.16
+2026-11-05,Direct,desktop,(not set),544,377,21,6703.24
+2026-11-05,Direct,tablet,(not set),31,20,1,185.30
+2026-11-05,Paid Search,mobile,VinotecaDealu_Brand_Search,283,162,9,2722.37
+2026-11-05,Paid Search,desktop,VinotecaDealu_Brand_Search,162,103,10,3056.12
+2026-11-05,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,1,332.72
+2026-11-05,Paid Search,mobile,Search_Vinuri_Generic,545,299,6,1598.17
+2026-11-05,Paid Search,desktop,Search_Vinuri_Generic,268,178,7,2488.36
+2026-11-05,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Vinuri,527,257,1,117.40
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Vinuri,218,113,2,411.40
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-05,Paid Social,mobile,VinotecaDealu_Retargeting,344,165,7,1413.01
+2026-11-05,Paid Social,desktop,VinotecaDealu_Retargeting,139,72,0,0.00
+2026-11-05,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-05,Email,mobile,(not set),405,294,10,2585.97
+2026-11-05,Email,desktop,(not set),290,240,26,8024.79
+2026-11-05,Email,tablet,(not set),15,11,0,0.00
+2026-11-05,Referral,mobile,(not set),219,132,3,564.48
+2026-11-05,Referral,desktop,(not set),145,95,7,2500.03
+2026-11-05,Referral,tablet,(not set),6,4,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Vinuri,578,327,6,1359.99
+2026-11-05,Cross-network,desktop,PMax_Vinuri,275,172,7,2247.56
+2026-11-05,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-05,Organic Social,mobile,(not set),251,126,5,1024.53
+2026-11-05,Organic Social,desktop,(not set),106,59,3,834.94
+2026-11-05,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-05,AI Assistant,mobile,(not set),33,24,3,636.58
+2026-11-05,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-11-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1904,1165,34,9370.64
+2026-11-06,Organic Search,desktop,(not set),1002,671,29,8282.58
+2026-11-06,Organic Search,tablet,(not set),52,30,2,667.98
+2026-11-06,Direct,mobile,(not set),826,507,12,3246.61
+2026-11-06,Direct,desktop,(not set),556,405,13,3648.66
+2026-11-06,Direct,tablet,(not set),29,18,0,0.00
+2026-11-06,Paid Search,mobile,VinotecaDealu_Brand_Search,310,189,15,3409.23
+2026-11-06,Paid Search,desktop,VinotecaDealu_Brand_Search,147,95,7,2398.06
+2026-11-06,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,2,416.97
+2026-11-06,Paid Search,mobile,Search_Vinuri_Generic,493,289,12,2602.14
+2026-11-06,Paid Search,desktop,Search_Vinuri_Generic,311,210,8,2514.23
+2026-11-06,Paid Search,tablet,Search_Vinuri_Generic,15,9,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Vinuri,468,222,5,1210.23
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Vinuri,184,99,4,1035.87
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-06,Paid Social,mobile,VinotecaDealu_Retargeting,294,138,6,1105.40
+2026-11-06,Paid Social,desktop,VinotecaDealu_Retargeting,124,70,2,614.77
+2026-11-06,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-06,Email,mobile,(not set),354,259,11,2746.07
+2026-11-06,Email,desktop,(not set),272,210,12,3843.28
+2026-11-06,Email,tablet,(not set),13,9,0,0.00
+2026-11-06,Referral,mobile,(not set),173,104,2,436.01
+2026-11-06,Referral,desktop,(not set),125,84,5,1365.11
+2026-11-06,Referral,tablet,(not set),7,4,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Vinuri,577,324,6,1604.48
+2026-11-06,Cross-network,desktop,PMax_Vinuri,251,152,6,1928.14
+2026-11-06,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-11-06,Organic Social,mobile,(not set),218,109,0,0.00
+2026-11-06,Organic Social,desktop,(not set),84,47,0,0.00
+2026-11-06,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-06,AI Assistant,mobile,(not set),27,21,0,0.00
+2026-11-06,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-11-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1899,1078,43,10623.46
+2026-11-07,Organic Search,desktop,(not set),886,583,34,10193.33
+2026-11-07,Organic Search,tablet,(not set),53,32,3,823.72
+2026-11-07,Direct,mobile,(not set),910,566,10,2718.51
+2026-11-07,Direct,desktop,(not set),489,338,19,6065.33
+2026-11-07,Direct,tablet,(not set),28,18,1,208.81
+2026-11-07,Paid Search,mobile,VinotecaDealu_Brand_Search,252,148,7,1711.64
+2026-11-07,Paid Search,desktop,VinotecaDealu_Brand_Search,137,96,12,3206.44
+2026-11-07,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-07,Paid Search,mobile,Search_Vinuri_Generic,465,260,8,1731.54
+2026-11-07,Paid Search,desktop,Search_Vinuri_Generic,278,180,8,2819.08
+2026-11-07,Paid Search,tablet,Search_Vinuri_Generic,16,9,1,315.69
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Vinuri,469,227,2,487.82
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Vinuri,180,99,6,1421.61
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Vinuri,12,5,0,0.00
+2026-11-07,Paid Social,mobile,VinotecaDealu_Retargeting,292,141,2,466.72
+2026-11-07,Paid Social,desktop,VinotecaDealu_Retargeting,124,70,4,1215.82
+2026-11-07,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,1,211.23
+2026-11-07,Email,mobile,(not set),329,230,11,3077.64
+2026-11-07,Email,desktop,(not set),241,188,13,4082.89
+2026-11-07,Email,tablet,(not set),13,9,1,262.91
+2026-11-07,Referral,mobile,(not set),185,108,4,897.67
+2026-11-07,Referral,desktop,(not set),117,80,2,479.29
+2026-11-07,Referral,tablet,(not set),7,4,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Vinuri,504,272,6,1354.68
+2026-11-07,Cross-network,desktop,PMax_Vinuri,263,167,9,2480.65
+2026-11-07,Cross-network,tablet,PMax_Vinuri,18,10,1,332.59
+2026-11-07,Organic Social,mobile,(not set),204,103,3,557.08
+2026-11-07,Organic Social,desktop,(not set),77,45,2,537.55
+2026-11-07,Organic Social,tablet,(not set),6,3,1,194.35
+2026-11-07,AI Assistant,mobile,(not set),30,22,2,476.99
+2026-11-07,AI Assistant,desktop,(not set),26,22,1,133.74
+2026-11-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-08,Organic Search,mobile,(not set),2052,1222,31,8671.62
+2026-11-08,Organic Search,desktop,(not set),1174,777,34,9344.64
+2026-11-08,Organic Search,tablet,(not set),64,38,4,1052.75
+2026-11-08,Direct,mobile,(not set),955,613,17,4047.23
+2026-11-08,Direct,desktop,(not set),670,461,41,12124.51
+2026-11-08,Direct,tablet,(not set),34,20,0,0.00
+2026-11-08,Paid Search,mobile,VinotecaDealu_Brand_Search,300,179,12,3056.50
+2026-11-08,Paid Search,desktop,VinotecaDealu_Brand_Search,187,125,13,3251.98
+2026-11-08,Paid Search,tablet,VinotecaDealu_Brand_Search,11,6,2,755.55
+2026-11-08,Paid Search,mobile,Search_Vinuri_Generic,621,365,12,3094.50
+2026-11-08,Paid Search,desktop,Search_Vinuri_Generic,354,240,9,2359.54
+2026-11-08,Paid Search,tablet,Search_Vinuri_Generic,18,10,2,533.83
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Vinuri,590,280,3,703.84
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Vinuri,230,123,3,754.36
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Vinuri,17,8,0,0.00
+2026-11-08,Paid Social,mobile,VinotecaDealu_Retargeting,391,181,9,2055.28
+2026-11-08,Paid Social,desktop,VinotecaDealu_Retargeting,136,70,6,1641.01
+2026-11-08,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-08,Email,mobile,(not set),396,283,9,2340.41
+2026-11-08,Email,desktop,(not set),345,287,15,4588.84
+2026-11-08,Email,tablet,(not set),14,10,1,233.20
+2026-11-08,Referral,mobile,(not set),216,129,2,546.68
+2026-11-08,Referral,desktop,(not set),134,90,9,2551.11
+2026-11-08,Referral,tablet,(not set),8,5,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Vinuri,631,335,4,873.74
+2026-11-08,Cross-network,desktop,PMax_Vinuri,296,188,4,1312.88
+2026-11-08,Cross-network,tablet,PMax_Vinuri,19,11,0,0.00
+2026-11-08,Organic Social,mobile,(not set),261,132,1,256.42
+2026-11-08,Organic Social,desktop,(not set),101,56,0,0.00
+2026-11-08,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-08,AI Assistant,mobile,(not set),34,26,0,0.00
+2026-11-08,AI Assistant,desktop,(not set),27,23,1,395.81
+2026-11-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1948,1136,43,11074.94
+2026-11-09,Organic Search,desktop,(not set),1005,686,33,9279.56
+2026-11-09,Organic Search,tablet,(not set),65,38,0,0.00
+2026-11-09,Direct,mobile,(not set),913,582,16,4438.07
+2026-11-09,Direct,desktop,(not set),615,430,33,10074.23
+2026-11-09,Direct,tablet,(not set),32,19,3,734.53
+2026-11-09,Paid Search,mobile,VinotecaDealu_Brand_Search,302,182,10,2521.01
+2026-11-09,Paid Search,desktop,VinotecaDealu_Brand_Search,165,109,15,4540.77
+2026-11-09,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Vinuri_Generic,515,300,8,1872.86
+2026-11-09,Paid Search,desktop,Search_Vinuri_Generic,313,215,5,1280.60
+2026-11-09,Paid Search,tablet,Search_Vinuri_Generic,18,10,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Vinuri,480,225,2,418.13
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Vinuri,215,118,4,1083.86
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-09,Paid Social,mobile,VinotecaDealu_Retargeting,328,150,2,357.64
+2026-11-09,Paid Social,desktop,VinotecaDealu_Retargeting,134,70,0,0.00
+2026-11-09,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,1,216.52
+2026-11-09,Email,mobile,(not set),383,282,9,2286.98
+2026-11-09,Email,desktop,(not set),332,260,22,6406.73
+2026-11-09,Email,tablet,(not set),13,10,0,0.00
+2026-11-09,Referral,mobile,(not set),199,122,4,1104.81
+2026-11-09,Referral,desktop,(not set),145,96,5,1132.14
+2026-11-09,Referral,tablet,(not set),6,4,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Vinuri,581,314,9,2234.88
+2026-11-09,Cross-network,desktop,PMax_Vinuri,284,176,9,2541.37
+2026-11-09,Cross-network,tablet,PMax_Vinuri,19,10,1,203.43
+2026-11-09,Organic Social,mobile,(not set),253,127,5,1433.18
+2026-11-09,Organic Social,desktop,(not set),108,61,2,600.69
+2026-11-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-09,AI Assistant,mobile,(not set),32,25,0,0.00
+2026-11-09,AI Assistant,desktop,(not set),26,21,1,354.93
+2026-11-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-10,Organic Search,mobile,(not set),2013,1230,28,7908.34
+2026-11-10,Organic Search,desktop,(not set),1028,692,35,10301.49
+2026-11-10,Organic Search,tablet,(not set),63,40,1,145.95
+2026-11-10,Direct,mobile,(not set),1024,670,22,6081.02
+2026-11-10,Direct,desktop,(not set),589,404,16,5093.73
+2026-11-10,Direct,tablet,(not set),35,21,0,0.00
+2026-11-10,Paid Search,mobile,VinotecaDealu_Brand_Search,290,165,4,889.31
+2026-11-10,Paid Search,desktop,VinotecaDealu_Brand_Search,180,115,13,3506.24
+2026-11-10,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-11-10,Paid Search,mobile,Search_Vinuri_Generic,551,321,11,2520.87
+2026-11-10,Paid Search,desktop,Search_Vinuri_Generic,274,185,5,1562.62
+2026-11-10,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Vinuri,496,245,1,122.60
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Vinuri,222,119,4,1082.65
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,1,247.43
+2026-11-10,Paid Social,mobile,VinotecaDealu_Retargeting,345,167,6,1535.51
+2026-11-10,Paid Social,desktop,VinotecaDealu_Retargeting,136,73,2,424.30
+2026-11-10,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,1,119.72
+2026-11-10,Email,mobile,(not set),399,290,12,3216.50
+2026-11-10,Email,desktop,(not set),285,234,7,2044.43
+2026-11-10,Email,tablet,(not set),15,11,0,0.00
+2026-11-10,Referral,mobile,(not set),187,109,4,1034.40
+2026-11-10,Referral,desktop,(not set),137,96,5,1167.44
+2026-11-10,Referral,tablet,(not set),8,5,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Vinuri,668,357,12,3310.39
+2026-11-10,Cross-network,desktop,PMax_Vinuri,274,165,8,1987.83
+2026-11-10,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-10,Organic Social,mobile,(not set),252,125,0,0.00
+2026-11-10,Organic Social,desktop,(not set),98,56,3,981.64
+2026-11-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-10,AI Assistant,mobile,(not set),31,23,2,658.51
+2026-11-10,AI Assistant,desktop,(not set),30,25,2,540.30
+2026-11-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1900,1083,25,6061.37
+2026-11-11,Organic Search,desktop,(not set),1095,753,35,10715.87
+2026-11-11,Organic Search,tablet,(not set),58,36,0,0.00
+2026-11-11,Direct,mobile,(not set),1001,632,18,4844.36
+2026-11-11,Direct,desktop,(not set),543,395,18,5420.83
+2026-11-11,Direct,tablet,(not set),30,19,1,182.05
+2026-11-11,Paid Search,mobile,VinotecaDealu_Brand_Search,328,187,10,2233.74
+2026-11-11,Paid Search,desktop,VinotecaDealu_Brand_Search,169,121,12,3173.82
+2026-11-11,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,2,585.38
+2026-11-11,Paid Search,mobile,Search_Vinuri_Generic,552,337,6,1776.65
+2026-11-11,Paid Search,desktop,Search_Vinuri_Generic,329,222,14,4349.31
+2026-11-11,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Vinuri,517,250,7,1400.83
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Vinuri,174,95,3,685.71
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-11,Paid Social,mobile,VinotecaDealu_Retargeting,368,170,6,1510.30
+2026-11-11,Paid Social,desktop,VinotecaDealu_Retargeting,154,81,4,856.71
+2026-11-11,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-11,Email,mobile,(not set),372,271,5,1263.18
+2026-11-11,Email,desktop,(not set),301,245,20,6737.05
+2026-11-11,Email,tablet,(not set),16,12,1,266.86
+2026-11-11,Referral,mobile,(not set),208,127,6,1625.85
+2026-11-11,Referral,desktop,(not set),136,92,6,1517.57
+2026-11-11,Referral,tablet,(not set),7,4,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Vinuri,575,292,8,1945.42
+2026-11-11,Cross-network,desktop,PMax_Vinuri,276,174,10,3305.30
+2026-11-11,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-11,Organic Social,mobile,(not set),271,132,3,617.42
+2026-11-11,Organic Social,desktop,(not set),82,48,1,406.21
+2026-11-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-11,AI Assistant,mobile,(not set),29,21,2,374.38
+2026-11-11,AI Assistant,desktop,(not set),25,21,1,371.38
+2026-11-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-12,Organic Search,mobile,(not set),2193,1289,32,7493.50
+2026-11-12,Organic Search,desktop,(not set),1066,711,31,8718.82
+2026-11-12,Organic Search,tablet,(not set),62,37,2,535.21
+2026-11-12,Direct,mobile,(not set),924,559,20,5246.41
+2026-11-12,Direct,desktop,(not set),604,450,28,8260.77
+2026-11-12,Direct,tablet,(not set),34,22,0,0.00
+2026-11-12,Paid Search,mobile,VinotecaDealu_Brand_Search,298,168,14,3324.72
+2026-11-12,Paid Search,desktop,VinotecaDealu_Brand_Search,161,106,14,4260.55
+2026-11-12,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-11-12,Paid Search,mobile,Search_Vinuri_Generic,489,300,5,1595.52
+2026-11-12,Paid Search,desktop,Search_Vinuri_Generic,299,195,7,1757.38
+2026-11-12,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Vinuri,527,245,5,1390.10
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Vinuri,210,114,2,652.74
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-11-12,Paid Social,mobile,VinotecaDealu_Retargeting,301,143,4,757.14
+2026-11-12,Paid Social,desktop,VinotecaDealu_Retargeting,142,75,10,2575.02
+2026-11-12,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-12,Email,mobile,(not set),390,277,13,3335.43
+2026-11-12,Email,desktop,(not set),278,215,12,4005.29
+2026-11-12,Email,tablet,(not set),14,10,1,178.39
+2026-11-12,Referral,mobile,(not set),209,133,3,651.58
+2026-11-12,Referral,desktop,(not set),141,93,5,1064.10
+2026-11-12,Referral,tablet,(not set),7,4,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Vinuri,644,341,11,2771.68
+2026-11-12,Cross-network,desktop,PMax_Vinuri,297,190,9,2784.59
+2026-11-12,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-11-12,Organic Social,mobile,(not set),248,120,3,709.12
+2026-11-12,Organic Social,desktop,(not set),96,54,0,0.00
+2026-11-12,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-12,AI Assistant,mobile,(not set),30,22,0,0.00
+2026-11-12,AI Assistant,desktop,(not set),26,22,0,0.00
+2026-11-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1711,1020,34,9324.04
+2026-11-13,Organic Search,desktop,(not set),1067,716,37,10173.89
+2026-11-13,Organic Search,tablet,(not set),55,33,1,220.39
+2026-11-13,Direct,mobile,(not set),935,551,21,5726.42
+2026-11-13,Direct,desktop,(not set),566,399,25,7091.00
+2026-11-13,Direct,tablet,(not set),28,18,0,0.00
+2026-11-13,Paid Search,mobile,VinotecaDealu_Brand_Search,311,175,10,2652.01
+2026-11-13,Paid Search,desktop,VinotecaDealu_Brand_Search,157,104,11,3158.98
+2026-11-13,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-13,Paid Search,mobile,Search_Vinuri_Generic,479,287,8,2040.07
+2026-11-13,Paid Search,desktop,Search_Vinuri_Generic,313,205,8,2167.38
+2026-11-13,Paid Search,tablet,Search_Vinuri_Generic,15,9,1,387.75
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Vinuri,524,260,6,1328.32
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Vinuri,165,93,4,865.40
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-13,Paid Social,mobile,VinotecaDealu_Retargeting,348,151,2,443.80
+2026-11-13,Paid Social,desktop,VinotecaDealu_Retargeting,127,67,2,459.05
+2026-11-13,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-13,Email,mobile,(not set),364,261,9,2347.44
+2026-11-13,Email,desktop,(not set),247,206,11,3200.55
+2026-11-13,Email,tablet,(not set),13,10,0,0.00
+2026-11-13,Referral,mobile,(not set),202,116,1,107.77
+2026-11-13,Referral,desktop,(not set),133,94,2,510.25
+2026-11-13,Referral,tablet,(not set),6,4,1,267.07
+2026-11-13,Cross-network,mobile,PMax_Vinuri,596,310,8,2039.10
+2026-11-13,Cross-network,desktop,PMax_Vinuri,273,176,8,2201.15
+2026-11-13,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-11-13,Organic Social,mobile,(not set),241,122,2,374.92
+2026-11-13,Organic Social,desktop,(not set),82,47,2,377.62
+2026-11-13,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-13,AI Assistant,mobile,(not set),25,18,1,278.03
+2026-11-13,AI Assistant,desktop,(not set),23,20,0,0.00
+2026-11-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1794,1070,28,7153.39
+2026-11-14,Organic Search,desktop,(not set),906,610,34,10085.57
+2026-11-14,Organic Search,tablet,(not set),54,34,1,202.91
+2026-11-14,Direct,mobile,(not set),788,520,22,5670.99
+2026-11-14,Direct,desktop,(not set),508,369,21,5939.33
+2026-11-14,Direct,tablet,(not set),30,19,2,498.04
+2026-11-14,Paid Search,mobile,VinotecaDealu_Brand_Search,248,140,10,2516.05
+2026-11-14,Paid Search,desktop,VinotecaDealu_Brand_Search,143,100,9,2528.97
+2026-11-14,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-14,Paid Search,mobile,Search_Vinuri_Generic,474,273,5,1404.09
+2026-11-14,Paid Search,desktop,Search_Vinuri_Generic,308,201,9,3165.65
+2026-11-14,Paid Search,tablet,Search_Vinuri_Generic,15,8,1,194.77
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Vinuri,481,227,4,1041.87
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Vinuri,169,87,2,681.32
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-14,Paid Social,mobile,VinotecaDealu_Retargeting,341,154,3,681.91
+2026-11-14,Paid Social,desktop,VinotecaDealu_Retargeting,113,60,7,1984.21
+2026-11-14,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-11-14,Email,mobile,(not set),332,236,11,2784.28
+2026-11-14,Email,desktop,(not set),247,192,14,3976.63
+2026-11-14,Email,tablet,(not set),12,9,0,0.00
+2026-11-14,Referral,mobile,(not set),181,106,3,1038.60
+2026-11-14,Referral,desktop,(not set),108,72,1,291.76
+2026-11-14,Referral,tablet,(not set),7,4,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Vinuri,521,277,4,1057.29
+2026-11-14,Cross-network,desktop,PMax_Vinuri,283,175,7,2173.03
+2026-11-14,Cross-network,tablet,PMax_Vinuri,15,8,0,0.00
+2026-11-14,Organic Social,mobile,(not set),203,105,5,1408.54
+2026-11-14,Organic Social,desktop,(not set),86,52,0,0.00
+2026-11-14,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-14,AI Assistant,mobile,(not set),30,21,2,686.04
+2026-11-14,AI Assistant,desktop,(not set),23,20,1,177.18
+2026-11-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1963,1140,44,11834.00
+2026-11-15,Organic Search,desktop,(not set),1212,834,45,13214.97
+2026-11-15,Organic Search,tablet,(not set),60,35,0,0.00
+2026-11-15,Direct,mobile,(not set),910,567,24,6679.48
+2026-11-15,Direct,desktop,(not set),676,476,26,8075.59
+2026-11-15,Direct,tablet,(not set),30,18,0,0.00
+2026-11-15,Paid Search,mobile,VinotecaDealu_Brand_Search,333,185,12,2760.82
+2026-11-15,Paid Search,desktop,VinotecaDealu_Brand_Search,191,122,13,3581.75
+2026-11-15,Paid Search,tablet,VinotecaDealu_Brand_Search,11,7,1,182.53
+2026-11-15,Paid Search,mobile,Search_Vinuri_Generic,577,339,5,1006.35
+2026-11-15,Paid Search,desktop,Search_Vinuri_Generic,331,209,14,4050.15
+2026-11-15,Paid Search,tablet,Search_Vinuri_Generic,18,11,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Vinuri,569,277,5,1435.92
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Vinuri,184,101,2,793.76
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-15,Paid Social,mobile,VinotecaDealu_Retargeting,383,175,5,950.30
+2026-11-15,Paid Social,desktop,VinotecaDealu_Retargeting,139,76,5,1802.57
+2026-11-15,Paid Social,tablet,VinotecaDealu_Retargeting,11,5,0,0.00
+2026-11-15,Email,mobile,(not set),460,326,11,2611.69
+2026-11-15,Email,desktop,(not set),330,266,27,7927.57
+2026-11-15,Email,tablet,(not set),15,11,0,0.00
+2026-11-15,Referral,mobile,(not set),226,138,6,1426.56
+2026-11-15,Referral,desktop,(not set),146,99,3,866.99
+2026-11-15,Referral,tablet,(not set),7,4,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Vinuri,603,317,10,2056.35
+2026-11-15,Cross-network,desktop,PMax_Vinuri,299,185,8,2204.30
+2026-11-15,Cross-network,tablet,PMax_Vinuri,19,11,0,0.00
+2026-11-15,Organic Social,mobile,(not set),226,117,0,0.00
+2026-11-15,Organic Social,desktop,(not set),101,60,2,595.67
+2026-11-15,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-15,AI Assistant,mobile,(not set),34,25,1,255.78
+2026-11-15,AI Assistant,desktop,(not set),26,22,3,705.45
+2026-11-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1950,1194,33,8368.06
+2026-11-16,Organic Search,desktop,(not set),1070,673,43,11965.29
+2026-11-16,Organic Search,tablet,(not set),67,39,1,279.32
+2026-11-16,Direct,mobile,(not set),1077,668,16,4380.95
+2026-11-16,Direct,desktop,(not set),587,420,17,4973.01
+2026-11-16,Direct,tablet,(not set),29,19,0,0.00
+2026-11-16,Paid Search,mobile,VinotecaDealu_Brand_Search,336,191,11,2666.69
+2026-11-16,Paid Search,desktop,VinotecaDealu_Brand_Search,149,99,7,1855.50
+2026-11-16,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-11-16,Paid Search,mobile,Search_Vinuri_Generic,528,301,7,1517.26
+2026-11-16,Paid Search,desktop,Search_Vinuri_Generic,306,196,10,2954.95
+2026-11-16,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Vinuri,563,264,7,1667.18
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Vinuri,202,108,1,468.60
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-11-16,Paid Social,mobile,VinotecaDealu_Retargeting,351,176,1,172.02
+2026-11-16,Paid Social,desktop,VinotecaDealu_Retargeting,150,81,6,1503.24
+2026-11-16,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-16,Email,mobile,(not set),384,265,14,3418.01
+2026-11-16,Email,desktop,(not set),305,247,15,4993.95
+2026-11-16,Email,tablet,(not set),15,11,0,0.00
+2026-11-16,Referral,mobile,(not set),243,144,3,622.76
+2026-11-16,Referral,desktop,(not set),139,96,4,1056.73
+2026-11-16,Referral,tablet,(not set),7,4,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Vinuri,544,297,11,2824.73
+2026-11-16,Cross-network,desktop,PMax_Vinuri,277,169,6,1805.26
+2026-11-16,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-11-16,Organic Social,mobile,(not set),241,127,1,344.62
+2026-11-16,Organic Social,desktop,(not set),88,50,1,532.11
+2026-11-16,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-16,AI Assistant,mobile,(not set),30,23,0,0.00
+2026-11-16,AI Assistant,desktop,(not set),28,24,4,1454.99
+2026-11-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1922,1217,35,9002.41
+2026-11-17,Organic Search,desktop,(not set),1064,699,35,9641.35
+2026-11-17,Organic Search,tablet,(not set),60,36,0,0.00
+2026-11-17,Direct,mobile,(not set),982,623,22,5564.11
+2026-11-17,Direct,desktop,(not set),579,390,17,5239.59
+2026-11-17,Direct,tablet,(not set),31,19,0,0.00
+2026-11-17,Paid Search,mobile,VinotecaDealu_Brand_Search,294,172,12,2996.72
+2026-11-17,Paid Search,desktop,VinotecaDealu_Brand_Search,167,114,12,3760.17
+2026-11-17,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-11-17,Paid Search,mobile,Search_Vinuri_Generic,627,386,13,3571.57
+2026-11-17,Paid Search,desktop,Search_Vinuri_Generic,324,207,10,2869.30
+2026-11-17,Paid Search,tablet,Search_Vinuri_Generic,20,11,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Vinuri,539,270,5,1066.41
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Vinuri,188,104,2,520.26
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-17,Paid Social,mobile,VinotecaDealu_Retargeting,347,165,6,1417.54
+2026-11-17,Paid Social,desktop,VinotecaDealu_Retargeting,139,77,1,325.63
+2026-11-17,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-17,Email,mobile,(not set),398,303,5,1184.56
+2026-11-17,Email,desktop,(not set),305,250,9,2533.21
+2026-11-17,Email,tablet,(not set),15,11,1,243.62
+2026-11-17,Referral,mobile,(not set),202,121,4,1139.14
+2026-11-17,Referral,desktop,(not set),139,90,4,878.61
+2026-11-17,Referral,tablet,(not set),7,4,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Vinuri,613,326,7,1848.32
+2026-11-17,Cross-network,desktop,PMax_Vinuri,293,187,11,3093.60
+2026-11-17,Cross-network,tablet,PMax_Vinuri,17,9,0,0.00
+2026-11-17,Organic Social,mobile,(not set),251,119,2,298.53
+2026-11-17,Organic Social,desktop,(not set),102,59,2,434.61
+2026-11-17,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-17,AI Assistant,mobile,(not set),27,20,2,535.63
+2026-11-17,AI Assistant,desktop,(not set),28,24,2,518.24
+2026-11-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1673,941,37,8444.31
+2026-11-18,Organic Search,desktop,(not set),1008,717,28,8928.62
+2026-11-18,Organic Search,tablet,(not set),59,36,0,0.00
+2026-11-18,Direct,mobile,(not set),1003,634,26,6327.86
+2026-11-18,Direct,desktop,(not set),567,402,16,4717.58
+2026-11-18,Direct,tablet,(not set),31,20,1,139.58
+2026-11-18,Paid Search,mobile,VinotecaDealu_Brand_Search,286,162,10,2313.10
+2026-11-18,Paid Search,desktop,VinotecaDealu_Brand_Search,165,111,4,1133.58
+2026-11-18,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-18,Paid Search,mobile,Search_Vinuri_Generic,550,307,15,3962.36
+2026-11-18,Paid Search,desktop,Search_Vinuri_Generic,306,211,5,1653.57
+2026-11-18,Paid Search,tablet,Search_Vinuri_Generic,16,9,1,260.82
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Vinuri,542,264,3,1030.74
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Vinuri,223,122,1,235.06
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-18,Paid Social,mobile,VinotecaDealu_Retargeting,328,155,13,3260.90
+2026-11-18,Paid Social,desktop,VinotecaDealu_Retargeting,129,68,1,355.49
+2026-11-18,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-18,Email,mobile,(not set),344,246,6,1641.75
+2026-11-18,Email,desktop,(not set),289,228,15,4402.67
+2026-11-18,Email,tablet,(not set),14,11,0,0.00
+2026-11-18,Referral,mobile,(not set),201,120,1,286.35
+2026-11-18,Referral,desktop,(not set),131,92,1,290.82
+2026-11-18,Referral,tablet,(not set),7,4,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Vinuri,604,327,9,2226.39
+2026-11-18,Cross-network,desktop,PMax_Vinuri,280,178,7,2107.11
+2026-11-18,Cross-network,tablet,PMax_Vinuri,15,8,0,0.00
+2026-11-18,Organic Social,mobile,(not set),269,142,2,459.46
+2026-11-18,Organic Social,desktop,(not set),84,47,1,263.20
+2026-11-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-18,AI Assistant,mobile,(not set),34,25,1,249.58
+2026-11-18,AI Assistant,desktop,(not set),26,23,2,616.60
+2026-11-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1934,1107,0,0.00
+2026-11-19,Organic Search,desktop,(not set),1115,751,0,0.00
+2026-11-19,Organic Search,tablet,(not set),57,33,0,0.00
+2026-11-19,Direct,mobile,(not set),945,614,0,0.00
+2026-11-19,Direct,desktop,(not set),546,388,0,0.00
+2026-11-19,Direct,tablet,(not set),34,22,0,0.00
+2026-11-19,Paid Search,mobile,VinotecaDealu_Brand_Search,284,169,0,0.00
+2026-11-19,Paid Search,desktop,VinotecaDealu_Brand_Search,170,115,0,0.00
+2026-11-19,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-19,Paid Search,mobile,Search_Vinuri_Generic,532,321,0,0.00
+2026-11-19,Paid Search,desktop,Search_Vinuri_Generic,342,235,0,0.00
+2026-11-19,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Vinuri,564,263,0,0.00
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Vinuri,204,116,0,0.00
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Vinuri,15,7,0,0.00
+2026-11-19,Paid Social,mobile,VinotecaDealu_Retargeting,332,151,0,0.00
+2026-11-19,Paid Social,desktop,VinotecaDealu_Retargeting,133,74,0,0.00
+2026-11-19,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-19,Email,mobile,(not set),391,280,0,0.00
+2026-11-19,Email,desktop,(not set),310,269,0,0.00
+2026-11-19,Email,tablet,(not set),16,12,0,0.00
+2026-11-19,Referral,mobile,(not set),227,139,0,0.00
+2026-11-19,Referral,desktop,(not set),132,90,0,0.00
+2026-11-19,Referral,tablet,(not set),7,4,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Vinuri,506,269,0,0.00
+2026-11-19,Cross-network,desktop,PMax_Vinuri,298,186,0,0.00
+2026-11-19,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-11-19,Organic Social,mobile,(not set),234,126,0,0.00
+2026-11-19,Organic Social,desktop,(not set),90,51,0,0.00
+2026-11-19,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-19,AI Assistant,mobile,(not set),36,27,0,0.00
+2026-11-19,AI Assistant,desktop,(not set),24,20,0,0.00
+2026-11-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1716,1025,0,0.00
+2026-11-20,Organic Search,desktop,(not set),896,629,0,0.00
+2026-11-20,Organic Search,tablet,(not set),52,31,0,0.00
+2026-11-20,Direct,mobile,(not set),753,464,0,0.00
+2026-11-20,Direct,desktop,(not set),540,393,0,0.00
+2026-11-20,Direct,tablet,(not set),34,22,0,0.00
+2026-11-20,Paid Search,mobile,VinotecaDealu_Brand_Search,270,159,0,0.00
+2026-11-20,Paid Search,desktop,VinotecaDealu_Brand_Search,164,107,0,0.00
+2026-11-20,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-20,Paid Search,mobile,Search_Vinuri_Generic,526,317,0,0.00
+2026-11-20,Paid Search,desktop,Search_Vinuri_Generic,301,197,0,0.00
+2026-11-20,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Vinuri,450,221,0,0.00
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Vinuri,185,100,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-11-20,Paid Social,mobile,VinotecaDealu_Retargeting,308,141,0,0.00
+2026-11-20,Paid Social,desktop,VinotecaDealu_Retargeting,116,66,0,0.00
+2026-11-20,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-20,Email,mobile,(not set),342,235,0,0.00
+2026-11-20,Email,desktop,(not set),273,230,0,0.00
+2026-11-20,Email,tablet,(not set),14,10,0,0.00
+2026-11-20,Referral,mobile,(not set),190,114,0,0.00
+2026-11-20,Referral,desktop,(not set),130,87,0,0.00
+2026-11-20,Referral,tablet,(not set),7,4,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Vinuri,503,279,0,0.00
+2026-11-20,Cross-network,desktop,PMax_Vinuri,254,155,0,0.00
+2026-11-20,Cross-network,tablet,PMax_Vinuri,18,10,0,0.00
+2026-11-20,Organic Social,mobile,(not set),223,112,0,0.00
+2026-11-20,Organic Social,desktop,(not set),86,49,0,0.00
+2026-11-20,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-20,AI Assistant,mobile,(not set),30,22,0,0.00
+2026-11-20,AI Assistant,desktop,(not set),28,24,0,0.00
+2026-11-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1603,934,30,7421.48
+2026-11-21,Organic Search,desktop,(not set),981,660,30,8592.52
+2026-11-21,Organic Search,tablet,(not set),54,32,1,226.52
+2026-11-21,Direct,mobile,(not set),860,536,16,3874.06
+2026-11-21,Direct,desktop,(not set),449,339,15,4336.81
+2026-11-21,Direct,tablet,(not set),30,19,0,0.00
+2026-11-21,Paid Search,mobile,VinotecaDealu_Brand_Search,270,153,7,2032.89
+2026-11-21,Paid Search,desktop,VinotecaDealu_Brand_Search,146,99,7,1826.82
+2026-11-21,Paid Search,tablet,VinotecaDealu_Brand_Search,8,4,0,0.00
+2026-11-21,Paid Search,mobile,Search_Vinuri_Generic,450,255,7,1567.49
+2026-11-21,Paid Search,desktop,Search_Vinuri_Generic,275,180,9,3173.05
+2026-11-21,Paid Search,tablet,Search_Vinuri_Generic,15,8,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Vinuri,538,255,1,208.54
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Vinuri,170,88,1,267.35
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,1,236.46
+2026-11-21,Paid Social,mobile,VinotecaDealu_Retargeting,304,144,4,761.76
+2026-11-21,Paid Social,desktop,VinotecaDealu_Retargeting,128,73,4,1152.97
+2026-11-21,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,1,500.07
+2026-11-21,Email,mobile,(not set),371,258,9,2446.05
+2026-11-21,Email,desktop,(not set),264,209,6,2021.88
+2026-11-21,Email,tablet,(not set),12,9,1,190.86
+2026-11-21,Referral,mobile,(not set),171,103,5,835.41
+2026-11-21,Referral,desktop,(not set),113,72,5,1219.74
+2026-11-21,Referral,tablet,(not set),6,4,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Vinuri,540,277,7,1584.74
+2026-11-21,Cross-network,desktop,PMax_Vinuri,246,155,9,2450.75
+2026-11-21,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-11-21,Organic Social,mobile,(not set),199,104,1,180.54
+2026-11-21,Organic Social,desktop,(not set),83,50,0,0.00
+2026-11-21,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-21,AI Assistant,mobile,(not set),27,21,0,0.00
+2026-11-21,AI Assistant,desktop,(not set),25,22,1,307.48
+2026-11-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-22,Organic Search,mobile,(not set),2006,1152,44,11375.05
+2026-11-22,Organic Search,desktop,(not set),1265,824,48,13807.42
+2026-11-22,Organic Search,tablet,(not set),60,36,0,0.00
+2026-11-22,Direct,mobile,(not set),1064,655,16,3936.33
+2026-11-22,Direct,desktop,(not set),598,443,30,7786.52
+2026-11-22,Direct,tablet,(not set),38,24,0,0.00
+2026-11-22,Paid Search,mobile,VinotecaDealu_Brand_Search,340,202,10,2535.57
+2026-11-22,Paid Search,desktop,VinotecaDealu_Brand_Search,183,121,15,4658.14
+2026-11-22,Paid Search,tablet,VinotecaDealu_Brand_Search,11,7,1,206.57
+2026-11-22,Paid Search,mobile,Search_Vinuri_Generic,649,368,5,1566.77
+2026-11-22,Paid Search,desktop,Search_Vinuri_Generic,340,226,0,0.00
+2026-11-22,Paid Search,tablet,Search_Vinuri_Generic,21,13,1,340.83
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Vinuri,594,273,1,201.20
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Vinuri,241,135,7,1709.08
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-22,Paid Social,mobile,VinotecaDealu_Retargeting,369,189,4,869.77
+2026-11-22,Paid Social,desktop,VinotecaDealu_Retargeting,146,80,3,808.88
+2026-11-22,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-22,Email,mobile,(not set),371,262,7,1754.42
+2026-11-22,Email,desktop,(not set),332,274,14,4003.40
+2026-11-22,Email,tablet,(not set),17,13,1,308.82
+2026-11-22,Referral,mobile,(not set),239,144,2,351.24
+2026-11-22,Referral,desktop,(not set),134,85,3,1169.78
+2026-11-22,Referral,tablet,(not set),7,4,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Vinuri,541,278,5,1127.06
+2026-11-22,Cross-network,desktop,PMax_Vinuri,332,203,11,2841.83
+2026-11-22,Cross-network,tablet,PMax_Vinuri,20,11,2,515.47
+2026-11-22,Organic Social,mobile,(not set),303,156,4,1401.19
+2026-11-22,Organic Social,desktop,(not set),95,51,0,0.00
+2026-11-22,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-22,AI Assistant,mobile,(not set),34,25,0,0.00
+2026-11-22,AI Assistant,desktop,(not set),29,25,1,424.16
+2026-11-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1895,1148,30,8150.44
+2026-11-23,Organic Search,desktop,(not set),1039,698,38,11520.83
+2026-11-23,Organic Search,tablet,(not set),58,35,0,0.00
+2026-11-23,Direct,mobile,(not set),929,583,27,6867.30
+2026-11-23,Direct,desktop,(not set),603,440,23,7533.73
+2026-11-23,Direct,tablet,(not set),33,21,0,0.00
+2026-11-23,Paid Search,mobile,VinotecaDealu_Brand_Search,280,162,13,3512.54
+2026-11-23,Paid Search,desktop,VinotecaDealu_Brand_Search,171,115,13,3895.85
+2026-11-23,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-23,Paid Search,mobile,Search_Vinuri_Generic,610,372,14,3364.57
+2026-11-23,Paid Search,desktop,Search_Vinuri_Generic,313,211,9,2738.49
+2026-11-23,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Vinuri,590,284,4,715.23
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Vinuri,229,123,1,166.92
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,0,0.00
+2026-11-23,Paid Social,mobile,VinotecaDealu_Retargeting,351,160,6,1246.20
+2026-11-23,Paid Social,desktop,VinotecaDealu_Retargeting,143,79,4,869.87
+2026-11-23,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-23,Email,mobile,(not set),369,278,7,1801.21
+2026-11-23,Email,desktop,(not set),277,221,17,5334.07
+2026-11-23,Email,tablet,(not set),13,9,0,0.00
+2026-11-23,Referral,mobile,(not set),191,111,5,1687.08
+2026-11-23,Referral,desktop,(not set),142,96,5,1452.32
+2026-11-23,Referral,tablet,(not set),7,4,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Vinuri,632,338,10,2494.45
+2026-11-23,Cross-network,desktop,PMax_Vinuri,261,161,8,2493.63
+2026-11-23,Cross-network,tablet,PMax_Vinuri,15,8,0,0.00
+2026-11-23,Organic Social,mobile,(not set),237,116,2,534.57
+2026-11-23,Organic Social,desktop,(not set),97,55,0,0.00
+2026-11-23,Organic Social,tablet,(not set),6,3,1,194.50
+2026-11-23,AI Assistant,mobile,(not set),33,24,1,253.03
+2026-11-23,AI Assistant,desktop,(not set),28,22,0,0.00
+2026-11-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1933,1152,27,6761.50
+2026-11-24,Organic Search,desktop,(not set),1044,689,32,9183.56
+2026-11-24,Organic Search,tablet,(not set),61,37,1,204.66
+2026-11-24,Direct,mobile,(not set),1002,640,25,6519.90
+2026-11-24,Direct,desktop,(not set),616,419,18,4784.56
+2026-11-24,Direct,tablet,(not set),33,21,1,233.30
+2026-11-24,Paid Search,mobile,VinotecaDealu_Brand_Search,295,170,16,3772.21
+2026-11-24,Paid Search,desktop,VinotecaDealu_Brand_Search,159,106,12,2987.32
+2026-11-24,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,0,0.00
+2026-11-24,Paid Search,mobile,Search_Vinuri_Generic,568,316,5,1156.10
+2026-11-24,Paid Search,desktop,Search_Vinuri_Generic,298,187,10,2432.73
+2026-11-24,Paid Search,tablet,Search_Vinuri_Generic,15,9,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Vinuri,555,262,4,849.51
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Vinuri,206,106,3,861.92
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Vinuri,13,6,1,181.09
+2026-11-24,Paid Social,mobile,VinotecaDealu_Retargeting,353,168,5,1194.96
+2026-11-24,Paid Social,desktop,VinotecaDealu_Retargeting,139,72,3,990.46
+2026-11-24,Paid Social,tablet,VinotecaDealu_Retargeting,8,4,0,0.00
+2026-11-24,Email,mobile,(not set),441,319,16,4762.81
+2026-11-24,Email,desktop,(not set),318,265,13,4287.97
+2026-11-24,Email,tablet,(not set),15,11,0,0.00
+2026-11-24,Referral,mobile,(not set),188,107,2,494.18
+2026-11-24,Referral,desktop,(not set),146,102,3,709.61
+2026-11-24,Referral,tablet,(not set),7,4,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Vinuri,657,383,11,2479.69
+2026-11-24,Cross-network,desktop,PMax_Vinuri,295,188,8,2124.87
+2026-11-24,Cross-network,tablet,PMax_Vinuri,19,10,0,0.00
+2026-11-24,Organic Social,mobile,(not set),239,119,1,284.55
+2026-11-24,Organic Social,desktop,(not set),86,48,1,345.80
+2026-11-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-24,AI Assistant,mobile,(not set),29,22,1,184.39
+2026-11-24,AI Assistant,desktop,(not set),26,21,2,730.73
+2026-11-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1822,1100,30,7947.47
+2026-11-25,Organic Search,desktop,(not set),1066,698,39,11454.85
+2026-11-25,Organic Search,tablet,(not set),54,32,0,0.00
+2026-11-25,Direct,mobile,(not set),877,530,16,4055.50
+2026-11-25,Direct,desktop,(not set),551,393,34,9947.29
+2026-11-25,Direct,tablet,(not set),32,21,2,475.72
+2026-11-25,Paid Search,mobile,VinotecaDealu_Brand_Search,288,167,11,3061.59
+2026-11-25,Paid Search,desktop,VinotecaDealu_Brand_Search,163,108,12,3158.41
+2026-11-25,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-25,Paid Search,mobile,Search_Vinuri_Generic,584,357,14,3082.26
+2026-11-25,Paid Search,desktop,Search_Vinuri_Generic,305,207,9,2895.41
+2026-11-25,Paid Search,tablet,Search_Vinuri_Generic,17,10,1,275.69
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Vinuri,469,224,1,184.70
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Vinuri,196,104,4,984.76
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-25,Paid Social,mobile,VinotecaDealu_Retargeting,316,145,5,1155.92
+2026-11-25,Paid Social,desktop,VinotecaDealu_Retargeting,130,69,2,686.69
+2026-11-25,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-25,Email,mobile,(not set),418,308,4,1173.00
+2026-11-25,Email,desktop,(not set),283,232,14,4538.20
+2026-11-25,Email,tablet,(not set),14,11,0,0.00
+2026-11-25,Referral,mobile,(not set),188,116,3,743.85
+2026-11-25,Referral,desktop,(not set),146,98,0,0.00
+2026-11-25,Referral,tablet,(not set),7,4,1,233.46
+2026-11-25,Cross-network,mobile,PMax_Vinuri,553,291,6,1331.84
+2026-11-25,Cross-network,desktop,PMax_Vinuri,250,149,5,1286.73
+2026-11-25,Cross-network,tablet,PMax_Vinuri,16,9,0,0.00
+2026-11-25,Organic Social,mobile,(not set),202,100,3,875.28
+2026-11-25,Organic Social,desktop,(not set),98,55,2,549.93
+2026-11-25,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,AI Assistant,mobile,(not set),29,23,0,0.00
+2026-11-25,AI Assistant,desktop,(not set),25,21,0,0.00
+2026-11-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1822,1075,30,7988.54
+2026-11-26,Organic Search,desktop,(not set),1205,852,32,9024.68
+2026-11-26,Organic Search,tablet,(not set),56,35,2,418.05
+2026-11-26,Direct,mobile,(not set),1042,628,14,3856.22
+2026-11-26,Direct,desktop,(not set),523,355,17,5619.25
+2026-11-26,Direct,tablet,(not set),29,19,1,318.02
+2026-11-26,Paid Search,mobile,VinotecaDealu_Brand_Search,294,171,13,3886.81
+2026-11-26,Paid Search,desktop,VinotecaDealu_Brand_Search,169,109,8,2323.99
+2026-11-26,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Vinuri_Generic,553,304,3,670.69
+2026-11-26,Paid Search,desktop,Search_Vinuri_Generic,297,192,7,2170.79
+2026-11-26,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Vinuri,549,248,5,1092.92
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Vinuri,206,115,6,1529.01
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Vinuri,13,7,0,0.00
+2026-11-26,Paid Social,mobile,VinotecaDealu_Retargeting,324,149,2,435.26
+2026-11-26,Paid Social,desktop,VinotecaDealu_Retargeting,138,77,1,315.89
+2026-11-26,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-26,Email,mobile,(not set),374,266,13,2760.65
+2026-11-26,Email,desktop,(not set),302,242,7,2538.98
+2026-11-26,Email,tablet,(not set),14,10,0,0.00
+2026-11-26,Referral,mobile,(not set),204,114,1,198.81
+2026-11-26,Referral,desktop,(not set),156,105,8,2273.71
+2026-11-26,Referral,tablet,(not set),7,4,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Vinuri,569,312,9,2281.36
+2026-11-26,Cross-network,desktop,PMax_Vinuri,278,178,4,1040.53
+2026-11-26,Cross-network,tablet,PMax_Vinuri,19,11,1,285.64
+2026-11-26,Organic Social,mobile,(not set),232,121,2,591.51
+2026-11-26,Organic Social,desktop,(not set),99,60,2,473.41
+2026-11-26,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-26,AI Assistant,mobile,(not set),30,22,0,0.00
+2026-11-26,AI Assistant,desktop,(not set),25,21,3,796.23
+2026-11-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1670,1021,28,6974.51
+2026-11-27,Organic Search,desktop,(not set),977,657,33,8508.04
+2026-11-27,Organic Search,tablet,(not set),57,35,1,288.89
+2026-11-27,Direct,mobile,(not set),784,500,11,2662.97
+2026-11-27,Direct,desktop,(not set),524,362,11,3430.42
+2026-11-27,Direct,tablet,(not set),28,17,0,0.00
+2026-11-27,Paid Search,mobile,VinotecaDealu_Brand_Search,262,150,6,1307.24
+2026-11-27,Paid Search,desktop,VinotecaDealu_Brand_Search,172,112,13,3288.80
+2026-11-27,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,0,0.00
+2026-11-27,Paid Search,mobile,Search_Vinuri_Generic,520,300,7,1791.41
+2026-11-27,Paid Search,desktop,Search_Vinuri_Generic,272,180,5,1184.77
+2026-11-27,Paid Search,tablet,Search_Vinuri_Generic,17,10,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Vinuri,513,246,6,1458.64
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Vinuri,173,95,3,942.12
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Vinuri,13,7,0,0.00
+2026-11-27,Paid Social,mobile,VinotecaDealu_Retargeting,316,141,3,691.48
+2026-11-27,Paid Social,desktop,VinotecaDealu_Retargeting,127,69,3,706.36
+2026-11-27,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,0,0.00
+2026-11-27,Email,mobile,(not set),397,287,9,2527.36
+2026-11-27,Email,desktop,(not set),267,218,10,3366.13
+2026-11-27,Email,tablet,(not set),13,9,0,0.00
+2026-11-27,Referral,mobile,(not set),159,98,0,0.00
+2026-11-27,Referral,desktop,(not set),131,87,5,1384.72
+2026-11-27,Referral,tablet,(not set),7,4,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Vinuri,550,295,10,2427.25
+2026-11-27,Cross-network,desktop,PMax_Vinuri,268,165,7,2328.68
+2026-11-27,Cross-network,tablet,PMax_Vinuri,17,9,1,198.60
+2026-11-27,Organic Social,mobile,(not set),215,100,1,188.75
+2026-11-27,Organic Social,desktop,(not set),95,54,0,0.00
+2026-11-27,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-27,AI Assistant,mobile,(not set),26,19,0,0.00
+2026-11-27,AI Assistant,desktop,(not set),24,20,2,612.80
+2026-11-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-28,Organic Search,mobile,(not set),1693,1060,28,7002.90
+2026-11-28,Organic Search,desktop,(not set),979,652,39,12900.06
+2026-11-28,Organic Search,tablet,(not set),63,39,3,875.53
+2026-11-28,Direct,mobile,(not set),788,493,16,3907.47
+2026-11-28,Direct,desktop,(not set),573,409,24,7177.19
+2026-11-28,Direct,tablet,(not set),26,16,1,386.81
+2026-11-28,Paid Search,mobile,VinotecaDealu_Brand_Search,275,162,10,2442.71
+2026-11-28,Paid Search,desktop,VinotecaDealu_Brand_Search,167,113,14,4119.87
+2026-11-28,Paid Search,tablet,VinotecaDealu_Brand_Search,8,5,0,0.00
+2026-11-28,Paid Search,mobile,Search_Vinuri_Generic,554,315,9,1966.87
+2026-11-28,Paid Search,desktop,Search_Vinuri_Generic,263,176,5,1819.71
+2026-11-28,Paid Search,tablet,Search_Vinuri_Generic,16,9,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Vinuri,547,255,3,661.01
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Vinuri,186,96,2,366.68
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Vinuri,11,5,0,0.00
+2026-11-28,Paid Social,mobile,VinotecaDealu_Retargeting,320,150,10,2172.25
+2026-11-28,Paid Social,desktop,VinotecaDealu_Retargeting,111,60,2,437.44
+2026-11-28,Paid Social,tablet,VinotecaDealu_Retargeting,9,5,0,0.00
+2026-11-28,Email,mobile,(not set),316,228,5,1352.89
+2026-11-28,Email,desktop,(not set),283,225,8,2169.07
+2026-11-28,Email,tablet,(not set),13,9,0,0.00
+2026-11-28,Referral,mobile,(not set),188,114,1,321.24
+2026-11-28,Referral,desktop,(not set),116,78,3,855.72
+2026-11-28,Referral,tablet,(not set),6,4,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Vinuri,492,271,6,1173.85
+2026-11-28,Cross-network,desktop,PMax_Vinuri,251,154,7,2260.94
+2026-11-28,Cross-network,tablet,PMax_Vinuri,18,11,0,0.00
+2026-11-28,Organic Social,mobile,(not set),208,102,3,597.37
+2026-11-28,Organic Social,desktop,(not set),81,46,1,205.15
+2026-11-28,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-28,AI Assistant,mobile,(not set),29,21,0,0.00
+2026-11-28,AI Assistant,desktop,(not set),24,19,0,0.00
+2026-11-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1866,1114,26,7000.93
+2026-11-29,Organic Search,desktop,(not set),1068,711,22,6393.87
+2026-11-29,Organic Search,tablet,(not set),67,41,6,1550.35
+2026-11-29,Direct,mobile,(not set),1073,697,19,4593.19
+2026-11-29,Direct,desktop,(not set),632,454,29,8612.30
+2026-11-29,Direct,tablet,(not set),33,22,0,0.00
+2026-11-29,Paid Search,mobile,VinotecaDealu_Brand_Search,333,200,12,2682.35
+2026-11-29,Paid Search,desktop,VinotecaDealu_Brand_Search,188,126,12,4365.75
+2026-11-29,Paid Search,tablet,VinotecaDealu_Brand_Search,10,6,3,787.64
+2026-11-29,Paid Search,mobile,Search_Vinuri_Generic,617,355,11,2290.76
+2026-11-29,Paid Search,desktop,Search_Vinuri_Generic,369,248,11,3027.59
+2026-11-29,Paid Search,tablet,Search_Vinuri_Generic,18,11,1,207.24
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Vinuri,525,245,4,946.92
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Vinuri,222,123,2,443.88
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Vinuri,14,7,0,0.00
+2026-11-29,Paid Social,mobile,VinotecaDealu_Retargeting,386,182,6,1189.01
+2026-11-29,Paid Social,desktop,VinotecaDealu_Retargeting,175,94,4,1085.65
+2026-11-29,Paid Social,tablet,VinotecaDealu_Retargeting,10,5,0,0.00
+2026-11-29,Email,mobile,(not set),431,302,7,2197.58
+2026-11-29,Email,desktop,(not set),308,238,15,5730.53
+2026-11-29,Email,tablet,(not set),14,10,2,679.76
+2026-11-29,Referral,mobile,(not set),219,124,3,722.57
+2026-11-29,Referral,desktop,(not set),162,108,6,1561.79
+2026-11-29,Referral,tablet,(not set),8,5,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Vinuri,521,285,8,1946.39
+2026-11-29,Cross-network,desktop,PMax_Vinuri,266,161,7,1619.89
+2026-11-29,Cross-network,tablet,PMax_Vinuri,18,10,1,308.29
+2026-11-29,Organic Social,mobile,(not set),290,148,3,801.62
+2026-11-29,Organic Social,desktop,(not set),93,54,1,184.50
+2026-11-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-29,AI Assistant,mobile,(not set),33,25,0,0.00
+2026-11-29,AI Assistant,desktop,(not set),28,23,2,517.22
+2026-11-29,AI Assistant,tablet,(not set),2,1,1,266.91
+2026-11-30,Organic Search,mobile,(not set),2129,1282,41,10063.93
+2026-11-30,Organic Search,desktop,(not set),1036,663,24,7455.53
+2026-11-30,Organic Search,tablet,(not set),57,33,3,883.19
+2026-11-30,Direct,mobile,(not set),966,591,15,4109.11
+2026-11-30,Direct,desktop,(not set),562,394,16,4723.49
+2026-11-30,Direct,tablet,(not set),31,19,0,0.00
+2026-11-30,Paid Search,mobile,VinotecaDealu_Brand_Search,284,160,9,2449.29
+2026-11-30,Paid Search,desktop,VinotecaDealu_Brand_Search,144,92,5,1347.92
+2026-11-30,Paid Search,tablet,VinotecaDealu_Brand_Search,9,5,1,340.65
+2026-11-30,Paid Search,mobile,Search_Vinuri_Generic,570,318,8,1904.81
+2026-11-30,Paid Search,desktop,Search_Vinuri_Generic,292,196,12,3748.76
+2026-11-30,Paid Search,tablet,Search_Vinuri_Generic,19,11,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Vinuri,524,245,4,814.85
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Vinuri,197,110,1,338.02
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Vinuri,12,6,0,0.00
+2026-11-30,Paid Social,mobile,VinotecaDealu_Retargeting,364,177,9,1864.45
+2026-11-30,Paid Social,desktop,VinotecaDealu_Retargeting,125,66,6,1743.31
+2026-11-30,Paid Social,tablet,VinotecaDealu_Retargeting,9,4,1,143.47
+2026-11-30,Email,mobile,(not set),383,257,13,3516.34
+2026-11-30,Email,desktop,(not set),284,235,13,4288.47
+2026-11-30,Email,tablet,(not set),12,8,0,0.00
+2026-11-30,Referral,mobile,(not set),223,132,1,211.42
+2026-11-30,Referral,desktop,(not set),141,92,6,1629.38
+2026-11-30,Referral,tablet,(not set),7,4,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Vinuri,558,305,6,1316.34
+2026-11-30,Cross-network,desktop,PMax_Vinuri,285,176,7,1695.71
+2026-11-30,Cross-network,tablet,PMax_Vinuri,16,9,1,333.58
+2026-11-30,Organic Social,mobile,(not set),253,130,1,175.80
+2026-11-30,Organic Social,desktop,(not set),106,62,1,350.12
+2026-11-30,Organic Social,tablet,(not set),7,4,1,396.01
+2026-11-30,AI Assistant,mobile,(not set),34,27,0,0.00
+2026-11-30,AI Assistant,desktop,(not set),27,23,1,189.03
+2026-11-30,AI Assistant,tablet,(not set),1,1,0,0.00

@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# dependencies and builds
+node_modules/
+dist/
+web/dist/
+
+# local run state
+data/out/
+
+# logs and OS noise
+*.log
+.DS_Store
+Thumbs.db

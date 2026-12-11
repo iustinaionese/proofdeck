@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P1",
+    "kind": "tracking_gap",
+    "label": "Măsurarea se oprește: zile fără evenimente cheie (6 noiembrie, 7 noiembrie)",
+    "factIds": [
+      "anomaly.zero-key-events",
+      "anomaly.zero-key-events.sessions"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "channel_traffic_drop",
+    "label": "Sesiunile din canalul Căutare organică scad față de octombrie",
+    "factIds": [
+      "channel.organic-search.sessions.delta",
+      "channel.organic-search.revenue.delta"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "spend_up_no_revenue",
+    "label": "Cost în creștere, fără venit în plus: Search_Hrana_Generic",
+    "factIds": [
+      "campaign.g2.ad-cost.delta",
+      "campaign.g2.roas.delta"
+    ]
+  }
+]

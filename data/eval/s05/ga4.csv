@@ -1,0 +1,1885 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),2003,1168,22,6441.52
+2026-10-01,Organic Search,desktop,(not set),607,424,18,5882.67
+2026-10-01,Organic Search,tablet,(not set),50,31,2,500.51
+2026-10-01,Direct,mobile,(not set),976,577,15,4884.44
+2026-10-01,Direct,desktop,(not set),317,242,7,2102.33
+2026-10-01,Direct,tablet,(not set),24,15,0,0.00
+2026-10-01,Paid Search,mobile,ArenaSport_Brand_Search,314,167,5,1285.82
+2026-10-01,Paid Search,desktop,ArenaSport_Brand_Search,81,58,10,3179.35
+2026-10-01,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-01,Paid Search,mobile,Search_Fitness_Generic,532,291,4,1045.83
+2026-10-01,Paid Search,desktop,Search_Fitness_Generic,145,101,2,682.58
+2026-10-01,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Fitness,623,267,2,512.68
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Fitness,110,63,0,0.00
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-01,Paid Social,mobile,ArenaSport_Retargeting,355,159,2,481.41
+2026-10-01,Paid Social,desktop,ArenaSport_Retargeting,82,46,1,363.12
+2026-10-01,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-01,Email,mobile,(not set),299,195,3,961.13
+2026-10-01,Email,desktop,(not set),129,110,1,331.17
+2026-10-01,Email,tablet,(not set),10,7,0,0.00
+2026-10-01,Referral,mobile,(not set),250,133,6,1654.90
+2026-10-01,Referral,desktop,(not set),88,63,1,302.22
+2026-10-01,Referral,tablet,(not set),8,5,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Fitness,609,304,9,2305.27
+2026-10-01,Cross-network,desktop,PMax_Fitness,155,105,1,262.52
+2026-10-01,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-01,Organic Social,mobile,(not set),365,169,1,358.64
+2026-10-01,Organic Social,desktop,(not set),64,39,0,0.00
+2026-10-01,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1956,1074,21,6487.22
+2026-10-02,Organic Search,desktop,(not set),532,378,19,6376.00
+2026-10-02,Organic Search,tablet,(not set),56,33,0,0.00
+2026-10-02,Direct,mobile,(not set),968,522,8,2043.70
+2026-10-02,Direct,desktop,(not set),299,228,8,2673.61
+2026-10-02,Direct,tablet,(not set),26,17,0,0.00
+2026-10-02,Paid Search,mobile,ArenaSport_Brand_Search,308,166,13,3313.85
+2026-10-02,Paid Search,desktop,ArenaSport_Brand_Search,85,58,8,2276.24
+2026-10-02,Paid Search,tablet,ArenaSport_Brand_Search,7,4,1,213.57
+2026-10-02,Paid Search,mobile,Search_Fitness_Generic,477,257,9,3156.85
+2026-10-02,Paid Search,desktop,Search_Fitness_Generic,146,104,4,1136.52
+2026-10-02,Paid Search,tablet,Search_Fitness_Generic,13,8,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Fitness,606,257,4,1116.57
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Fitness,115,66,1,225.26
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,1,260.28
+2026-10-02,Paid Social,mobile,ArenaSport_Retargeting,353,150,3,983.22
+2026-10-02,Paid Social,desktop,ArenaSport_Retargeting,83,47,3,1372.14
+2026-10-02,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-02,Email,mobile,(not set),287,185,6,1515.11
+2026-10-02,Email,desktop,(not set),125,107,2,663.08
+2026-10-02,Email,tablet,(not set),8,6,1,344.44
+2026-10-02,Referral,mobile,(not set),281,155,3,797.35
+2026-10-02,Referral,desktop,(not set),88,66,4,1111.71
+2026-10-02,Referral,tablet,(not set),8,5,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Fitness,657,313,5,1341.92
+2026-10-02,Cross-network,desktop,PMax_Fitness,161,107,4,1458.51
+2026-10-02,Cross-network,tablet,PMax_Fitness,15,8,1,361.78
+2026-10-02,Organic Social,mobile,(not set),294,134,0,0.00
+2026-10-02,Organic Social,desktop,(not set),59,36,1,198.25
+2026-10-02,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1945,1111,29,8740.76
+2026-10-03,Organic Search,desktop,(not set),530,376,10,3550.99
+2026-10-03,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-03,Direct,mobile,(not set),1053,623,23,6968.99
+2026-10-03,Direct,desktop,(not set),313,238,7,2762.37
+2026-10-03,Direct,tablet,(not set),31,18,0,0.00
+2026-10-03,Paid Search,mobile,ArenaSport_Brand_Search,274,148,7,1966.07
+2026-10-03,Paid Search,desktop,ArenaSport_Brand_Search,73,53,5,1730.03
+2026-10-03,Paid Search,tablet,ArenaSport_Brand_Search,8,5,1,370.01
+2026-10-03,Paid Search,mobile,Search_Fitness_Generic,519,271,3,996.44
+2026-10-03,Paid Search,desktop,Search_Fitness_Generic,168,117,5,1776.25
+2026-10-03,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Fitness,518,228,1,314.99
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Fitness,115,65,2,611.13
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-10-03,Paid Social,mobile,ArenaSport_Retargeting,357,148,3,580.72
+2026-10-03,Paid Social,desktop,ArenaSport_Retargeting,73,44,1,311.31
+2026-10-03,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-10-03,Email,mobile,(not set),298,198,4,1443.84
+2026-10-03,Email,desktop,(not set),121,98,4,1606.58
+2026-10-03,Email,tablet,(not set),9,7,0,0.00
+2026-10-03,Referral,mobile,(not set),253,138,5,1466.61
+2026-10-03,Referral,desktop,(not set),96,64,2,726.35
+2026-10-03,Referral,tablet,(not set),6,3,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Fitness,667,350,4,1148.15
+2026-10-03,Cross-network,desktop,PMax_Fitness,156,107,3,953.68
+2026-10-03,Cross-network,tablet,PMax_Fitness,14,7,0,0.00
+2026-10-03,Organic Social,mobile,(not set),274,134,2,375.59
+2026-10-03,Organic Social,desktop,(not set),65,41,1,239.20
+2026-10-03,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1869,1053,25,7452.17
+2026-10-04,Organic Search,desktop,(not set),589,415,16,5233.96
+2026-10-04,Organic Search,tablet,(not set),51,32,1,310.73
+2026-10-04,Direct,mobile,(not set),1209,668,11,3200.01
+2026-10-04,Direct,desktop,(not set),343,261,9,2653.35
+2026-10-04,Direct,tablet,(not set),33,21,0,0.00
+2026-10-04,Paid Search,mobile,ArenaSport_Brand_Search,294,153,8,2191.35
+2026-10-04,Paid Search,desktop,ArenaSport_Brand_Search,98,69,8,2304.36
+2026-10-04,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-04,Paid Search,mobile,Search_Fitness_Generic,567,300,6,1553.71
+2026-10-04,Paid Search,desktop,Search_Fitness_Generic,181,123,0,0.00
+2026-10-04,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Fitness,570,265,2,418.03
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Fitness,125,72,0,0.00
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,1,197.78
+2026-10-04,Paid Social,mobile,ArenaSport_Retargeting,444,190,2,564.25
+2026-10-04,Paid Social,desktop,ArenaSport_Retargeting,90,53,4,931.12
+2026-10-04,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-04,Email,mobile,(not set),353,219,5,1369.64
+2026-10-04,Email,desktop,(not set),151,128,2,507.58
+2026-10-04,Email,tablet,(not set),11,8,0,0.00
+2026-10-04,Referral,mobile,(not set),294,161,3,966.78
+2026-10-04,Referral,desktop,(not set),115,80,0,0.00
+2026-10-04,Referral,tablet,(not set),9,5,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Fitness,632,321,7,2063.11
+2026-10-04,Cross-network,desktop,PMax_Fitness,189,124,6,1787.02
+2026-10-04,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-04,Organic Social,mobile,(not set),334,150,1,399.44
+2026-10-04,Organic Social,desktop,(not set),73,45,0,0.00
+2026-10-04,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-05,Organic Search,mobile,(not set),2184,1189,26,7708.82
+2026-10-05,Organic Search,desktop,(not set),622,440,13,4605.83
+2026-10-05,Organic Search,tablet,(not set),55,31,0,0.00
+2026-10-05,Direct,mobile,(not set),1147,673,16,4953.31
+2026-10-05,Direct,desktop,(not set),363,280,11,3651.76
+2026-10-05,Direct,tablet,(not set),31,21,0,0.00
+2026-10-05,Paid Search,mobile,ArenaSport_Brand_Search,300,151,2,572.36
+2026-10-05,Paid Search,desktop,ArenaSport_Brand_Search,86,61,5,1589.92
+2026-10-05,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-05,Paid Search,mobile,Search_Fitness_Generic,579,309,4,1357.03
+2026-10-05,Paid Search,desktop,Search_Fitness_Generic,160,109,2,620.44
+2026-10-05,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Fitness,609,265,2,456.88
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Fitness,130,74,2,599.56
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-10-05,Paid Social,mobile,ArenaSport_Retargeting,407,174,4,1172.57
+2026-10-05,Paid Social,desktop,ArenaSport_Retargeting,92,53,2,588.70
+2026-10-05,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-05,Email,mobile,(not set),353,232,4,1214.36
+2026-10-05,Email,desktop,(not set),129,112,3,1109.57
+2026-10-05,Email,tablet,(not set),11,8,1,261.31
+2026-10-05,Referral,mobile,(not set),306,168,6,1843.61
+2026-10-05,Referral,desktop,(not set),101,74,2,770.05
+2026-10-05,Referral,tablet,(not set),9,5,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Fitness,646,328,6,1637.76
+2026-10-05,Cross-network,desktop,PMax_Fitness,181,120,4,1666.31
+2026-10-05,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-05,Organic Social,mobile,(not set),376,188,2,391.45
+2026-10-05,Organic Social,desktop,(not set),64,41,0,0.00
+2026-10-05,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1889,1068,25,6960.60
+2026-10-06,Organic Search,desktop,(not set),602,449,14,4821.15
+2026-10-06,Organic Search,tablet,(not set),53,30,0,0.00
+2026-10-06,Direct,mobile,(not set),1015,593,13,4028.04
+2026-10-06,Direct,desktop,(not set),359,272,14,4637.70
+2026-10-06,Direct,tablet,(not set),32,21,0,0.00
+2026-10-06,Paid Search,mobile,ArenaSport_Brand_Search,292,163,7,1823.04
+2026-10-06,Paid Search,desktop,ArenaSport_Brand_Search,79,57,5,1404.61
+2026-10-06,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-06,Paid Search,mobile,Search_Fitness_Generic,568,310,6,2145.61
+2026-10-06,Paid Search,desktop,Search_Fitness_Generic,160,115,4,1186.72
+2026-10-06,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Fitness,666,281,1,481.21
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Fitness,120,72,0,0.00
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-10-06,Paid Social,mobile,ArenaSport_Retargeting,455,200,5,1191.39
+2026-10-06,Paid Social,desktop,ArenaSport_Retargeting,85,49,0,0.00
+2026-10-06,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-10-06,Email,mobile,(not set),382,232,6,1552.38
+2026-10-06,Email,desktop,(not set),144,131,4,1028.26
+2026-10-06,Email,tablet,(not set),10,7,0,0.00
+2026-10-06,Referral,mobile,(not set),280,152,3,581.02
+2026-10-06,Referral,desktop,(not set),97,69,2,759.91
+2026-10-06,Referral,tablet,(not set),8,5,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Fitness,704,371,7,2205.95
+2026-10-06,Cross-network,desktop,PMax_Fitness,160,104,2,674.19
+2026-10-06,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-06,Organic Social,mobile,(not set),367,172,3,1006.68
+2026-10-06,Organic Social,desktop,(not set),74,42,0,0.00
+2026-10-06,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-07,Organic Search,mobile,(not set),2012,1115,23,6147.29
+2026-10-07,Organic Search,desktop,(not set),613,471,14,5334.72
+2026-10-07,Organic Search,tablet,(not set),53,32,1,243.49
+2026-10-07,Direct,mobile,(not set),1112,616,15,4657.34
+2026-10-07,Direct,desktop,(not set),389,304,14,4818.31
+2026-10-07,Direct,tablet,(not set),28,18,0,0.00
+2026-10-07,Paid Search,mobile,ArenaSport_Brand_Search,290,161,5,1264.18
+2026-10-07,Paid Search,desktop,ArenaSport_Brand_Search,87,60,5,1599.73
+2026-10-07,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-10-07,Paid Search,mobile,Search_Fitness_Generic,572,312,6,2012.97
+2026-10-07,Paid Search,desktop,Search_Fitness_Generic,160,115,2,422.44
+2026-10-07,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Fitness,634,271,5,1304.95
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Fitness,138,80,2,658.15
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-10-07,Paid Social,mobile,ArenaSport_Retargeting,384,178,5,1166.47
+2026-10-07,Paid Social,desktop,ArenaSport_Retargeting,77,44,1,420.74
+2026-10-07,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-07,Email,mobile,(not set),358,226,5,1857.26
+2026-10-07,Email,desktop,(not set),127,112,7,2659.57
+2026-10-07,Email,tablet,(not set),10,7,1,677.67
+2026-10-07,Referral,mobile,(not set),316,173,1,249.88
+2026-10-07,Referral,desktop,(not set),105,79,4,1360.71
+2026-10-07,Referral,tablet,(not set),8,5,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Fitness,723,371,6,1570.52
+2026-10-07,Cross-network,desktop,PMax_Fitness,167,112,2,662.40
+2026-10-07,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-07,Organic Social,mobile,(not set),314,153,0,0.00
+2026-10-07,Organic Social,desktop,(not set),62,39,0,0.00
+2026-10-07,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1900,1049,24,6272.75
+2026-10-08,Organic Search,desktop,(not set),512,376,20,6777.82
+2026-10-08,Organic Search,tablet,(not set),46,27,1,221.80
+2026-10-08,Direct,mobile,(not set),1038,607,11,2733.04
+2026-10-08,Direct,desktop,(not set),340,258,11,4153.60
+2026-10-08,Direct,tablet,(not set),27,17,2,820.96
+2026-10-08,Paid Search,mobile,ArenaSport_Brand_Search,299,164,3,1081.37
+2026-10-08,Paid Search,desktop,ArenaSport_Brand_Search,83,56,1,318.87
+2026-10-08,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-10-08,Paid Search,mobile,Search_Fitness_Generic,500,269,5,1475.75
+2026-10-08,Paid Search,desktop,Search_Fitness_Generic,148,107,3,1117.90
+2026-10-08,Paid Search,tablet,Search_Fitness_Generic,13,8,1,377.55
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Fitness,571,252,4,1274.24
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Fitness,119,65,0,0.00
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-08,Paid Social,mobile,ArenaSport_Retargeting,413,175,1,456.40
+2026-10-08,Paid Social,desktop,ArenaSport_Retargeting,81,46,1,438.17
+2026-10-08,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-08,Email,mobile,(not set),333,230,6,2079.42
+2026-10-08,Email,desktop,(not set),131,109,2,451.15
+2026-10-08,Email,tablet,(not set),10,7,0,0.00
+2026-10-08,Referral,mobile,(not set),262,139,3,799.06
+2026-10-08,Referral,desktop,(not set),87,66,1,255.36
+2026-10-08,Referral,tablet,(not set),7,4,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Fitness,593,320,6,1837.63
+2026-10-08,Cross-network,desktop,PMax_Fitness,180,115,2,726.12
+2026-10-08,Cross-network,tablet,PMax_Fitness,15,8,2,808.78
+2026-10-08,Organic Social,mobile,(not set),295,149,3,888.45
+2026-10-08,Organic Social,desktop,(not set),63,39,2,807.04
+2026-10-08,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1840,1040,17,4546.34
+2026-10-09,Organic Search,desktop,(not set),497,354,13,4402.73
+2026-10-09,Organic Search,tablet,(not set),42,25,1,300.60
+2026-10-09,Direct,mobile,(not set),954,554,8,2291.65
+2026-10-09,Direct,desktop,(not set),299,223,11,3468.12
+2026-10-09,Direct,tablet,(not set),29,20,1,189.30
+2026-10-09,Paid Search,mobile,ArenaSport_Brand_Search,289,155,5,1301.43
+2026-10-09,Paid Search,desktop,ArenaSport_Brand_Search,67,47,2,509.34
+2026-10-09,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-09,Paid Search,mobile,Search_Fitness_Generic,495,264,7,1918.23
+2026-10-09,Paid Search,desktop,Search_Fitness_Generic,142,102,1,247.71
+2026-10-09,Paid Search,tablet,Search_Fitness_Generic,13,8,1,222.25
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Fitness,582,255,5,1139.22
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Fitness,104,60,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-09,Paid Social,mobile,ArenaSport_Retargeting,333,145,4,1046.29
+2026-10-09,Paid Social,desktop,ArenaSport_Retargeting,74,44,1,440.39
+2026-10-09,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-09,Email,mobile,(not set),315,215,6,2144.18
+2026-10-09,Email,desktop,(not set),117,101,4,1312.57
+2026-10-09,Email,tablet,(not set),10,7,0,0.00
+2026-10-09,Referral,mobile,(not set),294,159,3,769.04
+2026-10-09,Referral,desktop,(not set),87,63,3,1013.50
+2026-10-09,Referral,tablet,(not set),7,4,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Fitness,610,309,6,1769.59
+2026-10-09,Cross-network,desktop,PMax_Fitness,156,105,1,454.23
+2026-10-09,Cross-network,tablet,PMax_Fitness,16,9,1,260.61
+2026-10-09,Organic Social,mobile,(not set),295,137,2,588.05
+2026-10-09,Organic Social,desktop,(not set),54,32,0,0.00
+2026-10-09,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1673,889,25,6681.57
+2026-10-10,Organic Search,desktop,(not set),553,402,6,2041.36
+2026-10-10,Organic Search,tablet,(not set),43,27,0,0.00
+2026-10-10,Direct,mobile,(not set),945,525,12,3680.25
+2026-10-10,Direct,desktop,(not set),330,244,8,2606.56
+2026-10-10,Direct,tablet,(not set),28,17,0,0.00
+2026-10-10,Paid Search,mobile,ArenaSport_Brand_Search,302,159,9,2485.24
+2026-10-10,Paid Search,desktop,ArenaSport_Brand_Search,81,57,4,1167.98
+2026-10-10,Paid Search,tablet,ArenaSport_Brand_Search,7,4,1,302.46
+2026-10-10,Paid Search,mobile,Search_Fitness_Generic,544,289,2,791.90
+2026-10-10,Paid Search,desktop,Search_Fitness_Generic,158,121,3,1349.75
+2026-10-10,Paid Search,tablet,Search_Fitness_Generic,13,8,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Fitness,560,248,0,0.00
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Fitness,107,64,2,480.58
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Fitness,12,5,0,0.00
+2026-10-10,Paid Social,mobile,ArenaSport_Retargeting,413,192,4,1153.00
+2026-10-10,Paid Social,desktop,ArenaSport_Retargeting,74,45,0,0.00
+2026-10-10,Paid Social,tablet,ArenaSport_Retargeting,9,4,1,194.43
+2026-10-10,Email,mobile,(not set),322,213,5,1595.01
+2026-10-10,Email,desktop,(not set),122,105,2,735.62
+2026-10-10,Email,tablet,(not set),9,6,0,0.00
+2026-10-10,Referral,mobile,(not set),248,138,2,949.52
+2026-10-10,Referral,desktop,(not set),97,73,3,575.88
+2026-10-10,Referral,tablet,(not set),7,4,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Fitness,539,282,9,2851.73
+2026-10-10,Cross-network,desktop,PMax_Fitness,159,101,6,2360.02
+2026-10-10,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-10-10,Organic Social,mobile,(not set),298,140,2,440.06
+2026-10-10,Organic Social,desktop,(not set),58,35,2,625.99
+2026-10-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-11,Organic Search,mobile,(not set),2185,1170,25,7849.60
+2026-10-11,Organic Search,desktop,(not set),632,450,16,5445.37
+2026-10-11,Organic Search,tablet,(not set),56,33,0,0.00
+2026-10-11,Direct,mobile,(not set),1066,597,11,3535.08
+2026-10-11,Direct,desktop,(not set),389,293,6,2083.07
+2026-10-11,Direct,tablet,(not set),37,25,1,323.37
+2026-10-11,Paid Search,mobile,ArenaSport_Brand_Search,330,175,8,2321.77
+2026-10-11,Paid Search,desktop,ArenaSport_Brand_Search,92,64,2,951.39
+2026-10-11,Paid Search,tablet,ArenaSport_Brand_Search,9,5,1,412.50
+2026-10-11,Paid Search,mobile,Search_Fitness_Generic,574,297,8,2393.31
+2026-10-11,Paid Search,desktop,Search_Fitness_Generic,177,129,3,1088.29
+2026-10-11,Paid Search,tablet,Search_Fitness_Generic,16,9,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Fitness,624,271,2,509.44
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Fitness,134,75,1,285.46
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,0,0.00
+2026-10-11,Paid Social,mobile,ArenaSport_Retargeting,444,204,7,1811.55
+2026-10-11,Paid Social,desktop,ArenaSport_Retargeting,89,54,2,557.03
+2026-10-11,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-11,Email,mobile,(not set),386,251,7,2106.73
+2026-10-11,Email,desktop,(not set),159,131,7,2414.19
+2026-10-11,Email,tablet,(not set),10,7,0,0.00
+2026-10-11,Referral,mobile,(not set),308,167,3,1025.84
+2026-10-11,Referral,desktop,(not set),108,80,0,0.00
+2026-10-11,Referral,tablet,(not set),10,6,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Fitness,809,418,6,1823.65
+2026-10-11,Cross-network,desktop,PMax_Fitness,190,123,0,0.00
+2026-10-11,Cross-network,tablet,PMax_Fitness,19,10,0,0.00
+2026-10-11,Organic Social,mobile,(not set),380,182,3,881.59
+2026-10-11,Organic Social,desktop,(not set),72,42,1,337.50
+2026-10-11,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-12,Organic Search,mobile,(not set),2068,1118,25,6870.65
+2026-10-12,Organic Search,desktop,(not set),553,402,11,3363.90
+2026-10-12,Organic Search,tablet,(not set),55,33,0,0.00
+2026-10-12,Direct,mobile,(not set),1064,584,15,4800.34
+2026-10-12,Direct,desktop,(not set),384,281,9,3746.63
+2026-10-12,Direct,tablet,(not set),32,20,0,0.00
+2026-10-12,Paid Search,mobile,ArenaSport_Brand_Search,297,161,10,2793.89
+2026-10-12,Paid Search,desktop,ArenaSport_Brand_Search,85,58,3,1039.64
+2026-10-12,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-12,Paid Search,mobile,Search_Fitness_Generic,661,360,13,3449.41
+2026-10-12,Paid Search,desktop,Search_Fitness_Generic,169,116,2,907.31
+2026-10-12,Paid Search,tablet,Search_Fitness_Generic,13,8,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Fitness,600,275,2,332.40
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Fitness,126,74,1,246.40
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-12,Paid Social,mobile,ArenaSport_Retargeting,398,179,5,1129.96
+2026-10-12,Paid Social,desktop,ArenaSport_Retargeting,78,46,0,0.00
+2026-10-12,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-12,Email,mobile,(not set),362,244,2,662.99
+2026-10-12,Email,desktop,(not set),131,114,6,2141.23
+2026-10-12,Email,tablet,(not set),11,8,0,0.00
+2026-10-12,Referral,mobile,(not set),311,166,3,805.46
+2026-10-12,Referral,desktop,(not set),99,70,5,1586.76
+2026-10-12,Referral,tablet,(not set),8,5,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Fitness,748,367,7,1763.75
+2026-10-12,Cross-network,desktop,PMax_Fitness,155,101,2,721.66
+2026-10-12,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-10-12,Organic Social,mobile,(not set),368,173,6,1566.63
+2026-10-12,Organic Social,desktop,(not set),68,41,1,436.85
+2026-10-12,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1890,1043,17,5510.47
+2026-10-13,Organic Search,desktop,(not set),580,428,10,3971.70
+2026-10-13,Organic Search,tablet,(not set),56,34,2,599.51
+2026-10-13,Direct,mobile,(not set),1181,682,20,6156.06
+2026-10-13,Direct,desktop,(not set),424,317,8,2603.96
+2026-10-13,Direct,tablet,(not set),31,20,1,340.54
+2026-10-13,Paid Search,mobile,ArenaSport_Brand_Search,283,149,4,892.59
+2026-10-13,Paid Search,desktop,ArenaSport_Brand_Search,87,60,1,515.63
+2026-10-13,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-13,Paid Search,mobile,Search_Fitness_Generic,562,305,3,744.80
+2026-10-13,Paid Search,desktop,Search_Fitness_Generic,157,115,4,1855.09
+2026-10-13,Paid Search,tablet,Search_Fitness_Generic,14,8,2,717.89
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Fitness,560,242,1,231.81
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Fitness,125,75,1,265.74
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-13,Paid Social,mobile,ArenaSport_Retargeting,437,194,4,1095.23
+2026-10-13,Paid Social,desktop,ArenaSport_Retargeting,79,49,2,850.26
+2026-10-13,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-13,Email,mobile,(not set),358,228,1,417.47
+2026-10-13,Email,desktop,(not set),141,125,4,1572.21
+2026-10-13,Email,tablet,(not set),12,8,1,227.89
+2026-10-13,Referral,mobile,(not set),283,157,3,852.30
+2026-10-13,Referral,desktop,(not set),101,75,2,840.51
+2026-10-13,Referral,tablet,(not set),9,5,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Fitness,707,356,2,511.99
+2026-10-13,Cross-network,desktop,PMax_Fitness,158,103,3,1037.90
+2026-10-13,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-13,Organic Social,mobile,(not set),332,155,3,798.20
+2026-10-13,Organic Social,desktop,(not set),63,37,0,0.00
+2026-10-13,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1693,886,21,5517.25
+2026-10-14,Organic Search,desktop,(not set),540,383,12,4341.21
+2026-10-14,Organic Search,tablet,(not set),54,32,0,0.00
+2026-10-14,Direct,mobile,(not set),1159,667,8,2390.03
+2026-10-14,Direct,desktop,(not set),371,284,11,3399.63
+2026-10-14,Direct,tablet,(not set),31,19,0,0.00
+2026-10-14,Paid Search,mobile,ArenaSport_Brand_Search,279,152,6,1574.68
+2026-10-14,Paid Search,desktop,ArenaSport_Brand_Search,76,54,5,1642.69
+2026-10-14,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-14,Paid Search,mobile,Search_Fitness_Generic,564,302,5,1408.97
+2026-10-14,Paid Search,desktop,Search_Fitness_Generic,147,104,5,1612.52
+2026-10-14,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Fitness,614,263,3,578.52
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Fitness,110,65,1,339.79
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Fitness,13,7,0,0.00
+2026-10-14,Paid Social,mobile,ArenaSport_Retargeting,359,156,3,808.62
+2026-10-14,Paid Social,desktop,ArenaSport_Retargeting,87,50,2,697.77
+2026-10-14,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-14,Email,mobile,(not set),315,200,5,1343.55
+2026-10-14,Email,desktop,(not set),132,108,4,1157.09
+2026-10-14,Email,tablet,(not set),12,9,0,0.00
+2026-10-14,Referral,mobile,(not set),300,158,2,558.64
+2026-10-14,Referral,desktop,(not set),101,71,3,1117.50
+2026-10-14,Referral,tablet,(not set),7,4,2,618.31
+2026-10-14,Cross-network,mobile,PMax_Fitness,642,324,9,2843.26
+2026-10-14,Cross-network,desktop,PMax_Fitness,156,105,3,1025.76
+2026-10-14,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-10-14,Organic Social,mobile,(not set),364,167,3,840.89
+2026-10-14,Organic Social,desktop,(not set),67,44,1,244.81
+2026-10-14,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1698,885,25,7179.68
+2026-10-15,Organic Search,desktop,(not set),552,398,11,3060.67
+2026-10-15,Organic Search,tablet,(not set),53,31,1,216.67
+2026-10-15,Direct,mobile,(not set),1029,596,13,4186.10
+2026-10-15,Direct,desktop,(not set),313,254,7,2749.16
+2026-10-15,Direct,tablet,(not set),26,16,0,0.00
+2026-10-15,Paid Search,mobile,ArenaSport_Brand_Search,275,155,7,2638.70
+2026-10-15,Paid Search,desktop,ArenaSport_Brand_Search,81,56,7,2557.56
+2026-10-15,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-15,Paid Search,mobile,Search_Fitness_Generic,526,286,9,2565.92
+2026-10-15,Paid Search,desktop,Search_Fitness_Generic,151,104,2,715.82
+2026-10-15,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Fitness,605,275,3,988.68
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Fitness,120,69,0,0.00
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-10-15,Paid Social,mobile,ArenaSport_Retargeting,369,164,2,744.49
+2026-10-15,Paid Social,desktop,ArenaSport_Retargeting,85,48,2,562.11
+2026-10-15,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-15,Email,mobile,(not set),327,218,11,3459.38
+2026-10-15,Email,desktop,(not set),130,111,1,381.73
+2026-10-15,Email,tablet,(not set),10,7,0,0.00
+2026-10-15,Referral,mobile,(not set),262,153,3,873.60
+2026-10-15,Referral,desktop,(not set),97,70,3,871.30
+2026-10-15,Referral,tablet,(not set),8,5,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Fitness,590,290,4,1060.22
+2026-10-15,Cross-network,desktop,PMax_Fitness,126,79,1,379.05
+2026-10-15,Cross-network,tablet,PMax_Fitness,17,10,0,0.00
+2026-10-15,Organic Social,mobile,(not set),307,143,0,0.00
+2026-10-15,Organic Social,desktop,(not set),57,37,0,0.00
+2026-10-15,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1895,1057,15,4525.31
+2026-10-16,Organic Search,desktop,(not set),564,406,15,4693.37
+2026-10-16,Organic Search,tablet,(not set),49,30,1,304.41
+2026-10-16,Direct,mobile,(not set),1023,591,17,4814.55
+2026-10-16,Direct,desktop,(not set),314,231,9,3549.69
+2026-10-16,Direct,tablet,(not set),27,18,0,0.00
+2026-10-16,Paid Search,mobile,ArenaSport_Brand_Search,231,127,1,172.11
+2026-10-16,Paid Search,desktop,ArenaSport_Brand_Search,72,55,7,2195.92
+2026-10-16,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-16,Paid Search,mobile,Search_Fitness_Generic,535,307,7,2205.49
+2026-10-16,Paid Search,desktop,Search_Fitness_Generic,158,112,4,1329.90
+2026-10-16,Paid Search,tablet,Search_Fitness_Generic,12,7,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Fitness,560,243,2,488.03
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Fitness,105,60,1,274.72
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-10-16,Paid Social,mobile,ArenaSport_Retargeting,398,176,4,1076.50
+2026-10-16,Paid Social,desktop,ArenaSport_Retargeting,75,43,4,1086.22
+2026-10-16,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-10-16,Email,mobile,(not set),296,206,3,978.40
+2026-10-16,Email,desktop,(not set),125,109,2,642.16
+2026-10-16,Email,tablet,(not set),10,7,0,0.00
+2026-10-16,Referral,mobile,(not set),239,130,3,943.61
+2026-10-16,Referral,desktop,(not set),85,64,0,0.00
+2026-10-16,Referral,tablet,(not set),8,5,1,252.05
+2026-10-16,Cross-network,mobile,PMax_Fitness,599,303,4,1256.92
+2026-10-16,Cross-network,desktop,PMax_Fitness,141,91,2,921.25
+2026-10-16,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-10-16,Organic Social,mobile,(not set),289,138,0,0.00
+2026-10-16,Organic Social,desktop,(not set),56,34,1,188.98
+2026-10-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1884,1049,29,9496.72
+2026-10-17,Organic Search,desktop,(not set),478,361,10,3217.44
+2026-10-17,Organic Search,tablet,(not set),51,30,0,0.00
+2026-10-17,Direct,mobile,(not set),1108,636,11,3517.23
+2026-10-17,Direct,desktop,(not set),305,235,8,2827.57
+2026-10-17,Direct,tablet,(not set),27,17,0,0.00
+2026-10-17,Paid Search,mobile,ArenaSport_Brand_Search,271,146,6,1957.37
+2026-10-17,Paid Search,desktop,ArenaSport_Brand_Search,80,59,3,765.59
+2026-10-17,Paid Search,tablet,ArenaSport_Brand_Search,7,4,1,201.39
+2026-10-17,Paid Search,mobile,Search_Fitness_Generic,493,268,6,1853.45
+2026-10-17,Paid Search,desktop,Search_Fitness_Generic,148,104,5,1543.16
+2026-10-17,Paid Search,tablet,Search_Fitness_Generic,16,9,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Fitness,520,222,3,707.67
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Fitness,107,64,3,1125.38
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-17,Paid Social,mobile,ArenaSport_Retargeting,335,151,2,533.80
+2026-10-17,Paid Social,desktop,ArenaSport_Retargeting,85,52,2,836.24
+2026-10-17,Paid Social,tablet,ArenaSport_Retargeting,8,4,1,377.48
+2026-10-17,Email,mobile,(not set),295,203,4,1252.53
+2026-10-17,Email,desktop,(not set),116,102,2,724.95
+2026-10-17,Email,tablet,(not set),11,8,0,0.00
+2026-10-17,Referral,mobile,(not set),275,159,3,931.01
+2026-10-17,Referral,desktop,(not set),100,75,1,501.02
+2026-10-17,Referral,tablet,(not set),8,5,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Fitness,651,335,6,1564.23
+2026-10-17,Cross-network,desktop,PMax_Fitness,160,103,3,922.15
+2026-10-17,Cross-network,tablet,PMax_Fitness,16,9,1,287.85
+2026-10-17,Organic Social,mobile,(not set),302,145,1,219.06
+2026-10-17,Organic Social,desktop,(not set),61,38,0,0.00
+2026-10-17,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-18,Organic Search,mobile,(not set),2200,1169,27,8436.62
+2026-10-18,Organic Search,desktop,(not set),562,407,14,4614.82
+2026-10-18,Organic Search,tablet,(not set),56,34,1,266.10
+2026-10-18,Direct,mobile,(not set),1179,720,13,3420.33
+2026-10-18,Direct,desktop,(not set),332,256,7,2366.83
+2026-10-18,Direct,tablet,(not set),35,22,1,266.56
+2026-10-18,Paid Search,mobile,ArenaSport_Brand_Search,291,153,11,2896.05
+2026-10-18,Paid Search,desktop,ArenaSport_Brand_Search,99,70,7,2364.88
+2026-10-18,Paid Search,tablet,ArenaSport_Brand_Search,8,5,1,141.11
+2026-10-18,Paid Search,mobile,Search_Fitness_Generic,614,352,6,1839.05
+2026-10-18,Paid Search,desktop,Search_Fitness_Generic,170,116,5,1703.07
+2026-10-18,Paid Search,tablet,Search_Fitness_Generic,16,9,1,346.13
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Fitness,645,272,2,514.04
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Fitness,120,69,0,0.00
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,0,0.00
+2026-10-18,Paid Social,mobile,ArenaSport_Retargeting,394,167,4,887.74
+2026-10-18,Paid Social,desktop,ArenaSport_Retargeting,87,49,3,897.54
+2026-10-18,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-18,Email,mobile,(not set),376,252,7,1939.92
+2026-10-18,Email,desktop,(not set),136,117,2,633.31
+2026-10-18,Email,tablet,(not set),11,8,1,301.92
+2026-10-18,Referral,mobile,(not set),342,186,4,1117.02
+2026-10-18,Referral,desktop,(not set),113,78,3,1239.52
+2026-10-18,Referral,tablet,(not set),9,5,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Fitness,708,358,3,777.91
+2026-10-18,Cross-network,desktop,PMax_Fitness,171,111,2,674.24
+2026-10-18,Cross-network,tablet,PMax_Fitness,18,11,1,316.25
+2026-10-18,Organic Social,mobile,(not set),356,167,4,1078.55
+2026-10-18,Organic Social,desktop,(not set),63,39,1,151.94
+2026-10-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-19,Organic Search,mobile,(not set),2008,1057,29,8839.90
+2026-10-19,Organic Search,desktop,(not set),525,375,11,4505.51
+2026-10-19,Organic Search,tablet,(not set),48,28,1,242.19
+2026-10-19,Direct,mobile,(not set),1111,665,14,3961.50
+2026-10-19,Direct,desktop,(not set),303,217,3,1415.76
+2026-10-19,Direct,tablet,(not set),32,20,1,381.69
+2026-10-19,Paid Search,mobile,ArenaSport_Brand_Search,301,164,6,1721.13
+2026-10-19,Paid Search,desktop,ArenaSport_Brand_Search,95,64,4,1195.68
+2026-10-19,Paid Search,tablet,ArenaSport_Brand_Search,8,4,0,0.00
+2026-10-19,Paid Search,mobile,Search_Fitness_Generic,579,301,9,2418.27
+2026-10-19,Paid Search,desktop,Search_Fitness_Generic,171,125,2,668.55
+2026-10-19,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Fitness,617,277,3,803.45
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Fitness,122,69,1,335.97
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-19,Paid Social,mobile,ArenaSport_Retargeting,421,184,4,1003.72
+2026-10-19,Paid Social,desktop,ArenaSport_Retargeting,74,42,2,637.36
+2026-10-19,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-10-19,Email,mobile,(not set),372,253,4,1154.21
+2026-10-19,Email,desktop,(not set),123,102,1,252.11
+2026-10-19,Email,tablet,(not set),10,7,1,214.02
+2026-10-19,Referral,mobile,(not set),281,151,3,895.52
+2026-10-19,Referral,desktop,(not set),99,72,4,1223.76
+2026-10-19,Referral,tablet,(not set),8,5,1,487.54
+2026-10-19,Cross-network,mobile,PMax_Fitness,774,409,10,3071.01
+2026-10-19,Cross-network,desktop,PMax_Fitness,170,116,1,374.37
+2026-10-19,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-10-19,Organic Social,mobile,(not set),320,150,1,235.97
+2026-10-19,Organic Social,desktop,(not set),71,45,1,357.62
+2026-10-19,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-20,Organic Search,mobile,(not set),2253,1199,27,8116.64
+2026-10-20,Organic Search,desktop,(not set),611,454,17,5480.60
+2026-10-20,Organic Search,tablet,(not set),52,29,2,764.80
+2026-10-20,Direct,mobile,(not set),1159,685,18,5924.10
+2026-10-20,Direct,desktop,(not set),358,276,7,2277.84
+2026-10-20,Direct,tablet,(not set),32,21,0,0.00
+2026-10-20,Paid Search,mobile,ArenaSport_Brand_Search,313,169,9,2710.81
+2026-10-20,Paid Search,desktop,ArenaSport_Brand_Search,85,62,2,644.76
+2026-10-20,Paid Search,tablet,ArenaSport_Brand_Search,9,5,2,667.26
+2026-10-20,Paid Search,mobile,Search_Fitness_Generic,586,321,6,1864.44
+2026-10-20,Paid Search,desktop,Search_Fitness_Generic,167,122,3,858.32
+2026-10-20,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Fitness,599,238,4,1134.88
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Fitness,117,67,1,271.24
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,1,223.83
+2026-10-20,Paid Social,mobile,ArenaSport_Retargeting,418,191,1,271.59
+2026-10-20,Paid Social,desktop,ArenaSport_Retargeting,80,47,2,603.27
+2026-10-20,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-10-20,Email,mobile,(not set),289,193,4,1666.76
+2026-10-20,Email,desktop,(not set),139,117,3,1080.58
+2026-10-20,Email,tablet,(not set),12,9,0,0.00
+2026-10-20,Referral,mobile,(not set),272,154,2,730.17
+2026-10-20,Referral,desktop,(not set),117,79,3,1288.54
+2026-10-20,Referral,tablet,(not set),9,5,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Fitness,658,350,11,3621.20
+2026-10-20,Cross-network,desktop,PMax_Fitness,151,103,6,2013.73
+2026-10-20,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-20,Organic Social,mobile,(not set),286,133,1,221.01
+2026-10-20,Organic Social,desktop,(not set),72,44,2,459.65
+2026-10-20,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-21,Organic Search,mobile,(not set),2185,1245,36,10857.59
+2026-10-21,Organic Search,desktop,(not set),610,448,15,5633.95
+2026-10-21,Organic Search,tablet,(not set),49,29,1,336.83
+2026-10-21,Direct,mobile,(not set),956,556,14,4079.52
+2026-10-21,Direct,desktop,(not set),344,262,12,4338.97
+2026-10-21,Direct,tablet,(not set),30,18,0,0.00
+2026-10-21,Paid Search,mobile,ArenaSport_Brand_Search,307,164,4,1187.07
+2026-10-21,Paid Search,desktop,ArenaSport_Brand_Search,86,61,4,1614.23
+2026-10-21,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-10-21,Paid Search,mobile,Search_Fitness_Generic,517,267,6,2210.21
+2026-10-21,Paid Search,desktop,Search_Fitness_Generic,155,101,4,1585.93
+2026-10-21,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Fitness,583,263,3,909.72
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Fitness,124,71,1,255.47
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-21,Paid Social,mobile,ArenaSport_Retargeting,348,157,5,1444.68
+2026-10-21,Paid Social,desktop,ArenaSport_Retargeting,84,49,4,1645.02
+2026-10-21,Paid Social,tablet,ArenaSport_Retargeting,9,4,1,346.00
+2026-10-21,Email,mobile,(not set),321,213,6,1457.06
+2026-10-21,Email,desktop,(not set),133,114,3,1012.43
+2026-10-21,Email,tablet,(not set),10,7,0,0.00
+2026-10-21,Referral,mobile,(not set),287,165,2,639.97
+2026-10-21,Referral,desktop,(not set),88,62,3,967.72
+2026-10-21,Referral,tablet,(not set),8,5,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Fitness,685,348,3,1019.06
+2026-10-21,Cross-network,desktop,PMax_Fitness,157,106,7,2165.93
+2026-10-21,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-21,Organic Social,mobile,(not set),294,138,3,867.27
+2026-10-21,Organic Social,desktop,(not set),65,39,0,0.00
+2026-10-21,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-22,Organic Search,mobile,(not set),2034,1054,23,6706.80
+2026-10-22,Organic Search,desktop,(not set),519,394,14,5143.87
+2026-10-22,Organic Search,tablet,(not set),44,27,0,0.00
+2026-10-22,Direct,mobile,(not set),1103,668,4,1146.35
+2026-10-22,Direct,desktop,(not set),294,217,7,2421.56
+2026-10-22,Direct,tablet,(not set),29,19,1,303.41
+2026-10-22,Paid Search,mobile,ArenaSport_Brand_Search,295,161,8,2422.67
+2026-10-22,Paid Search,desktop,ArenaSport_Brand_Search,85,58,2,689.53
+2026-10-22,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-10-22,Paid Search,mobile,Search_Fitness_Generic,507,264,7,2127.90
+2026-10-22,Paid Search,desktop,Search_Fitness_Generic,156,110,2,748.38
+2026-10-22,Paid Search,tablet,Search_Fitness_Generic,14,9,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Fitness,551,237,0,0.00
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Fitness,114,66,0,0.00
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-22,Paid Social,mobile,ArenaSport_Retargeting,388,166,2,439.91
+2026-10-22,Paid Social,desktop,ArenaSport_Retargeting,75,43,3,857.42
+2026-10-22,Paid Social,tablet,ArenaSport_Retargeting,9,5,0,0.00
+2026-10-22,Email,mobile,(not set),333,236,6,1747.68
+2026-10-22,Email,desktop,(not set),118,103,4,1899.64
+2026-10-22,Email,tablet,(not set),11,8,0,0.00
+2026-10-22,Referral,mobile,(not set),267,137,5,1548.16
+2026-10-22,Referral,desktop,(not set),89,66,4,1328.27
+2026-10-22,Referral,tablet,(not set),7,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Fitness,669,332,9,2834.76
+2026-10-22,Cross-network,desktop,PMax_Fitness,147,96,3,1015.10
+2026-10-22,Cross-network,tablet,PMax_Fitness,14,7,0,0.00
+2026-10-22,Organic Social,mobile,(not set),316,144,0,0.00
+2026-10-22,Organic Social,desktop,(not set),59,36,2,594.93
+2026-10-22,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1750,978,20,5271.46
+2026-10-23,Organic Search,desktop,(not set),500,366,10,3080.22
+2026-10-23,Organic Search,tablet,(not set),47,28,2,557.82
+2026-10-23,Direct,mobile,(not set),996,560,16,5312.74
+2026-10-23,Direct,desktop,(not set),268,198,3,1200.09
+2026-10-23,Direct,tablet,(not set),28,18,0,0.00
+2026-10-23,Paid Search,mobile,ArenaSport_Brand_Search,271,142,7,1950.82
+2026-10-23,Paid Search,desktop,ArenaSport_Brand_Search,79,54,2,598.69
+2026-10-23,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-23,Paid Search,mobile,Search_Fitness_Generic,479,254,2,490.66
+2026-10-23,Paid Search,desktop,Search_Fitness_Generic,148,104,0,0.00
+2026-10-23,Paid Search,tablet,Search_Fitness_Generic,12,7,1,218.72
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Fitness,485,216,1,206.36
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Fitness,105,61,2,863.64
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-23,Paid Social,mobile,ArenaSport_Retargeting,354,152,4,1096.81
+2026-10-23,Paid Social,desktop,ArenaSport_Retargeting,66,37,1,251.73
+2026-10-23,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-10-23,Email,mobile,(not set),332,229,6,1894.96
+2026-10-23,Email,desktop,(not set),122,105,6,2516.67
+2026-10-23,Email,tablet,(not set),10,7,1,431.89
+2026-10-23,Referral,mobile,(not set),267,157,2,751.90
+2026-10-23,Referral,desktop,(not set),93,64,2,685.55
+2026-10-23,Referral,tablet,(not set),7,4,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Fitness,588,298,4,1088.16
+2026-10-23,Cross-network,desktop,PMax_Fitness,144,93,3,973.06
+2026-10-23,Cross-network,tablet,PMax_Fitness,15,8,1,363.88
+2026-10-23,Organic Social,mobile,(not set),303,135,1,183.43
+2026-10-23,Organic Social,desktop,(not set),51,32,1,464.60
+2026-10-23,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1507,861,16,4616.24
+2026-10-24,Organic Search,desktop,(not set),557,402,21,6917.70
+2026-10-24,Organic Search,tablet,(not set),52,31,0,0.00
+2026-10-24,Direct,mobile,(not set),1020,582,11,3749.36
+2026-10-24,Direct,desktop,(not set),311,225,8,3196.86
+2026-10-24,Direct,tablet,(not set),27,16,0,0.00
+2026-10-24,Paid Search,mobile,ArenaSport_Brand_Search,267,144,6,1884.67
+2026-10-24,Paid Search,desktop,ArenaSport_Brand_Search,79,56,4,1643.27
+2026-10-24,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-10-24,Paid Search,mobile,Search_Fitness_Generic,539,278,5,1574.45
+2026-10-24,Paid Search,desktop,Search_Fitness_Generic,142,99,4,1400.75
+2026-10-24,Paid Search,tablet,Search_Fitness_Generic,13,8,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Fitness,531,231,4,1228.01
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Fitness,105,58,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-24,Paid Social,mobile,ArenaSport_Retargeting,360,159,3,815.38
+2026-10-24,Paid Social,desktop,ArenaSport_Retargeting,81,46,0,0.00
+2026-10-24,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-10-24,Email,mobile,(not set),282,186,4,1408.79
+2026-10-24,Email,desktop,(not set),119,99,5,1938.47
+2026-10-24,Email,tablet,(not set),9,7,0,0.00
+2026-10-24,Referral,mobile,(not set),260,143,3,1119.18
+2026-10-24,Referral,desktop,(not set),90,62,1,196.88
+2026-10-24,Referral,tablet,(not set),8,5,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Fitness,625,324,4,941.47
+2026-10-24,Cross-network,desktop,PMax_Fitness,157,106,3,1051.10
+2026-10-24,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-10-24,Organic Social,mobile,(not set),289,138,1,242.60
+2026-10-24,Organic Social,desktop,(not set),63,38,0,0.00
+2026-10-24,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-25,Organic Search,mobile,(not set),2121,1170,25,7891.24
+2026-10-25,Organic Search,desktop,(not set),594,419,13,3977.52
+2026-10-25,Organic Search,tablet,(not set),58,34,1,168.09
+2026-10-25,Direct,mobile,(not set),1317,770,21,6100.82
+2026-10-25,Direct,desktop,(not set),384,296,11,4029.94
+2026-10-25,Direct,tablet,(not set),30,19,2,646.02
+2026-10-25,Paid Search,mobile,ArenaSport_Brand_Search,341,191,5,1195.67
+2026-10-25,Paid Search,desktop,ArenaSport_Brand_Search,85,62,2,501.14
+2026-10-25,Paid Search,tablet,ArenaSport_Brand_Search,9,5,0,0.00
+2026-10-25,Paid Search,mobile,Search_Fitness_Generic,560,300,6,1947.05
+2026-10-25,Paid Search,desktop,Search_Fitness_Generic,187,136,4,972.62
+2026-10-25,Paid Search,tablet,Search_Fitness_Generic,16,9,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Fitness,654,307,0,0.00
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Fitness,138,78,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-25,Paid Social,mobile,ArenaSport_Retargeting,395,168,4,766.96
+2026-10-25,Paid Social,desktop,ArenaSport_Retargeting,76,45,3,832.21
+2026-10-25,Paid Social,tablet,ArenaSport_Retargeting,9,4,1,289.81
+2026-10-25,Email,mobile,(not set),314,206,10,3435.63
+2026-10-25,Email,desktop,(not set),154,132,4,1303.05
+2026-10-25,Email,tablet,(not set),10,7,0,0.00
+2026-10-25,Referral,mobile,(not set),296,163,2,632.15
+2026-10-25,Referral,desktop,(not set),123,91,4,1237.86
+2026-10-25,Referral,tablet,(not set),9,6,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Fitness,650,318,6,1807.82
+2026-10-25,Cross-network,desktop,PMax_Fitness,177,117,4,1088.68
+2026-10-25,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-10-25,Organic Social,mobile,(not set),334,156,0,0.00
+2026-10-25,Organic Social,desktop,(not set),68,40,1,368.67
+2026-10-25,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-26,Organic Search,mobile,(not set),2031,1121,22,6383.99
+2026-10-26,Organic Search,desktop,(not set),556,396,12,4219.79
+2026-10-26,Organic Search,tablet,(not set),53,33,0,0.00
+2026-10-26,Direct,mobile,(not set),1098,644,17,5415.47
+2026-10-26,Direct,desktop,(not set),351,266,12,4074.13
+2026-10-26,Direct,tablet,(not set),26,17,0,0.00
+2026-10-26,Paid Search,mobile,ArenaSport_Brand_Search,323,165,10,3134.47
+2026-10-26,Paid Search,desktop,ArenaSport_Brand_Search,75,53,3,1086.65
+2026-10-26,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-26,Paid Search,mobile,Search_Fitness_Generic,595,332,7,2203.85
+2026-10-26,Paid Search,desktop,Search_Fitness_Generic,182,129,1,299.32
+2026-10-26,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Fitness,643,289,1,332.83
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Fitness,121,69,0,0.00
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Fitness,13,7,0,0.00
+2026-10-26,Paid Social,mobile,ArenaSport_Retargeting,373,174,5,1283.79
+2026-10-26,Paid Social,desktop,ArenaSport_Retargeting,82,44,0,0.00
+2026-10-26,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-10-26,Email,mobile,(not set),353,233,5,1339.58
+2026-10-26,Email,desktop,(not set),124,104,5,1632.03
+2026-10-26,Email,tablet,(not set),11,8,0,0.00
+2026-10-26,Referral,mobile,(not set),282,156,4,1146.26
+2026-10-26,Referral,desktop,(not set),108,83,1,447.51
+2026-10-26,Referral,tablet,(not set),8,5,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Fitness,670,330,4,851.50
+2026-10-26,Cross-network,desktop,PMax_Fitness,169,115,3,1117.92
+2026-10-26,Cross-network,tablet,PMax_Fitness,17,9,1,360.33
+2026-10-26,Organic Social,mobile,(not set),351,157,2,451.97
+2026-10-26,Organic Social,desktop,(not set),61,37,0,0.00
+2026-10-26,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-27,Organic Search,mobile,(not set),2192,1295,33,9498.47
+2026-10-27,Organic Search,desktop,(not set),528,372,10,3639.68
+2026-10-27,Organic Search,tablet,(not set),54,31,2,601.71
+2026-10-27,Direct,mobile,(not set),1212,700,16,4548.71
+2026-10-27,Direct,desktop,(not set),373,299,13,4945.64
+2026-10-27,Direct,tablet,(not set),33,20,0,0.00
+2026-10-27,Paid Search,mobile,ArenaSport_Brand_Search,317,169,10,3212.50
+2026-10-27,Paid Search,desktop,ArenaSport_Brand_Search,84,60,1,347.89
+2026-10-27,Paid Search,tablet,ArenaSport_Brand_Search,8,5,1,434.41
+2026-10-27,Paid Search,mobile,Search_Fitness_Generic,534,280,4,1085.97
+2026-10-27,Paid Search,desktop,Search_Fitness_Generic,170,120,5,1223.67
+2026-10-27,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Fitness,570,255,1,370.29
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Fitness,129,73,2,644.18
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-10-27,Paid Social,mobile,ArenaSport_Retargeting,421,188,5,1164.51
+2026-10-27,Paid Social,desktop,ArenaSport_Retargeting,89,53,2,911.98
+2026-10-27,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-10-27,Email,mobile,(not set),358,236,6,1701.39
+2026-10-27,Email,desktop,(not set),149,132,7,2894.36
+2026-10-27,Email,tablet,(not set),11,8,0,0.00
+2026-10-27,Referral,mobile,(not set),303,172,5,1376.87
+2026-10-27,Referral,desktop,(not set),113,83,2,469.63
+2026-10-27,Referral,tablet,(not set),10,6,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Fitness,739,389,8,1945.12
+2026-10-27,Cross-network,desktop,PMax_Fitness,172,115,3,1023.59
+2026-10-27,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-10-27,Organic Social,mobile,(not set),304,143,4,1119.28
+2026-10-27,Organic Social,desktop,(not set),60,38,0,0.00
+2026-10-27,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1850,960,18,5698.91
+2026-10-28,Organic Search,desktop,(not set),569,428,24,8341.37
+2026-10-28,Organic Search,tablet,(not set),48,28,2,411.38
+2026-10-28,Direct,mobile,(not set),1145,684,12,3380.29
+2026-10-28,Direct,desktop,(not set),334,247,11,3848.72
+2026-10-28,Direct,tablet,(not set),28,17,0,0.00
+2026-10-28,Paid Search,mobile,ArenaSport_Brand_Search,282,157,6,1624.78
+2026-10-28,Paid Search,desktop,ArenaSport_Brand_Search,88,63,3,813.78
+2026-10-28,Paid Search,tablet,ArenaSport_Brand_Search,9,6,1,169.61
+2026-10-28,Paid Search,mobile,Search_Fitness_Generic,549,292,5,1336.37
+2026-10-28,Paid Search,desktop,Search_Fitness_Generic,165,113,3,687.52
+2026-10-28,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Fitness,651,299,1,317.98
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Fitness,122,69,0,0.00
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-10-28,Paid Social,mobile,ArenaSport_Retargeting,417,174,7,2245.53
+2026-10-28,Paid Social,desktop,ArenaSport_Retargeting,81,45,1,323.96
+2026-10-28,Paid Social,tablet,ArenaSport_Retargeting,9,5,0,0.00
+2026-10-28,Email,mobile,(not set),370,230,6,1879.84
+2026-10-28,Email,desktop,(not set),130,116,5,1701.05
+2026-10-28,Email,tablet,(not set),10,7,0,0.00
+2026-10-28,Referral,mobile,(not set),282,152,1,507.39
+2026-10-28,Referral,desktop,(not set),98,71,3,1244.58
+2026-10-28,Referral,tablet,(not set),9,6,1,517.59
+2026-10-28,Cross-network,mobile,PMax_Fitness,699,337,8,2368.62
+2026-10-28,Cross-network,desktop,PMax_Fitness,172,115,3,631.33
+2026-10-28,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-10-28,Organic Social,mobile,(not set),327,153,1,218.12
+2026-10-28,Organic Social,desktop,(not set),60,36,1,436.07
+2026-10-28,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1945,1112,24,6817.28
+2026-10-29,Organic Search,desktop,(not set),544,391,14,4754.85
+2026-10-29,Organic Search,tablet,(not set),54,31,1,390.18
+2026-10-29,Direct,mobile,(not set),1002,595,9,2622.36
+2026-10-29,Direct,desktop,(not set),354,275,9,2921.73
+2026-10-29,Direct,tablet,(not set),28,17,0,0.00
+2026-10-29,Paid Search,mobile,ArenaSport_Brand_Search,298,162,8,2545.83
+2026-10-29,Paid Search,desktop,ArenaSport_Brand_Search,94,65,5,1850.09
+2026-10-29,Paid Search,tablet,ArenaSport_Brand_Search,7,4,2,653.03
+2026-10-29,Paid Search,mobile,Search_Fitness_Generic,509,278,6,2184.80
+2026-10-29,Paid Search,desktop,Search_Fitness_Generic,160,110,6,1980.52
+2026-10-29,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Fitness,513,229,2,746.45
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Fitness,112,66,1,341.69
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,1,266.91
+2026-10-29,Paid Social,mobile,ArenaSport_Retargeting,380,157,3,858.72
+2026-10-29,Paid Social,desktop,ArenaSport_Retargeting,86,46,1,354.92
+2026-10-29,Paid Social,tablet,ArenaSport_Retargeting,8,4,1,173.83
+2026-10-29,Email,mobile,(not set),328,207,3,799.23
+2026-10-29,Email,desktop,(not set),145,123,3,1088.99
+2026-10-29,Email,tablet,(not set),10,7,0,0.00
+2026-10-29,Referral,mobile,(not set),253,139,3,919.94
+2026-10-29,Referral,desktop,(not set),92,68,2,634.47
+2026-10-29,Referral,tablet,(not set),9,5,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Fitness,662,358,4,1121.56
+2026-10-29,Cross-network,desktop,PMax_Fitness,167,115,3,859.66
+2026-10-29,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-10-29,Organic Social,mobile,(not set),322,150,1,356.82
+2026-10-29,Organic Social,desktop,(not set),57,34,0,0.00
+2026-10-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1982,1097,23,7430.17
+2026-10-30,Organic Search,desktop,(not set),521,366,12,3448.82
+2026-10-30,Organic Search,tablet,(not set),44,25,0,0.00
+2026-10-30,Direct,mobile,(not set),1010,579,13,3514.17
+2026-10-30,Direct,desktop,(not set),320,250,16,5955.09
+2026-10-30,Direct,tablet,(not set),27,17,0,0.00
+2026-10-30,Paid Search,mobile,ArenaSport_Brand_Search,286,157,11,2824.19
+2026-10-30,Paid Search,desktop,ArenaSport_Brand_Search,76,56,3,992.81
+2026-10-30,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-10-30,Paid Search,mobile,Search_Fitness_Generic,582,309,9,2219.43
+2026-10-30,Paid Search,desktop,Search_Fitness_Generic,158,117,3,1100.55
+2026-10-30,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Fitness,543,243,6,1550.42
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Fitness,103,58,1,417.76
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-30,Paid Social,mobile,ArenaSport_Retargeting,368,157,3,905.94
+2026-10-30,Paid Social,desktop,ArenaSport_Retargeting,71,41,2,543.63
+2026-10-30,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-30,Email,mobile,(not set),288,199,7,2215.03
+2026-10-30,Email,desktop,(not set),125,109,2,763.14
+2026-10-30,Email,tablet,(not set),9,7,0,0.00
+2026-10-30,Referral,mobile,(not set),253,140,1,370.91
+2026-10-30,Referral,desktop,(not set),88,66,3,813.72
+2026-10-30,Referral,tablet,(not set),7,4,1,374.94
+2026-10-30,Cross-network,mobile,PMax_Fitness,669,337,10,3297.89
+2026-10-30,Cross-network,desktop,PMax_Fitness,135,86,1,177.58
+2026-10-30,Cross-network,tablet,PMax_Fitness,13,7,0,0.00
+2026-10-30,Organic Social,mobile,(not set),280,125,4,1260.75
+2026-10-30,Organic Social,desktop,(not set),65,42,0,0.00
+2026-10-30,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1825,993,33,10892.11
+2026-10-31,Organic Search,desktop,(not set),580,419,23,8098.89
+2026-10-31,Organic Search,tablet,(not set),48,28,1,254.94
+2026-10-31,Direct,mobile,(not set),1025,566,15,4217.32
+2026-10-31,Direct,desktop,(not set),376,291,10,3362.90
+2026-10-31,Direct,tablet,(not set),28,18,0,0.00
+2026-10-31,Paid Search,mobile,ArenaSport_Brand_Search,284,148,6,1566.80
+2026-10-31,Paid Search,desktop,ArenaSport_Brand_Search,86,61,4,1530.47
+2026-10-31,Paid Search,tablet,ArenaSport_Brand_Search,7,4,1,232.49
+2026-10-31,Paid Search,mobile,Search_Fitness_Generic,455,236,7,2012.47
+2026-10-31,Paid Search,desktop,Search_Fitness_Generic,160,111,6,2002.72
+2026-10-31,Paid Search,tablet,Search_Fitness_Generic,13,8,1,374.68
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Fitness,579,247,3,756.50
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Fitness,105,62,0,0.00
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-10-31,Paid Social,mobile,ArenaSport_Retargeting,384,163,4,1247.19
+2026-10-31,Paid Social,desktop,ArenaSport_Retargeting,81,46,0,0.00
+2026-10-31,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-10-31,Email,mobile,(not set),292,196,2,581.57
+2026-10-31,Email,desktop,(not set),127,109,2,446.03
+2026-10-31,Email,tablet,(not set),9,7,0,0.00
+2026-10-31,Referral,mobile,(not set),246,135,5,1270.82
+2026-10-31,Referral,desktop,(not set),97,67,2,703.49
+2026-10-31,Referral,tablet,(not set),7,4,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Fitness,661,332,4,1023.52
+2026-10-31,Cross-network,desktop,PMax_Fitness,156,102,3,1247.24
+2026-10-31,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-10-31,Organic Social,mobile,(not set),284,136,0,0.00
+2026-10-31,Organic Social,desktop,(not set),63,39,1,274.44
+2026-10-31,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-01,Organic Search,mobile,(not set),2273,1214,37,8672.58
+2026-11-01,Organic Search,desktop,(not set),693,506,11,2944.17
+2026-11-01,Organic Search,tablet,(not set),60,39,0,0.00
+2026-11-01,Direct,mobile,(not set),1172,655,15,3685.81
+2026-11-01,Direct,desktop,(not set),394,296,11,2669.26
+2026-11-01,Direct,tablet,(not set),29,18,0,0.00
+2026-11-01,Paid Search,mobile,ArenaSport_Brand_Search,314,167,6,1293.58
+2026-11-01,Paid Search,desktop,ArenaSport_Brand_Search,101,75,4,1047.41
+2026-11-01,Paid Search,tablet,ArenaSport_Brand_Search,8,5,1,200.32
+2026-11-01,Paid Search,mobile,Search_Fitness_Generic,604,308,5,1113.02
+2026-11-01,Paid Search,desktop,Search_Fitness_Generic,183,130,7,2026.71
+2026-11-01,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Fitness,599,258,2,458.89
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Fitness,139,78,2,321.92
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-01,Paid Social,mobile,ArenaSport_Retargeting,405,173,6,1338.35
+2026-11-01,Paid Social,desktop,ArenaSport_Retargeting,81,49,1,192.86
+2026-11-01,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-11-01,Email,mobile,(not set),653,427,10,2442.88
+2026-11-01,Email,desktop,(not set),266,227,12,3241.13
+2026-11-01,Email,tablet,(not set),20,14,1,373.47
+2026-11-01,Referral,mobile,(not set),308,167,2,342.98
+2026-11-01,Referral,desktop,(not set),109,82,4,1096.82
+2026-11-01,Referral,tablet,(not set),8,5,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Fitness,756,369,8,1718.14
+2026-11-01,Cross-network,desktop,PMax_Fitness,187,123,6,1662.58
+2026-11-01,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-11-01,Organic Social,mobile,(not set),372,173,2,327.90
+2026-11-01,Organic Social,desktop,(not set),72,43,0,0.00
+2026-11-01,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-02,Organic Search,mobile,(not set),2072,1117,29,6681.97
+2026-11-02,Organic Search,desktop,(not set),686,471,16,3952.86
+2026-11-02,Organic Search,tablet,(not set),57,35,0,0.00
+2026-11-02,Direct,mobile,(not set),1183,663,20,4304.62
+2026-11-02,Direct,desktop,(not set),377,285,12,3575.67
+2026-11-02,Direct,tablet,(not set),33,22,0,0.00
+2026-11-02,Paid Search,mobile,ArenaSport_Brand_Search,306,160,3,720.78
+2026-11-02,Paid Search,desktop,ArenaSport_Brand_Search,99,67,2,481.56
+2026-11-02,Paid Search,tablet,ArenaSport_Brand_Search,10,6,0,0.00
+2026-11-02,Paid Search,mobile,Search_Fitness_Generic,640,347,9,1799.40
+2026-11-02,Paid Search,desktop,Search_Fitness_Generic,162,114,4,1140.74
+2026-11-02,Paid Search,tablet,Search_Fitness_Generic,15,9,1,326.89
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Fitness,629,278,4,764.33
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Fitness,117,67,1,167.59
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-02,Paid Social,mobile,ArenaSport_Retargeting,382,176,5,1061.25
+2026-11-02,Paid Social,desktop,ArenaSport_Retargeting,87,51,2,549.23
+2026-11-02,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-02,Email,mobile,(not set),611,406,17,3794.97
+2026-11-02,Email,desktop,(not set),243,213,7,1736.22
+2026-11-02,Email,tablet,(not set),20,16,1,197.20
+2026-11-02,Referral,mobile,(not set),282,154,1,157.02
+2026-11-02,Referral,desktop,(not set),106,76,3,672.25
+2026-11-02,Referral,tablet,(not set),8,5,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Fitness,783,400,9,2352.52
+2026-11-02,Cross-network,desktop,PMax_Fitness,179,123,2,525.33
+2026-11-02,Cross-network,tablet,PMax_Fitness,19,10,0,0.00
+2026-11-02,Organic Social,mobile,(not set),339,158,2,448.30
+2026-11-02,Organic Social,desktop,(not set),72,44,2,504.10
+2026-11-02,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-03,Organic Search,mobile,(not set),2070,1081,26,5689.83
+2026-11-03,Organic Search,desktop,(not set),640,457,16,3628.20
+2026-11-03,Organic Search,tablet,(not set),61,34,0,0.00
+2026-11-03,Direct,mobile,(not set),1089,656,13,3704.42
+2026-11-03,Direct,desktop,(not set),327,253,8,2146.13
+2026-11-03,Direct,tablet,(not set),29,19,0,0.00
+2026-11-03,Paid Search,mobile,ArenaSport_Brand_Search,319,172,9,2038.63
+2026-11-03,Paid Search,desktop,ArenaSport_Brand_Search,86,60,5,1412.58
+2026-11-03,Paid Search,tablet,ArenaSport_Brand_Search,10,6,1,175.47
+2026-11-03,Paid Search,mobile,Search_Fitness_Generic,587,323,6,1627.25
+2026-11-03,Paid Search,desktop,Search_Fitness_Generic,171,116,5,1297.36
+2026-11-03,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Fitness,573,249,4,694.17
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Fitness,127,74,3,728.58
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-03,Paid Social,mobile,ArenaSport_Retargeting,385,168,2,462.43
+2026-11-03,Paid Social,desktop,ArenaSport_Retargeting,82,48,1,256.66
+2026-11-03,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-03,Email,mobile,(not set),642,410,15,3241.37
+2026-11-03,Email,desktop,(not set),252,229,5,1209.43
+2026-11-03,Email,tablet,(not set),18,14,2,571.05
+2026-11-03,Referral,mobile,(not set),272,161,6,1586.55
+2026-11-03,Referral,desktop,(not set),97,68,4,1102.69
+2026-11-03,Referral,tablet,(not set),8,5,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Fitness,720,338,7,1710.49
+2026-11-03,Cross-network,desktop,PMax_Fitness,149,97,2,357.99
+2026-11-03,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-03,Organic Social,mobile,(not set),336,159,3,600.22
+2026-11-03,Organic Social,desktop,(not set),64,40,1,549.89
+2026-11-03,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1855,1043,31,7027.94
+2026-11-04,Organic Search,desktop,(not set),599,428,14,3512.81
+2026-11-04,Organic Search,tablet,(not set),53,32,0,0.00
+2026-11-04,Direct,mobile,(not set),1018,589,13,3140.02
+2026-11-04,Direct,desktop,(not set),339,250,6,1242.49
+2026-11-04,Direct,tablet,(not set),33,21,0,0.00
+2026-11-04,Paid Search,mobile,ArenaSport_Brand_Search,297,161,2,319.22
+2026-11-04,Paid Search,desktop,ArenaSport_Brand_Search,92,63,3,772.82
+2026-11-04,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-04,Paid Search,mobile,Search_Fitness_Generic,607,333,7,1564.20
+2026-11-04,Paid Search,desktop,Search_Fitness_Generic,168,126,4,843.62
+2026-11-04,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Fitness,668,293,2,328.19
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Fitness,118,65,1,195.66
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-04,Paid Social,mobile,ArenaSport_Retargeting,435,190,3,669.09
+2026-11-04,Paid Social,desktop,ArenaSport_Retargeting,76,46,0,0.00
+2026-11-04,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-11-04,Email,mobile,(not set),572,389,10,2080.92
+2026-11-04,Email,desktop,(not set),248,210,8,2158.21
+2026-11-04,Email,tablet,(not set),18,13,0,0.00
+2026-11-04,Referral,mobile,(not set),265,149,3,704.79
+2026-11-04,Referral,desktop,(not set),103,80,1,193.82
+2026-11-04,Referral,tablet,(not set),7,4,1,231.66
+2026-11-04,Cross-network,mobile,PMax_Fitness,688,340,8,1741.34
+2026-11-04,Cross-network,desktop,PMax_Fitness,150,101,1,282.94
+2026-11-04,Cross-network,tablet,PMax_Fitness,17,10,0,0.00
+2026-11-04,Organic Social,mobile,(not set),333,157,2,456.96
+2026-11-04,Organic Social,desktop,(not set),69,42,0,0.00
+2026-11-04,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-05,Organic Search,mobile,(not set),2155,1201,20,4416.76
+2026-11-05,Organic Search,desktop,(not set),586,411,11,2551.96
+2026-11-05,Organic Search,tablet,(not set),53,33,2,557.88
+2026-11-05,Direct,mobile,(not set),1063,618,12,3089.72
+2026-11-05,Direct,desktop,(not set),344,264,7,1931.12
+2026-11-05,Direct,tablet,(not set),27,17,0,0.00
+2026-11-05,Paid Search,mobile,ArenaSport_Brand_Search,286,157,6,1385.39
+2026-11-05,Paid Search,desktop,ArenaSport_Brand_Search,89,64,6,1832.27
+2026-11-05,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-05,Paid Search,mobile,Search_Fitness_Generic,602,323,3,950.10
+2026-11-05,Paid Search,desktop,Search_Fitness_Generic,142,103,1,277.32
+2026-11-05,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Fitness,601,275,0,0.00
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Fitness,112,62,0,0.00
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-05,Paid Social,mobile,ArenaSport_Retargeting,352,152,5,1027.32
+2026-11-05,Paid Social,desktop,ArenaSport_Retargeting,75,43,2,448.64
+2026-11-05,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-05,Email,mobile,(not set),623,413,11,2726.12
+2026-11-05,Email,desktop,(not set),232,195,3,737.50
+2026-11-05,Email,tablet,(not set),19,14,0,0.00
+2026-11-05,Referral,mobile,(not set),250,142,3,583.96
+2026-11-05,Referral,desktop,(not set),97,71,1,142.09
+2026-11-05,Referral,tablet,(not set),8,5,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Fitness,626,320,3,714.36
+2026-11-05,Cross-network,desktop,PMax_Fitness,155,102,3,610.17
+2026-11-05,Cross-network,tablet,PMax_Fitness,16,8,0,0.00
+2026-11-05,Organic Social,mobile,(not set),372,177,0,0.00
+2026-11-05,Organic Social,desktop,(not set),65,39,1,218.68
+2026-11-05,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1996,1083,28,5862.17
+2026-11-06,Organic Search,desktop,(not set),520,374,10,2386.30
+2026-11-06,Organic Search,tablet,(not set),46,28,1,307.82
+2026-11-06,Direct,mobile,(not set),1001,591,13,3020.75
+2026-11-06,Direct,desktop,(not set),280,204,6,1526.49
+2026-11-06,Direct,tablet,(not set),26,17,1,241.75
+2026-11-06,Paid Search,mobile,ArenaSport_Brand_Search,280,148,5,1365.74
+2026-11-06,Paid Search,desktop,ArenaSport_Brand_Search,79,56,0,0.00
+2026-11-06,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-06,Paid Search,mobile,Search_Fitness_Generic,482,254,8,2037.61
+2026-11-06,Paid Search,desktop,Search_Fitness_Generic,164,112,3,887.08
+2026-11-06,Paid Search,tablet,Search_Fitness_Generic,12,7,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Fitness,512,219,4,1152.06
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Fitness,100,60,1,278.27
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-06,Paid Social,mobile,ArenaSport_Retargeting,416,186,4,835.11
+2026-11-06,Paid Social,desktop,ArenaSport_Retargeting,74,43,2,452.34
+2026-11-06,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-06,Email,mobile,(not set),538,368,7,1851.04
+2026-11-06,Email,desktop,(not set),217,179,8,1950.92
+2026-11-06,Email,tablet,(not set),17,12,0,0.00
+2026-11-06,Referral,mobile,(not set),251,138,3,599.91
+2026-11-06,Referral,desktop,(not set),84,61,2,368.59
+2026-11-06,Referral,tablet,(not set),8,5,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Fitness,658,349,9,1867.38
+2026-11-06,Cross-network,desktop,PMax_Fitness,164,106,3,820.88
+2026-11-06,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-11-06,Organic Social,mobile,(not set),282,135,2,552.81
+2026-11-06,Organic Social,desktop,(not set),64,38,0,0.00
+2026-11-06,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1860,1055,27,5818.74
+2026-11-07,Organic Search,desktop,(not set),521,373,17,4246.52
+2026-11-07,Organic Search,tablet,(not set),60,35,0,0.00
+2026-11-07,Direct,mobile,(not set),975,562,14,3278.75
+2026-11-07,Direct,desktop,(not set),310,233,8,1955.13
+2026-11-07,Direct,tablet,(not set),26,16,0,0.00
+2026-11-07,Paid Search,mobile,ArenaSport_Brand_Search,295,158,9,2619.87
+2026-11-07,Paid Search,desktop,ArenaSport_Brand_Search,83,58,5,1641.56
+2026-11-07,Paid Search,tablet,ArenaSport_Brand_Search,7,4,1,211.24
+2026-11-07,Paid Search,mobile,Search_Fitness_Generic,560,296,7,1066.42
+2026-11-07,Paid Search,desktop,Search_Fitness_Generic,177,130,1,196.74
+2026-11-07,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Fitness,563,256,4,890.48
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Fitness,124,70,2,360.78
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-11-07,Paid Social,mobile,ArenaSport_Retargeting,380,171,4,756.72
+2026-11-07,Paid Social,desktop,ArenaSport_Retargeting,73,41,2,630.88
+2026-11-07,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-07,Email,mobile,(not set),550,362,8,1885.79
+2026-11-07,Email,desktop,(not set),226,199,13,3605.80
+2026-11-07,Email,tablet,(not set),16,11,1,192.50
+2026-11-07,Referral,mobile,(not set),267,143,1,232.71
+2026-11-07,Referral,desktop,(not set),92,67,1,402.05
+2026-11-07,Referral,tablet,(not set),8,5,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Fitness,665,340,3,632.87
+2026-11-07,Cross-network,desktop,PMax_Fitness,161,100,0,0.00
+2026-11-07,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-11-07,Organic Social,mobile,(not set),331,156,3,502.04
+2026-11-07,Organic Social,desktop,(not set),62,39,0,0.00
+2026-11-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-08,Organic Search,mobile,(not set),2121,1157,31,6631.42
+2026-11-08,Organic Search,desktop,(not set),656,478,10,2657.25
+2026-11-08,Organic Search,tablet,(not set),68,40,1,321.45
+2026-11-08,Direct,mobile,(not set),1136,672,9,1964.91
+2026-11-08,Direct,desktop,(not set),363,273,6,2007.95
+2026-11-08,Direct,tablet,(not set),37,23,0,0.00
+2026-11-08,Paid Search,mobile,ArenaSport_Brand_Search,324,171,7,1672.40
+2026-11-08,Paid Search,desktop,ArenaSport_Brand_Search,95,67,6,1846.61
+2026-11-08,Paid Search,tablet,ArenaSport_Brand_Search,9,5,0,0.00
+2026-11-08,Paid Search,mobile,Search_Fitness_Generic,668,370,5,1266.17
+2026-11-08,Paid Search,desktop,Search_Fitness_Generic,172,124,3,801.33
+2026-11-08,Paid Search,tablet,Search_Fitness_Generic,15,9,1,408.50
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Fitness,640,282,2,401.06
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Fitness,130,78,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-11-08,Paid Social,mobile,ArenaSport_Retargeting,384,171,6,1137.58
+2026-11-08,Paid Social,desktop,ArenaSport_Retargeting,86,47,2,533.17
+2026-11-08,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-08,Email,mobile,(not set),627,418,19,4345.48
+2026-11-08,Email,desktop,(not set),235,210,12,3127.10
+2026-11-08,Email,tablet,(not set),20,15,0,0.00
+2026-11-08,Referral,mobile,(not set),274,155,3,564.10
+2026-11-08,Referral,desktop,(not set),105,74,3,921.81
+2026-11-08,Referral,tablet,(not set),8,5,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Fitness,794,381,10,2340.38
+2026-11-08,Cross-network,desktop,PMax_Fitness,199,130,3,671.59
+2026-11-08,Cross-network,tablet,PMax_Fitness,20,11,1,327.78
+2026-11-08,Organic Social,mobile,(not set),359,170,1,234.24
+2026-11-08,Organic Social,desktop,(not set),67,40,2,653.53
+2026-11-08,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-09,Organic Search,mobile,(not set),2095,1170,19,4090.81
+2026-11-09,Organic Search,desktop,(not set),635,446,18,4890.59
+2026-11-09,Organic Search,tablet,(not set),48,28,2,440.31
+2026-11-09,Direct,mobile,(not set),1052,596,10,2638.34
+2026-11-09,Direct,desktop,(not set),351,261,9,2635.65
+2026-11-09,Direct,tablet,(not set),29,19,0,0.00
+2026-11-09,Paid Search,mobile,ArenaSport_Brand_Search,355,190,6,1400.58
+2026-11-09,Paid Search,desktop,ArenaSport_Brand_Search,90,59,2,431.11
+2026-11-09,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Fitness_Generic,586,313,7,1674.25
+2026-11-09,Paid Search,desktop,Search_Fitness_Generic,198,141,6,1696.78
+2026-11-09,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Fitness,583,257,2,356.45
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Fitness,131,75,3,896.04
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-09,Paid Social,mobile,ArenaSport_Retargeting,404,182,5,1244.87
+2026-11-09,Paid Social,desktop,ArenaSport_Retargeting,83,49,2,380.89
+2026-11-09,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-11-09,Email,mobile,(not set),553,357,12,2910.77
+2026-11-09,Email,desktop,(not set),281,235,9,2323.33
+2026-11-09,Email,tablet,(not set),20,14,0,0.00
+2026-11-09,Referral,mobile,(not set),284,153,8,1734.67
+2026-11-09,Referral,desktop,(not set),96,68,1,272.02
+2026-11-09,Referral,tablet,(not set),10,6,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Fitness,628,322,8,1603.05
+2026-11-09,Cross-network,desktop,PMax_Fitness,158,112,2,452.50
+2026-11-09,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-09,Organic Social,mobile,(not set),348,158,3,552.95
+2026-11-09,Organic Social,desktop,(not set),75,45,3,745.71
+2026-11-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-10,Organic Search,mobile,(not set),2189,1187,19,4524.11
+2026-11-10,Organic Search,desktop,(not set),617,418,17,4530.82
+2026-11-10,Organic Search,tablet,(not set),50,29,0,0.00
+2026-11-10,Direct,mobile,(not set),1134,648,13,3054.77
+2026-11-10,Direct,desktop,(not set),323,253,5,1301.32
+2026-11-10,Direct,tablet,(not set),31,19,0,0.00
+2026-11-10,Paid Search,mobile,ArenaSport_Brand_Search,336,183,11,2422.91
+2026-11-10,Paid Search,desktop,ArenaSport_Brand_Search,98,68,3,708.89
+2026-11-10,Paid Search,tablet,ArenaSport_Brand_Search,9,5,0,0.00
+2026-11-10,Paid Search,mobile,Search_Fitness_Generic,572,315,7,1769.06
+2026-11-10,Paid Search,desktop,Search_Fitness_Generic,167,117,5,1232.21
+2026-11-10,Paid Search,tablet,Search_Fitness_Generic,14,8,1,138.65
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Fitness,570,248,1,237.28
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Fitness,122,72,1,240.40
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,1,148.13
+2026-11-10,Paid Social,mobile,ArenaSport_Retargeting,373,158,0,0.00
+2026-11-10,Paid Social,desktop,ArenaSport_Retargeting,85,48,2,468.89
+2026-11-10,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-10,Email,mobile,(not set),694,473,8,1929.35
+2026-11-10,Email,desktop,(not set),267,218,9,2287.60
+2026-11-10,Email,tablet,(not set),16,12,0,0.00
+2026-11-10,Referral,mobile,(not set),274,149,1,209.58
+2026-11-10,Referral,desktop,(not set),114,83,0,0.00
+2026-11-10,Referral,tablet,(not set),9,5,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Fitness,717,374,5,997.29
+2026-11-10,Cross-network,desktop,PMax_Fitness,156,106,3,945.92
+2026-11-10,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-10,Organic Social,mobile,(not set),366,164,2,354.90
+2026-11-10,Organic Social,desktop,(not set),76,47,1,162.93
+2026-11-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-11,Organic Search,mobile,(not set),2288,1262,29,7252.28
+2026-11-11,Organic Search,desktop,(not set),601,446,16,4101.35
+2026-11-11,Organic Search,tablet,(not set),53,33,2,656.36
+2026-11-11,Direct,mobile,(not set),1060,600,13,2743.77
+2026-11-11,Direct,desktop,(not set),317,232,5,997.14
+2026-11-11,Direct,tablet,(not set),30,18,0,0.00
+2026-11-11,Paid Search,mobile,ArenaSport_Brand_Search,345,189,6,1374.52
+2026-11-11,Paid Search,desktop,ArenaSport_Brand_Search,86,57,3,789.61
+2026-11-11,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-11,Paid Search,mobile,Search_Fitness_Generic,511,264,8,1877.75
+2026-11-11,Paid Search,desktop,Search_Fitness_Generic,189,135,2,484.24
+2026-11-11,Paid Search,tablet,Search_Fitness_Generic,16,9,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Fitness,606,268,4,883.24
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Fitness,116,63,4,964.69
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-11-11,Paid Social,mobile,ArenaSport_Retargeting,394,179,5,898.71
+2026-11-11,Paid Social,desktop,ArenaSport_Retargeting,86,48,4,1176.93
+2026-11-11,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-11,Email,mobile,(not set),604,408,6,1565.62
+2026-11-11,Email,desktop,(not set),231,193,10,2688.08
+2026-11-11,Email,tablet,(not set),17,13,0,0.00
+2026-11-11,Referral,mobile,(not set),275,153,2,441.44
+2026-11-11,Referral,desktop,(not set),101,71,1,279.47
+2026-11-11,Referral,tablet,(not set),8,5,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Fitness,712,342,5,1080.39
+2026-11-11,Cross-network,desktop,PMax_Fitness,179,115,2,480.67
+2026-11-11,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-11-11,Organic Social,mobile,(not set),301,144,4,968.39
+2026-11-11,Organic Social,desktop,(not set),71,44,0,0.00
+2026-11-11,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-12,Organic Search,mobile,(not set),2059,1085,21,4405.09
+2026-11-12,Organic Search,desktop,(not set),620,439,17,5255.47
+2026-11-12,Organic Search,tablet,(not set),54,32,1,273.78
+2026-11-12,Direct,mobile,(not set),971,572,12,2881.26
+2026-11-12,Direct,desktop,(not set),331,247,8,2313.06
+2026-11-12,Direct,tablet,(not set),30,19,1,346.84
+2026-11-12,Paid Search,mobile,ArenaSport_Brand_Search,275,145,3,632.94
+2026-11-12,Paid Search,desktop,ArenaSport_Brand_Search,87,59,6,1369.96
+2026-11-12,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-12,Paid Search,mobile,Search_Fitness_Generic,529,281,9,2157.73
+2026-11-12,Paid Search,desktop,Search_Fitness_Generic,175,127,7,1848.85
+2026-11-12,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Fitness,594,255,2,343.88
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Fitness,113,68,1,302.71
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-12,Paid Social,mobile,ArenaSport_Retargeting,370,158,1,122.43
+2026-11-12,Paid Social,desktop,ArenaSport_Retargeting,72,41,2,515.46
+2026-11-12,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-12,Email,mobile,(not set),606,398,8,2102.02
+2026-11-12,Email,desktop,(not set),273,232,14,4736.52
+2026-11-12,Email,tablet,(not set),18,13,0,0.00
+2026-11-12,Referral,mobile,(not set),267,141,0,0.00
+2026-11-12,Referral,desktop,(not set),92,67,0,0.00
+2026-11-12,Referral,tablet,(not set),9,5,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Fitness,743,366,10,2014.40
+2026-11-12,Cross-network,desktop,PMax_Fitness,158,100,2,574.79
+2026-11-12,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-11-12,Organic Social,mobile,(not set),281,131,1,136.95
+2026-11-12,Organic Social,desktop,(not set),64,39,1,433.75
+2026-11-12,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1814,995,26,6371.22
+2026-11-13,Organic Search,desktop,(not set),555,431,19,5010.68
+2026-11-13,Organic Search,tablet,(not set),47,29,0,0.00
+2026-11-13,Direct,mobile,(not set),1008,604,14,3340.19
+2026-11-13,Direct,desktop,(not set),315,231,8,2446.48
+2026-11-13,Direct,tablet,(not set),26,16,0,0.00
+2026-11-13,Paid Search,mobile,ArenaSport_Brand_Search,313,172,6,1276.75
+2026-11-13,Paid Search,desktop,ArenaSport_Brand_Search,82,57,1,255.12
+2026-11-13,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-13,Paid Search,mobile,Search_Fitness_Generic,523,271,7,1678.79
+2026-11-13,Paid Search,desktop,Search_Fitness_Generic,165,116,1,367.62
+2026-11-13,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-13,Paid Search,mobile,Search_Lansare_Fitness,223,124,5,1095.85
+2026-11-13,Paid Search,desktop,Search_Lansare_Fitness,74,54,0,0.00
+2026-11-13,Paid Search,tablet,Search_Lansare_Fitness,6,4,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Fitness,490,216,4,675.45
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Fitness,110,64,3,726.36
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Fitness,12,5,0,0.00
+2026-11-13,Paid Social,mobile,ArenaSport_Retargeting,373,170,3,631.39
+2026-11-13,Paid Social,desktop,ArenaSport_Retargeting,65,38,3,745.86
+2026-11-13,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-13,Email,mobile,(not set),567,363,10,2284.64
+2026-11-13,Email,desktop,(not set),236,199,6,1350.47
+2026-11-13,Email,tablet,(not set),16,12,0,0.00
+2026-11-13,Referral,mobile,(not set),228,128,1,210.86
+2026-11-13,Referral,desktop,(not set),97,70,2,499.43
+2026-11-13,Referral,tablet,(not set),7,4,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Fitness,623,302,6,1087.57
+2026-11-13,Cross-network,desktop,PMax_Fitness,150,101,2,683.45
+2026-11-13,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-11-13,Organic Social,mobile,(not set),301,138,1,157.59
+2026-11-13,Organic Social,desktop,(not set),61,38,0,0.00
+2026-11-13,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1979,1043,26,5967.39
+2026-11-14,Organic Search,desktop,(not set),511,373,7,2148.12
+2026-11-14,Organic Search,tablet,(not set),52,30,2,414.04
+2026-11-14,Direct,mobile,(not set),1078,631,12,2852.83
+2026-11-14,Direct,desktop,(not set),314,248,11,2733.55
+2026-11-14,Direct,tablet,(not set),28,19,1,250.67
+2026-11-14,Paid Search,mobile,ArenaSport_Brand_Search,261,149,6,1558.33
+2026-11-14,Paid Search,desktop,ArenaSport_Brand_Search,90,62,4,1294.57
+2026-11-14,Paid Search,tablet,ArenaSport_Brand_Search,9,5,0,0.00
+2026-11-14,Paid Search,mobile,Search_Fitness_Generic,503,271,3,638.37
+2026-11-14,Paid Search,desktop,Search_Fitness_Generic,159,111,2,455.23
+2026-11-14,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-14,Paid Search,mobile,Search_Lansare_Fitness,244,130,3,724.57
+2026-11-14,Paid Search,desktop,Search_Lansare_Fitness,77,53,0,0.00
+2026-11-14,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Fitness,552,238,3,676.56
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Fitness,110,62,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-11-14,Paid Social,mobile,ArenaSport_Retargeting,300,138,5,958.37
+2026-11-14,Paid Social,desktop,ArenaSport_Retargeting,75,43,2,524.33
+2026-11-14,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-14,Email,mobile,(not set),575,384,6,1234.30
+2026-11-14,Email,desktop,(not set),235,197,11,2716.57
+2026-11-14,Email,tablet,(not set),19,15,0,0.00
+2026-11-14,Referral,mobile,(not set),233,129,1,213.61
+2026-11-14,Referral,desktop,(not set),85,64,1,443.94
+2026-11-14,Referral,tablet,(not set),7,4,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Fitness,601,296,5,1033.51
+2026-11-14,Cross-network,desktop,PMax_Fitness,156,100,3,769.90
+2026-11-14,Cross-network,tablet,PMax_Fitness,16,9,1,303.22
+2026-11-14,Organic Social,mobile,(not set),306,144,2,779.40
+2026-11-14,Organic Social,desktop,(not set),64,37,0,0.00
+2026-11-14,Organic Social,tablet,(not set),7,4,1,116.04
+2026-11-15,Organic Search,mobile,(not set),1903,1098,22,5199.46
+2026-11-15,Organic Search,desktop,(not set),580,417,15,4054.98
+2026-11-15,Organic Search,tablet,(not set),55,31,0,0.00
+2026-11-15,Direct,mobile,(not set),1094,603,9,2160.39
+2026-11-15,Direct,desktop,(not set),370,280,9,2430.04
+2026-11-15,Direct,tablet,(not set),31,20,2,490.38
+2026-11-15,Paid Search,mobile,ArenaSport_Brand_Search,358,191,7,1766.90
+2026-11-15,Paid Search,desktop,ArenaSport_Brand_Search,110,79,8,1925.87
+2026-11-15,Paid Search,tablet,ArenaSport_Brand_Search,9,5,1,196.47
+2026-11-15,Paid Search,mobile,Search_Fitness_Generic,579,310,5,1008.30
+2026-11-15,Paid Search,desktop,Search_Fitness_Generic,209,150,6,1527.09
+2026-11-15,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-15,Paid Search,mobile,Search_Lansare_Fitness,299,160,2,453.63
+2026-11-15,Paid Search,desktop,Search_Lansare_Fitness,84,58,0,0.00
+2026-11-15,Paid Search,tablet,Search_Lansare_Fitness,7,4,1,328.09
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Fitness,749,332,4,1023.24
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Fitness,132,75,1,105.84
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Fitness,14,6,0,0.00
+2026-11-15,Paid Social,mobile,ArenaSport_Retargeting,464,202,1,268.90
+2026-11-15,Paid Social,desktop,ArenaSport_Retargeting,75,43,0,0.00
+2026-11-15,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-11-15,Email,mobile,(not set),678,445,14,3619.88
+2026-11-15,Email,desktop,(not set),248,212,6,1464.97
+2026-11-15,Email,tablet,(not set),19,13,1,238.22
+2026-11-15,Referral,mobile,(not set),295,158,3,571.48
+2026-11-15,Referral,desktop,(not set),110,80,2,500.45
+2026-11-15,Referral,tablet,(not set),9,5,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Fitness,702,359,9,2137.34
+2026-11-15,Cross-network,desktop,PMax_Fitness,200,132,3,817.94
+2026-11-15,Cross-network,tablet,PMax_Fitness,19,10,0,0.00
+2026-11-15,Organic Social,mobile,(not set),375,174,2,429.60
+2026-11-15,Organic Social,desktop,(not set),89,54,1,197.94
+2026-11-15,Organic Social,tablet,(not set),9,4,0,0.00
+2026-11-16,Organic Search,mobile,(not set),2478,1402,25,5724.64
+2026-11-16,Organic Search,desktop,(not set),683,491,14,3605.93
+2026-11-16,Organic Search,tablet,(not set),54,32,3,525.24
+2026-11-16,Direct,mobile,(not set),1099,624,19,4194.91
+2026-11-16,Direct,desktop,(not set),351,254,8,1940.59
+2026-11-16,Direct,tablet,(not set),27,18,1,232.01
+2026-11-16,Paid Search,mobile,ArenaSport_Brand_Search,321,172,11,2796.09
+2026-11-16,Paid Search,desktop,ArenaSport_Brand_Search,91,62,2,490.30
+2026-11-16,Paid Search,tablet,ArenaSport_Brand_Search,10,6,0,0.00
+2026-11-16,Paid Search,mobile,Search_Fitness_Generic,629,342,7,1554.22
+2026-11-16,Paid Search,desktop,Search_Fitness_Generic,177,126,6,1604.78
+2026-11-16,Paid Search,tablet,Search_Fitness_Generic,16,9,1,249.34
+2026-11-16,Paid Search,mobile,Search_Lansare_Fitness,304,159,1,265.72
+2026-11-16,Paid Search,desktop,Search_Lansare_Fitness,88,62,2,420.86
+2026-11-16,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Fitness,681,284,3,749.62
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Fitness,144,85,3,535.41
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,0,0.00
+2026-11-16,Paid Social,mobile,ArenaSport_Retargeting,443,199,5,1172.00
+2026-11-16,Paid Social,desktop,ArenaSport_Retargeting,80,45,1,282.53
+2026-11-16,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-16,Email,mobile,(not set),707,474,15,3958.98
+2026-11-16,Email,desktop,(not set),288,252,7,1934.78
+2026-11-16,Email,tablet,(not set),19,14,0,0.00
+2026-11-16,Referral,mobile,(not set),266,152,5,1176.71
+2026-11-16,Referral,desktop,(not set),103,78,2,436.60
+2026-11-16,Referral,tablet,(not set),8,5,1,221.65
+2026-11-16,Cross-network,mobile,PMax_Fitness,765,385,5,894.73
+2026-11-16,Cross-network,desktop,PMax_Fitness,175,116,6,1273.62
+2026-11-16,Cross-network,tablet,PMax_Fitness,18,10,1,120.33
+2026-11-16,Organic Social,mobile,(not set),327,144,2,462.24
+2026-11-16,Organic Social,desktop,(not set),67,41,0,0.00
+2026-11-16,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-17,Organic Search,mobile,(not set),2118,1153,28,6331.28
+2026-11-17,Organic Search,desktop,(not set),549,393,10,2091.42
+2026-11-17,Organic Search,tablet,(not set),52,31,0,0.00
+2026-11-17,Direct,mobile,(not set),1096,651,12,2982.80
+2026-11-17,Direct,desktop,(not set),349,255,11,2984.59
+2026-11-17,Direct,tablet,(not set),29,18,1,199.14
+2026-11-17,Paid Search,mobile,ArenaSport_Brand_Search,314,178,7,1680.28
+2026-11-17,Paid Search,desktop,ArenaSport_Brand_Search,85,59,5,1135.73
+2026-11-17,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-17,Paid Search,mobile,Search_Fitness_Generic,588,334,9,2593.57
+2026-11-17,Paid Search,desktop,Search_Fitness_Generic,162,115,6,1681.47
+2026-11-17,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-17,Paid Search,mobile,Search_Lansare_Fitness,272,150,3,558.45
+2026-11-17,Paid Search,desktop,Search_Lansare_Fitness,82,61,2,378.15
+2026-11-17,Paid Search,tablet,Search_Lansare_Fitness,6,4,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Fitness,630,289,1,229.52
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Fitness,129,74,1,147.19
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-17,Paid Social,mobile,ArenaSport_Retargeting,456,196,4,814.69
+2026-11-17,Paid Social,desktop,ArenaSport_Retargeting,76,43,3,548.70
+2026-11-17,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-17,Email,mobile,(not set),593,395,11,2251.72
+2026-11-17,Email,desktop,(not set),257,217,7,1690.47
+2026-11-17,Email,tablet,(not set),20,15,0,0.00
+2026-11-17,Referral,mobile,(not set),300,171,3,593.28
+2026-11-17,Referral,desktop,(not set),98,71,0,0.00
+2026-11-17,Referral,tablet,(not set),8,5,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Fitness,636,320,7,1484.29
+2026-11-17,Cross-network,desktop,PMax_Fitness,149,96,4,1003.35
+2026-11-17,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-11-17,Organic Social,mobile,(not set),341,152,2,374.06
+2026-11-17,Organic Social,desktop,(not set),63,36,2,450.41
+2026-11-17,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-18,Organic Search,mobile,(not set),2097,1142,23,5152.15
+2026-11-18,Organic Search,desktop,(not set),670,498,17,4396.49
+2026-11-18,Organic Search,tablet,(not set),59,35,0,0.00
+2026-11-18,Direct,mobile,(not set),1158,656,10,2226.43
+2026-11-18,Direct,desktop,(not set),318,238,12,3183.80
+2026-11-18,Direct,tablet,(not set),29,18,0,0.00
+2026-11-18,Paid Search,mobile,ArenaSport_Brand_Search,308,172,8,1969.35
+2026-11-18,Paid Search,desktop,ArenaSport_Brand_Search,88,63,6,1471.41
+2026-11-18,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-18,Paid Search,mobile,Search_Fitness_Generic,644,369,11,2644.24
+2026-11-18,Paid Search,desktop,Search_Fitness_Generic,175,121,2,544.19
+2026-11-18,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-18,Paid Search,mobile,Search_Lansare_Fitness,238,132,4,876.58
+2026-11-18,Paid Search,desktop,Search_Lansare_Fitness,74,51,1,261.02
+2026-11-18,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Fitness,570,249,3,786.89
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Fitness,140,81,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-11-18,Paid Social,mobile,ArenaSport_Retargeting,388,182,1,334.40
+2026-11-18,Paid Social,desktop,ArenaSport_Retargeting,76,46,2,457.13
+2026-11-18,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-18,Email,mobile,(not set),575,374,13,3100.63
+2026-11-18,Email,desktop,(not set),221,178,5,1461.91
+2026-11-18,Email,tablet,(not set),18,13,0,0.00
+2026-11-18,Referral,mobile,(not set),275,157,3,681.82
+2026-11-18,Referral,desktop,(not set),88,64,0,0.00
+2026-11-18,Referral,tablet,(not set),8,5,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Fitness,669,350,7,1547.04
+2026-11-18,Cross-network,desktop,PMax_Fitness,160,108,2,572.39
+2026-11-18,Cross-network,tablet,PMax_Fitness,17,9,0,0.00
+2026-11-18,Organic Social,mobile,(not set),377,186,3,801.92
+2026-11-18,Organic Social,desktop,(not set),76,49,0,0.00
+2026-11-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-19,Organic Search,mobile,(not set),2037,1111,27,5763.76
+2026-11-19,Organic Search,desktop,(not set),569,419,10,2417.59
+2026-11-19,Organic Search,tablet,(not set),53,32,1,358.79
+2026-11-19,Direct,mobile,(not set),869,505,11,2461.78
+2026-11-19,Direct,desktop,(not set),334,242,8,2370.98
+2026-11-19,Direct,tablet,(not set),26,17,0,0.00
+2026-11-19,Paid Search,mobile,ArenaSport_Brand_Search,286,148,6,1325.10
+2026-11-19,Paid Search,desktop,ArenaSport_Brand_Search,85,59,4,1087.17
+2026-11-19,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-19,Paid Search,mobile,Search_Fitness_Generic,567,301,7,1680.88
+2026-11-19,Paid Search,desktop,Search_Fitness_Generic,171,122,4,1075.42
+2026-11-19,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-19,Paid Search,mobile,Search_Lansare_Fitness,252,141,3,829.88
+2026-11-19,Paid Search,desktop,Search_Lansare_Fitness,79,55,1,187.50
+2026-11-19,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Fitness,596,256,6,1223.84
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Fitness,127,74,1,168.45
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-19,Paid Social,mobile,ArenaSport_Retargeting,427,194,8,1675.20
+2026-11-19,Paid Social,desktop,ArenaSport_Retargeting,74,42,0,0.00
+2026-11-19,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-11-19,Email,mobile,(not set),643,440,10,2386.44
+2026-11-19,Email,desktop,(not set),230,198,5,1433.09
+2026-11-19,Email,tablet,(not set),18,12,0,0.00
+2026-11-19,Referral,mobile,(not set),267,141,3,535.92
+2026-11-19,Referral,desktop,(not set),95,68,2,636.14
+2026-11-19,Referral,tablet,(not set),7,4,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Fitness,630,309,6,1366.62
+2026-11-19,Cross-network,desktop,PMax_Fitness,150,102,3,865.40
+2026-11-19,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-11-19,Organic Social,mobile,(not set),353,170,3,739.39
+2026-11-19,Organic Social,desktop,(not set),67,42,1,216.83
+2026-11-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1753,1011,28,5953.75
+2026-11-20,Organic Search,desktop,(not set),535,385,16,4481.62
+2026-11-20,Organic Search,tablet,(not set),52,33,3,754.87
+2026-11-20,Direct,mobile,(not set),998,560,10,2596.02
+2026-11-20,Direct,desktop,(not set),303,232,8,2598.57
+2026-11-20,Direct,tablet,(not set),24,15,0,0.00
+2026-11-20,Paid Search,mobile,ArenaSport_Brand_Search,275,152,6,1431.97
+2026-11-20,Paid Search,desktop,ArenaSport_Brand_Search,86,59,1,242.39
+2026-11-20,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-20,Paid Search,mobile,Search_Fitness_Generic,593,322,7,1542.89
+2026-11-20,Paid Search,desktop,Search_Fitness_Generic,144,100,5,1073.68
+2026-11-20,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-20,Paid Search,mobile,Search_Lansare_Fitness,258,136,2,464.79
+2026-11-20,Paid Search,desktop,Search_Lansare_Fitness,70,52,0,0.00
+2026-11-20,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Fitness,499,214,4,856.46
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Fitness,118,70,4,872.92
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-11-20,Paid Social,mobile,ArenaSport_Retargeting,378,166,2,570.81
+2026-11-20,Paid Social,desktop,ArenaSport_Retargeting,75,43,0,0.00
+2026-11-20,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-11-20,Email,mobile,(not set),625,405,7,1603.39
+2026-11-20,Email,desktop,(not set),205,173,3,689.07
+2026-11-20,Email,tablet,(not set),20,15,0,0.00
+2026-11-20,Referral,mobile,(not set),220,121,5,1078.34
+2026-11-20,Referral,desktop,(not set),91,66,3,568.58
+2026-11-20,Referral,tablet,(not set),6,3,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Fitness,617,311,4,1053.39
+2026-11-20,Cross-network,desktop,PMax_Fitness,138,93,2,317.46
+2026-11-20,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-20,Organic Social,mobile,(not set),349,163,1,256.80
+2026-11-20,Organic Social,desktop,(not set),57,34,0,0.00
+2026-11-20,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1985,1104,34,7832.99
+2026-11-21,Organic Search,desktop,(not set),517,362,2,487.39
+2026-11-21,Organic Search,tablet,(not set),51,31,0,0.00
+2026-11-21,Direct,mobile,(not set),1071,633,14,3527.42
+2026-11-21,Direct,desktop,(not set),333,260,12,3521.19
+2026-11-21,Direct,tablet,(not set),29,18,1,212.95
+2026-11-21,Paid Search,mobile,ArenaSport_Brand_Search,291,154,4,800.54
+2026-11-21,Paid Search,desktop,ArenaSport_Brand_Search,70,52,7,1819.43
+2026-11-21,Paid Search,tablet,ArenaSport_Brand_Search,7,4,0,0.00
+2026-11-21,Paid Search,mobile,Search_Fitness_Generic,534,289,7,1338.87
+2026-11-21,Paid Search,desktop,Search_Fitness_Generic,180,127,7,1702.78
+2026-11-21,Paid Search,tablet,Search_Fitness_Generic,13,7,1,222.13
+2026-11-21,Paid Search,mobile,Search_Lansare_Fitness,232,126,4,957.36
+2026-11-21,Paid Search,desktop,Search_Lansare_Fitness,66,47,0,0.00
+2026-11-21,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Fitness,601,270,2,442.66
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Fitness,109,64,1,272.68
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-21,Paid Social,mobile,ArenaSport_Retargeting,370,169,3,648.31
+2026-11-21,Paid Social,desktop,ArenaSport_Retargeting,62,37,1,329.86
+2026-11-21,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-21,Email,mobile,(not set),492,307,9,2168.65
+2026-11-21,Email,desktop,(not set),222,192,7,1979.96
+2026-11-21,Email,tablet,(not set),18,13,1,302.04
+2026-11-21,Referral,mobile,(not set),249,136,2,447.57
+2026-11-21,Referral,desktop,(not set),99,74,3,840.53
+2026-11-21,Referral,tablet,(not set),7,4,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Fitness,694,347,11,2474.08
+2026-11-21,Cross-network,desktop,PMax_Fitness,157,100,1,340.75
+2026-11-21,Cross-network,tablet,PMax_Fitness,17,10,0,0.00
+2026-11-21,Organic Social,mobile,(not set),310,146,1,247.65
+2026-11-21,Organic Social,desktop,(not set),58,36,0,0.00
+2026-11-21,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-22,Organic Search,mobile,(not set),2290,1243,39,8624.12
+2026-11-22,Organic Search,desktop,(not set),662,463,14,3725.98
+2026-11-22,Organic Search,tablet,(not set),54,31,2,393.29
+2026-11-22,Direct,mobile,(not set),1089,644,12,3121.00
+2026-11-22,Direct,desktop,(not set),333,265,4,1092.75
+2026-11-22,Direct,tablet,(not set),33,20,0,0.00
+2026-11-22,Paid Search,mobile,ArenaSport_Brand_Search,311,169,7,1485.56
+2026-11-22,Paid Search,desktop,ArenaSport_Brand_Search,97,68,9,2334.11
+2026-11-22,Paid Search,tablet,ArenaSport_Brand_Search,9,5,2,453.71
+2026-11-22,Paid Search,mobile,Search_Fitness_Generic,670,344,11,2493.65
+2026-11-22,Paid Search,desktop,Search_Fitness_Generic,175,124,4,1062.44
+2026-11-22,Paid Search,tablet,Search_Fitness_Generic,18,10,1,216.56
+2026-11-22,Paid Search,mobile,Search_Lansare_Fitness,264,143,1,190.69
+2026-11-22,Paid Search,desktop,Search_Lansare_Fitness,90,62,3,752.57
+2026-11-22,Paid Search,tablet,Search_Lansare_Fitness,8,5,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Fitness,584,256,1,132.63
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Fitness,125,74,4,855.65
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,1,189.17
+2026-11-22,Paid Social,mobile,ArenaSport_Retargeting,440,196,5,939.03
+2026-11-22,Paid Social,desktop,ArenaSport_Retargeting,90,50,3,686.92
+2026-11-22,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-22,Email,mobile,(not set),606,375,12,2936.73
+2026-11-22,Email,desktop,(not set),295,255,9,2331.92
+2026-11-22,Email,tablet,(not set),20,14,0,0.00
+2026-11-22,Referral,mobile,(not set),299,165,3,834.68
+2026-11-22,Referral,desktop,(not set),109,78,3,744.76
+2026-11-22,Referral,tablet,(not set),9,5,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Fitness,695,336,13,2973.50
+2026-11-22,Cross-network,desktop,PMax_Fitness,183,122,0,0.00
+2026-11-22,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-11-22,Organic Social,mobile,(not set),343,153,3,611.42
+2026-11-22,Organic Social,desktop,(not set),74,47,0,0.00
+2026-11-22,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-23,Organic Search,mobile,(not set),2144,1168,30,6620.24
+2026-11-23,Organic Search,desktop,(not set),631,442,15,4258.23
+2026-11-23,Organic Search,tablet,(not set),59,37,3,891.16
+2026-11-23,Direct,mobile,(not set),1024,595,9,2211.67
+2026-11-23,Direct,desktop,(not set),321,245,12,3401.04
+2026-11-23,Direct,tablet,(not set),31,19,1,214.67
+2026-11-23,Paid Search,mobile,ArenaSport_Brand_Search,320,174,9,1979.73
+2026-11-23,Paid Search,desktop,ArenaSport_Brand_Search,82,57,3,670.94
+2026-11-23,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-23,Paid Search,mobile,Search_Fitness_Generic,600,316,7,1590.06
+2026-11-23,Paid Search,desktop,Search_Fitness_Generic,171,123,1,266.12
+2026-11-23,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-11-23,Paid Search,mobile,Search_Lansare_Fitness,269,140,4,949.71
+2026-11-23,Paid Search,desktop,Search_Lansare_Fitness,77,56,2,463.42
+2026-11-23,Paid Search,tablet,Search_Lansare_Fitness,8,5,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Fitness,645,288,3,616.94
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Fitness,113,66,1,208.68
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-23,Paid Social,mobile,ArenaSport_Retargeting,439,192,5,934.42
+2026-11-23,Paid Social,desktop,ArenaSport_Retargeting,95,53,1,224.15
+2026-11-23,Paid Social,tablet,ArenaSport_Retargeting,7,3,0,0.00
+2026-11-23,Email,mobile,(not set),567,378,15,3791.59
+2026-11-23,Email,desktop,(not set),273,241,11,3270.12
+2026-11-23,Email,tablet,(not set),19,14,0,0.00
+2026-11-23,Referral,mobile,(not set),274,144,2,430.60
+2026-11-23,Referral,desktop,(not set),118,82,1,171.68
+2026-11-23,Referral,tablet,(not set),8,5,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Fitness,729,381,6,1181.89
+2026-11-23,Cross-network,desktop,PMax_Fitness,181,122,3,833.45
+2026-11-23,Cross-network,tablet,PMax_Fitness,15,9,0,0.00
+2026-11-23,Organic Social,mobile,(not set),337,148,2,358.09
+2026-11-23,Organic Social,desktop,(not set),77,45,1,214.68
+2026-11-23,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-24,Organic Search,mobile,(not set),2022,1162,27,5740.50
+2026-11-24,Organic Search,desktop,(not set),599,430,19,5007.46
+2026-11-24,Organic Search,tablet,(not set),62,37,0,0.00
+2026-11-24,Direct,mobile,(not set),1141,663,22,5591.79
+2026-11-24,Direct,desktop,(not set),321,246,8,2387.04
+2026-11-24,Direct,tablet,(not set),32,20,0,0.00
+2026-11-24,Paid Search,mobile,ArenaSport_Brand_Search,297,160,4,912.23
+2026-11-24,Paid Search,desktop,ArenaSport_Brand_Search,96,67,4,947.44
+2026-11-24,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-24,Paid Search,mobile,Search_Fitness_Generic,553,298,6,1315.79
+2026-11-24,Paid Search,desktop,Search_Fitness_Generic,173,123,6,1707.56
+2026-11-24,Paid Search,tablet,Search_Fitness_Generic,17,10,0,0.00
+2026-11-24,Paid Search,mobile,Search_Lansare_Fitness,260,138,5,1368.25
+2026-11-24,Paid Search,desktop,Search_Lansare_Fitness,86,61,3,764.04
+2026-11-24,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Fitness,543,231,1,178.35
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Fitness,138,76,1,340.47
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,0,0.00
+2026-11-24,Paid Social,mobile,ArenaSport_Retargeting,380,165,2,367.11
+2026-11-24,Paid Social,desktop,ArenaSport_Retargeting,87,52,3,820.62
+2026-11-24,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-24,Email,mobile,(not set),691,463,10,2358.23
+2026-11-24,Email,desktop,(not set),240,217,5,1342.72
+2026-11-24,Email,tablet,(not set),18,13,0,0.00
+2026-11-24,Referral,mobile,(not set),279,162,3,833.01
+2026-11-24,Referral,desktop,(not set),87,63,0,0.00
+2026-11-24,Referral,tablet,(not set),8,5,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Fitness,618,319,5,910.55
+2026-11-24,Cross-network,desktop,PMax_Fitness,172,110,2,720.76
+2026-11-24,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-24,Organic Social,mobile,(not set),335,150,2,374.94
+2026-11-24,Organic Social,desktop,(not set),71,44,2,429.36
+2026-11-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,Organic Search,mobile,(not set),2218,1223,30,7326.80
+2026-11-25,Organic Search,desktop,(not set),571,410,14,3567.19
+2026-11-25,Organic Search,tablet,(not set),52,31,0,0.00
+2026-11-25,Direct,mobile,(not set),1134,655,13,2849.38
+2026-11-25,Direct,desktop,(not set),379,281,12,2703.63
+2026-11-25,Direct,tablet,(not set),29,19,0,0.00
+2026-11-25,Paid Search,mobile,ArenaSport_Brand_Search,306,169,8,1887.28
+2026-11-25,Paid Search,desktop,ArenaSport_Brand_Search,96,68,4,1226.66
+2026-11-25,Paid Search,tablet,ArenaSport_Brand_Search,9,6,0,0.00
+2026-11-25,Paid Search,mobile,Search_Fitness_Generic,576,296,4,740.51
+2026-11-25,Paid Search,desktop,Search_Fitness_Generic,167,125,1,157.46
+2026-11-25,Paid Search,tablet,Search_Fitness_Generic,14,8,1,321.05
+2026-11-25,Paid Search,mobile,Search_Lansare_Fitness,235,125,4,829.11
+2026-11-25,Paid Search,desktop,Search_Lansare_Fitness,78,55,2,406.34
+2026-11-25,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Fitness,625,280,3,687.50
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Fitness,124,71,3,686.15
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Fitness,13,6,0,0.00
+2026-11-25,Paid Social,mobile,ArenaSport_Retargeting,386,174,5,1123.27
+2026-11-25,Paid Social,desktop,ArenaSport_Retargeting,74,42,1,266.36
+2026-11-25,Paid Social,tablet,ArenaSport_Retargeting,8,4,0,0.00
+2026-11-25,Email,mobile,(not set),553,376,10,2426.35
+2026-11-25,Email,desktop,(not set),237,201,11,3115.76
+2026-11-25,Email,tablet,(not set),16,12,1,229.45
+2026-11-25,Referral,mobile,(not set),288,165,4,829.10
+2026-11-25,Referral,desktop,(not set),97,70,1,293.71
+2026-11-25,Referral,tablet,(not set),8,5,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Fitness,758,387,7,1513.72
+2026-11-25,Cross-network,desktop,PMax_Fitness,140,97,4,1117.68
+2026-11-25,Cross-network,tablet,PMax_Fitness,15,8,0,0.00
+2026-11-25,Organic Social,mobile,(not set),350,163,1,204.38
+2026-11-25,Organic Social,desktop,(not set),68,42,0,0.00
+2026-11-25,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-26,Organic Search,mobile,(not set),2327,1278,24,5931.70
+2026-11-26,Organic Search,desktop,(not set),574,404,10,2376.48
+2026-11-26,Organic Search,tablet,(not set),53,32,1,225.17
+2026-11-26,Direct,mobile,(not set),979,557,16,3226.89
+2026-11-26,Direct,desktop,(not set),338,249,5,1254.95
+2026-11-26,Direct,tablet,(not set),27,16,1,350.47
+2026-11-26,Paid Search,mobile,ArenaSport_Brand_Search,300,159,6,1568.38
+2026-11-26,Paid Search,desktop,ArenaSport_Brand_Search,81,57,9,2298.85
+2026-11-26,Paid Search,tablet,ArenaSport_Brand_Search,9,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Fitness_Generic,571,295,8,1455.25
+2026-11-26,Paid Search,desktop,Search_Fitness_Generic,161,119,5,1209.44
+2026-11-26,Paid Search,tablet,Search_Fitness_Generic,15,9,0,0.00
+2026-11-26,Paid Search,mobile,Search_Lansare_Fitness,263,132,0,0.00
+2026-11-26,Paid Search,desktop,Search_Lansare_Fitness,75,50,2,446.86
+2026-11-26,Paid Search,tablet,Search_Lansare_Fitness,7,4,1,208.91
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Fitness,590,252,3,711.70
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Fitness,134,80,0,0.00
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-11-26,Paid Social,mobile,ArenaSport_Retargeting,381,166,0,0.00
+2026-11-26,Paid Social,desktop,ArenaSport_Retargeting,84,50,2,365.69
+2026-11-26,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-26,Email,mobile,(not set),601,381,9,2449.60
+2026-11-26,Email,desktop,(not set),226,187,8,2161.89
+2026-11-26,Email,tablet,(not set),19,14,0,0.00
+2026-11-26,Referral,mobile,(not set),250,134,4,891.14
+2026-11-26,Referral,desktop,(not set),89,66,3,682.29
+2026-11-26,Referral,tablet,(not set),7,4,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Fitness,615,297,6,1199.44
+2026-11-26,Cross-network,desktop,PMax_Fitness,173,113,2,494.62
+2026-11-26,Cross-network,tablet,PMax_Fitness,16,9,0,0.00
+2026-11-26,Organic Social,mobile,(not set),289,139,1,303.01
+2026-11-26,Organic Social,desktop,(not set),65,41,0,0.00
+2026-11-26,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-27,Organic Search,mobile,(not set),2005,1095,36,7827.96
+2026-11-27,Organic Search,desktop,(not set),581,430,13,4015.32
+2026-11-27,Organic Search,tablet,(not set),46,29,2,332.95
+2026-11-27,Direct,mobile,(not set),1136,643,24,6089.34
+2026-11-27,Direct,desktop,(not set),331,243,10,2734.09
+2026-11-27,Direct,tablet,(not set),26,16,1,268.95
+2026-11-27,Paid Search,mobile,ArenaSport_Brand_Search,291,158,12,2665.45
+2026-11-27,Paid Search,desktop,ArenaSport_Brand_Search,77,52,3,906.32
+2026-11-27,Paid Search,tablet,ArenaSport_Brand_Search,8,5,2,489.42
+2026-11-27,Paid Search,mobile,Search_Fitness_Generic,561,321,4,1023.33
+2026-11-27,Paid Search,desktop,Search_Fitness_Generic,187,134,5,1279.47
+2026-11-27,Paid Search,tablet,Search_Fitness_Generic,14,8,0,0.00
+2026-11-27,Paid Search,mobile,Search_Lansare_Fitness,251,143,7,1802.51
+2026-11-27,Paid Search,desktop,Search_Lansare_Fitness,75,53,3,672.79
+2026-11-27,Paid Search,tablet,Search_Lansare_Fitness,6,4,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Fitness,626,296,2,355.37
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Fitness,109,64,1,223.66
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Fitness,11,5,0,0.00
+2026-11-27,Paid Social,mobile,ArenaSport_Retargeting,325,141,5,933.78
+2026-11-27,Paid Social,desktop,ArenaSport_Retargeting,80,47,1,170.73
+2026-11-27,Paid Social,tablet,ArenaSport_Retargeting,8,4,1,206.03
+2026-11-27,Email,mobile,(not set),589,353,8,1744.51
+2026-11-27,Email,desktop,(not set),217,188,9,2333.70
+2026-11-27,Email,tablet,(not set),17,12,1,341.70
+2026-11-27,Referral,mobile,(not set),210,122,2,305.66
+2026-11-27,Referral,desktop,(not set),100,73,1,270.83
+2026-11-27,Referral,tablet,(not set),8,5,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Fitness,684,339,3,499.89
+2026-11-27,Cross-network,desktop,PMax_Fitness,167,110,2,393.45
+2026-11-27,Cross-network,tablet,PMax_Fitness,14,7,0,0.00
+2026-11-27,Organic Social,mobile,(not set),307,136,2,368.23
+2026-11-27,Organic Social,desktop,(not set),59,36,0,0.00
+2026-11-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-28,Organic Search,mobile,(not set),1983,1084,26,6560.88
+2026-11-28,Organic Search,desktop,(not set),534,401,12,3413.28
+2026-11-28,Organic Search,tablet,(not set),45,28,1,198.45
+2026-11-28,Direct,mobile,(not set),963,542,9,2053.94
+2026-11-28,Direct,desktop,(not set),309,236,4,1282.84
+2026-11-28,Direct,tablet,(not set),29,19,0,0.00
+2026-11-28,Paid Search,mobile,ArenaSport_Brand_Search,290,160,3,494.75
+2026-11-28,Paid Search,desktop,ArenaSport_Brand_Search,90,63,2,469.37
+2026-11-28,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-28,Paid Search,mobile,Search_Fitness_Generic,489,256,6,1443.59
+2026-11-28,Paid Search,desktop,Search_Fitness_Generic,151,107,2,442.23
+2026-11-28,Paid Search,tablet,Search_Fitness_Generic,14,8,1,177.12
+2026-11-28,Paid Search,mobile,Search_Lansare_Fitness,228,126,4,764.10
+2026-11-28,Paid Search,desktop,Search_Lansare_Fitness,74,52,1,279.87
+2026-11-28,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Fitness,643,276,1,188.78
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Fitness,102,57,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Fitness,12,6,0,0.00
+2026-11-28,Paid Social,mobile,ArenaSport_Retargeting,349,154,2,648.34
+2026-11-28,Paid Social,desktop,ArenaSport_Retargeting,78,46,1,367.68
+2026-11-28,Paid Social,tablet,ArenaSport_Retargeting,9,4,0,0.00
+2026-11-28,Email,mobile,(not set),581,390,4,960.27
+2026-11-28,Email,desktop,(not set),218,198,5,1263.56
+2026-11-28,Email,tablet,(not set),17,12,0,0.00
+2026-11-28,Referral,mobile,(not set),232,125,1,342.89
+2026-11-28,Referral,desktop,(not set),93,68,4,818.55
+2026-11-28,Referral,tablet,(not set),8,5,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Fitness,637,325,6,1249.48
+2026-11-28,Cross-network,desktop,PMax_Fitness,136,85,0,0.00
+2026-11-28,Cross-network,tablet,PMax_Fitness,14,8,0,0.00
+2026-11-28,Organic Social,mobile,(not set),269,126,1,217.02
+2026-11-28,Organic Social,desktop,(not set),66,40,0,0.00
+2026-11-28,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-29,Organic Search,mobile,(not set),2352,1260,20,4802.83
+2026-11-29,Organic Search,desktop,(not set),642,453,14,3878.30
+2026-11-29,Organic Search,tablet,(not set),60,34,1,176.30
+2026-11-29,Direct,mobile,(not set),1139,646,14,3141.47
+2026-11-29,Direct,desktop,(not set),377,288,6,1522.39
+2026-11-29,Direct,tablet,(not set),32,20,0,0.00
+2026-11-29,Paid Search,mobile,ArenaSport_Brand_Search,281,148,6,1237.37
+2026-11-29,Paid Search,desktop,ArenaSport_Brand_Search,93,63,8,2344.34
+2026-11-29,Paid Search,tablet,ArenaSport_Brand_Search,8,5,0,0.00
+2026-11-29,Paid Search,mobile,Search_Fitness_Generic,652,338,8,1610.90
+2026-11-29,Paid Search,desktop,Search_Fitness_Generic,201,139,7,1849.86
+2026-11-29,Paid Search,tablet,Search_Fitness_Generic,16,10,0,0.00
+2026-11-29,Paid Search,mobile,Search_Lansare_Fitness,301,157,6,1418.09
+2026-11-29,Paid Search,desktop,Search_Lansare_Fitness,82,53,1,306.44
+2026-11-29,Paid Search,tablet,Search_Lansare_Fitness,8,5,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Fitness,604,262,1,204.80
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Fitness,128,72,2,507.44
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Fitness,15,7,0,0.00
+2026-11-29,Paid Social,mobile,ArenaSport_Retargeting,443,190,3,627.88
+2026-11-29,Paid Social,desktop,ArenaSport_Retargeting,86,50,1,371.20
+2026-11-29,Paid Social,tablet,ArenaSport_Retargeting,11,5,0,0.00
+2026-11-29,Email,mobile,(not set),685,442,10,2220.49
+2026-11-29,Email,desktop,(not set),248,206,10,2842.47
+2026-11-29,Email,tablet,(not set),20,15,1,235.68
+2026-11-29,Referral,mobile,(not set),293,162,5,1255.92
+2026-11-29,Referral,desktop,(not set),104,74,3,745.55
+2026-11-29,Referral,tablet,(not set),8,5,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Fitness,739,378,4,836.80
+2026-11-29,Cross-network,desktop,PMax_Fitness,212,145,2,548.77
+2026-11-29,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-11-29,Organic Social,mobile,(not set),368,173,3,661.71
+2026-11-29,Organic Social,desktop,(not set),73,46,0,0.00
+2026-11-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-30,Organic Search,mobile,(not set),2123,1114,21,4780.82
+2026-11-30,Organic Search,desktop,(not set),687,484,13,3586.72
+2026-11-30,Organic Search,tablet,(not set),58,34,2,811.34
+2026-11-30,Direct,mobile,(not set),995,531,14,3227.88
+2026-11-30,Direct,desktop,(not set),328,246,9,2203.94
+2026-11-30,Direct,tablet,(not set),32,21,1,175.62
+2026-11-30,Paid Search,mobile,ArenaSport_Brand_Search,330,176,3,468.94
+2026-11-30,Paid Search,desktop,ArenaSport_Brand_Search,95,65,4,1339.15
+2026-11-30,Paid Search,tablet,ArenaSport_Brand_Search,8,4,0,0.00
+2026-11-30,Paid Search,mobile,Search_Fitness_Generic,594,331,3,625.53
+2026-11-30,Paid Search,desktop,Search_Fitness_Generic,182,129,3,845.97
+2026-11-30,Paid Search,tablet,Search_Fitness_Generic,15,9,1,231.07
+2026-11-30,Paid Search,mobile,Search_Lansare_Fitness,269,145,4,960.10
+2026-11-30,Paid Search,desktop,Search_Lansare_Fitness,79,55,3,666.26
+2026-11-30,Paid Search,tablet,Search_Lansare_Fitness,7,4,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Fitness,619,270,2,468.91
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Fitness,120,68,3,649.66
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Fitness,14,7,0,0.00
+2026-11-30,Paid Social,mobile,ArenaSport_Retargeting,403,170,1,256.76
+2026-11-30,Paid Social,desktop,ArenaSport_Retargeting,76,42,1,144.12
+2026-11-30,Paid Social,tablet,ArenaSport_Retargeting,10,5,0,0.00
+2026-11-30,Email,mobile,(not set),617,420,12,2950.01
+2026-11-30,Email,desktop,(not set),221,205,11,3266.13
+2026-11-30,Email,tablet,(not set),19,14,0,0.00
+2026-11-30,Referral,mobile,(not set),285,158,3,761.84
+2026-11-30,Referral,desktop,(not set),112,84,4,1162.17
+2026-11-30,Referral,tablet,(not set),9,5,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Fitness,688,352,4,771.94
+2026-11-30,Cross-network,desktop,PMax_Fitness,163,104,9,2293.44
+2026-11-30,Cross-network,tablet,PMax_Fitness,18,10,0,0.00
+2026-11-30,Organic Social,mobile,(not set),351,161,2,482.54
+2026-11-30,Organic Social,desktop,(not set),75,45,0,0.00
+2026-11-30,Organic Social,tablet,(not set),8,4,0,0.00

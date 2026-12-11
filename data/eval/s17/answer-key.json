@@ -1,0 +1,34 @@
+[
+  {
+    "id": "P1",
+    "kind": "device_cr_drop",
+    "label": "Rata de conversie pe mobil scade din 15 noiembrie",
+    "factIds": [
+      "anomaly.mobile-cr-drop",
+      "anomaly.mobile-cr-drop.revenue-at-risk",
+      "anomaly.mobile-cr-drop.before",
+      "anomaly.mobile-cr-drop.after",
+      "anomaly.mobile-cr-drop.pp",
+      "device.mobile.cr.delta",
+      "device.mobile.cr.delta-rel"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "tracking_gap",
+    "label": "Măsurarea se oprește: zile fără evenimente cheie (21 noiembrie)",
+    "factIds": [
+      "anomaly.zero-key-events",
+      "anomaly.zero-key-events.sessions"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "channel_traffic_drop",
+    "label": "Sesiunile din canalul E-mail scad față de octombrie",
+    "factIds": [
+      "channel.email.sessions.delta",
+      "channel.email.revenue.delta"
+    ]
+  }
+]

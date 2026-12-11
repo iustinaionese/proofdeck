@@ -1,0 +1,1831 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),2061,1042,43,8810.11
+2026-10-01,Organic Search,desktop,(not set),1164,805,57,13008.44
+2026-10-01,Organic Search,tablet,(not set),60,35,3,533.10
+2026-10-01,Direct,mobile,(not set),1409,756,29,6149.64
+2026-10-01,Direct,desktop,(not set),563,402,25,6363.91
+2026-10-01,Direct,tablet,(not set),42,27,0,0.00
+2026-10-01,Paid Search,mobile,CafeaAroma_Brand_Search,372,203,16,3089.17
+2026-10-01,Paid Search,desktop,CafeaAroma_Brand_Search,179,126,9,2051.25
+2026-10-01,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,1,257.55
+2026-10-01,Paid Search,mobile,Search_Espressoare_Generic,632,304,2,326.60
+2026-10-01,Paid Search,desktop,Search_Espressoare_Generic,329,226,16,3490.06
+2026-10-01,Paid Search,tablet,Search_Espressoare_Generic,18,11,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Espressoare,599,241,3,605.06
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Espressoare,195,113,6,1674.71
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Retargeting_Espressoare,390,156,2,527.71
+2026-10-01,Paid Social,desktop,Meta_Retargeting_Espressoare,142,82,4,806.28
+2026-10-01,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-10-01,Email,mobile,(not set),318,202,10,2099.01
+2026-10-01,Email,desktop,(not set),211,183,6,1323.73
+2026-10-01,Email,tablet,(not set),9,7,0,0.00
+2026-10-01,Referral,mobile,(not set),212,110,3,542.15
+2026-10-01,Referral,desktop,(not set),118,80,5,1022.14
+2026-10-01,Referral,tablet,(not set),7,4,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Espressoare,451,224,11,2273.19
+2026-10-01,Cross-network,desktop,PMax_Espressoare,211,135,7,1492.70
+2026-10-01,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-01,AI Assistant,mobile,(not set),31,21,0,0.00
+2026-10-01,AI Assistant,desktop,(not set),28,25,0,0.00
+2026-10-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1759,960,35,7249.49
+2026-10-02,Organic Search,desktop,(not set),964,675,33,7858.49
+2026-10-02,Organic Search,tablet,(not set),66,40,2,613.37
+2026-10-02,Direct,mobile,(not set),1133,642,28,5793.97
+2026-10-02,Direct,desktop,(not set),634,468,28,6797.13
+2026-10-02,Direct,tablet,(not set),34,21,1,140.20
+2026-10-02,Paid Search,mobile,CafeaAroma_Brand_Search,315,168,7,1348.84
+2026-10-02,Paid Search,desktop,CafeaAroma_Brand_Search,163,113,8,1960.90
+2026-10-02,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-02,Paid Search,mobile,Search_Espressoare_Generic,542,286,5,970.20
+2026-10-02,Paid Search,desktop,Search_Espressoare_Generic,265,173,7,1475.04
+2026-10-02,Paid Search,tablet,Search_Espressoare_Generic,17,10,2,443.48
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Espressoare,554,235,4,849.31
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Espressoare,190,105,3,803.17
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,3,704.81
+2026-10-02,Paid Social,mobile,Meta_Retargeting_Espressoare,320,137,7,1219.56
+2026-10-02,Paid Social,desktop,Meta_Retargeting_Espressoare,131,76,7,1375.74
+2026-10-02,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,1,190.22
+2026-10-02,Email,mobile,(not set),274,171,5,1165.96
+2026-10-02,Email,desktop,(not set),204,168,12,2948.08
+2026-10-02,Email,tablet,(not set),9,7,1,222.87
+2026-10-02,Referral,mobile,(not set),177,94,2,491.78
+2026-10-02,Referral,desktop,(not set),116,81,3,758.49
+2026-10-02,Referral,tablet,(not set),7,4,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Espressoare,437,219,5,1182.99
+2026-10-02,Cross-network,desktop,PMax_Espressoare,188,123,6,1484.77
+2026-10-02,Cross-network,tablet,PMax_Espressoare,11,6,0,0.00
+2026-10-02,AI Assistant,mobile,(not set),28,18,0,0.00
+2026-10-02,AI Assistant,desktop,(not set),21,19,0,0.00
+2026-10-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1748,952,26,5195.71
+2026-10-03,Organic Search,desktop,(not set),924,651,35,8592.56
+2026-10-03,Organic Search,tablet,(not set),53,31,2,527.47
+2026-10-03,Direct,mobile,(not set),1062,583,30,6360.01
+2026-10-03,Direct,desktop,(not set),665,471,24,6207.08
+2026-10-03,Direct,tablet,(not set),37,24,1,262.55
+2026-10-03,Paid Search,mobile,CafeaAroma_Brand_Search,314,165,9,1768.88
+2026-10-03,Paid Search,desktop,CafeaAroma_Brand_Search,164,109,11,2613.33
+2026-10-03,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-03,Paid Search,mobile,Search_Espressoare_Generic,540,289,6,1030.44
+2026-10-03,Paid Search,desktop,Search_Espressoare_Generic,305,212,13,2973.95
+2026-10-03,Paid Search,tablet,Search_Espressoare_Generic,17,10,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Espressoare,507,204,6,1258.52
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Espressoare,199,115,5,784.93
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Espressoare,12,6,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Retargeting_Espressoare,367,163,5,736.85
+2026-10-03,Paid Social,desktop,Meta_Retargeting_Espressoare,145,82,7,1574.33
+2026-10-03,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,0,0.00
+2026-10-03,Email,mobile,(not set),259,167,2,435.01
+2026-10-03,Email,desktop,(not set),176,147,11,2692.67
+2026-10-03,Email,tablet,(not set),10,7,0,0.00
+2026-10-03,Referral,mobile,(not set),172,88,3,471.48
+2026-10-03,Referral,desktop,(not set),104,72,2,551.08
+2026-10-03,Referral,tablet,(not set),6,3,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Espressoare,422,203,6,973.93
+2026-10-03,Cross-network,desktop,PMax_Espressoare,163,110,6,1456.89
+2026-10-03,Cross-network,tablet,PMax_Espressoare,12,7,1,245.16
+2026-10-03,AI Assistant,mobile,(not set),27,18,0,0.00
+2026-10-03,AI Assistant,desktop,(not set),23,21,3,774.47
+2026-10-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1900,961,30,5389.44
+2026-10-04,Organic Search,desktop,(not set),1053,709,41,9298.80
+2026-10-04,Organic Search,tablet,(not set),65,40,1,178.43
+2026-10-04,Direct,mobile,(not set),1187,666,25,5242.81
+2026-10-04,Direct,desktop,(not set),748,548,37,8817.11
+2026-10-04,Direct,tablet,(not set),40,25,2,409.50
+2026-10-04,Paid Search,mobile,CafeaAroma_Brand_Search,419,225,17,3723.18
+2026-10-04,Paid Search,desktop,CafeaAroma_Brand_Search,186,122,10,2205.29
+2026-10-04,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,369.03
+2026-10-04,Paid Search,mobile,Search_Espressoare_Generic,705,364,11,1811.06
+2026-10-04,Paid Search,desktop,Search_Espressoare_Generic,331,230,16,3800.58
+2026-10-04,Paid Search,tablet,Search_Espressoare_Generic,22,13,2,414.53
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Espressoare,662,288,3,417.70
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Espressoare,203,113,1,231.60
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Retargeting_Espressoare,415,178,11,2121.67
+2026-10-04,Paid Social,desktop,Meta_Retargeting_Espressoare,143,85,7,1650.14
+2026-10-04,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-10-04,Email,mobile,(not set),313,188,4,818.51
+2026-10-04,Email,desktop,(not set),212,184,14,3386.05
+2026-10-04,Email,tablet,(not set),13,9,0,0.00
+2026-10-04,Referral,mobile,(not set),214,112,5,966.32
+2026-10-04,Referral,desktop,(not set),130,94,10,2510.96
+2026-10-04,Referral,tablet,(not set),8,5,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Espressoare,531,264,5,996.71
+2026-10-04,Cross-network,desktop,PMax_Espressoare,218,147,7,1694.14
+2026-10-04,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-04,AI Assistant,mobile,(not set),38,26,1,280.10
+2026-10-04,AI Assistant,desktop,(not set),28,25,1,113.65
+2026-10-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1975,1029,41,7865.14
+2026-10-05,Organic Search,desktop,(not set),1076,739,43,10342.60
+2026-10-05,Organic Search,tablet,(not set),63,38,0,0.00
+2026-10-05,Direct,mobile,(not set),1337,741,30,6026.99
+2026-10-05,Direct,desktop,(not set),680,474,24,6051.72
+2026-10-05,Direct,tablet,(not set),41,26,1,176.56
+2026-10-05,Paid Search,mobile,CafeaAroma_Brand_Search,324,168,8,2060.72
+2026-10-05,Paid Search,desktop,CafeaAroma_Brand_Search,164,117,14,3614.27
+2026-10-05,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-10-05,Paid Search,mobile,Search_Espressoare_Generic,599,323,8,1462.15
+2026-10-05,Paid Search,desktop,Search_Espressoare_Generic,325,227,7,1453.69
+2026-10-05,Paid Search,tablet,Search_Espressoare_Generic,19,11,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Espressoare,658,270,6,970.92
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Espressoare,215,116,2,677.63
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Retargeting_Espressoare,380,155,10,2206.22
+2026-10-05,Paid Social,desktop,Meta_Retargeting_Espressoare,139,80,5,981.66
+2026-10-05,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-05,Email,mobile,(not set),321,211,12,2285.14
+2026-10-05,Email,desktop,(not set),239,199,6,1202.11
+2026-10-05,Email,tablet,(not set),11,8,0,0.00
+2026-10-05,Referral,mobile,(not set),210,112,0,0.00
+2026-10-05,Referral,desktop,(not set),115,83,6,1122.43
+2026-10-05,Referral,tablet,(not set),7,4,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Espressoare,560,291,3,515.26
+2026-10-05,Cross-network,desktop,PMax_Espressoare,200,129,4,924.09
+2026-10-05,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-05,AI Assistant,mobile,(not set),35,24,0,0.00
+2026-10-05,AI Assistant,desktop,(not set),26,22,3,747.26
+2026-10-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1931,980,42,8500.00
+2026-10-06,Organic Search,desktop,(not set),930,643,33,7825.17
+2026-10-06,Organic Search,tablet,(not set),54,32,2,362.54
+2026-10-06,Direct,mobile,(not set),1291,747,31,6820.90
+2026-10-06,Direct,desktop,(not set),695,537,28,7560.88
+2026-10-06,Direct,tablet,(not set),33,20,1,153.65
+2026-10-06,Paid Search,mobile,CafeaAroma_Brand_Search,336,174,13,2502.40
+2026-10-06,Paid Search,desktop,CafeaAroma_Brand_Search,158,107,17,4224.88
+2026-10-06,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-06,Paid Search,mobile,Search_Espressoare_Generic,603,310,8,1597.32
+2026-10-06,Paid Search,desktop,Search_Espressoare_Generic,326,231,13,2896.72
+2026-10-06,Paid Search,tablet,Search_Espressoare_Generic,19,12,1,178.40
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Espressoare,583,249,2,550.47
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Espressoare,203,120,3,648.71
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Retargeting_Espressoare,401,176,7,1339.36
+2026-10-06,Paid Social,desktop,Meta_Retargeting_Espressoare,142,82,6,1095.52
+2026-10-06,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,1,109.44
+2026-10-06,Email,mobile,(not set),329,210,10,1907.32
+2026-10-06,Email,desktop,(not set),242,201,8,1995.41
+2026-10-06,Email,tablet,(not set),11,8,1,238.39
+2026-10-06,Referral,mobile,(not set),177,92,3,676.42
+2026-10-06,Referral,desktop,(not set),108,79,3,759.80
+2026-10-06,Referral,tablet,(not set),7,4,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Espressoare,491,233,8,1745.01
+2026-10-06,Cross-network,desktop,PMax_Espressoare,205,124,3,668.67
+2026-10-06,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-06,AI Assistant,mobile,(not set),33,22,1,294.88
+2026-10-06,AI Assistant,desktop,(not set),23,19,2,471.37
+2026-10-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-07,Organic Search,mobile,(not set),2293,1191,38,7088.07
+2026-10-07,Organic Search,desktop,(not set),1078,775,32,7324.47
+2026-10-07,Organic Search,tablet,(not set),72,44,2,454.22
+2026-10-07,Direct,mobile,(not set),1248,697,36,7840.44
+2026-10-07,Direct,desktop,(not set),689,500,28,6794.84
+2026-10-07,Direct,tablet,(not set),42,25,3,663.41
+2026-10-07,Paid Search,mobile,CafeaAroma_Brand_Search,344,184,12,2366.73
+2026-10-07,Paid Search,desktop,CafeaAroma_Brand_Search,148,104,10,2238.91
+2026-10-07,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-10-07,Paid Search,mobile,Search_Espressoare_Generic,570,310,12,2338.21
+2026-10-07,Paid Search,desktop,Search_Espressoare_Generic,325,214,11,2476.02
+2026-10-07,Paid Search,tablet,Search_Espressoare_Generic,22,13,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Espressoare,581,241,5,1069.71
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Espressoare,173,102,4,994.33
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Retargeting_Espressoare,396,167,10,1887.97
+2026-10-07,Paid Social,desktop,Meta_Retargeting_Espressoare,124,71,3,476.54
+2026-10-07,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-07,Email,mobile,(not set),311,196,9,1988.71
+2026-10-07,Email,desktop,(not set),221,185,6,1879.31
+2026-10-07,Email,tablet,(not set),10,7,1,227.35
+2026-10-07,Referral,mobile,(not set),200,102,5,882.34
+2026-10-07,Referral,desktop,(not set),134,96,7,1368.88
+2026-10-07,Referral,tablet,(not set),7,4,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Espressoare,505,236,7,1290.85
+2026-10-07,Cross-network,desktop,PMax_Espressoare,211,140,9,2072.90
+2026-10-07,Cross-network,tablet,PMax_Espressoare,12,6,0,0.00
+2026-10-07,AI Assistant,mobile,(not set),33,22,2,414.58
+2026-10-07,AI Assistant,desktop,(not set),27,23,2,562.18
+2026-10-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-08,Organic Search,mobile,(not set),2058,1120,39,7765.76
+2026-10-08,Organic Search,desktop,(not set),1016,750,29,7302.50
+2026-10-08,Organic Search,tablet,(not set),54,31,0,0.00
+2026-10-08,Direct,mobile,(not set),1391,735,35,7121.28
+2026-10-08,Direct,desktop,(not set),681,516,33,8274.52
+2026-10-08,Direct,tablet,(not set),38,23,0,0.00
+2026-10-08,Paid Search,mobile,CafeaAroma_Brand_Search,354,187,17,3506.64
+2026-10-08,Paid Search,desktop,CafeaAroma_Brand_Search,161,109,10,2300.40
+2026-10-08,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,1,156.19
+2026-10-08,Paid Search,mobile,Search_Espressoare_Generic,677,351,7,1392.96
+2026-10-08,Paid Search,desktop,Search_Espressoare_Generic,305,203,15,2964.12
+2026-10-08,Paid Search,tablet,Search_Espressoare_Generic,19,11,2,536.19
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Espressoare,550,234,3,600.45
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Espressoare,226,126,1,185.79
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Espressoare,19,9,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Retargeting_Espressoare,396,172,8,1571.09
+2026-10-08,Paid Social,desktop,Meta_Retargeting_Espressoare,111,63,6,1111.44
+2026-10-08,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,1,141.86
+2026-10-08,Email,mobile,(not set),352,225,5,1036.92
+2026-10-08,Email,desktop,(not set),218,183,9,1974.86
+2026-10-08,Email,tablet,(not set),11,8,0,0.00
+2026-10-08,Referral,mobile,(not set),213,117,4,852.06
+2026-10-08,Referral,desktop,(not set),118,81,1,226.09
+2026-10-08,Referral,tablet,(not set),6,4,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Espressoare,457,234,10,1762.71
+2026-10-08,Cross-network,desktop,PMax_Espressoare,202,127,7,1220.23
+2026-10-08,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-08,AI Assistant,mobile,(not set),36,23,0,0.00
+2026-10-08,AI Assistant,desktop,(not set),26,23,1,180.81
+2026-10-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1882,987,45,9015.59
+2026-10-09,Organic Search,desktop,(not set),1064,738,45,10520.84
+2026-10-09,Organic Search,tablet,(not set),56,34,4,980.69
+2026-10-09,Direct,mobile,(not set),973,511,20,4839.46
+2026-10-09,Direct,desktop,(not set),630,491,27,6725.23
+2026-10-09,Direct,tablet,(not set),34,20,1,205.88
+2026-10-09,Paid Search,mobile,CafeaAroma_Brand_Search,307,154,12,2291.97
+2026-10-09,Paid Search,desktop,CafeaAroma_Brand_Search,160,109,11,2355.01
+2026-10-09,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,2,313.95
+2026-10-09,Paid Search,mobile,Search_Espressoare_Generic,607,316,8,1453.57
+2026-10-09,Paid Search,desktop,Search_Espressoare_Generic,274,193,5,1188.89
+2026-10-09,Paid Search,tablet,Search_Espressoare_Generic,19,11,1,285.12
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Espressoare,529,220,5,914.10
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Espressoare,173,96,6,1057.83
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Retargeting_Espressoare,390,174,7,1233.98
+2026-10-09,Paid Social,desktop,Meta_Retargeting_Espressoare,129,76,4,935.09
+2026-10-09,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-09,Email,mobile,(not set),300,187,9,2002.50
+2026-10-09,Email,desktop,(not set),217,182,9,2144.11
+2026-10-09,Email,tablet,(not set),9,6,1,260.07
+2026-10-09,Referral,mobile,(not set),212,111,4,572.54
+2026-10-09,Referral,desktop,(not set),114,78,4,724.31
+2026-10-09,Referral,tablet,(not set),6,4,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Espressoare,467,220,9,1591.40
+2026-10-09,Cross-network,desktop,PMax_Espressoare,205,138,11,2151.25
+2026-10-09,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-09,AI Assistant,mobile,(not set),30,20,1,338.21
+2026-10-09,AI Assistant,desktop,(not set),23,21,0,0.00
+2026-10-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1788,965,35,7532.52
+2026-10-10,Organic Search,desktop,(not set),877,618,44,9967.84
+2026-10-10,Organic Search,tablet,(not set),55,32,1,115.86
+2026-10-10,Direct,mobile,(not set),1236,696,29,5790.34
+2026-10-10,Direct,desktop,(not set),599,470,24,5434.16
+2026-10-10,Direct,tablet,(not set),41,27,1,188.74
+2026-10-10,Paid Search,mobile,CafeaAroma_Brand_Search,353,180,14,2376.68
+2026-10-10,Paid Search,desktop,CafeaAroma_Brand_Search,142,97,16,3916.97
+2026-10-10,Paid Search,tablet,CafeaAroma_Brand_Search,8,5,0,0.00
+2026-10-10,Paid Search,mobile,Search_Espressoare_Generic,615,320,8,1561.18
+2026-10-10,Paid Search,desktop,Search_Espressoare_Generic,304,215,7,1419.43
+2026-10-10,Paid Search,tablet,Search_Espressoare_Generic,20,12,1,168.44
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Espressoare,513,222,1,193.65
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Espressoare,200,121,6,1313.16
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Retargeting_Espressoare,390,176,4,791.99
+2026-10-10,Paid Social,desktop,Meta_Retargeting_Espressoare,119,66,3,815.38
+2026-10-10,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,0,0.00
+2026-10-10,Email,mobile,(not set),292,184,8,1770.18
+2026-10-10,Email,desktop,(not set),170,146,4,951.75
+2026-10-10,Email,tablet,(not set),10,7,0,0.00
+2026-10-10,Referral,mobile,(not set),183,95,2,406.62
+2026-10-10,Referral,desktop,(not set),117,81,2,643.59
+2026-10-10,Referral,tablet,(not set),6,4,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Espressoare,389,191,7,1457.11
+2026-10-10,Cross-network,desktop,PMax_Espressoare,176,115,3,646.82
+2026-10-10,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-10,AI Assistant,mobile,(not set),30,20,0,0.00
+2026-10-10,AI Assistant,desktop,(not set),25,21,1,208.00
+2026-10-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-11,Organic Search,mobile,(not set),2276,1201,38,7470.55
+2026-10-11,Organic Search,desktop,(not set),1032,754,37,8532.78
+2026-10-11,Organic Search,tablet,(not set),74,48,2,211.90
+2026-10-11,Direct,mobile,(not set),1348,750,39,8563.98
+2026-10-11,Direct,desktop,(not set),795,575,40,9540.82
+2026-10-11,Direct,tablet,(not set),43,26,1,515.29
+2026-10-11,Paid Search,mobile,CafeaAroma_Brand_Search,350,188,5,1087.80
+2026-10-11,Paid Search,desktop,CafeaAroma_Brand_Search,182,131,17,3994.63
+2026-10-11,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,0,0.00
+2026-10-11,Paid Search,mobile,Search_Espressoare_Generic,763,400,11,1925.17
+2026-10-11,Paid Search,desktop,Search_Espressoare_Generic,342,235,11,2457.06
+2026-10-11,Paid Search,tablet,Search_Espressoare_Generic,21,12,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Espressoare,674,285,3,548.00
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Espressoare,212,116,2,526.95
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Espressoare,18,9,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Retargeting_Espressoare,451,191,3,809.99
+2026-10-11,Paid Social,desktop,Meta_Retargeting_Espressoare,151,87,7,1569.00
+2026-10-11,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-10-11,Email,mobile,(not set),351,218,11,2597.80
+2026-10-11,Email,desktop,(not set),217,193,5,1179.03
+2026-10-11,Email,tablet,(not set),12,9,1,249.02
+2026-10-11,Referral,mobile,(not set),240,123,3,635.34
+2026-10-11,Referral,desktop,(not set),134,97,3,718.24
+2026-10-11,Referral,tablet,(not set),7,4,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Espressoare,516,248,10,1948.32
+2026-10-11,Cross-network,desktop,PMax_Espressoare,222,150,6,1405.80
+2026-10-11,Cross-network,tablet,PMax_Espressoare,15,8,0,0.00
+2026-10-11,AI Assistant,mobile,(not set),37,26,2,381.93
+2026-10-11,AI Assistant,desktop,(not set),25,22,0,0.00
+2026-10-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-12,Organic Search,mobile,(not set),2104,1147,23,4836.52
+2026-10-12,Organic Search,desktop,(not set),966,675,40,8787.95
+2026-10-12,Organic Search,tablet,(not set),57,34,0,0.00
+2026-10-12,Direct,mobile,(not set),1369,780,32,7203.14
+2026-10-12,Direct,desktop,(not set),625,461,31,8003.24
+2026-10-12,Direct,tablet,(not set),40,26,0,0.00
+2026-10-12,Paid Search,mobile,CafeaAroma_Brand_Search,375,191,10,1849.32
+2026-10-12,Paid Search,desktop,CafeaAroma_Brand_Search,171,113,22,4377.74
+2026-10-12,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,1,257.53
+2026-10-12,Paid Search,mobile,Search_Espressoare_Generic,588,280,7,1269.07
+2026-10-12,Paid Search,desktop,Search_Espressoare_Generic,300,217,9,2249.22
+2026-10-12,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Espressoare,617,260,3,411.45
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Espressoare,218,120,1,236.63
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Espressoare,15,8,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Retargeting_Espressoare,404,167,11,1785.22
+2026-10-12,Paid Social,desktop,Meta_Retargeting_Espressoare,145,79,4,1069.91
+2026-10-12,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-10-12,Email,mobile,(not set),339,219,9,2149.57
+2026-10-12,Email,desktop,(not set),227,193,10,3013.35
+2026-10-12,Email,tablet,(not set),12,9,0,0.00
+2026-10-12,Referral,mobile,(not set),216,112,2,253.28
+2026-10-12,Referral,desktop,(not set),126,90,4,1037.88
+2026-10-12,Referral,tablet,(not set),7,4,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Espressoare,524,264,10,2073.29
+2026-10-12,Cross-network,desktop,PMax_Espressoare,190,123,10,2828.41
+2026-10-12,Cross-network,tablet,PMax_Espressoare,17,9,0,0.00
+2026-10-12,AI Assistant,mobile,(not set),36,22,0,0.00
+2026-10-12,AI Assistant,desktop,(not set),27,24,1,333.01
+2026-10-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1904,985,59,12069.75
+2026-10-13,Organic Search,desktop,(not set),949,655,40,9130.71
+2026-10-13,Organic Search,tablet,(not set),59,37,2,578.39
+2026-10-13,Direct,mobile,(not set),1231,663,20,4208.34
+2026-10-13,Direct,desktop,(not set),682,522,29,7021.92
+2026-10-13,Direct,tablet,(not set),39,25,2,539.77
+2026-10-13,Paid Search,mobile,CafeaAroma_Brand_Search,350,193,12,2354.18
+2026-10-13,Paid Search,desktop,CafeaAroma_Brand_Search,151,106,19,4633.75
+2026-10-13,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,0,0.00
+2026-10-13,Paid Search,mobile,Search_Espressoare_Generic,638,335,9,1530.40
+2026-10-13,Paid Search,desktop,Search_Espressoare_Generic,303,207,5,1400.73
+2026-10-13,Paid Search,tablet,Search_Espressoare_Generic,18,11,1,180.10
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Espressoare,563,245,5,929.97
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Espressoare,222,129,5,1252.90
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Retargeting_Espressoare,445,193,7,1385.28
+2026-10-13,Paid Social,desktop,Meta_Retargeting_Espressoare,129,72,1,117.27
+2026-10-13,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,1,167.14
+2026-10-13,Email,mobile,(not set),306,189,6,1303.22
+2026-10-13,Email,desktop,(not set),238,207,15,4308.84
+2026-10-13,Email,tablet,(not set),11,8,1,249.34
+2026-10-13,Referral,mobile,(not set),199,105,2,467.65
+2026-10-13,Referral,desktop,(not set),125,82,1,186.28
+2026-10-13,Referral,tablet,(not set),8,5,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Espressoare,527,249,6,1272.09
+2026-10-13,Cross-network,desktop,PMax_Espressoare,224,139,1,244.44
+2026-10-13,Cross-network,tablet,PMax_Espressoare,12,7,0,0.00
+2026-10-13,AI Assistant,mobile,(not set),30,20,0,0.00
+2026-10-13,AI Assistant,desktop,(not set),27,24,0,0.00
+2026-10-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1990,1051,45,9692.49
+2026-10-14,Organic Search,desktop,(not set),924,671,38,9230.85
+2026-10-14,Organic Search,tablet,(not set),61,36,2,324.59
+2026-10-14,Direct,mobile,(not set),1256,701,26,5429.12
+2026-10-14,Direct,desktop,(not set),667,484,33,7950.50
+2026-10-14,Direct,tablet,(not set),40,26,1,192.46
+2026-10-14,Paid Search,mobile,CafeaAroma_Brand_Search,321,171,15,3323.61
+2026-10-14,Paid Search,desktop,CafeaAroma_Brand_Search,166,109,14,3384.49
+2026-10-14,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,163.34
+2026-10-14,Paid Search,mobile,Search_Espressoare_Generic,584,297,11,2051.46
+2026-10-14,Paid Search,desktop,Search_Espressoare_Generic,285,199,4,786.10
+2026-10-14,Paid Search,tablet,Search_Espressoare_Generic,20,12,1,288.92
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Espressoare,591,262,14,2842.20
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Espressoare,185,104,2,387.02
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Retargeting_Espressoare,447,191,6,1100.43
+2026-10-14,Paid Social,desktop,Meta_Retargeting_Espressoare,127,72,4,1043.94
+2026-10-14,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-10-14,Email,mobile,(not set),281,175,7,1641.36
+2026-10-14,Email,desktop,(not set),186,157,11,2834.95
+2026-10-14,Email,tablet,(not set),11,8,0,0.00
+2026-10-14,Referral,mobile,(not set),174,92,7,1301.51
+2026-10-14,Referral,desktop,(not set),134,94,1,184.71
+2026-10-14,Referral,tablet,(not set),7,4,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Espressoare,471,232,4,763.23
+2026-10-14,Cross-network,desktop,PMax_Espressoare,199,131,9,2210.79
+2026-10-14,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-14,AI Assistant,mobile,(not set),32,20,1,176.74
+2026-10-14,AI Assistant,desktop,(not set),27,24,2,541.11
+2026-10-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-15,Organic Search,mobile,(not set),2078,1115,42,8739.10
+2026-10-15,Organic Search,desktop,(not set),936,697,35,8399.32
+2026-10-15,Organic Search,tablet,(not set),57,35,2,507.57
+2026-10-15,Direct,mobile,(not set),1214,679,32,7369.21
+2026-10-15,Direct,desktop,(not set),696,503,29,6843.84
+2026-10-15,Direct,tablet,(not set),41,27,1,149.33
+2026-10-15,Paid Search,mobile,CafeaAroma_Brand_Search,341,180,14,2897.69
+2026-10-15,Paid Search,desktop,CafeaAroma_Brand_Search,177,118,14,3294.42
+2026-10-15,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-15,Paid Search,mobile,Search_Espressoare_Generic,577,294,7,1426.31
+2026-10-15,Paid Search,desktop,Search_Espressoare_Generic,295,202,13,2954.31
+2026-10-15,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Espressoare,566,247,3,519.40
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Espressoare,197,109,1,277.51
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Retargeting_Espressoare,431,175,8,1578.72
+2026-10-15,Paid Social,desktop,Meta_Retargeting_Espressoare,142,81,4,1028.12
+2026-10-15,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-15,Email,mobile,(not set),300,196,6,1319.29
+2026-10-15,Email,desktop,(not set),203,170,15,3838.35
+2026-10-15,Email,tablet,(not set),12,8,0,0.00
+2026-10-15,Referral,mobile,(not set),200,109,4,663.74
+2026-10-15,Referral,desktop,(not set),113,81,3,869.68
+2026-10-15,Referral,tablet,(not set),7,4,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Espressoare,461,236,11,2353.23
+2026-10-15,Cross-network,desktop,PMax_Espressoare,186,122,7,1417.45
+2026-10-15,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-15,AI Assistant,mobile,(not set),35,23,1,187.43
+2026-10-15,AI Assistant,desktop,(not set),29,25,1,213.09
+2026-10-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-16,Organic Search,mobile,(not set),2096,1044,30,6225.63
+2026-10-16,Organic Search,desktop,(not set),977,693,28,7089.43
+2026-10-16,Organic Search,tablet,(not set),68,40,3,691.49
+2026-10-16,Direct,mobile,(not set),1184,650,32,6685.25
+2026-10-16,Direct,desktop,(not set),594,427,24,5642.07
+2026-10-16,Direct,tablet,(not set),37,25,1,332.93
+2026-10-16,Paid Search,mobile,CafeaAroma_Brand_Search,302,150,13,2635.82
+2026-10-16,Paid Search,desktop,CafeaAroma_Brand_Search,155,104,12,2465.77
+2026-10-16,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,178.55
+2026-10-16,Paid Search,mobile,Search_Espressoare_Generic,660,331,7,1568.48
+2026-10-16,Paid Search,desktop,Search_Espressoare_Generic,292,197,11,3051.70
+2026-10-16,Paid Search,tablet,Search_Espressoare_Generic,18,10,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Espressoare,536,232,2,282.30
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Espressoare,187,109,3,782.33
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Retargeting_Espressoare,368,156,5,880.43
+2026-10-16,Paid Social,desktop,Meta_Retargeting_Espressoare,123,73,4,877.44
+2026-10-16,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,1,248.15
+2026-10-16,Email,mobile,(not set),275,176,10,2185.93
+2026-10-16,Email,desktop,(not set),195,168,12,3036.72
+2026-10-16,Email,tablet,(not set),11,8,0,0.00
+2026-10-16,Referral,mobile,(not set),218,118,4,791.88
+2026-10-16,Referral,desktop,(not set),116,76,6,1230.10
+2026-10-16,Referral,tablet,(not set),6,4,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Espressoare,487,239,5,949.28
+2026-10-16,Cross-network,desktop,PMax_Espressoare,183,119,6,1510.00
+2026-10-16,Cross-network,tablet,PMax_Espressoare,13,7,1,281.69
+2026-10-16,AI Assistant,mobile,(not set),33,22,0,0.00
+2026-10-16,AI Assistant,desktop,(not set),22,19,1,234.63
+2026-10-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1885,986,34,7339.14
+2026-10-17,Organic Search,desktop,(not set),998,659,46,11034.14
+2026-10-17,Organic Search,tablet,(not set),51,31,1,163.73
+2026-10-17,Direct,mobile,(not set),1143,629,29,6013.75
+2026-10-17,Direct,desktop,(not set),608,458,36,9166.23
+2026-10-17,Direct,tablet,(not set),33,21,1,164.79
+2026-10-17,Paid Search,mobile,CafeaAroma_Brand_Search,294,154,11,2292.09
+2026-10-17,Paid Search,desktop,CafeaAroma_Brand_Search,152,108,14,3675.60
+2026-10-17,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,163.46
+2026-10-17,Paid Search,mobile,Search_Espressoare_Generic,569,300,18,3663.03
+2026-10-17,Paid Search,desktop,Search_Espressoare_Generic,284,195,4,1052.14
+2026-10-17,Paid Search,tablet,Search_Espressoare_Generic,18,10,1,259.29
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Espressoare,586,241,1,160.97
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Espressoare,180,99,2,461.25
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Espressoare,13,6,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Retargeting_Espressoare,326,133,6,1302.33
+2026-10-17,Paid Social,desktop,Meta_Retargeting_Espressoare,123,70,1,242.81
+2026-10-17,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,1,108.76
+2026-10-17,Email,mobile,(not set),301,190,8,1573.08
+2026-10-17,Email,desktop,(not set),194,163,12,3778.16
+2026-10-17,Email,tablet,(not set),9,7,0,0.00
+2026-10-17,Referral,mobile,(not set),201,106,5,1160.20
+2026-10-17,Referral,desktop,(not set),110,77,5,1212.18
+2026-10-17,Referral,tablet,(not set),6,4,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Espressoare,409,207,9,1756.46
+2026-10-17,Cross-network,desktop,PMax_Espressoare,173,108,4,1139.08
+2026-10-17,Cross-network,tablet,PMax_Espressoare,12,6,0,0.00
+2026-10-17,AI Assistant,mobile,(not set),32,22,1,178.00
+2026-10-17,AI Assistant,desktop,(not set),27,24,2,417.74
+2026-10-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-18,Organic Search,mobile,(not set),2622,1421,44,9120.73
+2026-10-18,Organic Search,desktop,(not set),1088,744,30,7229.35
+2026-10-18,Organic Search,tablet,(not set),67,43,3,655.08
+2026-10-18,Direct,mobile,(not set),1307,736,26,5161.74
+2026-10-18,Direct,desktop,(not set),819,607,32,8029.73
+2026-10-18,Direct,tablet,(not set),44,27,1,238.26
+2026-10-18,Paid Search,mobile,CafeaAroma_Brand_Search,394,193,15,2941.82
+2026-10-18,Paid Search,desktop,CafeaAroma_Brand_Search,181,127,15,3515.63
+2026-10-18,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,0,0.00
+2026-10-18,Paid Search,mobile,Search_Espressoare_Generic,633,330,7,1548.16
+2026-10-18,Paid Search,desktop,Search_Espressoare_Generic,342,247,12,2853.63
+2026-10-18,Paid Search,tablet,Search_Espressoare_Generic,22,13,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Espressoare,651,278,2,385.70
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Espressoare,233,129,4,998.39
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Espressoare,16,8,1,177.27
+2026-10-18,Paid Social,mobile,Meta_Retargeting_Espressoare,396,165,10,2220.69
+2026-10-18,Paid Social,desktop,Meta_Retargeting_Espressoare,162,87,2,379.90
+2026-10-18,Paid Social,tablet,Meta_Retargeting_Espressoare,12,6,0,0.00
+2026-10-18,Email,mobile,(not set),364,240,9,1927.97
+2026-10-18,Email,desktop,(not set),231,196,9,2801.84
+2026-10-18,Email,tablet,(not set),12,9,0,0.00
+2026-10-18,Referral,mobile,(not set),193,101,4,791.02
+2026-10-18,Referral,desktop,(not set),132,95,5,1027.26
+2026-10-18,Referral,tablet,(not set),7,4,1,226.72
+2026-10-18,Cross-network,mobile,PMax_Espressoare,517,262,10,1949.09
+2026-10-18,Cross-network,desktop,PMax_Espressoare,200,122,6,1574.08
+2026-10-18,Cross-network,tablet,PMax_Espressoare,16,9,0,0.00
+2026-10-18,AI Assistant,mobile,(not set),39,25,0,0.00
+2026-10-18,AI Assistant,desktop,(not set),25,23,0,0.00
+2026-10-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-19,Organic Search,mobile,(not set),2128,1163,45,9040.05
+2026-10-19,Organic Search,desktop,(not set),934,692,36,8705.24
+2026-10-19,Organic Search,tablet,(not set),63,39,0,0.00
+2026-10-19,Direct,mobile,(not set),1312,754,25,5538.24
+2026-10-19,Direct,desktop,(not set),720,544,38,9277.01
+2026-10-19,Direct,tablet,(not set),43,27,2,496.21
+2026-10-19,Paid Search,mobile,CafeaAroma_Brand_Search,336,176,19,3893.95
+2026-10-19,Paid Search,desktop,CafeaAroma_Brand_Search,172,117,11,2527.19
+2026-10-19,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-19,Paid Search,mobile,Search_Espressoare_Generic,727,366,9,1530.43
+2026-10-19,Paid Search,desktop,Search_Espressoare_Generic,308,208,11,2532.96
+2026-10-19,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Espressoare,588,250,7,1116.05
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Espressoare,190,103,2,421.64
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Espressoare,16,8,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Retargeting_Espressoare,426,173,9,2174.07
+2026-10-19,Paid Social,desktop,Meta_Retargeting_Espressoare,120,62,5,1135.81
+2026-10-19,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-19,Email,mobile,(not set),338,215,8,1714.12
+2026-10-19,Email,desktop,(not set),239,208,17,4452.02
+2026-10-19,Email,tablet,(not set),12,8,0,0.00
+2026-10-19,Referral,mobile,(not set),221,114,2,576.07
+2026-10-19,Referral,desktop,(not set),132,94,10,2249.64
+2026-10-19,Referral,tablet,(not set),7,4,1,214.73
+2026-10-19,Cross-network,mobile,PMax_Espressoare,501,229,9,1766.17
+2026-10-19,Cross-network,desktop,PMax_Espressoare,184,120,5,1013.18
+2026-10-19,Cross-network,tablet,PMax_Espressoare,13,7,1,174.46
+2026-10-19,AI Assistant,mobile,(not set),29,19,0,0.00
+2026-10-19,AI Assistant,desktop,(not set),24,20,2,505.35
+2026-10-19,AI Assistant,tablet,(not set),1,1,1,183.44
+2026-10-20,Organic Search,mobile,(not set),1937,1008,39,7340.12
+2026-10-20,Organic Search,desktop,(not set),944,644,42,9437.18
+2026-10-20,Organic Search,tablet,(not set),64,40,1,184.50
+2026-10-20,Direct,mobile,(not set),1229,685,30,6113.27
+2026-10-20,Direct,desktop,(not set),596,433,22,5252.23
+2026-10-20,Direct,tablet,(not set),40,25,0,0.00
+2026-10-20,Paid Search,mobile,CafeaAroma_Brand_Search,324,169,6,1261.68
+2026-10-20,Paid Search,desktop,CafeaAroma_Brand_Search,164,119,14,2932.89
+2026-10-20,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-10-20,Paid Search,mobile,Search_Espressoare_Generic,584,307,4,646.08
+2026-10-20,Paid Search,desktop,Search_Espressoare_Generic,307,223,7,1721.93
+2026-10-20,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Espressoare,583,253,4,783.22
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Espressoare,185,102,4,761.17
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,1,103.26
+2026-10-20,Paid Social,mobile,Meta_Retargeting_Espressoare,342,148,2,423.99
+2026-10-20,Paid Social,desktop,Meta_Retargeting_Espressoare,132,73,5,877.98
+2026-10-20,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-10-20,Email,mobile,(not set),370,225,11,2881.11
+2026-10-20,Email,desktop,(not set),229,186,15,3463.03
+2026-10-20,Email,tablet,(not set),11,8,0,0.00
+2026-10-20,Referral,mobile,(not set),176,100,6,1449.66
+2026-10-20,Referral,desktop,(not set),117,82,3,611.72
+2026-10-20,Referral,tablet,(not set),6,4,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Espressoare,460,236,5,941.14
+2026-10-20,Cross-network,desktop,PMax_Espressoare,183,124,5,1112.30
+2026-10-20,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-20,AI Assistant,mobile,(not set),30,20,0,0.00
+2026-10-20,AI Assistant,desktop,(not set),26,23,0,0.00
+2026-10-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-21,Organic Search,mobile,(not set),2119,1112,34,7338.92
+2026-10-21,Organic Search,desktop,(not set),961,677,29,6362.37
+2026-10-21,Organic Search,tablet,(not set),55,33,2,442.97
+2026-10-21,Direct,mobile,(not set),1058,592,25,5029.52
+2026-10-21,Direct,desktop,(not set),609,441,29,6767.97
+2026-10-21,Direct,tablet,(not set),41,27,1,275.82
+2026-10-21,Paid Search,mobile,CafeaAroma_Brand_Search,299,155,8,1531.79
+2026-10-21,Paid Search,desktop,CafeaAroma_Brand_Search,185,128,8,1684.71
+2026-10-21,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,171.76
+2026-10-21,Paid Search,mobile,Search_Espressoare_Generic,552,295,9,1796.28
+2026-10-21,Paid Search,desktop,Search_Espressoare_Generic,269,191,6,1333.23
+2026-10-21,Paid Search,tablet,Search_Espressoare_Generic,19,11,2,446.83
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Espressoare,590,249,4,841.42
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Espressoare,186,104,2,336.51
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Espressoare,16,7,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Retargeting_Espressoare,385,166,9,1901.78
+2026-10-21,Paid Social,desktop,Meta_Retargeting_Espressoare,146,80,3,725.22
+2026-10-21,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-21,Email,mobile,(not set),298,192,10,1993.02
+2026-10-21,Email,desktop,(not set),225,191,13,3105.46
+2026-10-21,Email,tablet,(not set),12,8,1,151.22
+2026-10-21,Referral,mobile,(not set),204,109,1,199.09
+2026-10-21,Referral,desktop,(not set),133,98,4,765.74
+2026-10-21,Referral,tablet,(not set),7,4,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Espressoare,524,256,7,1389.77
+2026-10-21,Cross-network,desktop,PMax_Espressoare,199,129,5,1370.98
+2026-10-21,Cross-network,tablet,PMax_Espressoare,14,8,2,431.24
+2026-10-21,AI Assistant,mobile,(not set),32,21,0,0.00
+2026-10-21,AI Assistant,desktop,(not set),28,26,0,0.00
+2026-10-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1958,973,33,6281.28
+2026-10-22,Organic Search,desktop,(not set),1103,715,41,9959.74
+2026-10-22,Organic Search,tablet,(not set),62,38,2,426.24
+2026-10-22,Direct,mobile,(not set),1181,646,26,5490.01
+2026-10-22,Direct,desktop,(not set),628,460,40,9877.39
+2026-10-22,Direct,tablet,(not set),36,24,3,672.29
+2026-10-22,Paid Search,mobile,CafeaAroma_Brand_Search,295,148,10,1995.97
+2026-10-22,Paid Search,desktop,CafeaAroma_Brand_Search,156,103,13,3401.07
+2026-10-22,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,219.90
+2026-10-22,Paid Search,mobile,Search_Espressoare_Generic,617,337,8,1642.72
+2026-10-22,Paid Search,desktop,Search_Espressoare_Generic,309,210,5,1396.78
+2026-10-22,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Espressoare,654,255,6,974.41
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Espressoare,189,110,1,180.22
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Retargeting_Espressoare,411,177,6,960.60
+2026-10-22,Paid Social,desktop,Meta_Retargeting_Espressoare,120,70,2,492.21
+2026-10-22,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-22,Email,mobile,(not set),314,193,11,2087.78
+2026-10-22,Email,desktop,(not set),190,163,16,4232.35
+2026-10-22,Email,tablet,(not set),10,7,0,0.00
+2026-10-22,Referral,mobile,(not set),211,114,3,474.42
+2026-10-22,Referral,desktop,(not set),114,81,3,718.76
+2026-10-22,Referral,tablet,(not set),7,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Espressoare,458,226,2,479.00
+2026-10-22,Cross-network,desktop,PMax_Espressoare,183,114,6,1295.29
+2026-10-22,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-22,AI Assistant,mobile,(not set),35,22,1,220.22
+2026-10-22,AI Assistant,desktop,(not set),25,22,0,0.00
+2026-10-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-23,Organic Search,mobile,(not set),2175,1123,51,10492.90
+2026-10-23,Organic Search,desktop,(not set),916,642,37,8443.04
+2026-10-23,Organic Search,tablet,(not set),57,35,1,256.39
+2026-10-23,Direct,mobile,(not set),1181,659,18,3808.51
+2026-10-23,Direct,desktop,(not set),653,482,27,7553.33
+2026-10-23,Direct,tablet,(not set),37,23,0,0.00
+2026-10-23,Paid Search,mobile,CafeaAroma_Brand_Search,376,207,11,2631.78
+2026-10-23,Paid Search,desktop,CafeaAroma_Brand_Search,147,99,8,1561.84
+2026-10-23,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,2,356.93
+2026-10-23,Paid Search,mobile,Search_Espressoare_Generic,563,293,12,2623.16
+2026-10-23,Paid Search,desktop,Search_Espressoare_Generic,309,206,5,1373.90
+2026-10-23,Paid Search,tablet,Search_Espressoare_Generic,18,10,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Espressoare,509,225,4,687.15
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Espressoare,181,104,1,226.45
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Espressoare,13,6,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Retargeting_Espressoare,386,168,8,1349.13
+2026-10-23,Paid Social,desktop,Meta_Retargeting_Espressoare,133,77,1,188.15
+2026-10-23,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-23,Email,mobile,(not set),300,185,6,1402.67
+2026-10-23,Email,desktop,(not set),196,162,7,1829.79
+2026-10-23,Email,tablet,(not set),10,7,0,0.00
+2026-10-23,Referral,mobile,(not set),182,98,4,646.09
+2026-10-23,Referral,desktop,(not set),110,77,2,432.66
+2026-10-23,Referral,tablet,(not set),6,4,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Espressoare,477,239,5,863.17
+2026-10-23,Cross-network,desktop,PMax_Espressoare,192,121,7,1784.70
+2026-10-23,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-23,AI Assistant,mobile,(not set),27,19,1,212.91
+2026-10-23,AI Assistant,desktop,(not set),23,21,2,402.65
+2026-10-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1890,1047,24,5067.81
+2026-10-24,Organic Search,desktop,(not set),941,676,41,10012.28
+2026-10-24,Organic Search,tablet,(not set),54,31,4,967.23
+2026-10-24,Direct,mobile,(not set),1047,567,27,5504.75
+2026-10-24,Direct,desktop,(not set),567,440,25,5880.82
+2026-10-24,Direct,tablet,(not set),38,23,2,448.09
+2026-10-24,Paid Search,mobile,CafeaAroma_Brand_Search,301,145,8,1440.43
+2026-10-24,Paid Search,desktop,CafeaAroma_Brand_Search,147,102,13,2985.22
+2026-10-24,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-24,Paid Search,mobile,Search_Espressoare_Generic,542,275,6,1099.85
+2026-10-24,Paid Search,desktop,Search_Espressoare_Generic,305,206,11,2468.61
+2026-10-24,Paid Search,tablet,Search_Espressoare_Generic,19,12,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Espressoare,490,207,5,970.28
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Espressoare,191,109,2,537.14
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Retargeting_Espressoare,371,152,7,1172.27
+2026-10-24,Paid Social,desktop,Meta_Retargeting_Espressoare,123,73,3,449.91
+2026-10-24,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,0,0.00
+2026-10-24,Email,mobile,(not set),301,189,11,2572.56
+2026-10-24,Email,desktop,(not set),196,162,10,2276.91
+2026-10-24,Email,tablet,(not set),10,7,0,0.00
+2026-10-24,Referral,mobile,(not set),198,110,4,870.03
+2026-10-24,Referral,desktop,(not set),111,79,5,1087.38
+2026-10-24,Referral,tablet,(not set),6,4,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Espressoare,476,226,10,1819.56
+2026-10-24,Cross-network,desktop,PMax_Espressoare,178,120,0,0.00
+2026-10-24,Cross-network,tablet,PMax_Espressoare,11,6,0,0.00
+2026-10-24,AI Assistant,mobile,(not set),30,20,1,256.24
+2026-10-24,AI Assistant,desktop,(not set),22,19,2,531.07
+2026-10-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-25,Organic Search,mobile,(not set),2218,1206,42,8620.95
+2026-10-25,Organic Search,desktop,(not set),1117,840,57,12774.61
+2026-10-25,Organic Search,tablet,(not set),60,36,0,0.00
+2026-10-25,Direct,mobile,(not set),1286,732,27,5777.90
+2026-10-25,Direct,desktop,(not set),727,537,30,7528.49
+2026-10-25,Direct,tablet,(not set),38,24,1,108.38
+2026-10-25,Paid Search,mobile,CafeaAroma_Brand_Search,371,182,21,4541.63
+2026-10-25,Paid Search,desktop,CafeaAroma_Brand_Search,185,137,17,3957.20
+2026-10-25,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,1,220.67
+2026-10-25,Paid Search,mobile,Search_Espressoare_Generic,677,345,12,2354.10
+2026-10-25,Paid Search,desktop,Search_Espressoare_Generic,372,260,15,3797.03
+2026-10-25,Paid Search,tablet,Search_Espressoare_Generic,22,13,1,187.72
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Espressoare,680,286,5,1051.41
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Espressoare,207,114,3,882.44
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Espressoare,19,9,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Retargeting_Espressoare,426,175,6,825.13
+2026-10-25,Paid Social,desktop,Meta_Retargeting_Espressoare,150,91,5,892.99
+2026-10-25,Paid Social,tablet,Meta_Retargeting_Espressoare,12,6,0,0.00
+2026-10-25,Email,mobile,(not set),330,210,9,1640.89
+2026-10-25,Email,desktop,(not set),235,207,16,3719.55
+2026-10-25,Email,tablet,(not set),12,8,0,0.00
+2026-10-25,Referral,mobile,(not set),228,121,2,455.19
+2026-10-25,Referral,desktop,(not set),150,106,3,728.79
+2026-10-25,Referral,tablet,(not set),8,5,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Espressoare,501,240,11,2447.28
+2026-10-25,Cross-network,desktop,PMax_Espressoare,230,147,3,803.40
+2026-10-25,Cross-network,tablet,PMax_Espressoare,15,8,1,200.79
+2026-10-25,AI Assistant,mobile,(not set),31,21,0,0.00
+2026-10-25,AI Assistant,desktop,(not set),30,25,2,464.83
+2026-10-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1946,1066,24,4801.01
+2026-10-26,Organic Search,desktop,(not set),1191,877,44,10407.16
+2026-10-26,Organic Search,tablet,(not set),55,33,1,193.88
+2026-10-26,Direct,mobile,(not set),1358,726,35,7199.35
+2026-10-26,Direct,desktop,(not set),619,449,22,4712.30
+2026-10-26,Direct,tablet,(not set),36,23,2,425.93
+2026-10-26,Paid Search,mobile,CafeaAroma_Brand_Search,333,180,19,3493.87
+2026-10-26,Paid Search,desktop,CafeaAroma_Brand_Search,181,124,13,2993.34
+2026-10-26,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,119.08
+2026-10-26,Paid Search,mobile,Search_Espressoare_Generic,583,303,11,2353.78
+2026-10-26,Paid Search,desktop,Search_Espressoare_Generic,310,223,16,3752.75
+2026-10-26,Paid Search,tablet,Search_Espressoare_Generic,19,11,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Espressoare,606,251,6,1011.62
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Espressoare,213,120,2,377.66
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Espressoare,15,8,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Retargeting_Espressoare,367,160,6,1264.95
+2026-10-26,Paid Social,desktop,Meta_Retargeting_Espressoare,126,70,5,911.39
+2026-10-26,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,1,170.04
+2026-10-26,Email,mobile,(not set),286,175,8,1976.53
+2026-10-26,Email,desktop,(not set),220,196,10,2543.53
+2026-10-26,Email,tablet,(not set),12,9,0,0.00
+2026-10-26,Referral,mobile,(not set),201,111,5,1169.58
+2026-10-26,Referral,desktop,(not set),135,98,4,1056.87
+2026-10-26,Referral,tablet,(not set),7,4,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Espressoare,427,218,13,2862.57
+2026-10-26,Cross-network,desktop,PMax_Espressoare,198,124,5,1286.67
+2026-10-26,Cross-network,tablet,PMax_Espressoare,15,8,0,0.00
+2026-10-26,AI Assistant,mobile,(not set),37,24,1,189.94
+2026-10-26,AI Assistant,desktop,(not set),27,23,1,210.65
+2026-10-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1981,1073,51,10136.04
+2026-10-27,Organic Search,desktop,(not set),1164,800,30,6872.84
+2026-10-27,Organic Search,tablet,(not set),60,36,3,605.17
+2026-10-27,Direct,mobile,(not set),1131,633,19,3774.90
+2026-10-27,Direct,desktop,(not set),655,477,24,5767.43
+2026-10-27,Direct,tablet,(not set),43,27,0,0.00
+2026-10-27,Paid Search,mobile,CafeaAroma_Brand_Search,361,172,11,2301.19
+2026-10-27,Paid Search,desktop,CafeaAroma_Brand_Search,146,102,5,1156.15
+2026-10-27,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,0,0.00
+2026-10-27,Paid Search,mobile,Search_Espressoare_Generic,608,312,9,1895.25
+2026-10-27,Paid Search,desktop,Search_Espressoare_Generic,309,209,6,1515.07
+2026-10-27,Paid Search,tablet,Search_Espressoare_Generic,18,10,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Espressoare,586,261,5,924.39
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Espressoare,202,112,5,1434.73
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Espressoare,16,7,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Retargeting_Espressoare,418,174,5,976.32
+2026-10-27,Paid Social,desktop,Meta_Retargeting_Espressoare,120,72,5,1151.76
+2026-10-27,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-27,Email,mobile,(not set),331,212,12,2458.09
+2026-10-27,Email,desktop,(not set),202,167,14,3382.27
+2026-10-27,Email,tablet,(not set),10,7,0,0.00
+2026-10-27,Referral,mobile,(not set),190,107,4,810.95
+2026-10-27,Referral,desktop,(not set),111,78,3,793.38
+2026-10-27,Referral,tablet,(not set),8,5,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Espressoare,481,233,3,656.69
+2026-10-27,Cross-network,desktop,PMax_Espressoare,187,123,8,1865.87
+2026-10-27,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-10-27,AI Assistant,mobile,(not set),31,20,1,211.84
+2026-10-27,AI Assistant,desktop,(not set),27,23,0,0.00
+2026-10-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1768,909,30,5940.72
+2026-10-28,Organic Search,desktop,(not set),968,655,36,9444.96
+2026-10-28,Organic Search,tablet,(not set),59,35,0,0.00
+2026-10-28,Direct,mobile,(not set),1274,700,26,5238.72
+2026-10-28,Direct,desktop,(not set),743,551,25,6368.89
+2026-10-28,Direct,tablet,(not set),35,23,0,0.00
+2026-10-28,Paid Search,mobile,CafeaAroma_Brand_Search,367,188,19,3577.25
+2026-10-28,Paid Search,desktop,CafeaAroma_Brand_Search,160,108,11,2415.12
+2026-10-28,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,2,409.95
+2026-10-28,Paid Search,mobile,Search_Espressoare_Generic,579,295,13,2802.57
+2026-10-28,Paid Search,desktop,Search_Espressoare_Generic,289,201,5,1047.64
+2026-10-28,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Espressoare,629,271,6,1049.17
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Espressoare,206,114,3,905.18
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Retargeting_Espressoare,353,153,6,1030.31
+2026-10-28,Paid Social,desktop,Meta_Retargeting_Espressoare,140,75,9,2181.09
+2026-10-28,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,1,100.86
+2026-10-28,Email,mobile,(not set),309,187,7,1443.81
+2026-10-28,Email,desktop,(not set),212,180,20,5298.40
+2026-10-28,Email,tablet,(not set),12,9,0,0.00
+2026-10-28,Referral,mobile,(not set),197,102,2,450.80
+2026-10-28,Referral,desktop,(not set),115,82,2,462.97
+2026-10-28,Referral,tablet,(not set),7,4,1,124.95
+2026-10-28,Cross-network,mobile,PMax_Espressoare,543,269,10,2082.57
+2026-10-28,Cross-network,desktop,PMax_Espressoare,210,129,4,819.56
+2026-10-28,Cross-network,tablet,PMax_Espressoare,15,8,0,0.00
+2026-10-28,AI Assistant,mobile,(not set),30,20,0,0.00
+2026-10-28,AI Assistant,desktop,(not set),28,24,0,0.00
+2026-10-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-29,Organic Search,mobile,(not set),2283,1147,38,7316.90
+2026-10-29,Organic Search,desktop,(not set),975,671,44,10927.62
+2026-10-29,Organic Search,tablet,(not set),64,40,2,301.31
+2026-10-29,Direct,mobile,(not set),1086,615,21,4390.20
+2026-10-29,Direct,desktop,(not set),620,466,26,6639.15
+2026-10-29,Direct,tablet,(not set),38,23,0,0.00
+2026-10-29,Paid Search,mobile,CafeaAroma_Brand_Search,336,174,4,728.51
+2026-10-29,Paid Search,desktop,CafeaAroma_Brand_Search,193,140,12,2633.19
+2026-10-29,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-10-29,Paid Search,mobile,Search_Espressoare_Generic,588,308,12,2689.43
+2026-10-29,Paid Search,desktop,Search_Espressoare_Generic,303,205,9,2101.69
+2026-10-29,Paid Search,tablet,Search_Espressoare_Generic,17,11,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Espressoare,599,252,2,402.86
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Espressoare,191,111,4,946.20
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Retargeting_Espressoare,373,162,6,1250.58
+2026-10-29,Paid Social,desktop,Meta_Retargeting_Espressoare,125,71,5,1260.60
+2026-10-29,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-29,Email,mobile,(not set),340,222,8,1907.45
+2026-10-29,Email,desktop,(not set),215,182,10,2383.17
+2026-10-29,Email,tablet,(not set),10,8,0,0.00
+2026-10-29,Referral,mobile,(not set),184,97,5,849.39
+2026-10-29,Referral,desktop,(not set),125,88,5,1181.73
+2026-10-29,Referral,tablet,(not set),7,4,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Espressoare,524,253,6,1149.81
+2026-10-29,Cross-network,desktop,PMax_Espressoare,212,136,6,1077.59
+2026-10-29,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-29,AI Assistant,mobile,(not set),32,22,5,1007.16
+2026-10-29,AI Assistant,desktop,(not set),25,22,0,0.00
+2026-10-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1745,985,35,7155.96
+2026-10-30,Organic Search,desktop,(not set),904,646,29,6972.34
+2026-10-30,Organic Search,tablet,(not set),56,33,2,542.25
+2026-10-30,Direct,mobile,(not set),1117,621,28,5590.31
+2026-10-30,Direct,desktop,(not set),686,521,20,5766.57
+2026-10-30,Direct,tablet,(not set),34,22,1,172.76
+2026-10-30,Paid Search,mobile,CafeaAroma_Brand_Search,299,161,12,2609.34
+2026-10-30,Paid Search,desktop,CafeaAroma_Brand_Search,161,108,4,1329.01
+2026-10-30,Paid Search,tablet,CafeaAroma_Brand_Search,8,5,0,0.00
+2026-10-30,Paid Search,mobile,Search_Espressoare_Generic,629,344,17,3910.29
+2026-10-30,Paid Search,desktop,Search_Espressoare_Generic,312,215,12,3144.43
+2026-10-30,Paid Search,tablet,Search_Espressoare_Generic,17,10,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Espressoare,510,222,3,538.55
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Espressoare,171,96,4,825.44
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Retargeting_Espressoare,422,174,6,990.97
+2026-10-30,Paid Social,desktop,Meta_Retargeting_Espressoare,130,77,4,777.21
+2026-10-30,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-10-30,Email,mobile,(not set),313,201,9,1840.14
+2026-10-30,Email,desktop,(not set),202,170,11,2717.38
+2026-10-30,Email,tablet,(not set),10,7,0,0.00
+2026-10-30,Referral,mobile,(not set),190,103,3,500.66
+2026-10-30,Referral,desktop,(not set),109,77,1,164.31
+2026-10-30,Referral,tablet,(not set),6,4,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Espressoare,468,218,11,2001.22
+2026-10-30,Cross-network,desktop,PMax_Espressoare,174,117,5,1271.41
+2026-10-30,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-10-30,AI Assistant,mobile,(not set),30,19,0,0.00
+2026-10-30,AI Assistant,desktop,(not set),24,21,2,482.47
+2026-10-30,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1859,938,43,7931.86
+2026-10-31,Organic Search,desktop,(not set),883,621,26,5655.26
+2026-10-31,Organic Search,tablet,(not set),53,31,3,536.45
+2026-10-31,Direct,mobile,(not set),1203,649,22,4450.22
+2026-10-31,Direct,desktop,(not set),648,471,21,4963.47
+2026-10-31,Direct,tablet,(not set),36,23,1,158.45
+2026-10-31,Paid Search,mobile,CafeaAroma_Brand_Search,283,143,10,2121.49
+2026-10-31,Paid Search,desktop,CafeaAroma_Brand_Search,158,107,8,1896.65
+2026-10-31,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-10-31,Paid Search,mobile,Search_Espressoare_Generic,584,300,6,1248.36
+2026-10-31,Paid Search,desktop,Search_Espressoare_Generic,267,186,12,2565.99
+2026-10-31,Paid Search,tablet,Search_Espressoare_Generic,19,11,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Espressoare,588,239,1,193.81
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Espressoare,181,107,2,527.02
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Espressoare,11,5,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Retargeting_Espressoare,370,152,5,1018.41
+2026-10-31,Paid Social,desktop,Meta_Retargeting_Espressoare,118,64,2,405.88
+2026-10-31,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-10-31,Email,mobile,(not set),283,184,7,1574.69
+2026-10-31,Email,desktop,(not set),176,155,10,2611.03
+2026-10-31,Email,tablet,(not set),10,7,1,366.71
+2026-10-31,Referral,mobile,(not set),174,92,0,0.00
+2026-10-31,Referral,desktop,(not set),120,83,4,1043.29
+2026-10-31,Referral,tablet,(not set),6,4,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Espressoare,474,239,9,1682.34
+2026-10-31,Cross-network,desktop,PMax_Espressoare,201,130,6,1622.97
+2026-10-31,Cross-network,tablet,PMax_Espressoare,11,6,0,0.00
+2026-10-31,AI Assistant,mobile,(not set),27,18,0,0.00
+2026-10-31,AI Assistant,desktop,(not set),24,20,1,200.06
+2026-10-31,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-01,Organic Search,mobile,(not set),2467,1371,48,9921.93
+2026-11-01,Organic Search,desktop,(not set),1129,781,37,8562.33
+2026-11-01,Organic Search,tablet,(not set),79,43,0,0.00
+2026-11-01,Direct,mobile,(not set),1253,679,27,5578.24
+2026-11-01,Direct,desktop,(not set),760,538,29,7636.48
+2026-11-01,Direct,tablet,(not set),47,30,1,211.41
+2026-11-01,Paid Search,mobile,CafeaAroma_Brand_Search,391,204,11,1991.86
+2026-11-01,Paid Search,desktop,CafeaAroma_Brand_Search,174,119,13,3031.68
+2026-11-01,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,0,0.00
+2026-11-01,Paid Search,mobile,Search_Espressoare_Generic,728,393,10,1763.83
+2026-11-01,Paid Search,desktop,Search_Espressoare_Generic,317,220,9,2775.25
+2026-11-01,Paid Search,tablet,Search_Espressoare_Generic,20,12,1,225.56
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Espressoare,711,320,5,1012.63
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Espressoare,261,143,6,1428.57
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Retargeting_Espressoare,388,167,2,352.81
+2026-11-01,Paid Social,desktop,Meta_Retargeting_Espressoare,151,90,4,763.83
+2026-11-01,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-11-01,Email,mobile,(not set),371,239,12,2620.44
+2026-11-01,Email,desktop,(not set),246,204,17,4211.97
+2026-11-01,Email,tablet,(not set),13,9,1,186.31
+2026-11-01,Referral,mobile,(not set),386,211,6,1075.73
+2026-11-01,Referral,desktop,(not set),266,188,8,2058.82
+2026-11-01,Referral,tablet,(not set),13,8,1,248.96
+2026-11-01,Cross-network,mobile,PMax_Espressoare,539,265,17,3661.57
+2026-11-01,Cross-network,desktop,PMax_Espressoare,227,149,20,4703.93
+2026-11-01,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-11-01,AI Assistant,mobile,(not set),43,28,1,191.44
+2026-11-01,AI Assistant,desktop,(not set),33,30,1,168.48
+2026-11-01,AI Assistant,tablet,(not set),2,1,1,186.19
+2026-11-02,Organic Search,mobile,(not set),2346,1308,43,8899.22
+2026-11-02,Organic Search,desktop,(not set),1028,691,43,9655.13
+2026-11-02,Organic Search,tablet,(not set),68,41,3,623.48
+2026-11-02,Direct,mobile,(not set),1336,740,36,7391.75
+2026-11-02,Direct,desktop,(not set),665,503,25,6325.54
+2026-11-02,Direct,tablet,(not set),39,25,1,176.22
+2026-11-02,Paid Search,mobile,CafeaAroma_Brand_Search,314,159,12,2263.88
+2026-11-02,Paid Search,desktop,CafeaAroma_Brand_Search,164,112,10,2539.89
+2026-11-02,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-02,Paid Search,mobile,Search_Espressoare_Generic,646,324,6,1227.16
+2026-11-02,Paid Search,desktop,Search_Espressoare_Generic,333,242,10,2636.48
+2026-11-02,Paid Search,tablet,Search_Espressoare_Generic,21,12,1,158.36
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Espressoare,675,296,7,1239.96
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Espressoare,189,105,2,490.70
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Retargeting_Espressoare,394,162,1,109.61
+2026-11-02,Paid Social,desktop,Meta_Retargeting_Espressoare,137,79,0,0.00
+2026-11-02,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-02,Email,mobile,(not set),331,212,7,1853.21
+2026-11-02,Email,desktop,(not set),217,184,6,1501.63
+2026-11-02,Email,tablet,(not set),12,9,2,628.93
+2026-11-02,Referral,mobile,(not set),426,225,6,1214.16
+2026-11-02,Referral,desktop,(not set),224,159,8,1846.08
+2026-11-02,Referral,tablet,(not set),13,7,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Espressoare,515,250,13,3164.66
+2026-11-02,Cross-network,desktop,PMax_Espressoare,187,121,13,2868.12
+2026-11-02,Cross-network,tablet,PMax_Espressoare,15,8,1,123.24
+2026-11-02,AI Assistant,mobile,(not set),40,27,1,179.13
+2026-11-02,AI Assistant,desktop,(not set),29,26,1,342.91
+2026-11-02,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-03,Organic Search,mobile,(not set),2185,1213,38,7716.76
+2026-11-03,Organic Search,desktop,(not set),1080,780,51,12189.86
+2026-11-03,Organic Search,tablet,(not set),66,39,0,0.00
+2026-11-03,Direct,mobile,(not set),1168,642,34,7022.18
+2026-11-03,Direct,desktop,(not set),633,481,24,5657.10
+2026-11-03,Direct,tablet,(not set),42,26,2,408.41
+2026-11-03,Paid Search,mobile,CafeaAroma_Brand_Search,314,168,8,1815.35
+2026-11-03,Paid Search,desktop,CafeaAroma_Brand_Search,190,130,19,4469.50
+2026-11-03,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,1,195.20
+2026-11-03,Paid Search,mobile,Search_Espressoare_Generic,513,257,9,2006.68
+2026-11-03,Paid Search,desktop,Search_Espressoare_Generic,296,199,5,1059.62
+2026-11-03,Paid Search,tablet,Search_Espressoare_Generic,19,11,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Espressoare,559,232,4,749.30
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Espressoare,199,115,2,330.49
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Retargeting_Espressoare,433,185,7,1285.67
+2026-11-03,Paid Social,desktop,Meta_Retargeting_Espressoare,132,76,0,0.00
+2026-11-03,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-11-03,Email,mobile,(not set),300,191,9,1891.38
+2026-11-03,Email,desktop,(not set),221,191,14,3188.14
+2026-11-03,Email,tablet,(not set),13,10,0,0.00
+2026-11-03,Referral,mobile,(not set),431,226,5,864.96
+2026-11-03,Referral,desktop,(not set),217,146,10,2321.66
+2026-11-03,Referral,tablet,(not set),12,7,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Espressoare,415,202,8,2193.21
+2026-11-03,Cross-network,desktop,PMax_Espressoare,197,124,10,2192.07
+2026-11-03,Cross-network,tablet,PMax_Espressoare,16,9,3,559.14
+2026-11-03,AI Assistant,mobile,(not set),39,26,2,542.63
+2026-11-03,AI Assistant,desktop,(not set),30,28,3,749.45
+2026-11-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-04,Organic Search,mobile,(not set),2108,1182,32,6151.67
+2026-11-04,Organic Search,desktop,(not set),996,692,35,8539.07
+2026-11-04,Organic Search,tablet,(not set),66,41,1,209.45
+2026-11-04,Direct,mobile,(not set),1111,598,18,3559.64
+2026-11-04,Direct,desktop,(not set),698,528,25,6663.61
+2026-11-04,Direct,tablet,(not set),40,24,0,0.00
+2026-11-04,Paid Search,mobile,CafeaAroma_Brand_Search,318,165,12,2394.97
+2026-11-04,Paid Search,desktop,CafeaAroma_Brand_Search,153,106,13,3221.67
+2026-11-04,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-04,Paid Search,mobile,Search_Espressoare_Generic,611,324,11,2164.87
+2026-11-04,Paid Search,desktop,Search_Espressoare_Generic,302,203,3,554.91
+2026-11-04,Paid Search,tablet,Search_Espressoare_Generic,20,11,1,247.39
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Espressoare,614,256,4,633.65
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Espressoare,195,110,0,0.00
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Espressoare,13,6,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Retargeting_Espressoare,432,185,4,763.72
+2026-11-04,Paid Social,desktop,Meta_Retargeting_Espressoare,145,82,3,984.18
+2026-11-04,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-04,Email,mobile,(not set),315,199,6,1309.70
+2026-11-04,Email,desktop,(not set),230,194,13,3341.34
+2026-11-04,Email,tablet,(not set),11,8,0,0.00
+2026-11-04,Referral,mobile,(not set),374,195,5,995.39
+2026-11-04,Referral,desktop,(not set),220,157,3,598.24
+2026-11-04,Referral,tablet,(not set),14,8,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Espressoare,538,270,15,3108.31
+2026-11-04,Cross-network,desktop,PMax_Espressoare,228,147,15,3912.05
+2026-11-04,Cross-network,tablet,PMax_Espressoare,15,8,1,132.69
+2026-11-04,AI Assistant,mobile,(not set),37,24,1,162.94
+2026-11-04,AI Assistant,desktop,(not set),27,24,1,271.81
+2026-11-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-05,Organic Search,mobile,(not set),2145,1157,56,11848.87
+2026-11-05,Organic Search,desktop,(not set),1017,751,42,9721.96
+2026-11-05,Organic Search,tablet,(not set),60,36,1,156.94
+2026-11-05,Direct,mobile,(not set),1150,652,21,4742.30
+2026-11-05,Direct,desktop,(not set),716,500,26,6936.86
+2026-11-05,Direct,tablet,(not set),43,28,1,184.03
+2026-11-05,Paid Search,mobile,CafeaAroma_Brand_Search,352,181,9,1842.02
+2026-11-05,Paid Search,desktop,CafeaAroma_Brand_Search,162,117,15,3413.18
+2026-11-05,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,0,0.00
+2026-11-05,Paid Search,mobile,Search_Espressoare_Generic,633,312,11,2335.95
+2026-11-05,Paid Search,desktop,Search_Espressoare_Generic,266,182,6,1364.27
+2026-11-05,Paid Search,tablet,Search_Espressoare_Generic,21,13,1,322.63
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Espressoare,618,263,4,986.52
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Espressoare,206,120,4,930.09
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Retargeting_Espressoare,410,177,1,322.08
+2026-11-05,Paid Social,desktop,Meta_Retargeting_Espressoare,133,76,4,865.77
+2026-11-05,Paid Social,tablet,Meta_Retargeting_Espressoare,11,5,0,0.00
+2026-11-05,Email,mobile,(not set),313,206,5,1068.29
+2026-11-05,Email,desktop,(not set),215,180,6,1335.49
+2026-11-05,Email,tablet,(not set),12,9,0,0.00
+2026-11-05,Referral,mobile,(not set),384,199,6,1607.66
+2026-11-05,Referral,desktop,(not set),228,165,5,1031.30
+2026-11-05,Referral,tablet,(not set),12,7,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Espressoare,475,220,18,3690.73
+2026-11-05,Cross-network,desktop,PMax_Espressoare,205,134,22,5348.64
+2026-11-05,Cross-network,tablet,PMax_Espressoare,12,6,0,0.00
+2026-11-05,AI Assistant,mobile,(not set),39,27,2,427.25
+2026-11-05,AI Assistant,desktop,(not set),26,23,2,316.55
+2026-11-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-06,Organic Search,mobile,(not set),2107,1148,38,7944.62
+2026-11-06,Organic Search,desktop,(not set),964,690,28,6906.79
+2026-11-06,Organic Search,tablet,(not set),54,33,0,0.00
+2026-11-06,Direct,mobile,(not set),1215,655,26,5474.58
+2026-11-06,Direct,desktop,(not set),619,462,23,5068.97
+2026-11-06,Direct,tablet,(not set),37,25,0,0.00
+2026-11-06,Paid Search,mobile,CafeaAroma_Brand_Search,376,198,11,2030.32
+2026-11-06,Paid Search,desktop,CafeaAroma_Brand_Search,162,111,16,4064.73
+2026-11-06,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-06,Paid Search,mobile,Search_Espressoare_Generic,531,268,6,960.92
+2026-11-06,Paid Search,desktop,Search_Espressoare_Generic,311,209,5,1024.97
+2026-11-06,Paid Search,tablet,Search_Espressoare_Generic,17,10,1,249.97
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Espressoare,575,250,4,722.07
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Espressoare,170,98,5,946.77
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Retargeting_Espressoare,370,160,2,288.55
+2026-11-06,Paid Social,desktop,Meta_Retargeting_Espressoare,130,73,3,848.96
+2026-11-06,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,1,147.40
+2026-11-06,Email,mobile,(not set),283,166,3,725.55
+2026-11-06,Email,desktop,(not set),177,154,10,2477.09
+2026-11-06,Email,tablet,(not set),11,8,0,0.00
+2026-11-06,Referral,mobile,(not set),329,166,4,772.00
+2026-11-06,Referral,desktop,(not set),233,170,8,1762.40
+2026-11-06,Referral,tablet,(not set),11,7,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Espressoare,444,224,9,1755.80
+2026-11-06,Cross-network,desktop,PMax_Espressoare,202,133,14,3023.60
+2026-11-06,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-11-06,AI Assistant,mobile,(not set),33,22,2,386.43
+2026-11-06,AI Assistant,desktop,(not set),30,27,4,1067.27
+2026-11-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1839,918,30,5415.11
+2026-11-07,Organic Search,desktop,(not set),968,725,28,6932.52
+2026-11-07,Organic Search,tablet,(not set),60,34,2,392.87
+2026-11-07,Direct,mobile,(not set),1119,625,20,4131.39
+2026-11-07,Direct,desktop,(not set),684,509,22,5627.28
+2026-11-07,Direct,tablet,(not set),38,24,0,0.00
+2026-11-07,Paid Search,mobile,CafeaAroma_Brand_Search,323,174,5,1057.74
+2026-11-07,Paid Search,desktop,CafeaAroma_Brand_Search,140,96,11,2476.18
+2026-11-07,Paid Search,tablet,CafeaAroma_Brand_Search,8,5,1,150.47
+2026-11-07,Paid Search,mobile,Search_Espressoare_Generic,505,274,12,2367.34
+2026-11-07,Paid Search,desktop,Search_Espressoare_Generic,271,194,14,3074.11
+2026-11-07,Paid Search,tablet,Search_Espressoare_Generic,18,10,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Espressoare,551,244,2,371.24
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Espressoare,164,91,1,267.77
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,1,151.79
+2026-11-07,Paid Social,mobile,Meta_Retargeting_Espressoare,373,159,1,207.07
+2026-11-07,Paid Social,desktop,Meta_Retargeting_Espressoare,136,76,1,203.26
+2026-11-07,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,0,0.00
+2026-11-07,Email,mobile,(not set),266,172,9,1889.60
+2026-11-07,Email,desktop,(not set),199,172,8,1888.55
+2026-11-07,Email,tablet,(not set),10,7,0,0.00
+2026-11-07,Referral,mobile,(not set),344,178,5,1158.89
+2026-11-07,Referral,desktop,(not set),234,173,5,1418.04
+2026-11-07,Referral,tablet,(not set),10,6,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Espressoare,424,208,11,2109.22
+2026-11-07,Cross-network,desktop,PMax_Espressoare,195,124,15,3439.92
+2026-11-07,Cross-network,tablet,PMax_Espressoare,11,6,0,0.00
+2026-11-07,AI Assistant,mobile,(not set),32,21,1,320.03
+2026-11-07,AI Assistant,desktop,(not set),28,26,1,231.10
+2026-11-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-08,Organic Search,mobile,(not set),2197,1129,43,8892.43
+2026-11-08,Organic Search,desktop,(not set),1172,804,51,12803.24
+2026-11-08,Organic Search,tablet,(not set),71,43,3,866.81
+2026-11-08,Direct,mobile,(not set),1229,690,24,4825.60
+2026-11-08,Direct,desktop,(not set),732,535,36,8920.36
+2026-11-08,Direct,tablet,(not set),39,24,2,695.12
+2026-11-08,Paid Search,mobile,CafeaAroma_Brand_Search,334,167,9,1827.22
+2026-11-08,Paid Search,desktop,CafeaAroma_Brand_Search,172,119,15,4011.71
+2026-11-08,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-08,Paid Search,mobile,Search_Espressoare_Generic,680,373,9,1834.84
+2026-11-08,Paid Search,desktop,Search_Espressoare_Generic,322,220,5,953.06
+2026-11-08,Paid Search,tablet,Search_Espressoare_Generic,22,13,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Espressoare,600,263,5,873.73
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Espressoare,225,133,5,1288.65
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Espressoare,18,8,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Retargeting_Espressoare,403,164,4,817.26
+2026-11-08,Paid Social,desktop,Meta_Retargeting_Espressoare,149,85,3,658.27
+2026-11-08,Paid Social,tablet,Meta_Retargeting_Espressoare,12,6,0,0.00
+2026-11-08,Email,mobile,(not set),371,246,11,2139.70
+2026-11-08,Email,desktop,(not set),227,189,7,2219.15
+2026-11-08,Email,tablet,(not set),14,10,0,0.00
+2026-11-08,Referral,mobile,(not set),399,208,6,978.05
+2026-11-08,Referral,desktop,(not set),283,198,10,2068.34
+2026-11-08,Referral,tablet,(not set),13,8,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Espressoare,523,265,24,4254.11
+2026-11-08,Cross-network,desktop,PMax_Espressoare,216,145,12,2810.56
+2026-11-08,Cross-network,tablet,PMax_Espressoare,14,8,1,370.09
+2026-11-08,AI Assistant,mobile,(not set),43,28,0,0.00
+2026-11-08,AI Assistant,desktop,(not set),30,27,0,0.00
+2026-11-08,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-09,Organic Search,mobile,(not set),2144,1144,37,7994.02
+2026-11-09,Organic Search,desktop,(not set),1031,695,45,10949.21
+2026-11-09,Organic Search,tablet,(not set),61,36,1,156.30
+2026-11-09,Direct,mobile,(not set),1325,718,20,4462.95
+2026-11-09,Direct,desktop,(not set),717,533,34,8910.53
+2026-11-09,Direct,tablet,(not set),39,24,1,234.66
+2026-11-09,Paid Search,mobile,CafeaAroma_Brand_Search,324,172,8,1933.08
+2026-11-09,Paid Search,desktop,CafeaAroma_Brand_Search,158,104,11,2631.06
+2026-11-09,Paid Search,tablet,CafeaAroma_Brand_Search,12,7,0,0.00
+2026-11-09,Paid Search,mobile,Search_Espressoare_Generic,608,332,11,2305.15
+2026-11-09,Paid Search,desktop,Search_Espressoare_Generic,333,227,15,3353.85
+2026-11-09,Paid Search,tablet,Search_Espressoare_Generic,19,12,1,120.57
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Espressoare,530,218,3,440.44
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Espressoare,226,127,2,516.32
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,1,232.97
+2026-11-09,Paid Social,mobile,Meta_Retargeting_Espressoare,395,173,6,1361.02
+2026-11-09,Paid Social,desktop,Meta_Retargeting_Espressoare,155,87,5,1026.94
+2026-11-09,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-09,Email,mobile,(not set),295,177,10,2042.31
+2026-11-09,Email,desktop,(not set),223,188,12,2599.91
+2026-11-09,Email,tablet,(not set),12,9,0,0.00
+2026-11-09,Referral,mobile,(not set),361,184,4,689.26
+2026-11-09,Referral,desktop,(not set),253,184,7,1735.51
+2026-11-09,Referral,tablet,(not set),14,8,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Espressoare,539,270,17,3323.78
+2026-11-09,Cross-network,desktop,PMax_Espressoare,201,130,13,3026.11
+2026-11-09,Cross-network,tablet,PMax_Espressoare,12,6,0,0.00
+2026-11-09,AI Assistant,mobile,(not set),37,25,1,352.31
+2026-11-09,AI Assistant,desktop,(not set),29,25,4,867.66
+2026-11-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1968,1058,36,7210.93
+2026-11-10,Organic Search,desktop,(not set),1259,867,46,12196.00
+2026-11-10,Organic Search,tablet,(not set),69,42,1,130.82
+2026-11-10,Direct,mobile,(not set),1256,661,27,6510.90
+2026-11-10,Direct,desktop,(not set),725,528,32,8074.04
+2026-11-10,Direct,tablet,(not set),37,23,3,549.01
+2026-11-10,Paid Search,mobile,CafeaAroma_Brand_Search,330,168,12,2215.17
+2026-11-10,Paid Search,desktop,CafeaAroma_Brand_Search,162,116,5,1244.08
+2026-11-10,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-10,Paid Search,mobile,Search_Espressoare_Generic,607,312,5,674.21
+2026-11-10,Paid Search,desktop,Search_Espressoare_Generic,326,224,12,2867.58
+2026-11-10,Paid Search,tablet,Search_Espressoare_Generic,19,11,1,188.03
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Espressoare,578,245,5,1393.77
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Espressoare,211,119,0,0.00
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Retargeting_Espressoare,407,176,3,475.49
+2026-11-10,Paid Social,desktop,Meta_Retargeting_Espressoare,135,77,1,393.03
+2026-11-10,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-10,Email,mobile,(not set),309,192,15,2965.63
+2026-11-10,Email,desktop,(not set),201,162,12,3194.99
+2026-11-10,Email,tablet,(not set),9,7,0,0.00
+2026-11-10,Referral,mobile,(not set),345,177,9,1705.10
+2026-11-10,Referral,desktop,(not set),224,155,5,1212.46
+2026-11-10,Referral,tablet,(not set),12,7,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Espressoare,469,225,15,2811.69
+2026-11-10,Cross-network,desktop,PMax_Espressoare,216,137,21,4195.11
+2026-11-10,Cross-network,tablet,PMax_Espressoare,14,7,0,0.00
+2026-11-10,AI Assistant,mobile,(not set),39,24,1,243.63
+2026-11-10,AI Assistant,desktop,(not set),30,28,1,261.81
+2026-11-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-11,Organic Search,mobile,(not set),2265,1243,51,11300.12
+2026-11-11,Organic Search,desktop,(not set),1026,698,42,10241.70
+2026-11-11,Organic Search,tablet,(not set),74,43,4,871.11
+2026-11-11,Direct,mobile,(not set),1281,727,30,5728.53
+2026-11-11,Direct,desktop,(not set),614,441,20,4771.41
+2026-11-11,Direct,tablet,(not set),36,22,0,0.00
+2026-11-11,Paid Search,mobile,CafeaAroma_Brand_Search,333,164,8,1557.50
+2026-11-11,Paid Search,desktop,CafeaAroma_Brand_Search,153,105,10,2422.59
+2026-11-11,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-11,Paid Search,mobile,Search_Espressoare_Generic,565,284,12,2462.27
+2026-11-11,Paid Search,desktop,Search_Espressoare_Generic,319,223,10,2486.85
+2026-11-11,Paid Search,tablet,Search_Espressoare_Generic,18,11,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Espressoare,623,259,8,1645.64
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Espressoare,189,103,3,635.72
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,1,235.67
+2026-11-11,Paid Social,mobile,Meta_Retargeting_Espressoare,398,163,4,774.72
+2026-11-11,Paid Social,desktop,Meta_Retargeting_Espressoare,141,78,2,469.52
+2026-11-11,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-11,Email,mobile,(not set),312,207,10,2144.28
+2026-11-11,Email,desktop,(not set),217,181,14,3778.51
+2026-11-11,Email,tablet,(not set),11,8,0,0.00
+2026-11-11,Referral,mobile,(not set),338,175,2,485.65
+2026-11-11,Referral,desktop,(not set),206,132,7,1614.55
+2026-11-11,Referral,tablet,(not set),14,8,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Espressoare,512,256,23,4638.55
+2026-11-11,Cross-network,desktop,PMax_Espressoare,190,118,10,2240.89
+2026-11-11,Cross-network,tablet,PMax_Espressoare,15,8,1,160.83
+2026-11-11,AI Assistant,mobile,(not set),39,27,1,231.46
+2026-11-11,AI Assistant,desktop,(not set),28,25,2,660.81
+2026-11-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1971,1055,51,10779.64
+2026-11-12,Organic Search,desktop,(not set),973,697,38,9295.51
+2026-11-12,Organic Search,tablet,(not set),63,39,1,175.00
+2026-11-12,Direct,mobile,(not set),1463,819,40,8178.66
+2026-11-12,Direct,desktop,(not set),736,524,35,7816.94
+2026-11-12,Direct,tablet,(not set),41,26,2,447.33
+2026-11-12,Paid Search,mobile,CafeaAroma_Brand_Search,304,147,9,1640.86
+2026-11-12,Paid Search,desktop,CafeaAroma_Brand_Search,182,126,15,3230.87
+2026-11-12,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,1,186.43
+2026-11-12,Paid Search,mobile,Search_Espressoare_Generic,598,306,10,2163.79
+2026-11-12,Paid Search,desktop,Search_Espressoare_Generic,322,216,6,1162.66
+2026-11-12,Paid Search,tablet,Search_Espressoare_Generic,18,11,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Espressoare,607,272,5,928.06
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Espressoare,214,130,5,970.32
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,1,170.48
+2026-11-12,Paid Social,mobile,Meta_Retargeting_Espressoare,417,178,5,840.09
+2026-11-12,Paid Social,desktop,Meta_Retargeting_Espressoare,142,74,1,238.11
+2026-11-12,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-12,Email,mobile,(not set),323,211,9,2002.40
+2026-11-12,Email,desktop,(not set),225,195,3,609.79
+2026-11-12,Email,tablet,(not set),11,7,2,445.05
+2026-11-12,Referral,mobile,(not set),353,190,10,2045.84
+2026-11-12,Referral,desktop,(not set),223,154,7,1612.90
+2026-11-12,Referral,tablet,(not set),12,7,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Espressoare,462,221,16,2813.72
+2026-11-12,Cross-network,desktop,PMax_Espressoare,199,130,9,1917.73
+2026-11-12,Cross-network,tablet,PMax_Espressoare,16,9,0,0.00
+2026-11-12,AI Assistant,mobile,(not set),38,24,0,0.00
+2026-11-12,AI Assistant,desktop,(not set),31,27,2,520.60
+2026-11-12,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-13,Organic Search,mobile,(not set),2031,1007,36,7341.91
+2026-11-13,Organic Search,desktop,(not set),1148,821,50,11501.52
+2026-11-13,Organic Search,tablet,(not set),54,33,1,279.31
+2026-11-13,Direct,mobile,(not set),1117,645,31,6494.80
+2026-11-13,Direct,desktop,(not set),642,478,25,5662.19
+2026-11-13,Direct,tablet,(not set),41,25,1,250.97
+2026-11-13,Paid Search,mobile,CafeaAroma_Brand_Search,293,156,14,2993.81
+2026-11-13,Paid Search,desktop,CafeaAroma_Brand_Search,172,119,16,3447.90
+2026-11-13,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,1,256.93
+2026-11-13,Paid Search,mobile,Search_Espressoare_Generic,553,284,5,1058.84
+2026-11-13,Paid Search,desktop,Search_Espressoare_Generic,317,215,13,2863.49
+2026-11-13,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Espressoare,546,238,6,1110.30
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Espressoare,205,113,2,312.32
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Retargeting_Espressoare,367,153,2,257.02
+2026-11-13,Paid Social,desktop,Meta_Retargeting_Espressoare,132,77,2,394.47
+2026-11-13,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-13,Email,mobile,(not set),286,185,9,1982.64
+2026-11-13,Email,desktop,(not set),214,181,6,1853.67
+2026-11-13,Email,tablet,(not set),11,8,0,0.00
+2026-11-13,Referral,mobile,(not set),372,203,6,977.05
+2026-11-13,Referral,desktop,(not set),231,162,4,1116.08
+2026-11-13,Referral,tablet,(not set),13,8,1,182.46
+2026-11-13,Cross-network,mobile,PMax_Espressoare,427,219,13,2372.13
+2026-11-13,Cross-network,desktop,PMax_Espressoare,196,124,18,4066.40
+2026-11-13,Cross-network,tablet,PMax_Espressoare,14,7,0,0.00
+2026-11-13,AI Assistant,mobile,(not set),34,22,0,0.00
+2026-11-13,AI Assistant,desktop,(not set),28,24,2,515.35
+2026-11-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1633,825,35,6883.13
+2026-11-14,Organic Search,desktop,(not set),1011,735,33,7748.11
+2026-11-14,Organic Search,tablet,(not set),61,39,1,245.44
+2026-11-14,Direct,mobile,(not set),1073,611,18,3614.86
+2026-11-14,Direct,desktop,(not set),653,500,28,6641.38
+2026-11-14,Direct,tablet,(not set),39,24,0,0.00
+2026-11-14,Paid Search,mobile,CafeaAroma_Brand_Search,301,152,9,1922.45
+2026-11-14,Paid Search,desktop,CafeaAroma_Brand_Search,138,93,13,2951.81
+2026-11-14,Paid Search,tablet,CafeaAroma_Brand_Search,9,6,0,0.00
+2026-11-14,Paid Search,mobile,Search_Espressoare_Generic,494,259,10,2162.90
+2026-11-14,Paid Search,desktop,Search_Espressoare_Generic,295,201,9,2223.81
+2026-11-14,Paid Search,tablet,Search_Espressoare_Generic,18,11,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Espressoare,514,207,4,862.45
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Espressoare,192,110,1,170.61
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Espressoare,12,6,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Retargeting_Espressoare,362,150,5,1013.99
+2026-11-14,Paid Social,desktop,Meta_Retargeting_Espressoare,125,67,4,942.74
+2026-11-14,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-14,Email,mobile,(not set),291,187,5,767.53
+2026-11-14,Email,desktop,(not set),184,153,16,3718.74
+2026-11-14,Email,tablet,(not set),9,6,0,0.00
+2026-11-14,Referral,mobile,(not set),321,162,8,1759.96
+2026-11-14,Referral,desktop,(not set),253,187,6,1417.12
+2026-11-14,Referral,tablet,(not set),11,7,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Espressoare,459,231,12,2441.19
+2026-11-14,Cross-network,desktop,PMax_Espressoare,172,112,11,3008.50
+2026-11-14,Cross-network,tablet,PMax_Espressoare,14,8,0,0.00
+2026-11-14,AI Assistant,mobile,(not set),34,22,1,168.88
+2026-11-14,AI Assistant,desktop,(not set),29,25,2,425.03
+2026-11-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-15,Organic Search,mobile,(not set),2210,1144,40,7750.13
+2026-11-15,Organic Search,desktop,(not set),1260,835,51,11709.61
+2026-11-15,Organic Search,tablet,(not set),61,39,0,0.00
+2026-11-15,Direct,mobile,(not set),1468,796,33,6393.65
+2026-11-15,Direct,desktop,(not set),765,567,40,9571.60
+2026-11-15,Direct,tablet,(not set),39,25,1,203.98
+2026-11-15,Paid Search,mobile,CafeaAroma_Brand_Search,337,172,7,1405.27
+2026-11-15,Paid Search,desktop,CafeaAroma_Brand_Search,212,145,15,3452.02
+2026-11-15,Paid Search,tablet,CafeaAroma_Brand_Search,11,7,1,176.51
+2026-11-15,Paid Search,mobile,Search_Espressoare_Generic,749,374,14,2925.94
+2026-11-15,Paid Search,desktop,Search_Espressoare_Generic,336,232,12,2676.41
+2026-11-15,Paid Search,tablet,Search_Espressoare_Generic,20,12,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Espressoare,598,255,5,896.30
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Espressoare,214,120,4,858.33
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Retargeting_Espressoare,454,202,5,661.79
+2026-11-15,Paid Social,desktop,Meta_Retargeting_Espressoare,128,74,1,127.94
+2026-11-15,Paid Social,tablet,Meta_Retargeting_Espressoare,11,6,0,0.00
+2026-11-15,Email,mobile,(not set),388,252,9,2123.08
+2026-11-15,Email,desktop,(not set),274,230,15,3621.88
+2026-11-15,Email,tablet,(not set),12,9,1,113.89
+2026-11-15,Referral,mobile,(not set),405,216,9,1837.34
+2026-11-15,Referral,desktop,(not set),213,160,7,1519.54
+2026-11-15,Referral,tablet,(not set),14,9,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Espressoare,471,221,19,4306.29
+2026-11-15,Cross-network,desktop,PMax_Espressoare,205,135,14,3677.67
+2026-11-15,Cross-network,tablet,PMax_Espressoare,16,9,1,175.46
+2026-11-15,AI Assistant,mobile,(not set),41,28,2,426.96
+2026-11-15,AI Assistant,desktop,(not set),32,27,2,322.40
+2026-11-15,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-16,Organic Search,mobile,(not set),2285,1230,45,8454.31
+2026-11-16,Organic Search,desktop,(not set),1031,710,39,8667.55
+2026-11-16,Organic Search,tablet,(not set),69,43,0,0.00
+2026-11-16,Direct,mobile,(not set),1185,679,21,4537.43
+2026-11-16,Direct,desktop,(not set),645,471,24,5753.13
+2026-11-16,Direct,tablet,(not set),38,23,0,0.00
+2026-11-16,Paid Search,mobile,CafeaAroma_Brand_Search,339,184,18,3676.38
+2026-11-16,Paid Search,desktop,CafeaAroma_Brand_Search,161,107,17,4273.97
+2026-11-16,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-16,Paid Search,mobile,Search_Espressoare_Generic,602,317,10,2035.09
+2026-11-16,Paid Search,desktop,Search_Espressoare_Generic,337,233,12,2904.89
+2026-11-16,Paid Search,tablet,Search_Espressoare_Generic,21,12,1,178.06
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Espressoare,581,247,5,925.48
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Espressoare,217,122,1,142.39
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Retargeting_Espressoare,408,173,4,847.24
+2026-11-16,Paid Social,desktop,Meta_Retargeting_Espressoare,129,77,2,356.65
+2026-11-16,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-16,Email,mobile,(not set),345,201,15,2971.68
+2026-11-16,Email,desktop,(not set),210,173,9,2329.64
+2026-11-16,Email,tablet,(not set),11,8,0,0.00
+2026-11-16,Referral,mobile,(not set),345,177,5,883.88
+2026-11-16,Referral,desktop,(not set),245,176,6,1958.04
+2026-11-16,Referral,tablet,(not set),13,8,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Espressoare,553,269,19,3808.52
+2026-11-16,Cross-network,desktop,PMax_Espressoare,200,134,16,3673.60
+2026-11-16,Cross-network,tablet,PMax_Espressoare,13,7,1,204.00
+2026-11-16,AI Assistant,mobile,(not set),42,27,1,271.68
+2026-11-16,AI Assistant,desktop,(not set),32,28,3,595.17
+2026-11-16,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-17,Organic Search,mobile,(not set),2266,1199,41,8297.80
+2026-11-17,Organic Search,desktop,(not set),994,718,40,9174.25
+2026-11-17,Organic Search,tablet,(not set),60,35,0,0.00
+2026-11-17,Direct,mobile,(not set),1324,746,20,4040.76
+2026-11-17,Direct,desktop,(not set),667,497,29,7302.07
+2026-11-17,Direct,tablet,(not set),36,24,1,180.28
+2026-11-17,Paid Search,mobile,CafeaAroma_Brand_Search,312,159,17,3416.71
+2026-11-17,Paid Search,desktop,CafeaAroma_Brand_Search,170,122,14,3135.01
+2026-11-17,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,1,195.35
+2026-11-17,Paid Search,mobile,Search_Espressoare_Generic,594,313,11,2447.79
+2026-11-17,Paid Search,desktop,Search_Espressoare_Generic,275,190,6,1381.94
+2026-11-17,Paid Search,tablet,Search_Espressoare_Generic,19,11,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Espressoare,571,242,4,742.46
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Espressoare,188,106,2,338.84
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Espressoare,16,7,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Retargeting_Espressoare,421,179,8,1285.93
+2026-11-17,Paid Social,desktop,Meta_Retargeting_Espressoare,123,71,6,1283.38
+2026-11-17,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-17,Email,mobile,(not set),361,231,4,847.51
+2026-11-17,Email,desktop,(not set),247,212,15,3314.69
+2026-11-17,Email,tablet,(not set),11,8,0,0.00
+2026-11-17,Referral,mobile,(not set),405,208,11,2163.05
+2026-11-17,Referral,desktop,(not set),210,151,4,882.44
+2026-11-17,Referral,tablet,(not set),12,7,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Espressoare,491,248,16,3212.51
+2026-11-17,Cross-network,desktop,PMax_Espressoare,219,142,14,3134.57
+2026-11-17,Cross-network,tablet,PMax_Espressoare,16,9,0,0.00
+2026-11-17,AI Assistant,mobile,(not set),40,26,2,389.18
+2026-11-17,AI Assistant,desktop,(not set),29,25,0,0.00
+2026-11-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-18,Organic Search,mobile,(not set),2114,1166,43,8463.87
+2026-11-18,Organic Search,desktop,(not set),1202,822,60,13630.03
+2026-11-18,Organic Search,tablet,(not set),62,39,2,497.13
+2026-11-18,Direct,mobile,(not set),1345,722,25,4794.97
+2026-11-18,Direct,desktop,(not set),642,483,32,7724.72
+2026-11-18,Direct,tablet,(not set),38,24,2,403.56
+2026-11-18,Paid Search,mobile,CafeaAroma_Brand_Search,318,169,11,2011.44
+2026-11-18,Paid Search,desktop,CafeaAroma_Brand_Search,151,106,5,1070.90
+2026-11-18,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-18,Paid Search,mobile,Search_Espressoare_Generic,586,295,16,3177.12
+2026-11-18,Paid Search,desktop,Search_Espressoare_Generic,298,218,11,3027.60
+2026-11-18,Paid Search,tablet,Search_Espressoare_Generic,23,14,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Espressoare,609,261,3,601.51
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Espressoare,202,108,5,986.51
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Espressoare,17,9,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Retargeting_Espressoare,436,180,2,349.23
+2026-11-18,Paid Social,desktop,Meta_Retargeting_Espressoare,126,74,2,358.91
+2026-11-18,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-18,Email,mobile,(not set),271,168,5,1126.45
+2026-11-18,Email,desktop,(not set),218,184,15,3973.83
+2026-11-18,Email,tablet,(not set),12,8,0,0.00
+2026-11-18,Referral,mobile,(not set),360,193,11,2489.35
+2026-11-18,Referral,desktop,(not set),210,147,7,1803.86
+2026-11-18,Referral,tablet,(not set),11,7,1,125.88
+2026-11-18,Cross-network,mobile,PMax_Espressoare,551,262,17,3614.12
+2026-11-18,Cross-network,desktop,PMax_Espressoare,197,125,10,2134.45
+2026-11-18,Cross-network,tablet,PMax_Espressoare,14,8,1,126.82
+2026-11-18,AI Assistant,mobile,(not set),38,24,0,0.00
+2026-11-18,AI Assistant,desktop,(not set),26,23,1,287.60
+2026-11-18,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-19,Organic Search,mobile,(not set),2198,1139,35,7682.52
+2026-11-19,Organic Search,desktop,(not set),1021,685,33,8111.06
+2026-11-19,Organic Search,tablet,(not set),65,37,0,0.00
+2026-11-19,Direct,mobile,(not set),1277,680,33,6177.25
+2026-11-19,Direct,desktop,(not set),701,552,24,5169.64
+2026-11-19,Direct,tablet,(not set),36,23,1,168.90
+2026-11-19,Paid Search,mobile,CafeaAroma_Brand_Search,302,157,11,2201.17
+2026-11-19,Paid Search,desktop,CafeaAroma_Brand_Search,149,108,3,669.96
+2026-11-19,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,1,199.75
+2026-11-19,Paid Search,mobile,Search_Espressoare_Generic,589,317,8,1563.00
+2026-11-19,Paid Search,desktop,Search_Espressoare_Generic,320,230,14,3147.98
+2026-11-19,Paid Search,tablet,Search_Espressoare_Generic,17,10,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Espressoare,648,263,4,830.28
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Espressoare,202,113,1,130.32
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Espressoare,15,7,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Retargeting_Espressoare,393,164,3,490.50
+2026-11-19,Paid Social,desktop,Meta_Retargeting_Espressoare,125,70,3,645.66
+2026-11-19,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-19,Email,mobile,(not set),354,217,12,2622.32
+2026-11-19,Email,desktop,(not set),213,179,13,2998.23
+2026-11-19,Email,tablet,(not set),12,9,0,0.00
+2026-11-19,Referral,mobile,(not set),385,210,9,1632.12
+2026-11-19,Referral,desktop,(not set),247,172,8,1870.21
+2026-11-19,Referral,tablet,(not set),12,7,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Espressoare,484,242,14,2854.34
+2026-11-19,Cross-network,desktop,PMax_Espressoare,203,134,10,2012.73
+2026-11-19,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-11-19,AI Assistant,mobile,(not set),42,28,0,0.00
+2026-11-19,AI Assistant,desktop,(not set),29,25,3,824.91
+2026-11-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1809,933,27,5738.29
+2026-11-20,Organic Search,desktop,(not set),986,703,42,10179.89
+2026-11-20,Organic Search,tablet,(not set),59,34,1,155.96
+2026-11-20,Direct,mobile,(not set),1114,617,36,7723.92
+2026-11-20,Direct,desktop,(not set),647,490,23,5320.50
+2026-11-20,Direct,tablet,(not set),40,24,1,139.10
+2026-11-20,Paid Search,mobile,CafeaAroma_Brand_Search,309,165,6,1273.66
+2026-11-20,Paid Search,desktop,CafeaAroma_Brand_Search,141,96,5,1039.37
+2026-11-20,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-20,Paid Search,mobile,Search_Espressoare_Generic,655,330,9,2105.58
+2026-11-20,Paid Search,desktop,Search_Espressoare_Generic,286,207,8,1973.45
+2026-11-20,Paid Search,tablet,Search_Espressoare_Generic,17,10,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Espressoare,559,236,5,895.03
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Espressoare,184,102,3,814.98
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Retargeting_Espressoare,379,160,2,530.59
+2026-11-20,Paid Social,desktop,Meta_Retargeting_Espressoare,124,73,3,577.64
+2026-11-20,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-20,Email,mobile,(not set),315,202,9,1924.38
+2026-11-20,Email,desktop,(not set),211,179,14,3805.74
+2026-11-20,Email,tablet,(not set),10,7,1,219.64
+2026-11-20,Referral,mobile,(not set),392,211,4,827.65
+2026-11-20,Referral,desktop,(not set),242,172,9,2191.51
+2026-11-20,Referral,tablet,(not set),12,7,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Espressoare,451,226,9,1599.60
+2026-11-20,Cross-network,desktop,PMax_Espressoare,194,125,14,3283.26
+2026-11-20,Cross-network,tablet,PMax_Espressoare,15,8,1,146.49
+2026-11-20,AI Assistant,mobile,(not set),33,21,0,0.00
+2026-11-20,AI Assistant,desktop,(not set),28,25,0,0.00
+2026-11-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1812,922,33,6649.03
+2026-11-21,Organic Search,desktop,(not set),941,676,40,8827.31
+2026-11-21,Organic Search,tablet,(not set),59,34,2,369.44
+2026-11-21,Direct,mobile,(not set),1065,557,24,5175.50
+2026-11-21,Direct,desktop,(not set),624,432,27,6218.07
+2026-11-21,Direct,tablet,(not set),38,23,1,317.23
+2026-11-21,Paid Search,mobile,CafeaAroma_Brand_Search,297,147,9,2045.70
+2026-11-21,Paid Search,desktop,CafeaAroma_Brand_Search,148,104,14,3770.46
+2026-11-21,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-21,Paid Search,mobile,Search_Espressoare_Generic,563,294,9,1694.33
+2026-11-21,Paid Search,desktop,Search_Espressoare_Generic,251,178,9,2330.56
+2026-11-21,Paid Search,tablet,Search_Espressoare_Generic,17,10,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Espressoare,565,237,5,1195.47
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Espressoare,178,100,3,764.28
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Espressoare,13,6,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Retargeting_Espressoare,367,144,4,786.96
+2026-11-21,Paid Social,desktop,Meta_Retargeting_Espressoare,121,66,1,151.05
+2026-11-21,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-21,Email,mobile,(not set),275,175,6,1435.58
+2026-11-21,Email,desktop,(not set),181,159,6,1755.54
+2026-11-21,Email,tablet,(not set),11,8,0,0.00
+2026-11-21,Referral,mobile,(not set),333,174,5,999.50
+2026-11-21,Referral,desktop,(not set),191,136,11,2384.97
+2026-11-21,Referral,tablet,(not set),12,7,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Espressoare,409,198,15,2735.68
+2026-11-21,Cross-network,desktop,PMax_Espressoare,172,109,18,4681.83
+2026-11-21,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-11-21,AI Assistant,mobile,(not set),35,25,0,0.00
+2026-11-21,AI Assistant,desktop,(not set),31,27,0,0.00
+2026-11-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-22,Organic Search,mobile,(not set),2313,1242,45,8954.00
+2026-11-22,Organic Search,desktop,(not set),1061,754,40,9379.29
+2026-11-22,Organic Search,tablet,(not set),72,42,4,944.77
+2026-11-22,Direct,mobile,(not set),1214,690,21,4623.10
+2026-11-22,Direct,desktop,(not set),708,523,26,5701.14
+2026-11-22,Direct,tablet,(not set),44,28,2,440.62
+2026-11-22,Paid Search,mobile,CafeaAroma_Brand_Search,364,180,12,2590.81
+2026-11-22,Paid Search,desktop,CafeaAroma_Brand_Search,187,130,23,5261.60
+2026-11-22,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,0,0.00
+2026-11-22,Paid Search,mobile,Search_Espressoare_Generic,657,326,18,3477.30
+2026-11-22,Paid Search,desktop,Search_Espressoare_Generic,294,214,12,2840.82
+2026-11-22,Paid Search,tablet,Search_Espressoare_Generic,21,12,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Espressoare,681,293,7,1593.67
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Espressoare,226,133,4,866.40
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Espressoare,19,9,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Retargeting_Espressoare,434,192,3,834.48
+2026-11-22,Paid Social,desktop,Meta_Retargeting_Espressoare,140,78,2,422.54
+2026-11-22,Paid Social,tablet,Meta_Retargeting_Espressoare,12,6,0,0.00
+2026-11-22,Email,mobile,(not set),381,248,10,2145.25
+2026-11-22,Email,desktop,(not set),215,181,11,3058.17
+2026-11-22,Email,tablet,(not set),12,9,2,473.46
+2026-11-22,Referral,mobile,(not set),372,213,8,2081.99
+2026-11-22,Referral,desktop,(not set),250,171,11,2325.42
+2026-11-22,Referral,tablet,(not set),14,9,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Espressoare,535,268,13,2720.98
+2026-11-22,Cross-network,desktop,PMax_Espressoare,222,145,23,5736.67
+2026-11-22,Cross-network,tablet,PMax_Espressoare,15,8,1,194.70
+2026-11-22,AI Assistant,mobile,(not set),39,26,0,0.00
+2026-11-22,AI Assistant,desktop,(not set),32,28,1,275.73
+2026-11-22,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-23,Organic Search,mobile,(not set),2213,1203,28,5867.69
+2026-11-23,Organic Search,desktop,(not set),959,621,38,8851.52
+2026-11-23,Organic Search,tablet,(not set),69,43,2,418.61
+2026-11-23,Direct,mobile,(not set),1427,786,27,6298.71
+2026-11-23,Direct,desktop,(not set),729,522,33,7534.28
+2026-11-23,Direct,tablet,(not set),39,24,1,300.57
+2026-11-23,Paid Search,mobile,CafeaAroma_Brand_Search,338,178,18,4490.19
+2026-11-23,Paid Search,desktop,CafeaAroma_Brand_Search,164,122,9,2242.69
+2026-11-23,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-23,Paid Search,mobile,Search_Espressoare_Generic,641,341,8,1671.29
+2026-11-23,Paid Search,desktop,Search_Espressoare_Generic,318,213,13,2791.48
+2026-11-23,Paid Search,tablet,Search_Espressoare_Generic,19,12,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Espressoare,569,236,2,326.12
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Espressoare,200,120,7,1677.28
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Espressoare,16,8,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Retargeting_Espressoare,420,185,7,1718.52
+2026-11-23,Paid Social,desktop,Meta_Retargeting_Espressoare,131,72,3,533.14
+2026-11-23,Paid Social,tablet,Meta_Retargeting_Espressoare,12,6,0,0.00
+2026-11-23,Email,mobile,(not set),375,238,4,930.80
+2026-11-23,Email,desktop,(not set),198,166,12,3051.62
+2026-11-23,Email,tablet,(not set),12,9,0,0.00
+2026-11-23,Referral,mobile,(not set),349,177,5,1044.85
+2026-11-23,Referral,desktop,(not set),232,166,5,1200.09
+2026-11-23,Referral,tablet,(not set),13,8,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Espressoare,492,243,16,2911.52
+2026-11-23,Cross-network,desktop,PMax_Espressoare,209,140,15,3479.82
+2026-11-23,Cross-network,tablet,PMax_Espressoare,15,8,0,0.00
+2026-11-23,AI Assistant,mobile,(not set),40,25,2,451.41
+2026-11-23,AI Assistant,desktop,(not set),27,24,1,167.90
+2026-11-23,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-24,Organic Search,mobile,(not set),2158,1127,35,6683.76
+2026-11-24,Organic Search,desktop,(not set),1009,722,32,7117.18
+2026-11-24,Organic Search,tablet,(not set),65,38,1,292.35
+2026-11-24,Direct,mobile,(not set),1206,676,22,4950.56
+2026-11-24,Direct,desktop,(not set),738,529,37,9074.93
+2026-11-24,Direct,tablet,(not set),42,24,0,0.00
+2026-11-24,Paid Search,mobile,CafeaAroma_Brand_Search,322,161,13,2351.77
+2026-11-24,Paid Search,desktop,CafeaAroma_Brand_Search,174,120,14,3628.42
+2026-11-24,Paid Search,tablet,CafeaAroma_Brand_Search,9,6,1,166.23
+2026-11-24,Paid Search,mobile,Search_Espressoare_Generic,608,311,14,3056.15
+2026-11-24,Paid Search,desktop,Search_Espressoare_Generic,274,193,10,2810.17
+2026-11-24,Paid Search,tablet,Search_Espressoare_Generic,18,11,2,334.60
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Espressoare,600,258,1,163.42
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Espressoare,222,125,3,538.55
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Espressoare,15,8,1,218.19
+2026-11-24,Paid Social,mobile,Meta_Retargeting_Espressoare,398,167,2,392.95
+2026-11-24,Paid Social,desktop,Meta_Retargeting_Espressoare,145,85,3,685.60
+2026-11-24,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,1,329.64
+2026-11-24,Email,mobile,(not set),320,209,10,2263.76
+2026-11-24,Email,desktop,(not set),199,170,13,3497.78
+2026-11-24,Email,tablet,(not set),12,9,0,0.00
+2026-11-24,Referral,mobile,(not set),352,182,4,872.00
+2026-11-24,Referral,desktop,(not set),218,154,4,1005.51
+2026-11-24,Referral,tablet,(not set),12,7,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Espressoare,478,239,21,4059.30
+2026-11-24,Cross-network,desktop,PMax_Espressoare,203,131,6,1414.80
+2026-11-24,Cross-network,tablet,PMax_Espressoare,13,7,1,204.27
+2026-11-24,AI Assistant,mobile,(not set),37,24,0,0.00
+2026-11-24,AI Assistant,desktop,(not set),33,29,3,742.95
+2026-11-24,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-25,Organic Search,mobile,(not set),2033,1137,32,6967.71
+2026-11-25,Organic Search,desktop,(not set),934,643,36,8728.76
+2026-11-25,Organic Search,tablet,(not set),60,37,1,202.64
+2026-11-25,Direct,mobile,(not set),1394,777,22,4129.78
+2026-11-25,Direct,desktop,(not set),598,432,44,10822.24
+2026-11-25,Direct,tablet,(not set),42,26,2,394.40
+2026-11-25,Paid Search,mobile,CafeaAroma_Brand_Search,324,175,14,2885.82
+2026-11-25,Paid Search,desktop,CafeaAroma_Brand_Search,156,110,6,1640.79
+2026-11-25,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,0,0.00
+2026-11-25,Paid Search,mobile,Search_Espressoare_Generic,663,342,13,2387.76
+2026-11-25,Paid Search,desktop,Search_Espressoare_Generic,370,256,10,2290.99
+2026-11-25,Paid Search,tablet,Search_Espressoare_Generic,20,11,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Espressoare,601,268,3,546.75
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Espressoare,209,111,8,1783.08
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Retargeting_Espressoare,424,182,5,1184.38
+2026-11-25,Paid Social,desktop,Meta_Retargeting_Espressoare,147,86,3,833.69
+2026-11-25,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,1,150.10
+2026-11-25,Email,mobile,(not set),309,199,8,1688.67
+2026-11-25,Email,desktop,(not set),230,196,11,2619.93
+2026-11-25,Email,tablet,(not set),11,8,0,0.00
+2026-11-25,Referral,mobile,(not set),379,208,6,1255.67
+2026-11-25,Referral,desktop,(not set),223,157,8,1868.24
+2026-11-25,Referral,tablet,(not set),13,8,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Espressoare,492,236,11,2436.02
+2026-11-25,Cross-network,desktop,PMax_Espressoare,193,122,17,3581.88
+2026-11-25,Cross-network,tablet,PMax_Espressoare,15,9,0,0.00
+2026-11-25,AI Assistant,mobile,(not set),38,25,1,270.21
+2026-11-25,AI Assistant,desktop,(not set),32,28,4,1040.32
+2026-11-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-26,Organic Search,mobile,(not set),2077,1141,37,7733.53
+2026-11-26,Organic Search,desktop,(not set),1001,715,44,10330.16
+2026-11-26,Organic Search,tablet,(not set),59,34,3,484.20
+2026-11-26,Direct,mobile,(not set),1145,645,21,4529.28
+2026-11-26,Direct,desktop,(not set),675,487,32,7500.49
+2026-11-26,Direct,tablet,(not set),43,27,0,0.00
+2026-11-26,Paid Search,mobile,CafeaAroma_Brand_Search,368,197,13,2490.59
+2026-11-26,Paid Search,desktop,CafeaAroma_Brand_Search,178,123,8,1879.06
+2026-11-26,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-26,Paid Search,mobile,Search_Espressoare_Generic,636,315,16,3235.90
+2026-11-26,Paid Search,desktop,Search_Espressoare_Generic,280,190,10,2276.67
+2026-11-26,Paid Search,tablet,Search_Espressoare_Generic,18,11,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Espressoare,579,255,6,1050.63
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Espressoare,217,126,3,685.24
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Espressoare,14,7,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Retargeting_Espressoare,403,179,6,964.77
+2026-11-26,Paid Social,desktop,Meta_Retargeting_Espressoare,122,72,1,181.85
+2026-11-26,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-26,Email,mobile,(not set),341,217,10,1862.97
+2026-11-26,Email,desktop,(not set),224,179,13,2958.08
+2026-11-26,Email,tablet,(not set),12,8,0,0.00
+2026-11-26,Referral,mobile,(not set),413,223,4,691.18
+2026-11-26,Referral,desktop,(not set),215,155,5,1393.64
+2026-11-26,Referral,tablet,(not set),13,8,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Espressoare,424,202,8,1778.12
+2026-11-26,Cross-network,desktop,PMax_Espressoare,211,132,10,2592.30
+2026-11-26,Cross-network,tablet,PMax_Espressoare,15,8,0,0.00
+2026-11-26,AI Assistant,mobile,(not set),39,26,0,0.00
+2026-11-26,AI Assistant,desktop,(not set),28,25,1,163.53
+2026-11-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1852,970,36,7427.46
+2026-11-27,Organic Search,desktop,(not set),912,654,25,5687.88
+2026-11-27,Organic Search,tablet,(not set),64,38,3,607.00
+2026-11-27,Direct,mobile,(not set),1246,689,34,7278.90
+2026-11-27,Direct,desktop,(not set),579,421,15,3993.52
+2026-11-27,Direct,tablet,(not set),38,24,0,0.00
+2026-11-27,Paid Search,mobile,CafeaAroma_Brand_Search,308,158,14,3285.01
+2026-11-27,Paid Search,desktop,CafeaAroma_Brand_Search,152,104,12,2661.23
+2026-11-27,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-27,Paid Search,mobile,Search_Espressoare_Generic,534,277,12,2606.91
+2026-11-27,Paid Search,desktop,Search_Espressoare_Generic,295,202,5,1398.33
+2026-11-27,Paid Search,tablet,Search_Espressoare_Generic,21,12,1,188.96
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Espressoare,559,223,3,541.52
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Espressoare,189,109,1,341.36
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Espressoare,13,6,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Retargeting_Espressoare,346,144,2,398.93
+2026-11-27,Paid Social,desktop,Meta_Retargeting_Espressoare,116,68,3,681.05
+2026-11-27,Paid Social,tablet,Meta_Retargeting_Espressoare,9,4,0,0.00
+2026-11-27,Email,mobile,(not set),332,204,13,3311.53
+2026-11-27,Email,desktop,(not set),212,191,9,2054.76
+2026-11-27,Email,tablet,(not set),12,9,0,0.00
+2026-11-27,Referral,mobile,(not set),389,206,8,1763.06
+2026-11-27,Referral,desktop,(not set),205,147,8,1840.98
+2026-11-27,Referral,tablet,(not set),12,7,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Espressoare,486,232,19,3817.73
+2026-11-27,Cross-network,desktop,PMax_Espressoare,200,135,11,2687.68
+2026-11-27,Cross-network,tablet,PMax_Espressoare,13,7,0,0.00
+2026-11-27,AI Assistant,mobile,(not set),38,25,1,200.22
+2026-11-27,AI Assistant,desktop,(not set),23,22,0,0.00
+2026-11-27,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-28,Organic Search,mobile,(not set),1783,936,30,6044.64
+2026-11-28,Organic Search,desktop,(not set),917,634,40,9658.92
+2026-11-28,Organic Search,tablet,(not set),62,36,0,0.00
+2026-11-28,Direct,mobile,(not set),1144,637,19,4010.52
+2026-11-28,Direct,desktop,(not set),646,487,30,7496.78
+2026-11-28,Direct,tablet,(not set),37,25,2,418.38
+2026-11-28,Paid Search,mobile,CafeaAroma_Brand_Search,326,173,16,2937.05
+2026-11-28,Paid Search,desktop,CafeaAroma_Brand_Search,142,95,8,2359.76
+2026-11-28,Paid Search,tablet,CafeaAroma_Brand_Search,10,6,0,0.00
+2026-11-28,Paid Search,mobile,Search_Espressoare_Generic,532,288,9,1867.02
+2026-11-28,Paid Search,desktop,Search_Espressoare_Generic,284,201,10,2366.26
+2026-11-28,Paid Search,tablet,Search_Espressoare_Generic,15,8,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Espressoare,547,232,3,444.29
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Espressoare,188,103,1,335.05
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Espressoare,12,6,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Retargeting_Espressoare,327,137,6,994.06
+2026-11-28,Paid Social,desktop,Meta_Retargeting_Espressoare,147,80,2,307.61
+2026-11-28,Paid Social,tablet,Meta_Retargeting_Espressoare,8,4,0,0.00
+2026-11-28,Email,mobile,(not set),273,159,3,849.76
+2026-11-28,Email,desktop,(not set),195,169,6,1352.81
+2026-11-28,Email,tablet,(not set),10,7,0,0.00
+2026-11-28,Referral,mobile,(not set),326,178,3,612.82
+2026-11-28,Referral,desktop,(not set),195,136,3,815.60
+2026-11-28,Referral,tablet,(not set),10,6,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Espressoare,488,240,24,5195.50
+2026-11-28,Cross-network,desktop,PMax_Espressoare,182,123,15,4079.97
+2026-11-28,Cross-network,tablet,PMax_Espressoare,12,7,0,0.00
+2026-11-28,AI Assistant,mobile,(not set),42,28,0,0.00
+2026-11-28,AI Assistant,desktop,(not set),27,24,0,0.00
+2026-11-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-29,Organic Search,mobile,(not set),2310,1240,33,6346.73
+2026-11-29,Organic Search,desktop,(not set),1043,707,36,8983.09
+2026-11-29,Organic Search,tablet,(not set),65,38,2,460.88
+2026-11-29,Direct,mobile,(not set),1257,686,20,4436.01
+2026-11-29,Direct,desktop,(not set),807,587,30,7328.53
+2026-11-29,Direct,tablet,(not set),52,33,3,602.29
+2026-11-29,Paid Search,mobile,CafeaAroma_Brand_Search,325,163,7,1431.44
+2026-11-29,Paid Search,desktop,CafeaAroma_Brand_Search,183,128,16,3676.45
+2026-11-29,Paid Search,tablet,CafeaAroma_Brand_Search,11,6,0,0.00
+2026-11-29,Paid Search,mobile,Search_Espressoare_Generic,650,333,13,2636.66
+2026-11-29,Paid Search,desktop,Search_Espressoare_Generic,287,206,8,1961.25
+2026-11-29,Paid Search,tablet,Search_Espressoare_Generic,22,13,1,188.44
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Espressoare,668,266,3,552.90
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Espressoare,224,124,1,158.71
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Espressoare,17,8,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Retargeting_Espressoare,457,198,5,844.38
+2026-11-29,Paid Social,desktop,Meta_Retargeting_Espressoare,134,77,3,612.90
+2026-11-29,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-29,Email,mobile,(not set),338,216,6,1231.36
+2026-11-29,Email,desktop,(not set),263,226,14,3704.13
+2026-11-29,Email,tablet,(not set),13,9,1,232.83
+2026-11-29,Referral,mobile,(not set),429,223,5,1284.59
+2026-11-29,Referral,desktop,(not set),241,173,6,1285.56
+2026-11-29,Referral,tablet,(not set),13,8,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Espressoare,489,241,13,2612.74
+2026-11-29,Cross-network,desktop,PMax_Espressoare,218,141,14,2883.21
+2026-11-29,Cross-network,tablet,PMax_Espressoare,15,9,0,0.00
+2026-11-29,AI Assistant,mobile,(not set),41,27,2,544.45
+2026-11-29,AI Assistant,desktop,(not set),31,26,2,488.07
+2026-11-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-30,Organic Search,mobile,(not set),2006,1059,39,8010.89
+2026-11-30,Organic Search,desktop,(not set),1077,742,38,9101.63
+2026-11-30,Organic Search,tablet,(not set),72,43,0,0.00
+2026-11-30,Direct,mobile,(not set),1208,676,18,3927.67
+2026-11-30,Direct,desktop,(not set),668,503,27,6819.94
+2026-11-30,Direct,tablet,(not set),40,24,1,169.56
+2026-11-30,Paid Search,mobile,CafeaAroma_Brand_Search,350,192,14,2980.85
+2026-11-30,Paid Search,desktop,CafeaAroma_Brand_Search,174,111,17,4094.54
+2026-11-30,Paid Search,tablet,CafeaAroma_Brand_Search,9,5,0,0.00
+2026-11-30,Paid Search,mobile,Search_Espressoare_Generic,563,292,9,1582.25
+2026-11-30,Paid Search,desktop,Search_Espressoare_Generic,309,217,11,2777.26
+2026-11-30,Paid Search,tablet,Search_Espressoare_Generic,21,13,2,357.81
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Espressoare,579,248,2,461.59
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Espressoare,244,137,4,947.48
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Espressoare,16,8,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Retargeting_Espressoare,444,179,4,759.01
+2026-11-30,Paid Social,desktop,Meta_Retargeting_Espressoare,147,82,1,181.35
+2026-11-30,Paid Social,tablet,Meta_Retargeting_Espressoare,10,5,0,0.00
+2026-11-30,Email,mobile,(not set),340,219,4,649.24
+2026-11-30,Email,desktop,(not set),219,191,13,3295.28
+2026-11-30,Email,tablet,(not set),13,9,0,0.00
+2026-11-30,Referral,mobile,(not set),370,194,6,1145.46
+2026-11-30,Referral,desktop,(not set),256,182,8,1956.45
+2026-11-30,Referral,tablet,(not set),16,10,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Espressoare,483,241,13,2215.99
+2026-11-30,Cross-network,desktop,PMax_Espressoare,193,132,7,1542.67
+2026-11-30,Cross-network,tablet,PMax_Espressoare,13,7,1,206.02
+2026-11-30,AI Assistant,mobile,(not set),40,27,3,483.52
+2026-11-30,AI Assistant,desktop,(not set),36,32,2,462.01
+2026-11-30,AI Assistant,tablet,(not set),1,1,0,0.00

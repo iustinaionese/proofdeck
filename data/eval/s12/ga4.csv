@@ -1,0 +1,1894 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1569,878,9,4639.18
+2026-10-01,Organic Search,desktop,(not set),859,623,16,7688.53
+2026-10-01,Organic Search,tablet,(not set),53,31,1,466.21
+2026-10-01,Direct,mobile,(not set),1154,624,11,4864.48
+2026-10-01,Direct,desktop,(not set),490,359,14,8318.46
+2026-10-01,Direct,tablet,(not set),33,21,0,0.00
+2026-10-01,Paid Search,mobile,OpticaClar_Brand_Search,288,152,7,3092.46
+2026-10-01,Paid Search,desktop,OpticaClar_Brand_Search,140,97,4,2414.68
+2026-10-01,Paid Search,tablet,OpticaClar_Brand_Search,9,5,1,637.57
+2026-10-01,Paid Search,mobile,Search_Rame_Generic,525,285,2,812.03
+2026-10-01,Paid Search,desktop,Search_Rame_Generic,262,188,4,2738.52
+2026-10-01,Paid Search,tablet,Search_Rame_Generic,16,10,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Rame,359,146,1,341.72
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Rame,128,74,1,463.50
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Rame,9,4,1,402.49
+2026-10-01,Paid Social,mobile,Meta_Retargeting_Rame,243,100,3,1256.83
+2026-10-01,Paid Social,desktop,Meta_Retargeting_Rame,80,46,2,1069.79
+2026-10-01,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-01,Email,mobile,(not set),344,221,2,1152.51
+2026-10-01,Email,desktop,(not set),207,171,5,2560.28
+2026-10-01,Email,tablet,(not set),12,9,0,0.00
+2026-10-01,Referral,mobile,(not set),356,195,6,3561.88
+2026-10-01,Referral,desktop,(not set),195,134,8,3973.54
+2026-10-01,Referral,tablet,(not set),12,7,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Rame,633,301,7,2729.32
+2026-10-01,Cross-network,desktop,PMax_Rame,244,170,4,2261.78
+2026-10-01,Cross-network,tablet,PMax_Rame,17,10,1,553.09
+2026-10-01,Organic Social,mobile,(not set),269,127,4,2059.38
+2026-10-01,Organic Social,desktop,(not set),83,47,1,719.96
+2026-10-01,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1785,979,17,8766.05
+2026-10-02,Organic Search,desktop,(not set),767,571,17,9542.51
+2026-10-02,Organic Search,tablet,(not set),48,28,1,740.03
+2026-10-02,Direct,mobile,(not set),917,506,5,2421.32
+2026-10-02,Direct,desktop,(not set),559,420,14,8761.29
+2026-10-02,Direct,tablet,(not set),34,22,2,1130.98
+2026-10-02,Paid Search,mobile,OpticaClar_Brand_Search,256,133,3,1608.47
+2026-10-02,Paid Search,desktop,OpticaClar_Brand_Search,125,90,9,5119.63
+2026-10-02,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-02,Paid Search,mobile,Search_Rame_Generic,499,254,1,514.10
+2026-10-02,Paid Search,desktop,Search_Rame_Generic,221,152,4,2044.59
+2026-10-02,Paid Search,tablet,Search_Rame_Generic,16,9,1,733.50
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Rame,341,143,1,321.88
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Rame,129,76,1,461.17
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Rame,9,4,1,287.28
+2026-10-02,Paid Social,mobile,Meta_Retargeting_Rame,234,107,2,1010.47
+2026-10-02,Paid Social,desktop,Meta_Retargeting_Rame,77,42,1,728.15
+2026-10-02,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-02,Email,mobile,(not set),342,214,3,1675.35
+2026-10-02,Email,desktop,(not set),207,170,4,3453.99
+2026-10-02,Email,tablet,(not set),12,9,0,0.00
+2026-10-02,Referral,mobile,(not set),299,167,5,2868.38
+2026-10-02,Referral,desktop,(not set),167,123,4,2318.42
+2026-10-02,Referral,tablet,(not set),13,8,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Rame,612,293,3,1551.61
+2026-10-02,Cross-network,desktop,PMax_Rame,225,145,1,434.01
+2026-10-02,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-02,Organic Social,mobile,(not set),265,129,1,677.43
+2026-10-02,Organic Social,desktop,(not set),79,47,1,876.76
+2026-10-02,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1562,819,26,14537.05
+2026-10-03,Organic Search,desktop,(not set),818,604,16,8511.56
+2026-10-03,Organic Search,tablet,(not set),46,28,0,0.00
+2026-10-03,Direct,mobile,(not set),957,534,10,5185.53
+2026-10-03,Direct,desktop,(not set),535,399,15,9190.25
+2026-10-03,Direct,tablet,(not set),30,19,0,0.00
+2026-10-03,Paid Search,mobile,OpticaClar_Brand_Search,243,131,2,970.03
+2026-10-03,Paid Search,desktop,OpticaClar_Brand_Search,139,93,3,1738.96
+2026-10-03,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-10-03,Paid Search,mobile,Search_Rame_Generic,545,293,7,3369.15
+2026-10-03,Paid Search,desktop,Search_Rame_Generic,241,163,6,3594.09
+2026-10-03,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Rame,373,159,1,507.11
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Rame,107,61,0,0.00
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Retargeting_Rame,223,95,1,337.39
+2026-10-03,Paid Social,desktop,Meta_Retargeting_Rame,81,46,2,861.89
+2026-10-03,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-03,Email,mobile,(not set),359,225,9,4961.91
+2026-10-03,Email,desktop,(not set),231,191,12,7153.02
+2026-10-03,Email,tablet,(not set),12,9,1,342.40
+2026-10-03,Referral,mobile,(not set),290,159,4,2255.19
+2026-10-03,Referral,desktop,(not set),171,123,4,2246.23
+2026-10-03,Referral,tablet,(not set),10,6,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Rame,551,268,5,2010.69
+2026-10-03,Cross-network,desktop,PMax_Rame,243,159,6,4012.49
+2026-10-03,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-10-03,Organic Social,mobile,(not set),267,125,0,0.00
+2026-10-03,Organic Social,desktop,(not set),90,56,0,0.00
+2026-10-03,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-04,Organic Search,mobile,(not set),2129,1148,20,10212.19
+2026-10-04,Organic Search,desktop,(not set),828,577,12,7329.63
+2026-10-04,Organic Search,tablet,(not set),56,32,0,0.00
+2026-10-04,Direct,mobile,(not set),1357,753,17,9556.81
+2026-10-04,Direct,desktop,(not set),703,552,23,13703.26
+2026-10-04,Direct,tablet,(not set),38,24,2,1111.59
+2026-10-04,Paid Search,mobile,OpticaClar_Brand_Search,327,169,7,3396.63
+2026-10-04,Paid Search,desktop,OpticaClar_Brand_Search,161,113,9,5055.36
+2026-10-04,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-04,Paid Search,mobile,Search_Rame_Generic,571,322,1,591.89
+2026-10-04,Paid Search,desktop,Search_Rame_Generic,296,198,7,3352.42
+2026-10-04,Paid Search,tablet,Search_Rame_Generic,18,11,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Rame,395,164,1,412.17
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Rame,132,73,1,452.53
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Rame,10,5,1,500.50
+2026-10-04,Paid Social,mobile,Meta_Retargeting_Rame,254,106,2,820.28
+2026-10-04,Paid Social,desktop,Meta_Retargeting_Rame,95,56,3,2180.60
+2026-10-04,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-04,Email,mobile,(not set),374,244,3,1693.91
+2026-10-04,Email,desktop,(not set),252,215,6,3912.54
+2026-10-04,Email,tablet,(not set),14,9,0,0.00
+2026-10-04,Referral,mobile,(not set),427,215,2,742.99
+2026-10-04,Referral,desktop,(not set),203,142,3,2291.12
+2026-10-04,Referral,tablet,(not set),11,6,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Rame,700,342,3,1678.79
+2026-10-04,Cross-network,desktop,PMax_Rame,258,171,4,2536.40
+2026-10-04,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-10-04,Organic Social,mobile,(not set),324,144,1,390.91
+2026-10-04,Organic Social,desktop,(not set),99,63,0,0.00
+2026-10-04,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1821,1007,22,11673.59
+2026-10-05,Organic Search,desktop,(not set),812,605,16,9493.99
+2026-10-05,Organic Search,tablet,(not set),54,32,1,357.03
+2026-10-05,Direct,mobile,(not set),1026,552,15,7681.42
+2026-10-05,Direct,desktop,(not set),529,392,11,6949.79
+2026-10-05,Direct,tablet,(not set),39,24,0,0.00
+2026-10-05,Paid Search,mobile,OpticaClar_Brand_Search,300,160,6,3067.97
+2026-10-05,Paid Search,desktop,OpticaClar_Brand_Search,133,98,3,1573.78
+2026-10-05,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-05,Paid Search,mobile,Search_Rame_Generic,518,277,5,2363.74
+2026-10-05,Paid Search,desktop,Search_Rame_Generic,296,210,3,1524.19
+2026-10-05,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Rame,386,162,1,315.66
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Rame,124,78,2,1329.73
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Retargeting_Rame,240,105,2,847.49
+2026-10-05,Paid Social,desktop,Meta_Retargeting_Rame,92,52,2,1147.37
+2026-10-05,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-05,Email,mobile,(not set),323,204,1,774.32
+2026-10-05,Email,desktop,(not set),237,203,12,7572.29
+2026-10-05,Email,tablet,(not set),14,10,0,0.00
+2026-10-05,Referral,mobile,(not set),332,173,0,0.00
+2026-10-05,Referral,desktop,(not set),197,138,3,1773.29
+2026-10-05,Referral,tablet,(not set),12,7,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Rame,667,338,5,2821.87
+2026-10-05,Cross-network,desktop,PMax_Rame,230,154,2,807.05
+2026-10-05,Cross-network,tablet,PMax_Rame,18,10,1,405.97
+2026-10-05,Organic Social,mobile,(not set),296,137,0,0.00
+2026-10-05,Organic Social,desktop,(not set),95,57,0,0.00
+2026-10-05,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1910,1013,18,10164.88
+2026-10-06,Organic Search,desktop,(not set),909,682,17,8236.04
+2026-10-06,Organic Search,tablet,(not set),51,30,0,0.00
+2026-10-06,Direct,mobile,(not set),1163,596,19,10116.78
+2026-10-06,Direct,desktop,(not set),478,344,9,7678.67
+2026-10-06,Direct,tablet,(not set),38,24,0,0.00
+2026-10-06,Paid Search,mobile,OpticaClar_Brand_Search,286,149,8,4722.02
+2026-10-06,Paid Search,desktop,OpticaClar_Brand_Search,158,106,5,2788.36
+2026-10-06,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-06,Paid Search,mobile,Search_Rame_Generic,628,328,3,1134.62
+2026-10-06,Paid Search,desktop,Search_Rame_Generic,291,205,4,2459.80
+2026-10-06,Paid Search,tablet,Search_Rame_Generic,20,13,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Rame,385,160,4,1964.27
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Rame,124,73,2,1239.91
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Retargeting_Rame,264,116,1,380.76
+2026-10-06,Paid Social,desktop,Meta_Retargeting_Rame,86,48,1,620.62
+2026-10-06,Paid Social,tablet,Meta_Retargeting_Rame,6,3,1,316.32
+2026-10-06,Email,mobile,(not set),404,260,6,3204.82
+2026-10-06,Email,desktop,(not set),205,176,9,5537.32
+2026-10-06,Email,tablet,(not set),13,10,0,0.00
+2026-10-06,Referral,mobile,(not set),364,199,2,991.78
+2026-10-06,Referral,desktop,(not set),188,137,0,0.00
+2026-10-06,Referral,tablet,(not set),12,7,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Rame,649,306,9,4190.14
+2026-10-06,Cross-network,desktop,PMax_Rame,258,179,6,3341.16
+2026-10-06,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-06,Organic Social,mobile,(not set),262,118,0,0.00
+2026-10-06,Organic Social,desktop,(not set),106,68,1,709.39
+2026-10-06,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1850,949,23,10414.15
+2026-10-07,Organic Search,desktop,(not set),851,618,23,13895.84
+2026-10-07,Organic Search,tablet,(not set),58,35,0,0.00
+2026-10-07,Direct,mobile,(not set),1137,653,11,4536.80
+2026-10-07,Direct,desktop,(not set),623,456,10,5831.71
+2026-10-07,Direct,tablet,(not set),36,24,0,0.00
+2026-10-07,Paid Search,mobile,OpticaClar_Brand_Search,295,159,4,1755.79
+2026-10-07,Paid Search,desktop,OpticaClar_Brand_Search,138,101,7,3909.39
+2026-10-07,Paid Search,tablet,OpticaClar_Brand_Search,9,5,1,423.99
+2026-10-07,Paid Search,mobile,Search_Rame_Generic,633,340,8,3921.49
+2026-10-07,Paid Search,desktop,Search_Rame_Generic,257,192,3,1644.83
+2026-10-07,Paid Search,tablet,Search_Rame_Generic,20,12,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Rame,368,160,3,1451.67
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Rame,125,73,4,1929.47
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Rame,8,4,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Retargeting_Rame,275,112,2,1010.31
+2026-10-07,Paid Social,desktop,Meta_Retargeting_Rame,83,46,0,0.00
+2026-10-07,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-07,Email,mobile,(not set),337,219,1,380.55
+2026-10-07,Email,desktop,(not set),229,191,8,4949.63
+2026-10-07,Email,tablet,(not set),12,9,0,0.00
+2026-10-07,Referral,mobile,(not set),348,188,1,557.80
+2026-10-07,Referral,desktop,(not set),196,143,3,1799.88
+2026-10-07,Referral,tablet,(not set),12,7,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Rame,580,283,4,2486.92
+2026-10-07,Cross-network,desktop,PMax_Rame,263,172,3,1491.14
+2026-10-07,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-07,Organic Social,mobile,(not set),320,143,1,533.66
+2026-10-07,Organic Social,desktop,(not set),93,58,0,0.00
+2026-10-07,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1891,1030,24,11732.42
+2026-10-08,Organic Search,desktop,(not set),779,574,16,9208.20
+2026-10-08,Organic Search,tablet,(not set),53,34,1,631.52
+2026-10-08,Direct,mobile,(not set),1076,593,16,8266.34
+2026-10-08,Direct,desktop,(not set),558,405,10,5891.71
+2026-10-08,Direct,tablet,(not set),34,21,0,0.00
+2026-10-08,Paid Search,mobile,OpticaClar_Brand_Search,353,186,10,5086.08
+2026-10-08,Paid Search,desktop,OpticaClar_Brand_Search,140,96,7,4308.77
+2026-10-08,Paid Search,tablet,OpticaClar_Brand_Search,8,5,1,692.62
+2026-10-08,Paid Search,mobile,Search_Rame_Generic,513,280,6,2950.15
+2026-10-08,Paid Search,desktop,Search_Rame_Generic,259,183,6,3567.59
+2026-10-08,Paid Search,tablet,Search_Rame_Generic,18,11,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Rame,378,154,0,0.00
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Rame,117,65,0,0.00
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Retargeting_Rame,269,114,2,1359.37
+2026-10-08,Paid Social,desktop,Meta_Retargeting_Rame,82,48,0,0.00
+2026-10-08,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-08,Email,mobile,(not set),361,232,9,4733.55
+2026-10-08,Email,desktop,(not set),203,188,8,5045.81
+2026-10-08,Email,tablet,(not set),13,9,1,463.50
+2026-10-08,Referral,mobile,(not set),333,182,5,2910.51
+2026-10-08,Referral,desktop,(not set),198,143,5,2550.39
+2026-10-08,Referral,tablet,(not set),12,7,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Rame,588,294,8,3755.38
+2026-10-08,Cross-network,desktop,PMax_Rame,230,155,5,3059.63
+2026-10-08,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-08,Organic Social,mobile,(not set),267,122,3,1213.16
+2026-10-08,Organic Social,desktop,(not set),97,60,0,0.00
+2026-10-08,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1694,864,15,7022.01
+2026-10-09,Organic Search,desktop,(not set),809,597,15,8131.91
+2026-10-09,Organic Search,tablet,(not set),55,33,1,494.54
+2026-10-09,Direct,mobile,(not set),933,501,16,7772.32
+2026-10-09,Direct,desktop,(not set),523,389,15,9198.03
+2026-10-09,Direct,tablet,(not set),31,20,0,0.00
+2026-10-09,Paid Search,mobile,OpticaClar_Brand_Search,296,157,1,348.65
+2026-10-09,Paid Search,desktop,OpticaClar_Brand_Search,128,93,5,3252.35
+2026-10-09,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-09,Paid Search,mobile,Search_Rame_Generic,472,252,0,0.00
+2026-10-09,Paid Search,desktop,Search_Rame_Generic,244,178,4,1943.30
+2026-10-09,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Rame,386,159,1,628.10
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Rame,113,66,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Retargeting_Rame,251,105,1,485.25
+2026-10-09,Paid Social,desktop,Meta_Retargeting_Rame,90,53,1,680.84
+2026-10-09,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-09,Email,mobile,(not set),303,195,2,1202.62
+2026-10-09,Email,desktop,(not set),215,179,8,5514.39
+2026-10-09,Email,tablet,(not set),11,8,1,461.94
+2026-10-09,Referral,mobile,(not set),406,218,4,1883.65
+2026-10-09,Referral,desktop,(not set),185,141,4,2048.98
+2026-10-09,Referral,tablet,(not set),10,6,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Rame,592,298,3,1383.59
+2026-10-09,Cross-network,desktop,PMax_Rame,230,146,1,381.50
+2026-10-09,Cross-network,tablet,PMax_Rame,14,8,0,0.00
+2026-10-09,Organic Social,mobile,(not set),263,121,0,0.00
+2026-10-09,Organic Social,desktop,(not set),80,49,1,338.74
+2026-10-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1581,840,10,4672.97
+2026-10-10,Organic Search,desktop,(not set),788,570,8,4221.34
+2026-10-10,Organic Search,tablet,(not set),49,30,0,0.00
+2026-10-10,Direct,mobile,(not set),957,552,9,5176.69
+2026-10-10,Direct,desktop,(not set),493,370,13,7589.81
+2026-10-10,Direct,tablet,(not set),33,21,0,0.00
+2026-10-10,Paid Search,mobile,OpticaClar_Brand_Search,307,156,6,3686.76
+2026-10-10,Paid Search,desktop,OpticaClar_Brand_Search,141,98,2,904.02
+2026-10-10,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-10-10,Paid Search,mobile,Search_Rame_Generic,555,297,4,1778.10
+2026-10-10,Paid Search,desktop,Search_Rame_Generic,265,190,3,1485.10
+2026-10-10,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Rame,342,147,2,596.69
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Rame,116,66,1,413.21
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Retargeting_Rame,239,100,2,1024.17
+2026-10-10,Paid Social,desktop,Meta_Retargeting_Rame,76,43,0,0.00
+2026-10-10,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-10,Email,mobile,(not set),304,191,8,3707.77
+2026-10-10,Email,desktop,(not set),214,188,6,3654.14
+2026-10-10,Email,tablet,(not set),12,8,1,672.88
+2026-10-10,Referral,mobile,(not set),338,180,2,911.05
+2026-10-10,Referral,desktop,(not set),177,123,4,2050.46
+2026-10-10,Referral,tablet,(not set),10,6,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Rame,568,281,8,4012.92
+2026-10-10,Cross-network,desktop,PMax_Rame,206,137,5,3021.68
+2026-10-10,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-10-10,Organic Social,mobile,(not set),280,125,0,0.00
+2026-10-10,Organic Social,desktop,(not set),80,50,0,0.00
+2026-10-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-11,Organic Search,mobile,(not set),2178,1161,17,8400.36
+2026-10-11,Organic Search,desktop,(not set),1000,736,16,10207.02
+2026-10-11,Organic Search,tablet,(not set),63,39,2,891.04
+2026-10-11,Direct,mobile,(not set),1181,642,7,4235.55
+2026-10-11,Direct,desktop,(not set),682,509,19,10987.56
+2026-10-11,Direct,tablet,(not set),39,26,0,0.00
+2026-10-11,Paid Search,mobile,OpticaClar_Brand_Search,368,183,9,4232.55
+2026-10-11,Paid Search,desktop,OpticaClar_Brand_Search,172,122,8,4197.87
+2026-10-11,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-11,Paid Search,mobile,Search_Rame_Generic,666,357,5,2121.08
+2026-10-11,Paid Search,desktop,Search_Rame_Generic,272,189,2,1227.36
+2026-10-11,Paid Search,tablet,Search_Rame_Generic,20,11,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Rame,430,201,1,414.55
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Rame,130,71,0,0.00
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Rame,12,6,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Retargeting_Rame,269,118,3,1187.25
+2026-10-11,Paid Social,desktop,Meta_Retargeting_Rame,93,55,0,0.00
+2026-10-11,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-11,Email,mobile,(not set),409,264,11,6124.68
+2026-10-11,Email,desktop,(not set),222,184,6,3330.59
+2026-10-11,Email,tablet,(not set),14,10,0,0.00
+2026-10-11,Referral,mobile,(not set),350,189,2,779.26
+2026-10-11,Referral,desktop,(not set),214,150,1,860.28
+2026-10-11,Referral,tablet,(not set),12,7,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Rame,747,370,2,1019.50
+2026-10-11,Cross-network,desktop,PMax_Rame,259,171,6,3162.98
+2026-10-11,Cross-network,tablet,PMax_Rame,19,11,0,0.00
+2026-10-11,Organic Social,mobile,(not set),347,157,0,0.00
+2026-10-11,Organic Social,desktop,(not set),85,53,0,0.00
+2026-10-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1731,906,8,3813.25
+2026-10-12,Organic Search,desktop,(not set),851,602,10,5942.42
+2026-10-12,Organic Search,tablet,(not set),47,28,1,398.63
+2026-10-12,Direct,mobile,(not set),1255,721,15,6860.90
+2026-10-12,Direct,desktop,(not set),546,411,14,6807.75
+2026-10-12,Direct,tablet,(not set),35,23,0,0.00
+2026-10-12,Paid Search,mobile,OpticaClar_Brand_Search,273,147,1,403.21
+2026-10-12,Paid Search,desktop,OpticaClar_Brand_Search,141,103,7,3585.33
+2026-10-12,Paid Search,tablet,OpticaClar_Brand_Search,9,5,1,340.48
+2026-10-12,Paid Search,mobile,Search_Rame_Generic,522,277,4,2211.04
+2026-10-12,Paid Search,desktop,Search_Rame_Generic,293,197,7,4227.47
+2026-10-12,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Rame,376,160,0,0.00
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Rame,126,78,2,974.89
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Retargeting_Rame,271,117,0,0.00
+2026-10-12,Paid Social,desktop,Meta_Retargeting_Rame,85,51,2,1226.80
+2026-10-12,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-12,Email,mobile,(not set),363,232,6,3235.10
+2026-10-12,Email,desktop,(not set),231,205,3,1553.92
+2026-10-12,Email,tablet,(not set),13,9,0,0.00
+2026-10-12,Referral,mobile,(not set),337,172,4,1861.11
+2026-10-12,Referral,desktop,(not set),198,147,2,2040.15
+2026-10-12,Referral,tablet,(not set),11,7,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Rame,627,291,6,2744.17
+2026-10-12,Cross-network,desktop,PMax_Rame,230,149,4,2111.38
+2026-10-12,Cross-network,tablet,PMax_Rame,17,9,1,495.21
+2026-10-12,Organic Social,mobile,(not set),284,129,0,0.00
+2026-10-12,Organic Social,desktop,(not set),100,59,0,0.00
+2026-10-12,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-13,Organic Search,mobile,(not set),2030,1106,17,8549.65
+2026-10-13,Organic Search,desktop,(not set),757,555,12,7058.90
+2026-10-13,Organic Search,tablet,(not set),53,31,0,0.00
+2026-10-13,Direct,mobile,(not set),1064,590,9,4913.01
+2026-10-13,Direct,desktop,(not set),551,418,8,3645.64
+2026-10-13,Direct,tablet,(not set),38,24,1,509.51
+2026-10-13,Paid Search,mobile,OpticaClar_Brand_Search,310,163,3,1669.40
+2026-10-13,Paid Search,desktop,OpticaClar_Brand_Search,146,104,3,1738.66
+2026-10-13,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-13,Paid Search,mobile,Search_Rame_Generic,568,301,3,1538.63
+2026-10-13,Paid Search,desktop,Search_Rame_Generic,243,171,5,2572.02
+2026-10-13,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Rame,417,177,1,277.82
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Rame,117,70,0,0.00
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Rame,10,5,1,344.61
+2026-10-13,Paid Social,mobile,Meta_Retargeting_Rame,262,110,2,788.34
+2026-10-13,Paid Social,desktop,Meta_Retargeting_Rame,89,51,2,798.04
+2026-10-13,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-13,Email,mobile,(not set),335,234,5,2813.51
+2026-10-13,Email,desktop,(not set),239,200,6,3204.58
+2026-10-13,Email,tablet,(not set),13,10,0,0.00
+2026-10-13,Referral,mobile,(not set),329,178,3,1469.16
+2026-10-13,Referral,desktop,(not set),212,153,3,1649.02
+2026-10-13,Referral,tablet,(not set),12,7,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Rame,677,317,2,1122.38
+2026-10-13,Cross-network,desktop,PMax_Rame,255,167,5,2707.15
+2026-10-13,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-10-13,Organic Social,mobile,(not set),281,131,2,856.63
+2026-10-13,Organic Social,desktop,(not set),105,61,0,0.00
+2026-10-13,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1888,993,18,8227.33
+2026-10-14,Organic Search,desktop,(not set),1018,747,28,15379.86
+2026-10-14,Organic Search,tablet,(not set),64,39,0,0.00
+2026-10-14,Direct,mobile,(not set),1205,670,13,7063.61
+2026-10-14,Direct,desktop,(not set),547,422,10,5836.31
+2026-10-14,Direct,tablet,(not set),34,21,1,441.33
+2026-10-14,Paid Search,mobile,OpticaClar_Brand_Search,326,170,7,3407.04
+2026-10-14,Paid Search,desktop,OpticaClar_Brand_Search,132,93,7,3791.79
+2026-10-14,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-14,Paid Search,mobile,Search_Rame_Generic,550,301,4,2004.37
+2026-10-14,Paid Search,desktop,Search_Rame_Generic,261,177,2,874.61
+2026-10-14,Paid Search,tablet,Search_Rame_Generic,17,10,1,592.34
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Rame,426,186,3,1224.58
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Rame,129,77,0,0.00
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Retargeting_Rame,252,109,2,879.85
+2026-10-14,Paid Social,desktop,Meta_Retargeting_Rame,86,51,2,1445.82
+2026-10-14,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-14,Email,mobile,(not set),424,279,4,1747.00
+2026-10-14,Email,desktop,(not set),177,162,5,2985.55
+2026-10-14,Email,tablet,(not set),12,9,0,0.00
+2026-10-14,Referral,mobile,(not set),350,186,4,2035.25
+2026-10-14,Referral,desktop,(not set),197,148,4,2537.23
+2026-10-14,Referral,tablet,(not set),10,6,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Rame,556,277,4,1722.04
+2026-10-14,Cross-network,desktop,PMax_Rame,259,166,9,5407.73
+2026-10-14,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-10-14,Organic Social,mobile,(not set),321,143,0,0.00
+2026-10-14,Organic Social,desktop,(not set),99,59,1,448.70
+2026-10-14,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1749,928,15,6780.92
+2026-10-15,Organic Search,desktop,(not set),832,593,13,7331.56
+2026-10-15,Organic Search,tablet,(not set),59,35,1,639.11
+2026-10-15,Direct,mobile,(not set),1061,602,10,5459.68
+2026-10-15,Direct,desktop,(not set),589,437,13,7456.32
+2026-10-15,Direct,tablet,(not set),33,21,0,0.00
+2026-10-15,Paid Search,mobile,OpticaClar_Brand_Search,281,144,3,1525.45
+2026-10-15,Paid Search,desktop,OpticaClar_Brand_Search,123,83,8,5831.60
+2026-10-15,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-15,Paid Search,mobile,Search_Rame_Generic,559,302,6,2266.83
+2026-10-15,Paid Search,desktop,Search_Rame_Generic,252,175,3,1790.59
+2026-10-15,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Rame,430,185,5,1718.84
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Rame,122,68,4,2027.40
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Retargeting_Rame,242,104,4,2176.75
+2026-10-15,Paid Social,desktop,Meta_Retargeting_Rame,78,43,1,345.80
+2026-10-15,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-15,Email,mobile,(not set),317,201,6,3417.54
+2026-10-15,Email,desktop,(not set),222,197,4,2424.71
+2026-10-15,Email,tablet,(not set),12,9,1,1080.25
+2026-10-15,Referral,mobile,(not set),267,142,3,1162.10
+2026-10-15,Referral,desktop,(not set),171,127,8,4837.23
+2026-10-15,Referral,tablet,(not set),11,6,1,407.60
+2026-10-15,Cross-network,mobile,PMax_Rame,552,263,5,2277.00
+2026-10-15,Cross-network,desktop,PMax_Rame,242,162,1,517.60
+2026-10-15,Cross-network,tablet,PMax_Rame,17,10,0,0.00
+2026-10-15,Organic Social,mobile,(not set),304,134,1,681.43
+2026-10-15,Organic Social,desktop,(not set),97,60,0,0.00
+2026-10-15,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1599,853,9,4955.13
+2026-10-16,Organic Search,desktop,(not set),695,506,24,12449.21
+2026-10-16,Organic Search,tablet,(not set),52,32,0,0.00
+2026-10-16,Direct,mobile,(not set),1078,605,15,7095.54
+2026-10-16,Direct,desktop,(not set),534,421,10,5786.35
+2026-10-16,Direct,tablet,(not set),31,20,1,399.81
+2026-10-16,Paid Search,mobile,OpticaClar_Brand_Search,275,142,2,1062.64
+2026-10-16,Paid Search,desktop,OpticaClar_Brand_Search,147,106,6,3157.89
+2026-10-16,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-16,Paid Search,mobile,Search_Rame_Generic,556,269,7,3397.81
+2026-10-16,Paid Search,desktop,Search_Rame_Generic,243,173,4,1720.62
+2026-10-16,Paid Search,tablet,Search_Rame_Generic,16,10,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Rame,326,143,0,0.00
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Rame,126,71,3,1536.05
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Rame,8,4,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Retargeting_Rame,267,113,1,479.74
+2026-10-16,Paid Social,desktop,Meta_Retargeting_Rame,72,41,1,459.93
+2026-10-16,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-16,Email,mobile,(not set),319,195,4,2172.56
+2026-10-16,Email,desktop,(not set),226,205,10,6024.37
+2026-10-16,Email,tablet,(not set),11,8,1,624.93
+2026-10-16,Referral,mobile,(not set),324,169,3,1584.86
+2026-10-16,Referral,desktop,(not set),191,140,6,2945.71
+2026-10-16,Referral,tablet,(not set),10,6,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Rame,538,267,5,2445.08
+2026-10-16,Cross-network,desktop,PMax_Rame,203,137,2,793.62
+2026-10-16,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-10-16,Organic Social,mobile,(not set),298,130,2,937.12
+2026-10-16,Organic Social,desktop,(not set),89,57,0,0.00
+2026-10-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1681,870,19,10338.97
+2026-10-17,Organic Search,desktop,(not set),778,562,11,7128.40
+2026-10-17,Organic Search,tablet,(not set),56,33,1,327.83
+2026-10-17,Direct,mobile,(not set),915,511,10,6161.78
+2026-10-17,Direct,desktop,(not set),501,374,12,7279.30
+2026-10-17,Direct,tablet,(not set),31,20,0,0.00
+2026-10-17,Paid Search,mobile,OpticaClar_Brand_Search,251,133,2,956.12
+2026-10-17,Paid Search,desktop,OpticaClar_Brand_Search,138,98,2,1112.93
+2026-10-17,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-10-17,Paid Search,mobile,Search_Rame_Generic,512,274,1,666.82
+2026-10-17,Paid Search,desktop,Search_Rame_Generic,254,182,4,2130.41
+2026-10-17,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Rame,346,148,1,645.92
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Rame,106,59,0,0.00
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Retargeting_Rame,245,105,3,1168.81
+2026-10-17,Paid Social,desktop,Meta_Retargeting_Rame,82,47,0,0.00
+2026-10-17,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-17,Email,mobile,(not set),309,198,2,1348.51
+2026-10-17,Email,desktop,(not set),179,163,4,3167.74
+2026-10-17,Email,tablet,(not set),13,9,0,0.00
+2026-10-17,Referral,mobile,(not set),314,169,1,258.31
+2026-10-17,Referral,desktop,(not set),186,134,7,4563.70
+2026-10-17,Referral,tablet,(not set),11,7,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Rame,519,244,5,2119.24
+2026-10-17,Cross-network,desktop,PMax_Rame,221,142,2,828.63
+2026-10-17,Cross-network,tablet,PMax_Rame,17,10,0,0.00
+2026-10-17,Organic Social,mobile,(not set),272,128,2,609.04
+2026-10-17,Organic Social,desktop,(not set),98,61,0,0.00
+2026-10-17,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-18,Organic Search,mobile,(not set),2100,1091,21,9767.31
+2026-10-18,Organic Search,desktop,(not set),863,656,12,6235.03
+2026-10-18,Organic Search,tablet,(not set),58,37,0,0.00
+2026-10-18,Direct,mobile,(not set),1243,684,15,7811.52
+2026-10-18,Direct,desktop,(not set),558,433,11,6111.87
+2026-10-18,Direct,tablet,(not set),43,27,0,0.00
+2026-10-18,Paid Search,mobile,OpticaClar_Brand_Search,335,171,8,3505.25
+2026-10-18,Paid Search,desktop,OpticaClar_Brand_Search,147,95,7,3969.50
+2026-10-18,Paid Search,tablet,OpticaClar_Brand_Search,10,6,1,723.72
+2026-10-18,Paid Search,mobile,Search_Rame_Generic,617,333,5,2356.41
+2026-10-18,Paid Search,desktop,Search_Rame_Generic,294,215,4,2134.67
+2026-10-18,Paid Search,tablet,Search_Rame_Generic,18,10,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Rame,406,169,3,916.06
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Rame,135,79,3,1658.72
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Retargeting_Rame,300,134,2,745.61
+2026-10-18,Paid Social,desktop,Meta_Retargeting_Rame,93,55,2,1076.02
+2026-10-18,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-18,Email,mobile,(not set),396,248,5,2554.80
+2026-10-18,Email,desktop,(not set),228,206,6,3473.83
+2026-10-18,Email,tablet,(not set),14,10,0,0.00
+2026-10-18,Referral,mobile,(not set),427,235,4,1908.17
+2026-10-18,Referral,desktop,(not set),201,143,3,1680.62
+2026-10-18,Referral,tablet,(not set),13,8,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Rame,709,355,2,750.40
+2026-10-18,Cross-network,desktop,PMax_Rame,296,199,2,1185.53
+2026-10-18,Cross-network,tablet,PMax_Rame,19,10,0,0.00
+2026-10-18,Organic Social,mobile,(not set),319,147,1,291.29
+2026-10-18,Organic Social,desktop,(not set),92,54,2,934.59
+2026-10-18,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1797,988,19,8540.99
+2026-10-19,Organic Search,desktop,(not set),896,607,15,9433.78
+2026-10-19,Organic Search,tablet,(not set),53,32,0,0.00
+2026-10-19,Direct,mobile,(not set),1109,620,12,6027.81
+2026-10-19,Direct,desktop,(not set),636,468,18,11654.32
+2026-10-19,Direct,tablet,(not set),39,25,0,0.00
+2026-10-19,Paid Search,mobile,OpticaClar_Brand_Search,287,161,5,2233.94
+2026-10-19,Paid Search,desktop,OpticaClar_Brand_Search,128,93,7,4419.76
+2026-10-19,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-19,Paid Search,mobile,Search_Rame_Generic,584,306,2,1348.30
+2026-10-19,Paid Search,desktop,Search_Rame_Generic,254,176,3,1759.60
+2026-10-19,Paid Search,tablet,Search_Rame_Generic,17,10,1,466.53
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Rame,341,146,2,896.91
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Rame,137,77,2,1146.33
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Retargeting_Rame,284,122,0,0.00
+2026-10-19,Paid Social,desktop,Meta_Retargeting_Rame,80,45,2,784.75
+2026-10-19,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-19,Email,mobile,(not set),344,227,1,801.79
+2026-10-19,Email,desktop,(not set),213,175,2,1236.23
+2026-10-19,Email,tablet,(not set),12,9,1,538.26
+2026-10-19,Referral,mobile,(not set),357,188,1,524.62
+2026-10-19,Referral,desktop,(not set),193,132,4,2001.40
+2026-10-19,Referral,tablet,(not set),10,6,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Rame,623,306,5,2217.99
+2026-10-19,Cross-network,desktop,PMax_Rame,252,159,4,2846.27
+2026-10-19,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-10-19,Organic Social,mobile,(not set),322,149,0,0.00
+2026-10-19,Organic Social,desktop,(not set),96,59,1,675.17
+2026-10-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1892,1012,17,9296.62
+2026-10-20,Organic Search,desktop,(not set),800,563,5,3120.27
+2026-10-20,Organic Search,tablet,(not set),48,28,1,438.07
+2026-10-20,Direct,mobile,(not set),1143,618,9,4132.55
+2026-10-20,Direct,desktop,(not set),583,472,11,5728.51
+2026-10-20,Direct,tablet,(not set),33,20,0,0.00
+2026-10-20,Paid Search,mobile,OpticaClar_Brand_Search,291,154,11,5813.08
+2026-10-20,Paid Search,desktop,OpticaClar_Brand_Search,151,109,1,273.91
+2026-10-20,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-20,Paid Search,mobile,Search_Rame_Generic,569,296,5,2200.26
+2026-10-20,Paid Search,desktop,Search_Rame_Generic,247,169,2,826.13
+2026-10-20,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Rame,417,173,0,0.00
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Rame,127,76,0,0.00
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Retargeting_Rame,269,112,1,415.24
+2026-10-20,Paid Social,desktop,Meta_Retargeting_Rame,88,51,2,1235.98
+2026-10-20,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-20,Email,mobile,(not set),403,274,6,3205.01
+2026-10-20,Email,desktop,(not set),217,186,8,4795.26
+2026-10-20,Email,tablet,(not set),13,9,0,0.00
+2026-10-20,Referral,mobile,(not set),343,186,4,2220.19
+2026-10-20,Referral,desktop,(not set),212,152,4,2132.45
+2026-10-20,Referral,tablet,(not set),12,7,1,771.70
+2026-10-20,Cross-network,mobile,PMax_Rame,593,290,4,2327.95
+2026-10-20,Cross-network,desktop,PMax_Rame,260,174,3,1955.86
+2026-10-20,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-10-20,Organic Social,mobile,(not set),331,149,5,1912.44
+2026-10-20,Organic Social,desktop,(not set),95,64,0,0.00
+2026-10-20,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-21,Organic Search,mobile,(not set),2046,1095,18,10049.34
+2026-10-21,Organic Search,desktop,(not set),831,588,13,7660.82
+2026-10-21,Organic Search,tablet,(not set),53,32,2,926.64
+2026-10-21,Direct,mobile,(not set),1113,611,9,4721.46
+2026-10-21,Direct,desktop,(not set),585,451,15,8320.84
+2026-10-21,Direct,tablet,(not set),34,21,1,557.88
+2026-10-21,Paid Search,mobile,OpticaClar_Brand_Search,276,146,2,1407.07
+2026-10-21,Paid Search,desktop,OpticaClar_Brand_Search,133,93,3,1792.61
+2026-10-21,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-10-21,Paid Search,mobile,Search_Rame_Generic,550,288,2,965.15
+2026-10-21,Paid Search,desktop,Search_Rame_Generic,277,194,6,3160.12
+2026-10-21,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Rame,360,160,1,667.87
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Rame,124,71,0,0.00
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Retargeting_Rame,263,115,2,500.23
+2026-10-21,Paid Social,desktop,Meta_Retargeting_Rame,79,49,0,0.00
+2026-10-21,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-21,Email,mobile,(not set),345,228,6,3441.75
+2026-10-21,Email,desktop,(not set),234,198,12,8059.16
+2026-10-21,Email,tablet,(not set),13,9,0,0.00
+2026-10-21,Referral,mobile,(not set),327,163,3,1358.87
+2026-10-21,Referral,desktop,(not set),209,153,3,1461.28
+2026-10-21,Referral,tablet,(not set),11,7,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Rame,547,271,3,1579.28
+2026-10-21,Cross-network,desktop,PMax_Rame,285,186,6,3366.92
+2026-10-21,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-10-21,Organic Social,mobile,(not set),302,136,1,697.25
+2026-10-21,Organic Social,desktop,(not set),97,63,0,0.00
+2026-10-21,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1861,1025,22,11796.58
+2026-10-22,Organic Search,desktop,(not set),667,465,16,9588.16
+2026-10-22,Organic Search,tablet,(not set),51,30,1,683.69
+2026-10-22,Direct,mobile,(not set),1016,579,7,3280.99
+2026-10-22,Direct,desktop,(not set),514,378,9,4485.80
+2026-10-22,Direct,tablet,(not set),29,18,0,0.00
+2026-10-22,Paid Search,mobile,OpticaClar_Brand_Search,274,142,5,2312.01
+2026-10-22,Paid Search,desktop,OpticaClar_Brand_Search,143,103,8,3206.22
+2026-10-22,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-22,Paid Search,mobile,Search_Rame_Generic,547,276,7,2913.78
+2026-10-22,Paid Search,desktop,Search_Rame_Generic,272,192,2,1340.82
+2026-10-22,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Rame,390,168,4,1798.56
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Rame,115,69,0,0.00
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Rame,9,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Retargeting_Rame,250,103,3,1117.64
+2026-10-22,Paid Social,desktop,Meta_Retargeting_Rame,84,49,2,703.92
+2026-10-22,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-22,Email,mobile,(not set),379,250,5,3037.53
+2026-10-22,Email,desktop,(not set),244,205,8,5094.81
+2026-10-22,Email,tablet,(not set),12,9,0,0.00
+2026-10-22,Referral,mobile,(not set),368,192,0,0.00
+2026-10-22,Referral,desktop,(not set),200,143,3,1481.46
+2026-10-22,Referral,tablet,(not set),11,6,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Rame,638,309,7,3328.38
+2026-10-22,Cross-network,desktop,PMax_Rame,199,126,1,570.87
+2026-10-22,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-22,Organic Social,mobile,(not set),307,136,0,0.00
+2026-10-22,Organic Social,desktop,(not set),78,47,2,979.87
+2026-10-22,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1771,977,18,8503.55
+2026-10-23,Organic Search,desktop,(not set),816,585,23,13633.14
+2026-10-23,Organic Search,tablet,(not set),49,30,1,797.39
+2026-10-23,Direct,mobile,(not set),1028,545,13,6756.67
+2026-10-23,Direct,desktop,(not set),515,383,13,8700.42
+2026-10-23,Direct,tablet,(not set),35,22,0,0.00
+2026-10-23,Paid Search,mobile,OpticaClar_Brand_Search,262,144,4,1783.01
+2026-10-23,Paid Search,desktop,OpticaClar_Brand_Search,125,90,4,2487.79
+2026-10-23,Paid Search,tablet,OpticaClar_Brand_Search,9,5,1,599.01
+2026-10-23,Paid Search,mobile,Search_Rame_Generic,524,274,7,3393.83
+2026-10-23,Paid Search,desktop,Search_Rame_Generic,223,156,4,2261.77
+2026-10-23,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Rame,428,177,2,731.29
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Rame,100,57,1,488.70
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Rame,8,4,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Retargeting_Rame,282,126,1,203.45
+2026-10-23,Paid Social,desktop,Meta_Retargeting_Rame,76,44,1,945.57
+2026-10-23,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-23,Email,mobile,(not set),350,223,5,2371.93
+2026-10-23,Email,desktop,(not set),227,191,4,2226.21
+2026-10-23,Email,tablet,(not set),12,8,0,0.00
+2026-10-23,Referral,mobile,(not set),331,181,1,438.77
+2026-10-23,Referral,desktop,(not set),196,139,4,2034.12
+2026-10-23,Referral,tablet,(not set),13,8,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Rame,547,271,5,2298.35
+2026-10-23,Cross-network,desktop,PMax_Rame,227,154,2,724.03
+2026-10-23,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-10-23,Organic Social,mobile,(not set),297,131,1,256.80
+2026-10-23,Organic Social,desktop,(not set),77,44,0,0.00
+2026-10-23,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1599,875,16,8473.69
+2026-10-24,Organic Search,desktop,(not set),858,626,15,8402.27
+2026-10-24,Organic Search,tablet,(not set),46,28,0,0.00
+2026-10-24,Direct,mobile,(not set),965,529,14,7386.56
+2026-10-24,Direct,desktop,(not set),600,453,16,10094.80
+2026-10-24,Direct,tablet,(not set),28,17,1,419.67
+2026-10-24,Paid Search,mobile,OpticaClar_Brand_Search,305,160,4,1513.37
+2026-10-24,Paid Search,desktop,OpticaClar_Brand_Search,123,88,5,2684.00
+2026-10-24,Paid Search,tablet,OpticaClar_Brand_Search,7,4,0,0.00
+2026-10-24,Paid Search,mobile,Search_Rame_Generic,518,268,4,1896.82
+2026-10-24,Paid Search,desktop,Search_Rame_Generic,228,163,3,1513.35
+2026-10-24,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Rame,355,155,1,387.37
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Rame,113,66,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Rame,8,4,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Retargeting_Rame,215,94,1,382.39
+2026-10-24,Paid Social,desktop,Meta_Retargeting_Rame,78,45,1,559.57
+2026-10-24,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-24,Email,mobile,(not set),322,214,5,3096.34
+2026-10-24,Email,desktop,(not set),198,173,6,3636.10
+2026-10-24,Email,tablet,(not set),11,8,0,0.00
+2026-10-24,Referral,mobile,(not set),279,140,2,1123.77
+2026-10-24,Referral,desktop,(not set),171,120,1,424.01
+2026-10-24,Referral,tablet,(not set),12,7,1,498.28
+2026-10-24,Cross-network,mobile,PMax_Rame,627,315,6,2825.51
+2026-10-24,Cross-network,desktop,PMax_Rame,207,133,2,1797.88
+2026-10-24,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-10-24,Organic Social,mobile,(not set),275,127,1,578.29
+2026-10-24,Organic Social,desktop,(not set),95,57,1,863.82
+2026-10-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-25,Organic Search,mobile,(not set),2139,1090,16,6803.20
+2026-10-25,Organic Search,desktop,(not set),934,665,13,6897.99
+2026-10-25,Organic Search,tablet,(not set),56,33,0,0.00
+2026-10-25,Direct,mobile,(not set),1156,643,12,5950.56
+2026-10-25,Direct,desktop,(not set),617,452,13,7203.82
+2026-10-25,Direct,tablet,(not set),36,22,0,0.00
+2026-10-25,Paid Search,mobile,OpticaClar_Brand_Search,351,185,9,4603.04
+2026-10-25,Paid Search,desktop,OpticaClar_Brand_Search,166,121,5,3660.22
+2026-10-25,Paid Search,tablet,OpticaClar_Brand_Search,10,6,1,525.81
+2026-10-25,Paid Search,mobile,Search_Rame_Generic,638,336,5,2504.58
+2026-10-25,Paid Search,desktop,Search_Rame_Generic,287,199,3,1656.10
+2026-10-25,Paid Search,tablet,Search_Rame_Generic,18,10,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Rame,425,189,1,839.94
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Rame,140,85,2,1066.84
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Retargeting_Rame,286,123,3,997.50
+2026-10-25,Paid Social,desktop,Meta_Retargeting_Rame,106,63,2,1010.70
+2026-10-25,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-25,Email,mobile,(not set),408,255,4,2536.25
+2026-10-25,Email,desktop,(not set),229,210,11,6810.34
+2026-10-25,Email,tablet,(not set),14,10,0,0.00
+2026-10-25,Referral,mobile,(not set),365,196,2,969.03
+2026-10-25,Referral,desktop,(not set),218,153,6,3122.99
+2026-10-25,Referral,tablet,(not set),11,6,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Rame,756,363,4,2133.66
+2026-10-25,Cross-network,desktop,PMax_Rame,298,205,2,1212.64
+2026-10-25,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-10-25,Organic Social,mobile,(not set),292,132,0,0.00
+2026-10-25,Organic Social,desktop,(not set),101,63,0,0.00
+2026-10-25,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1841,997,13,7501.48
+2026-10-26,Organic Search,desktop,(not set),817,524,14,8161.42
+2026-10-26,Organic Search,tablet,(not set),55,32,0,0.00
+2026-10-26,Direct,mobile,(not set),1128,618,10,4913.84
+2026-10-26,Direct,desktop,(not set),548,409,17,9699.64
+2026-10-26,Direct,tablet,(not set),38,24,2,1357.18
+2026-10-26,Paid Search,mobile,OpticaClar_Brand_Search,334,179,4,2092.30
+2026-10-26,Paid Search,desktop,OpticaClar_Brand_Search,131,91,5,2523.66
+2026-10-26,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-26,Paid Search,mobile,Search_Rame_Generic,564,307,2,894.30
+2026-10-26,Paid Search,desktop,Search_Rame_Generic,287,207,5,3489.29
+2026-10-26,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Rame,372,165,1,433.65
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Rame,126,74,0,0.00
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Rame,9,5,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Retargeting_Rame,260,112,2,729.20
+2026-10-26,Paid Social,desktop,Meta_Retargeting_Rame,88,51,1,433.64
+2026-10-26,Paid Social,tablet,Meta_Retargeting_Rame,6,3,1,587.32
+2026-10-26,Email,mobile,(not set),357,227,5,2521.48
+2026-10-26,Email,desktop,(not set),204,171,5,3077.37
+2026-10-26,Email,tablet,(not set),11,8,1,388.08
+2026-10-26,Referral,mobile,(not set),336,181,4,1987.43
+2026-10-26,Referral,desktop,(not set),173,125,4,2210.19
+2026-10-26,Referral,tablet,(not set),11,7,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Rame,582,286,3,1661.66
+2026-10-26,Cross-network,desktop,PMax_Rame,266,176,4,2170.96
+2026-10-26,Cross-network,tablet,PMax_Rame,17,9,1,596.30
+2026-10-26,Organic Social,mobile,(not set),298,138,0,0.00
+2026-10-26,Organic Social,desktop,(not set),100,61,4,2340.30
+2026-10-26,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-27,Organic Search,mobile,(not set),2062,1090,19,8874.19
+2026-10-27,Organic Search,desktop,(not set),751,553,9,5493.56
+2026-10-27,Organic Search,tablet,(not set),56,33,1,440.74
+2026-10-27,Direct,mobile,(not set),1125,616,10,4724.62
+2026-10-27,Direct,desktop,(not set),532,415,9,4933.80
+2026-10-27,Direct,tablet,(not set),35,22,2,1252.04
+2026-10-27,Paid Search,mobile,OpticaClar_Brand_Search,321,163,6,2528.26
+2026-10-27,Paid Search,desktop,OpticaClar_Brand_Search,137,94,5,3206.54
+2026-10-27,Paid Search,tablet,OpticaClar_Brand_Search,9,6,0,0.00
+2026-10-27,Paid Search,mobile,Search_Rame_Generic,592,317,6,3369.85
+2026-10-27,Paid Search,desktop,Search_Rame_Generic,270,200,7,3915.92
+2026-10-27,Paid Search,tablet,Search_Rame_Generic,19,11,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Rame,468,201,1,427.70
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Rame,138,76,3,1781.48
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Retargeting_Rame,265,112,3,1484.31
+2026-10-27,Paid Social,desktop,Meta_Retargeting_Rame,87,48,0,0.00
+2026-10-27,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-27,Email,mobile,(not set),382,242,4,2402.05
+2026-10-27,Email,desktop,(not set),223,193,7,4208.57
+2026-10-27,Email,tablet,(not set),12,9,0,0.00
+2026-10-27,Referral,mobile,(not set),397,215,4,1887.00
+2026-10-27,Referral,desktop,(not set),212,155,7,5096.23
+2026-10-27,Referral,tablet,(not set),12,7,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Rame,612,297,7,3174.42
+2026-10-27,Cross-network,desktop,PMax_Rame,220,147,6,2307.13
+2026-10-27,Cross-network,tablet,PMax_Rame,20,11,0,0.00
+2026-10-27,Organic Social,mobile,(not set),332,146,2,893.90
+2026-10-27,Organic Social,desktop,(not set),90,57,0,0.00
+2026-10-27,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1656,920,16,7397.66
+2026-10-28,Organic Search,desktop,(not set),851,593,13,6548.03
+2026-10-28,Organic Search,tablet,(not set),59,36,1,535.18
+2026-10-28,Direct,mobile,(not set),1039,586,9,4923.88
+2026-10-28,Direct,desktop,(not set),558,424,2,1120.07
+2026-10-28,Direct,tablet,(not set),35,22,1,464.92
+2026-10-28,Paid Search,mobile,OpticaClar_Brand_Search,301,160,6,2805.39
+2026-10-28,Paid Search,desktop,OpticaClar_Brand_Search,137,99,5,2477.60
+2026-10-28,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-10-28,Paid Search,mobile,Search_Rame_Generic,596,312,2,737.77
+2026-10-28,Paid Search,desktop,Search_Rame_Generic,261,183,5,2704.74
+2026-10-28,Paid Search,tablet,Search_Rame_Generic,18,11,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Rame,388,163,1,293.62
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Rame,129,75,0,0.00
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Retargeting_Rame,257,111,1,393.02
+2026-10-28,Paid Social,desktop,Meta_Retargeting_Rame,77,48,1,583.55
+2026-10-28,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-28,Email,mobile,(not set),346,217,6,2988.97
+2026-10-28,Email,desktop,(not set),253,219,6,4550.78
+2026-10-28,Email,tablet,(not set),14,10,1,424.23
+2026-10-28,Referral,mobile,(not set),287,159,4,2084.64
+2026-10-28,Referral,desktop,(not set),204,153,1,760.77
+2026-10-28,Referral,tablet,(not set),11,7,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Rame,602,296,5,2368.02
+2026-10-28,Cross-network,desktop,PMax_Rame,228,151,5,3049.65
+2026-10-28,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-28,Organic Social,mobile,(not set),316,138,0,0.00
+2026-10-28,Organic Social,desktop,(not set),101,63,2,1032.80
+2026-10-28,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1737,932,18,9792.86
+2026-10-29,Organic Search,desktop,(not set),794,553,8,3609.84
+2026-10-29,Organic Search,tablet,(not set),52,31,0,0.00
+2026-10-29,Direct,mobile,(not set),1120,655,11,5084.53
+2026-10-29,Direct,desktop,(not set),543,416,11,7307.02
+2026-10-29,Direct,tablet,(not set),34,22,1,592.80
+2026-10-29,Paid Search,mobile,OpticaClar_Brand_Search,320,162,5,2279.03
+2026-10-29,Paid Search,desktop,OpticaClar_Brand_Search,129,90,5,2985.53
+2026-10-29,Paid Search,tablet,OpticaClar_Brand_Search,9,5,2,1070.85
+2026-10-29,Paid Search,mobile,Search_Rame_Generic,541,290,4,2025.68
+2026-10-29,Paid Search,desktop,Search_Rame_Generic,264,185,3,1418.02
+2026-10-29,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Rame,382,166,0,0.00
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Rame,111,65,0,0.00
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Retargeting_Rame,260,109,2,669.57
+2026-10-29,Paid Social,desktop,Meta_Retargeting_Rame,66,36,2,1087.92
+2026-10-29,Paid Social,tablet,Meta_Retargeting_Rame,7,4,0,0.00
+2026-10-29,Email,mobile,(not set),344,236,3,1160.47
+2026-10-29,Email,desktop,(not set),270,215,11,6360.55
+2026-10-29,Email,tablet,(not set),13,9,0,0.00
+2026-10-29,Referral,mobile,(not set),321,176,2,1174.46
+2026-10-29,Referral,desktop,(not set),156,118,3,1730.98
+2026-10-29,Referral,tablet,(not set),10,6,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Rame,584,284,6,2534.36
+2026-10-29,Cross-network,desktop,PMax_Rame,229,158,4,2165.70
+2026-10-29,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-29,Organic Social,mobile,(not set),271,115,0,0.00
+2026-10-29,Organic Social,desktop,(not set),89,52,0,0.00
+2026-10-29,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1807,963,25,11497.12
+2026-10-30,Organic Search,desktop,(not set),728,509,11,6582.09
+2026-10-30,Organic Search,tablet,(not set),53,31,1,484.25
+2026-10-30,Direct,mobile,(not set),1002,612,15,7416.81
+2026-10-30,Direct,desktop,(not set),536,414,11,6832.22
+2026-10-30,Direct,tablet,(not set),30,19,1,535.40
+2026-10-30,Paid Search,mobile,OpticaClar_Brand_Search,302,152,4,2215.93
+2026-10-30,Paid Search,desktop,OpticaClar_Brand_Search,132,89,6,3319.70
+2026-10-30,Paid Search,tablet,OpticaClar_Brand_Search,10,6,1,579.17
+2026-10-30,Paid Search,mobile,Search_Rame_Generic,478,242,6,3099.43
+2026-10-30,Paid Search,desktop,Search_Rame_Generic,227,155,1,764.80
+2026-10-30,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Rame,395,168,3,1830.79
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Rame,130,72,1,877.67
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Retargeting_Rame,264,115,2,807.66
+2026-10-30,Paid Social,desktop,Meta_Retargeting_Rame,76,41,1,624.32
+2026-10-30,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-10-30,Email,mobile,(not set),302,191,2,781.50
+2026-10-30,Email,desktop,(not set),219,179,2,1775.06
+2026-10-30,Email,tablet,(not set),12,9,0,0.00
+2026-10-30,Referral,mobile,(not set),324,173,2,1062.47
+2026-10-30,Referral,desktop,(not set),180,134,4,2985.24
+2026-10-30,Referral,tablet,(not set),11,7,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Rame,567,268,2,747.91
+2026-10-30,Cross-network,desktop,PMax_Rame,246,166,4,1979.05
+2026-10-30,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-10-30,Organic Social,mobile,(not set),306,137,2,1156.25
+2026-10-30,Organic Social,desktop,(not set),88,58,1,557.25
+2026-10-30,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1670,937,8,3830.27
+2026-10-31,Organic Search,desktop,(not set),748,544,8,4083.78
+2026-10-31,Organic Search,tablet,(not set),53,33,0,0.00
+2026-10-31,Direct,mobile,(not set),900,502,8,3883.75
+2026-10-31,Direct,desktop,(not set),489,348,11,5894.80
+2026-10-31,Direct,tablet,(not set),32,20,0,0.00
+2026-10-31,Paid Search,mobile,OpticaClar_Brand_Search,260,133,5,2621.39
+2026-10-31,Paid Search,desktop,OpticaClar_Brand_Search,129,92,3,1729.01
+2026-10-31,Paid Search,tablet,OpticaClar_Brand_Search,8,4,1,495.89
+2026-10-31,Paid Search,mobile,Search_Rame_Generic,531,289,7,3293.36
+2026-10-31,Paid Search,desktop,Search_Rame_Generic,234,158,0,0.00
+2026-10-31,Paid Search,tablet,Search_Rame_Generic,18,11,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Rame,334,148,1,314.48
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Rame,107,64,1,694.54
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Retargeting_Rame,237,107,2,870.73
+2026-10-31,Paid Social,desktop,Meta_Retargeting_Rame,74,47,1,414.59
+2026-10-31,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-10-31,Email,mobile,(not set),343,223,9,4705.05
+2026-10-31,Email,desktop,(not set),221,196,7,4062.66
+2026-10-31,Email,tablet,(not set),11,8,0,0.00
+2026-10-31,Referral,mobile,(not set),314,169,3,1525.57
+2026-10-31,Referral,desktop,(not set),190,129,4,2209.74
+2026-10-31,Referral,tablet,(not set),9,5,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Rame,512,243,6,2620.93
+2026-10-31,Cross-network,desktop,PMax_Rame,225,156,6,3019.45
+2026-10-31,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-10-31,Organic Social,mobile,(not set),237,103,0,0.00
+2026-10-31,Organic Social,desktop,(not set),97,57,0,0.00
+2026-10-31,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-01,Organic Search,mobile,(not set),3259,1588,27,14157.33
+2026-11-01,Organic Search,desktop,(not set),1496,1114,30,16862.87
+2026-11-01,Organic Search,tablet,(not set),96,56,1,600.20
+2026-11-01,Direct,mobile,(not set),1294,754,14,7554.39
+2026-11-01,Direct,desktop,(not set),612,455,14,8510.19
+2026-11-01,Direct,tablet,(not set),42,26,0,0.00
+2026-11-01,Paid Search,mobile,OpticaClar_Brand_Search,360,191,6,2917.37
+2026-11-01,Paid Search,desktop,OpticaClar_Brand_Search,174,124,7,3460.33
+2026-11-01,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-01,Paid Search,mobile,Search_Rame_Generic,594,318,5,2280.69
+2026-11-01,Paid Search,desktop,Search_Rame_Generic,269,186,6,4378.09
+2026-11-01,Paid Search,tablet,Search_Rame_Generic,19,11,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Rame,456,200,2,706.52
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Rame,145,81,1,534.09
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Retargeting_Rame,279,119,1,572.85
+2026-11-01,Paid Social,desktop,Meta_Retargeting_Rame,85,50,1,528.14
+2026-11-01,Paid Social,tablet,Meta_Retargeting_Rame,7,3,1,388.01
+2026-11-01,Email,mobile,(not set),363,235,3,1395.36
+2026-11-01,Email,desktop,(not set),225,180,5,3652.73
+2026-11-01,Email,tablet,(not set),13,9,1,522.63
+2026-11-01,Referral,mobile,(not set),377,199,3,1962.55
+2026-11-01,Referral,desktop,(not set),197,139,3,1572.57
+2026-11-01,Referral,tablet,(not set),13,8,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Rame,751,367,6,2670.96
+2026-11-01,Cross-network,desktop,PMax_Rame,239,158,0,0.00
+2026-11-01,Cross-network,tablet,PMax_Rame,21,11,0,0.00
+2026-11-01,Organic Social,mobile,(not set),311,141,1,365.40
+2026-11-01,Organic Social,desktop,(not set),99,58,1,506.31
+2026-11-01,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-02,Organic Search,mobile,(not set),3276,1778,28,13959.81
+2026-11-02,Organic Search,desktop,(not set),1386,973,26,14114.65
+2026-11-02,Organic Search,tablet,(not set),84,52,0,0.00
+2026-11-02,Direct,mobile,(not set),1069,582,8,3925.89
+2026-11-02,Direct,desktop,(not set),547,399,15,9266.43
+2026-11-02,Direct,tablet,(not set),33,20,0,0.00
+2026-11-02,Paid Search,mobile,OpticaClar_Brand_Search,312,156,5,2607.64
+2026-11-02,Paid Search,desktop,OpticaClar_Brand_Search,144,99,3,1428.72
+2026-11-02,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-02,Paid Search,mobile,Search_Rame_Generic,566,291,2,858.04
+2026-11-02,Paid Search,desktop,Search_Rame_Generic,256,186,5,2959.81
+2026-11-02,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Rame,368,164,0,0.00
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Rame,111,61,3,1645.68
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Retargeting_Rame,254,110,1,453.47
+2026-11-02,Paid Social,desktop,Meta_Retargeting_Rame,90,52,1,360.14
+2026-11-02,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-02,Email,mobile,(not set),358,234,5,2673.29
+2026-11-02,Email,desktop,(not set),238,202,3,1478.60
+2026-11-02,Email,tablet,(not set),13,10,0,0.00
+2026-11-02,Referral,mobile,(not set),335,178,3,1642.38
+2026-11-02,Referral,desktop,(not set),191,138,3,2145.09
+2026-11-02,Referral,tablet,(not set),11,7,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Rame,603,305,1,605.91
+2026-11-02,Cross-network,desktop,PMax_Rame,251,161,2,1034.94
+2026-11-02,Cross-network,tablet,PMax_Rame,17,10,0,0.00
+2026-11-02,Organic Social,mobile,(not set),303,132,1,498.65
+2026-11-02,Organic Social,desktop,(not set),86,51,2,1044.71
+2026-11-02,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-03,Organic Search,mobile,(not set),3025,1644,30,16385.86
+2026-11-03,Organic Search,desktop,(not set),1378,950,30,15594.09
+2026-11-03,Organic Search,tablet,(not set),94,57,2,1148.25
+2026-11-03,Direct,mobile,(not set),1102,627,21,9229.16
+2026-11-03,Direct,desktop,(not set),552,416,9,5523.25
+2026-11-03,Direct,tablet,(not set),34,22,1,448.90
+2026-11-03,Paid Search,mobile,OpticaClar_Brand_Search,292,151,3,1317.85
+2026-11-03,Paid Search,desktop,OpticaClar_Brand_Search,138,97,6,3148.58
+2026-11-03,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-03,Paid Search,mobile,Search_Rame_Generic,571,308,3,1571.03
+2026-11-03,Paid Search,desktop,Search_Rame_Generic,235,168,6,3244.33
+2026-11-03,Paid Search,tablet,Search_Rame_Generic,19,11,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Rame,400,165,1,472.67
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Rame,134,78,1,475.83
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Retargeting_Rame,244,103,4,1948.49
+2026-11-03,Paid Social,desktop,Meta_Retargeting_Rame,82,49,0,0.00
+2026-11-03,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-03,Email,mobile,(not set),332,221,3,1584.66
+2026-11-03,Email,desktop,(not set),206,170,5,4042.44
+2026-11-03,Email,tablet,(not set),14,10,1,652.16
+2026-11-03,Referral,mobile,(not set),310,167,4,2157.65
+2026-11-03,Referral,desktop,(not set),181,130,4,2303.64
+2026-11-03,Referral,tablet,(not set),12,7,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Rame,596,277,3,1976.79
+2026-11-03,Cross-network,desktop,PMax_Rame,230,146,1,303.07
+2026-11-03,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-03,Organic Social,mobile,(not set),292,134,2,1198.25
+2026-11-03,Organic Social,desktop,(not set),96,57,1,650.97
+2026-11-03,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-04,Organic Search,mobile,(not set),2996,1603,15,7091.60
+2026-11-04,Organic Search,desktop,(not set),1459,1064,21,12256.48
+2026-11-04,Organic Search,tablet,(not set),83,49,2,1130.41
+2026-11-04,Direct,mobile,(not set),1120,652,13,5748.45
+2026-11-04,Direct,desktop,(not set),586,453,7,5058.23
+2026-11-04,Direct,tablet,(not set),31,19,0,0.00
+2026-11-04,Paid Search,mobile,OpticaClar_Brand_Search,278,144,10,5083.61
+2026-11-04,Paid Search,desktop,OpticaClar_Brand_Search,164,111,5,3258.40
+2026-11-04,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-04,Paid Search,mobile,Search_Rame_Generic,506,250,3,1756.08
+2026-11-04,Paid Search,desktop,Search_Rame_Generic,275,193,2,946.82
+2026-11-04,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Rame,378,165,4,1950.20
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Rame,106,63,1,477.84
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Retargeting_Rame,267,125,5,2732.70
+2026-11-04,Paid Social,desktop,Meta_Retargeting_Rame,92,54,1,853.40
+2026-11-04,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-04,Email,mobile,(not set),391,249,5,2724.09
+2026-11-04,Email,desktop,(not set),238,216,6,3006.29
+2026-11-04,Email,tablet,(not set),12,9,0,0.00
+2026-11-04,Referral,mobile,(not set),397,210,2,1101.23
+2026-11-04,Referral,desktop,(not set),202,148,3,1611.65
+2026-11-04,Referral,tablet,(not set),11,7,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Rame,555,265,6,3337.67
+2026-11-04,Cross-network,desktop,PMax_Rame,281,181,3,1753.98
+2026-11-04,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-11-04,Organic Social,mobile,(not set),312,142,3,1237.57
+2026-11-04,Organic Social,desktop,(not set),90,54,0,0.00
+2026-11-04,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-05,Organic Search,mobile,(not set),3127,1740,23,10050.64
+2026-11-05,Organic Search,desktop,(not set),1282,938,25,12726.89
+2026-11-05,Organic Search,tablet,(not set),94,56,2,1038.10
+2026-11-05,Direct,mobile,(not set),1008,556,13,6346.90
+2026-11-05,Direct,desktop,(not set),534,395,7,3622.14
+2026-11-05,Direct,tablet,(not set),30,18,0,0.00
+2026-11-05,Paid Search,mobile,OpticaClar_Brand_Search,299,164,6,3034.11
+2026-11-05,Paid Search,desktop,OpticaClar_Brand_Search,122,87,4,3107.22
+2026-11-05,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-05,Paid Search,mobile,Search_Rame_Generic,570,296,8,3913.55
+2026-11-05,Paid Search,desktop,Search_Rame_Generic,243,173,10,5458.33
+2026-11-05,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Rame,360,154,2,1332.88
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Rame,124,72,1,390.33
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Retargeting_Rame,235,98,0,0.00
+2026-11-05,Paid Social,desktop,Meta_Retargeting_Rame,76,43,1,544.73
+2026-11-05,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-05,Email,mobile,(not set),332,203,6,3449.96
+2026-11-05,Email,desktop,(not set),234,205,4,1678.28
+2026-11-05,Email,tablet,(not set),11,8,0,0.00
+2026-11-05,Referral,mobile,(not set),333,179,4,1967.28
+2026-11-05,Referral,desktop,(not set),185,129,4,2103.02
+2026-11-05,Referral,tablet,(not set),11,6,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Rame,559,262,4,1530.08
+2026-11-05,Cross-network,desktop,PMax_Rame,263,175,2,1308.86
+2026-11-05,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-05,Organic Social,mobile,(not set),280,130,1,738.52
+2026-11-05,Organic Social,desktop,(not set),86,51,1,551.80
+2026-11-05,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-06,Organic Search,mobile,(not set),3076,1677,32,16035.59
+2026-11-06,Organic Search,desktop,(not set),1488,1064,33,18792.42
+2026-11-06,Organic Search,tablet,(not set),82,49,2,939.30
+2026-11-06,Direct,mobile,(not set),1071,624,15,8398.32
+2026-11-06,Direct,desktop,(not set),551,424,16,9355.60
+2026-11-06,Direct,tablet,(not set),33,21,2,668.46
+2026-11-06,Paid Search,mobile,OpticaClar_Brand_Search,282,147,5,2527.32
+2026-11-06,Paid Search,desktop,OpticaClar_Brand_Search,118,83,4,2259.84
+2026-11-06,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-06,Paid Search,mobile,Search_Rame_Generic,606,312,6,3150.86
+2026-11-06,Paid Search,desktop,Search_Rame_Generic,242,177,5,3128.81
+2026-11-06,Paid Search,tablet,Search_Rame_Generic,18,10,1,395.22
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Rame,359,153,2,793.64
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Rame,122,71,0,0.00
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Retargeting_Rame,250,109,2,694.36
+2026-11-06,Paid Social,desktop,Meta_Retargeting_Rame,82,47,0,0.00
+2026-11-06,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-06,Email,mobile,(not set),349,235,3,1762.15
+2026-11-06,Email,desktop,(not set),236,212,4,1611.32
+2026-11-06,Email,tablet,(not set),12,9,0,0.00
+2026-11-06,Referral,mobile,(not set),390,208,7,3797.00
+2026-11-06,Referral,desktop,(not set),184,132,2,1075.59
+2026-11-06,Referral,tablet,(not set),10,6,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Rame,665,337,5,2549.57
+2026-11-06,Cross-network,desktop,PMax_Rame,233,161,2,867.38
+2026-11-06,Cross-network,tablet,PMax_Rame,19,10,0,0.00
+2026-11-06,Organic Social,mobile,(not set),219,98,2,914.51
+2026-11-06,Organic Social,desktop,(not set),91,56,2,1268.91
+2026-11-06,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-07,Organic Search,mobile,(not set),2565,1287,23,11173.44
+2026-11-07,Organic Search,desktop,(not set),1177,820,24,14074.44
+2026-11-07,Organic Search,tablet,(not set),88,53,1,764.16
+2026-11-07,Direct,mobile,(not set),1007,573,18,8955.89
+2026-11-07,Direct,desktop,(not set),563,442,10,5307.44
+2026-11-07,Direct,tablet,(not set),31,19,0,0.00
+2026-11-07,Paid Search,mobile,OpticaClar_Brand_Search,278,149,8,3798.43
+2026-11-07,Paid Search,desktop,OpticaClar_Brand_Search,143,97,7,3913.71
+2026-11-07,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-07,Paid Search,mobile,Search_Rame_Generic,557,277,7,2870.10
+2026-11-07,Paid Search,desktop,Search_Rame_Generic,243,159,5,3503.43
+2026-11-07,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Rame,355,154,2,677.82
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Rame,113,63,0,0.00
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Rame,8,4,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Retargeting_Rame,252,102,1,419.88
+2026-11-07,Paid Social,desktop,Meta_Retargeting_Rame,82,48,3,1336.48
+2026-11-07,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-07,Email,mobile,(not set),343,217,7,3081.41
+2026-11-07,Email,desktop,(not set),198,166,5,2898.69
+2026-11-07,Email,tablet,(not set),12,9,0,0.00
+2026-11-07,Referral,mobile,(not set),326,169,1,508.97
+2026-11-07,Referral,desktop,(not set),179,129,3,1491.34
+2026-11-07,Referral,tablet,(not set),10,6,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Rame,511,251,3,1522.34
+2026-11-07,Cross-network,desktop,PMax_Rame,218,150,1,460.62
+2026-11-07,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-07,Organic Social,mobile,(not set),271,123,1,473.69
+2026-11-07,Organic Social,desktop,(not set),91,57,1,641.25
+2026-11-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-08,Organic Search,mobile,(not set),2983,1569,33,15723.70
+2026-11-08,Organic Search,desktop,(not set),1378,1002,29,16945.97
+2026-11-08,Organic Search,tablet,(not set),85,50,1,358.66
+2026-11-08,Direct,mobile,(not set),1225,747,14,7213.51
+2026-11-08,Direct,desktop,(not set),613,463,13,7177.43
+2026-11-08,Direct,tablet,(not set),37,23,0,0.00
+2026-11-08,Paid Search,mobile,OpticaClar_Brand_Search,347,189,9,4505.23
+2026-11-08,Paid Search,desktop,OpticaClar_Brand_Search,162,114,6,3462.52
+2026-11-08,Paid Search,tablet,OpticaClar_Brand_Search,11,6,0,0.00
+2026-11-08,Paid Search,mobile,Search_Rame_Generic,637,349,6,2685.07
+2026-11-08,Paid Search,desktop,Search_Rame_Generic,266,190,4,2195.38
+2026-11-08,Paid Search,tablet,Search_Rame_Generic,19,11,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Rame,453,191,1,439.75
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Rame,125,71,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Retargeting_Rame,330,141,2,926.31
+2026-11-08,Paid Social,desktop,Meta_Retargeting_Rame,79,45,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-08,Email,mobile,(not set),370,232,3,1473.72
+2026-11-08,Email,desktop,(not set),205,177,6,3140.28
+2026-11-08,Email,tablet,(not set),13,9,0,0.00
+2026-11-08,Referral,mobile,(not set),437,224,1,405.97
+2026-11-08,Referral,desktop,(not set),210,152,2,938.45
+2026-11-08,Referral,tablet,(not set),14,8,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Rame,682,355,4,2592.37
+2026-11-08,Cross-network,desktop,PMax_Rame,246,155,1,383.87
+2026-11-08,Cross-network,tablet,PMax_Rame,19,10,0,0.00
+2026-11-08,Organic Social,mobile,(not set),299,130,0,0.00
+2026-11-08,Organic Social,desktop,(not set),96,57,0,0.00
+2026-11-08,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-09,Organic Search,mobile,(not set),2891,1592,28,13735.15
+2026-11-09,Organic Search,desktop,(not set),1536,1096,28,14749.44
+2026-11-09,Organic Search,tablet,(not set),94,58,3,1334.10
+2026-11-09,Direct,mobile,(not set),1129,617,19,9816.04
+2026-11-09,Direct,desktop,(not set),537,378,7,4379.00
+2026-11-09,Direct,tablet,(not set),33,21,0,0.00
+2026-11-09,Paid Search,mobile,OpticaClar_Brand_Search,313,175,6,2793.88
+2026-11-09,Paid Search,desktop,OpticaClar_Brand_Search,157,112,4,2197.92
+2026-11-09,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Rame_Generic,566,300,2,741.82
+2026-11-09,Paid Search,desktop,Search_Rame_Generic,262,190,3,1722.70
+2026-11-09,Paid Search,tablet,Search_Rame_Generic,17,10,1,265.59
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Rame,393,181,0,0.00
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Rame,134,78,1,540.11
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Retargeting_Rame,268,116,5,2328.84
+2026-11-09,Paid Social,desktop,Meta_Retargeting_Rame,78,44,2,1060.17
+2026-11-09,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-09,Email,mobile,(not set),359,243,4,1911.67
+2026-11-09,Email,desktop,(not set),257,226,3,1959.31
+2026-11-09,Email,tablet,(not set),12,9,0,0.00
+2026-11-09,Referral,mobile,(not set),342,184,3,1409.37
+2026-11-09,Referral,desktop,(not set),187,134,3,2093.65
+2026-11-09,Referral,tablet,(not set),11,7,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Rame,640,303,3,1614.02
+2026-11-09,Cross-network,desktop,PMax_Rame,223,151,2,1097.55
+2026-11-09,Cross-network,tablet,PMax_Rame,15,8,0,0.00
+2026-11-09,Organic Social,mobile,(not set),282,133,0,0.00
+2026-11-09,Organic Social,desktop,(not set),79,49,0,0.00
+2026-11-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-10,Organic Search,mobile,(not set),3095,1637,32,16368.53
+2026-11-10,Organic Search,desktop,(not set),1344,1025,25,15719.80
+2026-11-10,Organic Search,tablet,(not set),92,57,0,0.00
+2026-11-10,Direct,mobile,(not set),1051,637,19,8905.94
+2026-11-10,Direct,desktop,(not set),546,402,19,11159.39
+2026-11-10,Direct,tablet,(not set),31,20,0,0.00
+2026-11-10,Paid Search,mobile,OpticaClar_Brand_Search,329,172,11,6836.31
+2026-11-10,Paid Search,desktop,OpticaClar_Brand_Search,136,104,6,3312.99
+2026-11-10,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-11-10,Paid Search,mobile,Search_Rame_Generic,631,330,3,1949.41
+2026-11-10,Paid Search,desktop,Search_Rame_Generic,235,168,3,1683.52
+2026-11-10,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Rame,378,159,0,0.00
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Rame,131,76,2,1814.14
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Retargeting_Rame,261,119,1,651.18
+2026-11-10,Paid Social,desktop,Meta_Retargeting_Rame,85,48,1,291.68
+2026-11-10,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Lansare_Rame,184,79,1,222.95
+2026-11-10,Paid Social,desktop,Meta_Lansare_Rame,61,35,0,0.00
+2026-11-10,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-10,Email,mobile,(not set),318,205,7,3547.03
+2026-11-10,Email,desktop,(not set),195,170,3,1672.98
+2026-11-10,Email,tablet,(not set),13,9,0,0.00
+2026-11-10,Referral,mobile,(not set),343,174,3,1230.97
+2026-11-10,Referral,desktop,(not set),160,112,5,2436.07
+2026-11-10,Referral,tablet,(not set),11,7,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Rame,681,342,4,1728.29
+2026-11-10,Cross-network,desktop,PMax_Rame,269,175,4,1898.23
+2026-11-10,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-10,Organic Social,mobile,(not set),304,131,0,0.00
+2026-11-10,Organic Social,desktop,(not set),89,55,1,380.60
+2026-11-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-11,Organic Search,mobile,(not set),3012,1635,25,12633.95
+2026-11-11,Organic Search,desktop,(not set),1337,941,30,17867.65
+2026-11-11,Organic Search,tablet,(not set),99,62,1,434.18
+2026-11-11,Direct,mobile,(not set),1155,650,13,7850.41
+2026-11-11,Direct,desktop,(not set),616,486,13,7123.01
+2026-11-11,Direct,tablet,(not set),29,18,1,442.78
+2026-11-11,Paid Search,mobile,OpticaClar_Brand_Search,339,170,5,2576.37
+2026-11-11,Paid Search,desktop,OpticaClar_Brand_Search,145,98,4,2201.43
+2026-11-11,Paid Search,tablet,OpticaClar_Brand_Search,8,5,2,1304.68
+2026-11-11,Paid Search,mobile,Search_Rame_Generic,617,332,1,493.03
+2026-11-11,Paid Search,desktop,Search_Rame_Generic,250,176,3,1515.14
+2026-11-11,Paid Search,tablet,Search_Rame_Generic,18,10,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Rame,382,154,1,709.11
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Rame,123,70,0,0.00
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Retargeting_Rame,281,118,3,1342.12
+2026-11-11,Paid Social,desktop,Meta_Retargeting_Rame,82,47,2,1118.39
+2026-11-11,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Lansare_Rame,195,80,0,0.00
+2026-11-11,Paid Social,desktop,Meta_Lansare_Rame,55,32,0,0.00
+2026-11-11,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-11,Email,mobile,(not set),341,222,7,3940.59
+2026-11-11,Email,desktop,(not set),222,192,4,2057.03
+2026-11-11,Email,tablet,(not set),13,10,0,0.00
+2026-11-11,Referral,mobile,(not set),327,181,1,546.82
+2026-11-11,Referral,desktop,(not set),173,124,1,465.62
+2026-11-11,Referral,tablet,(not set),10,6,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Rame,681,338,7,3094.38
+2026-11-11,Cross-network,desktop,PMax_Rame,266,185,5,2687.93
+2026-11-11,Cross-network,tablet,PMax_Rame,17,9,2,1104.37
+2026-11-11,Organic Social,mobile,(not set),255,123,2,878.87
+2026-11-11,Organic Social,desktop,(not set),96,56,0,0.00
+2026-11-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-12,Organic Search,mobile,(not set),2921,1551,20,9179.85
+2026-11-12,Organic Search,desktop,(not set),1333,966,16,9167.38
+2026-11-12,Organic Search,tablet,(not set),76,44,2,1048.63
+2026-11-12,Direct,mobile,(not set),1085,613,23,11737.44
+2026-11-12,Direct,desktop,(not set),603,442,10,6127.66
+2026-11-12,Direct,tablet,(not set),33,22,1,491.19
+2026-11-12,Paid Search,mobile,OpticaClar_Brand_Search,290,154,7,3874.61
+2026-11-12,Paid Search,desktop,OpticaClar_Brand_Search,140,99,3,1546.05
+2026-11-12,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-11-12,Paid Search,mobile,Search_Rame_Generic,503,266,1,281.41
+2026-11-12,Paid Search,desktop,Search_Rame_Generic,265,190,2,1141.89
+2026-11-12,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Rame,418,186,1,814.42
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Rame,108,63,0,0.00
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Retargeting_Rame,230,95,2,817.53
+2026-11-12,Paid Social,desktop,Meta_Retargeting_Rame,92,55,3,1521.19
+2026-11-12,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Lansare_Rame,175,74,0,0.00
+2026-11-12,Paid Social,desktop,Meta_Lansare_Rame,69,38,0,0.00
+2026-11-12,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-12,Email,mobile,(not set),343,219,4,2473.72
+2026-11-12,Email,desktop,(not set),204,171,3,1914.61
+2026-11-12,Email,tablet,(not set),11,8,0,0.00
+2026-11-12,Referral,mobile,(not set),362,193,4,1984.60
+2026-11-12,Referral,desktop,(not set),164,112,1,719.60
+2026-11-12,Referral,tablet,(not set),10,6,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Rame,602,294,2,919.85
+2026-11-12,Cross-network,desktop,PMax_Rame,245,169,3,1488.93
+2026-11-12,Cross-network,tablet,PMax_Rame,17,10,0,0.00
+2026-11-12,Organic Social,mobile,(not set),249,116,3,867.82
+2026-11-12,Organic Social,desktop,(not set),84,50,1,610.09
+2026-11-12,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-13,Organic Search,mobile,(not set),2865,1544,13,5714.13
+2026-11-13,Organic Search,desktop,(not set),1281,945,20,10228.74
+2026-11-13,Organic Search,tablet,(not set),82,49,0,0.00
+2026-11-13,Direct,mobile,(not set),966,515,5,2272.37
+2026-11-13,Direct,desktop,(not set),483,376,16,9373.67
+2026-11-13,Direct,tablet,(not set),28,18,1,568.10
+2026-11-13,Paid Search,mobile,OpticaClar_Brand_Search,291,151,5,2379.91
+2026-11-13,Paid Search,desktop,OpticaClar_Brand_Search,126,90,4,2391.40
+2026-11-13,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-13,Paid Search,mobile,Search_Rame_Generic,571,304,3,1587.20
+2026-11-13,Paid Search,desktop,Search_Rame_Generic,253,176,4,2411.11
+2026-11-13,Paid Search,tablet,Search_Rame_Generic,16,10,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Rame,385,164,2,833.56
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Rame,127,73,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Retargeting_Rame,266,119,3,1454.93
+2026-11-13,Paid Social,desktop,Meta_Retargeting_Rame,77,44,5,3227.10
+2026-11-13,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Lansare_Rame,209,89,1,344.09
+2026-11-13,Paid Social,desktop,Meta_Lansare_Rame,58,34,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-13,Email,mobile,(not set),361,223,4,2042.01
+2026-11-13,Email,desktop,(not set),213,175,9,4913.52
+2026-11-13,Email,tablet,(not set),11,8,0,0.00
+2026-11-13,Referral,mobile,(not set),343,176,6,3005.97
+2026-11-13,Referral,desktop,(not set),180,128,0,0.00
+2026-11-13,Referral,tablet,(not set),11,6,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Rame,559,274,3,1129.06
+2026-11-13,Cross-network,desktop,PMax_Rame,202,131,3,1267.92
+2026-11-13,Cross-network,tablet,PMax_Rame,17,10,1,379.34
+2026-11-13,Organic Social,mobile,(not set),277,123,1,481.01
+2026-11-13,Organic Social,desktop,(not set),90,55,0,0.00
+2026-11-13,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-14,Organic Search,mobile,(not set),2644,1403,18,9808.22
+2026-11-14,Organic Search,desktop,(not set),1305,926,20,10653.47
+2026-11-14,Organic Search,tablet,(not set),89,53,2,1265.19
+2026-11-14,Direct,mobile,(not set),974,562,9,4357.61
+2026-11-14,Direct,desktop,(not set),456,350,9,6189.62
+2026-11-14,Direct,tablet,(not set),36,23,0,0.00
+2026-11-14,Paid Search,mobile,OpticaClar_Brand_Search,276,145,4,1662.01
+2026-11-14,Paid Search,desktop,OpticaClar_Brand_Search,126,85,4,1967.16
+2026-11-14,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-14,Paid Search,mobile,Search_Rame_Generic,563,295,8,3351.34
+2026-11-14,Paid Search,desktop,Search_Rame_Generic,242,166,7,3533.70
+2026-11-14,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Rame,363,156,1,449.90
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Rame,127,70,1,383.86
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Retargeting_Rame,250,105,2,832.80
+2026-11-14,Paid Social,desktop,Meta_Retargeting_Rame,75,43,1,362.01
+2026-11-14,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Lansare_Rame,178,77,0,0.00
+2026-11-14,Paid Social,desktop,Meta_Lansare_Rame,60,36,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-14,Email,mobile,(not set),347,236,3,1655.78
+2026-11-14,Email,desktop,(not set),200,176,5,2706.06
+2026-11-14,Email,tablet,(not set),11,8,0,0.00
+2026-11-14,Referral,mobile,(not set),311,180,4,1608.64
+2026-11-14,Referral,desktop,(not set),166,120,4,2954.59
+2026-11-14,Referral,tablet,(not set),10,6,1,436.91
+2026-11-14,Cross-network,mobile,PMax_Rame,577,274,4,2204.33
+2026-11-14,Cross-network,desktop,PMax_Rame,225,144,4,2270.84
+2026-11-14,Cross-network,tablet,PMax_Rame,15,9,1,457.42
+2026-11-14,Organic Social,mobile,(not set),272,123,0,0.00
+2026-11-14,Organic Social,desktop,(not set),84,52,1,729.58
+2026-11-14,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-15,Organic Search,mobile,(not set),3063,1566,40,19318.77
+2026-11-15,Organic Search,desktop,(not set),1439,1056,27,14584.74
+2026-11-15,Organic Search,tablet,(not set),96,59,1,495.04
+2026-11-15,Direct,mobile,(not set),1095,606,10,5307.71
+2026-11-15,Direct,desktop,(not set),585,426,14,8905.52
+2026-11-15,Direct,tablet,(not set),35,21,1,456.27
+2026-11-15,Paid Search,mobile,OpticaClar_Brand_Search,365,182,6,3347.90
+2026-11-15,Paid Search,desktop,OpticaClar_Brand_Search,172,119,5,2308.96
+2026-11-15,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-15,Paid Search,mobile,Search_Rame_Generic,628,324,5,1810.64
+2026-11-15,Paid Search,desktop,Search_Rame_Generic,289,201,9,5845.65
+2026-11-15,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Rame,434,181,4,1311.04
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Rame,135,79,0,0.00
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Rame,11,5,1,480.73
+2026-11-15,Paid Social,mobile,Meta_Retargeting_Rame,267,114,4,2270.00
+2026-11-15,Paid Social,desktop,Meta_Retargeting_Rame,105,58,2,1087.40
+2026-11-15,Paid Social,tablet,Meta_Retargeting_Rame,8,4,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Lansare_Rame,190,79,2,1016.35
+2026-11-15,Paid Social,desktop,Meta_Lansare_Rame,68,40,1,731.34
+2026-11-15,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-15,Email,mobile,(not set),364,233,8,4083.15
+2026-11-15,Email,desktop,(not set),264,218,16,9130.56
+2026-11-15,Email,tablet,(not set),13,9,0,0.00
+2026-11-15,Referral,mobile,(not set),387,205,5,2285.88
+2026-11-15,Referral,desktop,(not set),199,142,2,1010.40
+2026-11-15,Referral,tablet,(not set),14,9,1,594.71
+2026-11-15,Cross-network,mobile,PMax_Rame,676,318,13,5710.49
+2026-11-15,Cross-network,desktop,PMax_Rame,273,185,3,1852.28
+2026-11-15,Cross-network,tablet,PMax_Rame,19,10,0,0.00
+2026-11-15,Organic Social,mobile,(not set),314,146,1,422.80
+2026-11-15,Organic Social,desktop,(not set),98,60,1,556.50
+2026-11-15,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-16,Organic Search,mobile,(not set),3270,1758,30,15091.79
+2026-11-16,Organic Search,desktop,(not set),1252,898,12,7048.11
+2026-11-16,Organic Search,tablet,(not set),79,49,1,633.46
+2026-11-16,Direct,mobile,(not set),1044,590,10,5426.08
+2026-11-16,Direct,desktop,(not set),510,386,14,9189.19
+2026-11-16,Direct,tablet,(not set),43,26,0,0.00
+2026-11-16,Paid Search,mobile,OpticaClar_Brand_Search,324,169,5,2581.34
+2026-11-16,Paid Search,desktop,OpticaClar_Brand_Search,145,105,3,1477.36
+2026-11-16,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-16,Paid Search,mobile,Search_Rame_Generic,496,260,4,2372.86
+2026-11-16,Paid Search,desktop,Search_Rame_Generic,279,196,5,3157.57
+2026-11-16,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Rame,425,184,2,907.83
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Rame,139,80,0,0.00
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Retargeting_Rame,277,118,9,4589.34
+2026-11-16,Paid Social,desktop,Meta_Retargeting_Rame,85,49,3,2500.06
+2026-11-16,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Lansare_Rame,197,84,1,642.05
+2026-11-16,Paid Social,desktop,Meta_Lansare_Rame,70,40,2,917.34
+2026-11-16,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-16,Email,mobile,(not set),376,247,9,4625.91
+2026-11-16,Email,desktop,(not set),229,194,4,2437.71
+2026-11-16,Email,tablet,(not set),13,9,1,230.74
+2026-11-16,Referral,mobile,(not set),350,195,3,1680.17
+2026-11-16,Referral,desktop,(not set),176,122,3,2432.94
+2026-11-16,Referral,tablet,(not set),11,7,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Rame,657,338,5,2771.98
+2026-11-16,Cross-network,desktop,PMax_Rame,255,168,8,4305.30
+2026-11-16,Cross-network,tablet,PMax_Rame,19,11,1,364.75
+2026-11-16,Organic Social,mobile,(not set),277,128,2,836.90
+2026-11-16,Organic Social,desktop,(not set),87,55,0,0.00
+2026-11-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-17,Organic Search,mobile,(not set),3287,1739,30,14023.83
+2026-11-17,Organic Search,desktop,(not set),1370,980,20,12034.41
+2026-11-17,Organic Search,tablet,(not set),91,53,0,0.00
+2026-11-17,Direct,mobile,(not set),1085,591,12,5344.69
+2026-11-17,Direct,desktop,(not set),563,424,12,6352.78
+2026-11-17,Direct,tablet,(not set),37,23,1,458.53
+2026-11-17,Paid Search,mobile,OpticaClar_Brand_Search,259,131,3,1262.90
+2026-11-17,Paid Search,desktop,OpticaClar_Brand_Search,145,96,6,3454.60
+2026-11-17,Paid Search,tablet,OpticaClar_Brand_Search,9,6,0,0.00
+2026-11-17,Paid Search,mobile,Search_Rame_Generic,634,323,7,3780.41
+2026-11-17,Paid Search,desktop,Search_Rame_Generic,249,176,3,1620.92
+2026-11-17,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Rame,407,175,2,959.11
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Rame,126,70,0,0.00
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Rame,9,5,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Retargeting_Rame,273,110,4,1753.72
+2026-11-17,Paid Social,desktop,Meta_Retargeting_Rame,77,45,2,1242.08
+2026-11-17,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Lansare_Rame,188,84,0,0.00
+2026-11-17,Paid Social,desktop,Meta_Lansare_Rame,63,38,0,0.00
+2026-11-17,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-17,Email,mobile,(not set),343,222,2,1153.13
+2026-11-17,Email,desktop,(not set),240,204,4,2144.89
+2026-11-17,Email,tablet,(not set),11,8,0,0.00
+2026-11-17,Referral,mobile,(not set),343,181,3,1219.28
+2026-11-17,Referral,desktop,(not set),189,138,3,2505.30
+2026-11-17,Referral,tablet,(not set),12,7,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Rame,672,337,1,387.24
+2026-11-17,Cross-network,desktop,PMax_Rame,235,164,5,3056.50
+2026-11-17,Cross-network,tablet,PMax_Rame,18,10,1,401.79
+2026-11-17,Organic Social,mobile,(not set),262,120,3,1492.29
+2026-11-17,Organic Social,desktop,(not set),93,55,0,0.00
+2026-11-17,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-18,Organic Search,mobile,(not set),3028,1586,33,15954.76
+2026-11-18,Organic Search,desktop,(not set),1379,978,22,11565.76
+2026-11-18,Organic Search,tablet,(not set),93,57,1,692.57
+2026-11-18,Direct,mobile,(not set),1064,593,5,2124.69
+2026-11-18,Direct,desktop,(not set),590,448,13,8269.12
+2026-11-18,Direct,tablet,(not set),37,23,0,0.00
+2026-11-18,Paid Search,mobile,OpticaClar_Brand_Search,294,158,4,2014.36
+2026-11-18,Paid Search,desktop,OpticaClar_Brand_Search,127,96,7,4156.73
+2026-11-18,Paid Search,tablet,OpticaClar_Brand_Search,9,5,1,679.36
+2026-11-18,Paid Search,mobile,Search_Rame_Generic,638,311,5,1886.87
+2026-11-18,Paid Search,desktop,Search_Rame_Generic,287,188,6,2833.24
+2026-11-18,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Rame,388,165,2,594.33
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Rame,123,73,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Retargeting_Rame,271,112,3,1607.65
+2026-11-18,Paid Social,desktop,Meta_Retargeting_Rame,88,52,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Retargeting_Rame,6,3,1,280.25
+2026-11-18,Paid Social,mobile,Meta_Lansare_Rame,205,93,1,360.87
+2026-11-18,Paid Social,desktop,Meta_Lansare_Rame,63,36,1,402.31
+2026-11-18,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-18,Email,mobile,(not set),367,244,7,3987.52
+2026-11-18,Email,desktop,(not set),240,209,7,4222.77
+2026-11-18,Email,tablet,(not set),12,9,0,0.00
+2026-11-18,Referral,mobile,(not set),340,183,3,1632.13
+2026-11-18,Referral,desktop,(not set),195,137,7,3373.35
+2026-11-18,Referral,tablet,(not set),10,6,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Rame,621,305,0,0.00
+2026-11-18,Cross-network,desktop,PMax_Rame,244,160,4,1958.83
+2026-11-18,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-18,Organic Social,mobile,(not set),292,131,1,522.55
+2026-11-18,Organic Social,desktop,(not set),87,55,0,0.00
+2026-11-18,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-19,Organic Search,mobile,(not set),2611,1356,24,11311.99
+2026-11-19,Organic Search,desktop,(not set),1325,991,32,17176.57
+2026-11-19,Organic Search,tablet,(not set),87,55,1,908.07
+2026-11-19,Direct,mobile,(not set),1139,621,17,9165.62
+2026-11-19,Direct,desktop,(not set),558,413,19,11690.81
+2026-11-19,Direct,tablet,(not set),32,19,0,0.00
+2026-11-19,Paid Search,mobile,OpticaClar_Brand_Search,306,159,7,3600.75
+2026-11-19,Paid Search,desktop,OpticaClar_Brand_Search,128,87,3,1226.38
+2026-11-19,Paid Search,tablet,OpticaClar_Brand_Search,10,6,2,1114.41
+2026-11-19,Paid Search,mobile,Search_Rame_Generic,576,292,3,1600.28
+2026-11-19,Paid Search,desktop,Search_Rame_Generic,257,178,7,4257.71
+2026-11-19,Paid Search,tablet,Search_Rame_Generic,16,10,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Rame,353,144,2,1030.12
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Rame,120,71,1,509.79
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Retargeting_Rame,235,104,1,746.03
+2026-11-19,Paid Social,desktop,Meta_Retargeting_Rame,71,41,3,1595.60
+2026-11-19,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Lansare_Rame,208,88,1,611.86
+2026-11-19,Paid Social,desktop,Meta_Lansare_Rame,62,33,2,895.89
+2026-11-19,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-19,Email,mobile,(not set),381,247,2,1177.58
+2026-11-19,Email,desktop,(not set),200,171,3,1611.08
+2026-11-19,Email,tablet,(not set),12,9,1,544.18
+2026-11-19,Referral,mobile,(not set),319,166,4,1717.78
+2026-11-19,Referral,desktop,(not set),176,129,2,1141.47
+2026-11-19,Referral,tablet,(not set),11,7,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Rame,632,304,2,1074.37
+2026-11-19,Cross-network,desktop,PMax_Rame,233,150,5,3247.80
+2026-11-19,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-19,Organic Social,mobile,(not set),282,130,1,473.11
+2026-11-19,Organic Social,desktop,(not set),83,51,1,737.29
+2026-11-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-20,Organic Search,mobile,(not set),3103,1646,22,10738.89
+2026-11-20,Organic Search,desktop,(not set),1262,830,15,7739.18
+2026-11-20,Organic Search,tablet,(not set),87,51,0,0.00
+2026-11-20,Direct,mobile,(not set),918,538,7,3325.14
+2026-11-20,Direct,desktop,(not set),570,430,11,7304.06
+2026-11-20,Direct,tablet,(not set),31,19,2,846.67
+2026-11-20,Paid Search,mobile,OpticaClar_Brand_Search,296,151,5,2094.49
+2026-11-20,Paid Search,desktop,OpticaClar_Brand_Search,146,102,8,5951.76
+2026-11-20,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-20,Paid Search,mobile,Search_Rame_Generic,603,327,1,591.87
+2026-11-20,Paid Search,desktop,Search_Rame_Generic,251,177,5,2354.36
+2026-11-20,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Rame,344,148,2,557.25
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Rame,124,75,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Retargeting_Rame,260,105,3,1262.48
+2026-11-20,Paid Social,desktop,Meta_Retargeting_Rame,79,48,1,749.67
+2026-11-20,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Lansare_Rame,174,75,2,955.58
+2026-11-20,Paid Social,desktop,Meta_Lansare_Rame,59,32,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-20,Email,mobile,(not set),306,192,4,2357.91
+2026-11-20,Email,desktop,(not set),211,182,4,2364.29
+2026-11-20,Email,tablet,(not set),11,8,1,792.95
+2026-11-20,Referral,mobile,(not set),305,163,2,1036.95
+2026-11-20,Referral,desktop,(not set),189,141,3,1831.63
+2026-11-20,Referral,tablet,(not set),12,7,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Rame,590,298,6,2768.98
+2026-11-20,Cross-network,desktop,PMax_Rame,232,152,2,1084.47
+2026-11-20,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-20,Organic Social,mobile,(not set),245,108,1,339.45
+2026-11-20,Organic Social,desktop,(not set),82,51,0,0.00
+2026-11-20,Organic Social,tablet,(not set),7,3,1,737.10
+2026-11-21,Organic Search,mobile,(not set),2682,1357,29,15192.70
+2026-11-21,Organic Search,desktop,(not set),1160,876,20,10789.48
+2026-11-21,Organic Search,tablet,(not set),77,46,2,1091.69
+2026-11-21,Direct,mobile,(not set),943,540,11,5444.51
+2026-11-21,Direct,desktop,(not set),507,394,7,3709.02
+2026-11-21,Direct,tablet,(not set),34,21,0,0.00
+2026-11-21,Paid Search,mobile,OpticaClar_Brand_Search,263,144,5,2137.63
+2026-11-21,Paid Search,desktop,OpticaClar_Brand_Search,112,78,4,2097.23
+2026-11-21,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-21,Paid Search,mobile,Search_Rame_Generic,512,270,3,1716.28
+2026-11-21,Paid Search,desktop,Search_Rame_Generic,235,167,7,4469.69
+2026-11-21,Paid Search,tablet,Search_Rame_Generic,14,8,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Rame,393,172,0,0.00
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Rame,129,72,1,766.88
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Retargeting_Rame,253,108,6,3451.77
+2026-11-21,Paid Social,desktop,Meta_Retargeting_Rame,75,41,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Lansare_Rame,180,78,3,1806.96
+2026-11-21,Paid Social,desktop,Meta_Lansare_Rame,60,35,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-21,Email,mobile,(not set),408,271,11,5890.64
+2026-11-21,Email,desktop,(not set),213,176,9,7082.38
+2026-11-21,Email,tablet,(not set),11,8,0,0.00
+2026-11-21,Referral,mobile,(not set),306,155,2,1012.99
+2026-11-21,Referral,desktop,(not set),158,111,9,5091.12
+2026-11-21,Referral,tablet,(not set),11,6,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Rame,532,262,5,3070.85
+2026-11-21,Cross-network,desktop,PMax_Rame,227,152,11,6036.18
+2026-11-21,Cross-network,tablet,PMax_Rame,17,9,1,574.44
+2026-11-21,Organic Social,mobile,(not set),273,127,0,0.00
+2026-11-21,Organic Social,desktop,(not set),75,45,1,798.00
+2026-11-21,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-22,Organic Search,mobile,(not set),3499,1836,23,10509.84
+2026-11-22,Organic Search,desktop,(not set),1487,1085,25,16127.30
+2026-11-22,Organic Search,tablet,(not set),105,63,1,471.50
+2026-11-22,Direct,mobile,(not set),1205,703,16,7675.95
+2026-11-22,Direct,desktop,(not set),586,459,19,11121.27
+2026-11-22,Direct,tablet,(not set),34,21,1,807.94
+2026-11-22,Paid Search,mobile,OpticaClar_Brand_Search,296,152,10,5564.08
+2026-11-22,Paid Search,desktop,OpticaClar_Brand_Search,163,116,3,2242.94
+2026-11-22,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-11-22,Paid Search,mobile,Search_Rame_Generic,583,314,3,1926.34
+2026-11-22,Paid Search,desktop,Search_Rame_Generic,318,225,5,3139.12
+2026-11-22,Paid Search,tablet,Search_Rame_Generic,19,11,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Rame,432,181,3,1396.09
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Rame,152,88,1,371.80
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Retargeting_Rame,252,108,3,1172.09
+2026-11-22,Paid Social,desktop,Meta_Retargeting_Rame,92,52,0,0.00
+2026-11-22,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Lansare_Rame,202,87,2,874.92
+2026-11-22,Paid Social,desktop,Meta_Lansare_Rame,71,40,1,478.88
+2026-11-22,Paid Social,tablet,Meta_Lansare_Rame,6,3,0,0.00
+2026-11-22,Email,mobile,(not set),416,257,6,2899.38
+2026-11-22,Email,desktop,(not set),250,215,10,6104.65
+2026-11-22,Email,tablet,(not set),12,9,0,0.00
+2026-11-22,Referral,mobile,(not set),365,201,3,1401.65
+2026-11-22,Referral,desktop,(not set),199,146,2,1475.51
+2026-11-22,Referral,tablet,(not set),13,8,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Rame,738,364,7,4177.57
+2026-11-22,Cross-network,desktop,PMax_Rame,266,172,2,1319.65
+2026-11-22,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-22,Organic Social,mobile,(not set),307,145,2,927.70
+2026-11-22,Organic Social,desktop,(not set),90,55,2,955.42
+2026-11-22,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-23,Organic Search,mobile,(not set),3142,1667,32,15665.80
+2026-11-23,Organic Search,desktop,(not set),1351,950,17,9265.07
+2026-11-23,Organic Search,tablet,(not set),99,60,2,1280.78
+2026-11-23,Direct,mobile,(not set),1068,627,8,3739.93
+2026-11-23,Direct,desktop,(not set),525,376,18,11037.79
+2026-11-23,Direct,tablet,(not set),35,22,1,644.61
+2026-11-23,Paid Search,mobile,OpticaClar_Brand_Search,308,166,3,1493.31
+2026-11-23,Paid Search,desktop,OpticaClar_Brand_Search,151,108,3,1880.10
+2026-11-23,Paid Search,tablet,OpticaClar_Brand_Search,9,5,3,1538.33
+2026-11-23,Paid Search,mobile,Search_Rame_Generic,557,279,4,3009.42
+2026-11-23,Paid Search,desktop,Search_Rame_Generic,263,188,2,949.71
+2026-11-23,Paid Search,tablet,Search_Rame_Generic,18,10,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Rame,377,166,1,231.02
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Rame,138,76,1,297.95
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Retargeting_Rame,266,118,1,354.96
+2026-11-23,Paid Social,desktop,Meta_Retargeting_Rame,94,54,1,832.36
+2026-11-23,Paid Social,tablet,Meta_Retargeting_Rame,8,4,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Lansare_Rame,205,88,1,403.85
+2026-11-23,Paid Social,desktop,Meta_Lansare_Rame,67,39,0,0.00
+2026-11-23,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-23,Email,mobile,(not set),361,242,1,564.78
+2026-11-23,Email,desktop,(not set),232,198,9,5616.50
+2026-11-23,Email,tablet,(not set),12,8,0,0.00
+2026-11-23,Referral,mobile,(not set),354,183,5,1937.21
+2026-11-23,Referral,desktop,(not set),185,133,4,1778.41
+2026-11-23,Referral,tablet,(not set),12,7,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Rame,653,307,2,1051.38
+2026-11-23,Cross-network,desktop,PMax_Rame,248,163,0,0.00
+2026-11-23,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-11-23,Organic Social,mobile,(not set),279,124,1,392.24
+2026-11-23,Organic Social,desktop,(not set),97,59,0,0.00
+2026-11-23,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-24,Organic Search,mobile,(not set),3047,1739,25,11851.21
+2026-11-24,Organic Search,desktop,(not set),1430,1083,21,12225.06
+2026-11-24,Organic Search,tablet,(not set),88,50,0,0.00
+2026-11-24,Direct,mobile,(not set),1088,601,9,5119.22
+2026-11-24,Direct,desktop,(not set),551,432,11,7158.70
+2026-11-24,Direct,tablet,(not set),34,21,1,553.69
+2026-11-24,Paid Search,mobile,OpticaClar_Brand_Search,277,138,6,2760.06
+2026-11-24,Paid Search,desktop,OpticaClar_Brand_Search,147,106,2,1367.70
+2026-11-24,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-24,Paid Search,mobile,Search_Rame_Generic,576,310,5,2724.02
+2026-11-24,Paid Search,desktop,Search_Rame_Generic,276,192,4,1869.58
+2026-11-24,Paid Search,tablet,Search_Rame_Generic,17,11,1,493.22
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Rame,371,154,0,0.00
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Rame,135,76,1,419.54
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Retargeting_Rame,243,106,1,542.98
+2026-11-24,Paid Social,desktop,Meta_Retargeting_Rame,82,48,1,514.20
+2026-11-24,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Lansare_Rame,195,83,0,0.00
+2026-11-24,Paid Social,desktop,Meta_Lansare_Rame,61,36,0,0.00
+2026-11-24,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-24,Email,mobile,(not set),316,211,9,4707.62
+2026-11-24,Email,desktop,(not set),223,195,5,2512.55
+2026-11-24,Email,tablet,(not set),13,9,0,0.00
+2026-11-24,Referral,mobile,(not set),356,205,5,2401.76
+2026-11-24,Referral,desktop,(not set),215,150,2,1522.06
+2026-11-24,Referral,tablet,(not set),11,7,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Rame,677,332,4,1733.50
+2026-11-24,Cross-network,desktop,PMax_Rame,235,147,4,1921.66
+2026-11-24,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-24,Organic Social,mobile,(not set),283,125,0,0.00
+2026-11-24,Organic Social,desktop,(not set),81,47,3,1544.50
+2026-11-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,Organic Search,mobile,(not set),2680,1445,22,10546.48
+2026-11-25,Organic Search,desktop,(not set),1614,1143,19,10220.35
+2026-11-25,Organic Search,tablet,(not set),82,48,1,328.34
+2026-11-25,Direct,mobile,(not set),1029,605,14,6982.27
+2026-11-25,Direct,desktop,(not set),599,438,10,6787.21
+2026-11-25,Direct,tablet,(not set),33,21,2,987.14
+2026-11-25,Paid Search,mobile,OpticaClar_Brand_Search,318,167,7,3347.68
+2026-11-25,Paid Search,desktop,OpticaClar_Brand_Search,138,100,3,1837.34
+2026-11-25,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-25,Paid Search,mobile,Search_Rame_Generic,557,287,6,3160.90
+2026-11-25,Paid Search,desktop,Search_Rame_Generic,240,170,2,1643.96
+2026-11-25,Paid Search,tablet,Search_Rame_Generic,16,9,1,386.10
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Rame,348,157,2,1128.83
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Rame,132,78,3,1772.35
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Retargeting_Rame,246,107,5,3050.41
+2026-11-25,Paid Social,desktop,Meta_Retargeting_Rame,87,50,0,0.00
+2026-11-25,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Lansare_Rame,188,79,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Lansare_Rame,66,38,1,496.20
+2026-11-25,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-25,Email,mobile,(not set),375,226,3,1095.98
+2026-11-25,Email,desktop,(not set),225,196,8,4948.03
+2026-11-25,Email,tablet,(not set),14,10,1,521.23
+2026-11-25,Referral,mobile,(not set),312,176,2,963.46
+2026-11-25,Referral,desktop,(not set),191,139,1,728.36
+2026-11-25,Referral,tablet,(not set),10,6,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Rame,673,319,8,4509.14
+2026-11-25,Cross-network,desktop,PMax_Rame,264,176,4,1836.46
+2026-11-25,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-25,Organic Social,mobile,(not set),273,121,0,0.00
+2026-11-25,Organic Social,desktop,(not set),94,57,0,0.00
+2026-11-25,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-26,Organic Search,mobile,(not set),2863,1503,30,15051.03
+2026-11-26,Organic Search,desktop,(not set),1237,889,21,11991.77
+2026-11-26,Organic Search,tablet,(not set),88,56,1,612.53
+2026-11-26,Direct,mobile,(not set),1149,661,14,6558.33
+2026-11-26,Direct,desktop,(not set),579,430,8,4453.70
+2026-11-26,Direct,tablet,(not set),30,19,0,0.00
+2026-11-26,Paid Search,mobile,OpticaClar_Brand_Search,309,155,4,1929.67
+2026-11-26,Paid Search,desktop,OpticaClar_Brand_Search,120,88,2,1170.10
+2026-11-26,Paid Search,tablet,OpticaClar_Brand_Search,8,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Rame_Generic,588,301,6,3307.49
+2026-11-26,Paid Search,desktop,Search_Rame_Generic,253,193,4,2150.44
+2026-11-26,Paid Search,tablet,Search_Rame_Generic,15,8,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Rame,358,152,1,300.10
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Rame,107,63,1,449.61
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Rame,9,4,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Retargeting_Rame,265,114,2,911.97
+2026-11-26,Paid Social,desktop,Meta_Retargeting_Rame,82,45,0,0.00
+2026-11-26,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Lansare_Rame,198,83,0,0.00
+2026-11-26,Paid Social,desktop,Meta_Lansare_Rame,58,33,3,1226.28
+2026-11-26,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-26,Email,mobile,(not set),333,215,5,3035.87
+2026-11-26,Email,desktop,(not set),228,198,5,3247.32
+2026-11-26,Email,tablet,(not set),12,9,2,928.29
+2026-11-26,Referral,mobile,(not set),327,170,6,2827.11
+2026-11-26,Referral,desktop,(not set),171,120,1,738.86
+2026-11-26,Referral,tablet,(not set),10,6,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Rame,563,273,5,2746.04
+2026-11-26,Cross-network,desktop,PMax_Rame,261,168,2,971.70
+2026-11-26,Cross-network,tablet,PMax_Rame,16,9,0,0.00
+2026-11-26,Organic Social,mobile,(not set),278,131,0,0.00
+2026-11-26,Organic Social,desktop,(not set),89,54,0,0.00
+2026-11-26,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-27,Organic Search,mobile,(not set),2985,1528,26,12109.91
+2026-11-27,Organic Search,desktop,(not set),1449,1098,23,12699.84
+2026-11-27,Organic Search,tablet,(not set),83,52,2,983.81
+2026-11-27,Direct,mobile,(not set),1105,627,18,9703.79
+2026-11-27,Direct,desktop,(not set),533,393,12,7107.90
+2026-11-27,Direct,tablet,(not set),30,19,1,254.85
+2026-11-27,Paid Search,mobile,OpticaClar_Brand_Search,301,156,9,4648.19
+2026-11-27,Paid Search,desktop,OpticaClar_Brand_Search,136,96,7,3523.66
+2026-11-27,Paid Search,tablet,OpticaClar_Brand_Search,9,6,0,0.00
+2026-11-27,Paid Search,mobile,Search_Rame_Generic,506,258,3,1308.59
+2026-11-27,Paid Search,desktop,Search_Rame_Generic,248,184,4,1849.26
+2026-11-27,Paid Search,tablet,Search_Rame_Generic,17,10,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Rame,378,162,3,1107.04
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Rame,124,69,1,554.72
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Retargeting_Rame,229,93,3,1493.97
+2026-11-27,Paid Social,desktop,Meta_Retargeting_Rame,84,48,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Lansare_Rame,189,81,0,0.00
+2026-11-27,Paid Social,desktop,Meta_Lansare_Rame,56,33,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-27,Email,mobile,(not set),332,201,4,2084.29
+2026-11-27,Email,desktop,(not set),228,199,8,4740.21
+2026-11-27,Email,tablet,(not set),12,9,1,319.48
+2026-11-27,Referral,mobile,(not set),313,161,1,549.02
+2026-11-27,Referral,desktop,(not set),193,143,2,1146.15
+2026-11-27,Referral,tablet,(not set),11,6,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Rame,581,286,5,2043.81
+2026-11-27,Cross-network,desktop,PMax_Rame,222,144,5,3071.62
+2026-11-27,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-11-27,Organic Social,mobile,(not set),274,128,2,1058.64
+2026-11-27,Organic Social,desktop,(not set),92,55,0,0.00
+2026-11-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-28,Organic Search,mobile,(not set),2649,1351,23,11102.90
+2026-11-28,Organic Search,desktop,(not set),1060,787,24,13311.33
+2026-11-28,Organic Search,tablet,(not set),82,48,0,0.00
+2026-11-28,Direct,mobile,(not set),916,511,8,4211.51
+2026-11-28,Direct,desktop,(not set),532,389,7,3740.35
+2026-11-28,Direct,tablet,(not set),32,21,0,0.00
+2026-11-28,Paid Search,mobile,OpticaClar_Brand_Search,267,141,7,2752.70
+2026-11-28,Paid Search,desktop,OpticaClar_Brand_Search,132,96,5,2247.60
+2026-11-28,Paid Search,tablet,OpticaClar_Brand_Search,9,5,2,984.67
+2026-11-28,Paid Search,mobile,Search_Rame_Generic,532,260,8,4668.60
+2026-11-28,Paid Search,desktop,Search_Rame_Generic,218,151,1,290.23
+2026-11-28,Paid Search,tablet,Search_Rame_Generic,16,9,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Rame,381,164,0,0.00
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Rame,117,65,2,1048.20
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Rame,10,5,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Retargeting_Rame,234,106,1,579.55
+2026-11-28,Paid Social,desktop,Meta_Retargeting_Rame,78,45,3,1293.98
+2026-11-28,Paid Social,tablet,Meta_Retargeting_Rame,6,3,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Lansare_Rame,167,70,1,319.71
+2026-11-28,Paid Social,desktop,Meta_Lansare_Rame,61,36,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Lansare_Rame,4,2,0,0.00
+2026-11-28,Email,mobile,(not set),338,222,3,1801.56
+2026-11-28,Email,desktop,(not set),212,176,10,5364.42
+2026-11-28,Email,tablet,(not set),13,9,1,271.06
+2026-11-28,Referral,mobile,(not set),312,166,2,841.62
+2026-11-28,Referral,desktop,(not set),183,135,3,1361.72
+2026-11-28,Referral,tablet,(not set),10,6,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Rame,597,294,7,3466.38
+2026-11-28,Cross-network,desktop,PMax_Rame,200,134,3,1823.97
+2026-11-28,Cross-network,tablet,PMax_Rame,17,9,0,0.00
+2026-11-28,Organic Social,mobile,(not set),239,107,2,1087.86
+2026-11-28,Organic Social,desktop,(not set),80,49,0,0.00
+2026-11-28,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-29,Organic Search,mobile,(not set),3519,1893,35,17747.50
+2026-11-29,Organic Search,desktop,(not set),1454,1046,16,8966.02
+2026-11-29,Organic Search,tablet,(not set),91,56,1,636.26
+2026-11-29,Direct,mobile,(not set),1272,711,11,5536.65
+2026-11-29,Direct,desktop,(not set),637,480,9,5408.35
+2026-11-29,Direct,tablet,(not set),37,23,0,0.00
+2026-11-29,Paid Search,mobile,OpticaClar_Brand_Search,354,187,6,3350.65
+2026-11-29,Paid Search,desktop,OpticaClar_Brand_Search,144,96,4,1836.21
+2026-11-29,Paid Search,tablet,OpticaClar_Brand_Search,10,6,0,0.00
+2026-11-29,Paid Search,mobile,Search_Rame_Generic,670,362,1,697.45
+2026-11-29,Paid Search,desktop,Search_Rame_Generic,264,193,8,5382.48
+2026-11-29,Paid Search,tablet,Search_Rame_Generic,18,11,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Rame,434,179,2,750.66
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Rame,152,88,0,0.00
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Rame,11,5,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Retargeting_Rame,286,120,4,1469.16
+2026-11-29,Paid Social,desktop,Meta_Retargeting_Rame,103,58,2,1209.05
+2026-11-29,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Lansare_Rame,209,89,0,0.00
+2026-11-29,Paid Social,desktop,Meta_Lansare_Rame,66,40,1,769.16
+2026-11-29,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-29,Email,mobile,(not set),404,254,8,4407.60
+2026-11-29,Email,desktop,(not set),258,221,1,465.93
+2026-11-29,Email,tablet,(not set),14,10,1,452.86
+2026-11-29,Referral,mobile,(not set),357,191,1,534.26
+2026-11-29,Referral,desktop,(not set),205,151,1,313.33
+2026-11-29,Referral,tablet,(not set),12,7,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Rame,643,314,7,3717.44
+2026-11-29,Cross-network,desktop,PMax_Rame,266,184,1,473.06
+2026-11-29,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-29,Organic Social,mobile,(not set),288,136,1,566.62
+2026-11-29,Organic Social,desktop,(not set),101,62,0,0.00
+2026-11-29,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-30,Organic Search,mobile,(not set),2974,1641,20,9619.11
+2026-11-30,Organic Search,desktop,(not set),1371,1000,32,16647.61
+2026-11-30,Organic Search,tablet,(not set),90,53,1,382.52
+2026-11-30,Direct,mobile,(not set),1167,674,14,6881.58
+2026-11-30,Direct,desktop,(not set),605,449,11,5838.48
+2026-11-30,Direct,tablet,(not set),37,24,2,1079.41
+2026-11-30,Paid Search,mobile,OpticaClar_Brand_Search,279,149,2,887.46
+2026-11-30,Paid Search,desktop,OpticaClar_Brand_Search,146,104,4,2832.41
+2026-11-30,Paid Search,tablet,OpticaClar_Brand_Search,9,5,0,0.00
+2026-11-30,Paid Search,mobile,Search_Rame_Generic,555,298,1,467.57
+2026-11-30,Paid Search,desktop,Search_Rame_Generic,232,163,2,978.19
+2026-11-30,Paid Search,tablet,Search_Rame_Generic,15,9,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Rame,376,159,1,606.47
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Rame,132,74,0,0.00
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Rame,9,5,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Retargeting_Rame,263,111,1,323.42
+2026-11-30,Paid Social,desktop,Meta_Retargeting_Rame,88,52,0,0.00
+2026-11-30,Paid Social,tablet,Meta_Retargeting_Rame,7,3,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Lansare_Rame,223,98,1,314.21
+2026-11-30,Paid Social,desktop,Meta_Lansare_Rame,56,32,1,629.74
+2026-11-30,Paid Social,tablet,Meta_Lansare_Rame,5,2,0,0.00
+2026-11-30,Email,mobile,(not set),335,223,5,2172.89
+2026-11-30,Email,desktop,(not set),231,199,12,7233.10
+2026-11-30,Email,tablet,(not set),13,10,0,0.00
+2026-11-30,Referral,mobile,(not set),383,203,1,367.54
+2026-11-30,Referral,desktop,(not set),193,145,3,1676.27
+2026-11-30,Referral,tablet,(not set),11,7,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Rame,646,305,4,2252.97
+2026-11-30,Cross-network,desktop,PMax_Rame,239,156,2,1152.13
+2026-11-30,Cross-network,tablet,PMax_Rame,18,10,0,0.00
+2026-11-30,Organic Social,mobile,(not set),269,122,1,484.46
+2026-11-30,Organic Social,desktop,(not set),99,61,1,295.84
+2026-11-30,Organic Social,tablet,(not set),7,3,0,0.00

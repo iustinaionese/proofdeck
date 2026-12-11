@@ -1,0 +1,1831 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1691,967,17,4353.18
+2026-10-01,Organic Search,desktop,(not set),920,675,25,7329.28
+2026-10-01,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-01,Direct,mobile,(not set),1003,605,9,2425.23
+2026-10-01,Direct,desktop,(not set),660,508,13,3948.19
+2026-10-01,Direct,tablet,(not set),34,21,0,0.00
+2026-10-01,Paid Search,mobile,PasUsor_Brand_Search,287,159,5,1405.14
+2026-10-01,Paid Search,desktop,PasUsor_Brand_Search,168,113,9,2517.52
+2026-10-01,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-01,Paid Search,mobile,Search_Sneakers_Generic,539,299,7,1803.65
+2026-10-01,Paid Search,desktop,Search_Sneakers_Generic,274,182,3,938.84
+2026-10-01,Paid Search,tablet,Search_Sneakers_Generic,17,10,1,149.22
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Sneakers,563,266,1,140.64
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Sneakers,197,110,2,421.14
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-01,Paid Social,mobile,PasUsor_Retargeting,326,149,3,548.95
+2026-10-01,Paid Social,desktop,PasUsor_Retargeting,121,66,2,648.80
+2026-10-01,Paid Social,tablet,PasUsor_Retargeting,9,4,1,245.56
+2026-10-01,Email,mobile,(not set),288,203,4,1034.34
+2026-10-01,Email,desktop,(not set),259,226,11,3188.82
+2026-10-01,Email,tablet,(not set),12,9,0,0.00
+2026-10-01,Referral,mobile,(not set),216,124,1,398.81
+2026-10-01,Referral,desktop,(not set),157,105,3,1043.69
+2026-10-01,Referral,tablet,(not set),8,5,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Sneakers,425,235,2,727.81
+2026-10-01,Cross-network,desktop,PMax_Sneakers,206,138,5,1642.39
+2026-10-01,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-01,Organic Social,mobile,(not set),258,132,5,1357.30
+2026-10-01,Organic Social,desktop,(not set),101,58,0,0.00
+2026-10-01,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1578,925,26,7421.82
+2026-10-02,Organic Search,desktop,(not set),922,626,21,6532.75
+2026-10-02,Organic Search,tablet,(not set),53,32,2,463.88
+2026-10-02,Direct,mobile,(not set),912,545,13,3059.15
+2026-10-02,Direct,desktop,(not set),618,442,13,4427.15
+2026-10-02,Direct,tablet,(not set),33,21,0,0.00
+2026-10-02,Paid Search,mobile,PasUsor_Brand_Search,269,152,6,1689.02
+2026-10-02,Paid Search,desktop,PasUsor_Brand_Search,141,94,3,956.41
+2026-10-02,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,436.18
+2026-10-02,Paid Search,mobile,Search_Sneakers_Generic,490,286,3,821.38
+2026-10-02,Paid Search,desktop,Search_Sneakers_Generic,289,203,4,1140.43
+2026-10-02,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Sneakers,469,217,3,629.78
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Sneakers,182,95,3,724.66
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-02,Paid Social,mobile,PasUsor_Retargeting,329,148,5,1401.06
+2026-10-02,Paid Social,desktop,PasUsor_Retargeting,137,75,2,550.94
+2026-10-02,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-02,Email,mobile,(not set),311,212,4,1281.08
+2026-10-02,Email,desktop,(not set),249,210,7,2300.48
+2026-10-02,Email,tablet,(not set),10,7,0,0.00
+2026-10-02,Referral,mobile,(not set),202,114,1,276.28
+2026-10-02,Referral,desktop,(not set),154,100,1,320.62
+2026-10-02,Referral,tablet,(not set),9,5,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Sneakers,446,249,1,328.54
+2026-10-02,Cross-network,desktop,PMax_Sneakers,224,144,5,1476.07
+2026-10-02,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-10-02,Organic Social,mobile,(not set),213,100,1,280.82
+2026-10-02,Organic Social,desktop,(not set),91,55,2,721.45
+2026-10-02,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1457,860,19,4684.69
+2026-10-03,Organic Search,desktop,(not set),893,605,19,5506.31
+2026-10-03,Organic Search,tablet,(not set),47,29,0,0.00
+2026-10-03,Direct,mobile,(not set),914,549,4,1647.88
+2026-10-03,Direct,desktop,(not set),585,415,13,4609.10
+2026-10-03,Direct,tablet,(not set),31,19,0,0.00
+2026-10-03,Paid Search,mobile,PasUsor_Brand_Search,256,137,7,1797.77
+2026-10-03,Paid Search,desktop,PasUsor_Brand_Search,141,91,2,881.57
+2026-10-03,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,162.99
+2026-10-03,Paid Search,mobile,Search_Sneakers_Generic,566,328,3,707.43
+2026-10-03,Paid Search,desktop,Search_Sneakers_Generic,257,171,6,2109.12
+2026-10-03,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Sneakers,458,216,1,300.54
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Sneakers,179,98,2,627.95
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-03,Paid Social,mobile,PasUsor_Retargeting,285,134,5,1316.05
+2026-10-03,Paid Social,desktop,PasUsor_Retargeting,121,66,3,835.13
+2026-10-03,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-03,Email,mobile,(not set),323,219,8,2429.58
+2026-10-03,Email,desktop,(not set),221,178,6,1818.29
+2026-10-03,Email,tablet,(not set),10,7,0,0.00
+2026-10-03,Referral,mobile,(not set),229,133,3,684.65
+2026-10-03,Referral,desktop,(not set),148,103,1,234.72
+2026-10-03,Referral,tablet,(not set),7,4,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Sneakers,420,228,3,830.61
+2026-10-03,Cross-network,desktop,PMax_Sneakers,195,118,4,1318.24
+2026-10-03,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-10-03,Organic Social,mobile,(not set),223,110,1,267.18
+2026-10-03,Organic Social,desktop,(not set),78,45,0,0.00
+2026-10-03,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1818,1049,21,5412.18
+2026-10-04,Organic Search,desktop,(not set),972,663,22,7223.78
+2026-10-04,Organic Search,tablet,(not set),58,34,0,0.00
+2026-10-04,Direct,mobile,(not set),1154,718,16,4695.81
+2026-10-04,Direct,desktop,(not set),657,488,18,5992.40
+2026-10-04,Direct,tablet,(not set),41,26,1,279.81
+2026-10-04,Paid Search,mobile,PasUsor_Brand_Search,293,161,5,1249.36
+2026-10-04,Paid Search,desktop,PasUsor_Brand_Search,152,104,8,2321.58
+2026-10-04,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-04,Paid Search,mobile,Search_Sneakers_Generic,534,293,6,1677.39
+2026-10-04,Paid Search,desktop,Search_Sneakers_Generic,311,206,5,1570.68
+2026-10-04,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Sneakers,532,242,3,1025.19
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Sneakers,220,119,2,523.26
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-04,Paid Social,mobile,PasUsor_Retargeting,394,189,2,545.05
+2026-10-04,Paid Social,desktop,PasUsor_Retargeting,138,75,2,525.15
+2026-10-04,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-04,Email,mobile,(not set),361,253,6,1623.92
+2026-10-04,Email,desktop,(not set),280,216,10,3572.46
+2026-10-04,Email,tablet,(not set),13,9,0,0.00
+2026-10-04,Referral,mobile,(not set),249,147,2,699.84
+2026-10-04,Referral,desktop,(not set),168,117,3,840.96
+2026-10-04,Referral,tablet,(not set),9,6,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Sneakers,597,321,6,1931.42
+2026-10-04,Cross-network,desktop,PMax_Sneakers,239,151,6,2116.09
+2026-10-04,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-04,Organic Social,mobile,(not set),250,130,1,161.60
+2026-10-04,Organic Social,desktop,(not set),97,57,1,337.72
+2026-10-04,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1585,888,19,4685.88
+2026-10-05,Organic Search,desktop,(not set),935,663,21,6233.98
+2026-10-05,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-05,Direct,mobile,(not set),930,560,15,4068.00
+2026-10-05,Direct,desktop,(not set),643,452,10,3013.42
+2026-10-05,Direct,tablet,(not set),36,23,1,182.63
+2026-10-05,Paid Search,mobile,PasUsor_Brand_Search,316,182,5,1405.44
+2026-10-05,Paid Search,desktop,PasUsor_Brand_Search,180,125,5,1630.46
+2026-10-05,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-10-05,Paid Search,mobile,Search_Sneakers_Generic,551,317,4,1304.14
+2026-10-05,Paid Search,desktop,Search_Sneakers_Generic,278,198,5,1432.56
+2026-10-05,Paid Search,tablet,Search_Sneakers_Generic,17,10,1,303.24
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Sneakers,552,258,2,648.54
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Sneakers,218,119,3,906.71
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-05,Paid Social,mobile,PasUsor_Retargeting,409,176,7,1849.47
+2026-10-05,Paid Social,desktop,PasUsor_Retargeting,128,69,3,732.67
+2026-10-05,Paid Social,tablet,PasUsor_Retargeting,11,5,1,270.83
+2026-10-05,Email,mobile,(not set),359,250,2,392.96
+2026-10-05,Email,desktop,(not set),269,225,9,3297.44
+2026-10-05,Email,tablet,(not set),13,9,0,0.00
+2026-10-05,Referral,mobile,(not set),253,147,2,549.37
+2026-10-05,Referral,desktop,(not set),165,114,4,1159.05
+2026-10-05,Referral,tablet,(not set),8,5,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Sneakers,476,260,3,749.62
+2026-10-05,Cross-network,desktop,PMax_Sneakers,209,126,5,1800.54
+2026-10-05,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-05,Organic Social,mobile,(not set),259,122,2,428.13
+2026-10-05,Organic Social,desktop,(not set),99,59,0,0.00
+2026-10-05,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1589,872,18,5164.82
+2026-10-06,Organic Search,desktop,(not set),951,683,27,9177.42
+2026-10-06,Organic Search,tablet,(not set),50,30,2,561.09
+2026-10-06,Direct,mobile,(not set),1078,634,17,4714.63
+2026-10-06,Direct,desktop,(not set),688,476,20,6339.29
+2026-10-06,Direct,tablet,(not set),34,22,0,0.00
+2026-10-06,Paid Search,mobile,PasUsor_Brand_Search,295,163,3,795.50
+2026-10-06,Paid Search,desktop,PasUsor_Brand_Search,145,95,3,1126.10
+2026-10-06,Paid Search,tablet,PasUsor_Brand_Search,10,6,1,338.40
+2026-10-06,Paid Search,mobile,Search_Sneakers_Generic,493,270,4,1211.95
+2026-10-06,Paid Search,desktop,Search_Sneakers_Generic,310,218,7,2370.16
+2026-10-06,Paid Search,tablet,Search_Sneakers_Generic,16,10,1,237.77
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Sneakers,533,244,3,698.19
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Sneakers,189,104,1,180.20
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-06,Paid Social,mobile,PasUsor_Retargeting,364,164,6,1545.38
+2026-10-06,Paid Social,desktop,PasUsor_Retargeting,127,71,1,497.55
+2026-10-06,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-06,Email,mobile,(not set),304,210,6,2078.96
+2026-10-06,Email,desktop,(not set),244,206,11,3755.73
+2026-10-06,Email,tablet,(not set),13,9,1,483.56
+2026-10-06,Referral,mobile,(not set),226,143,1,345.56
+2026-10-06,Referral,desktop,(not set),146,101,2,475.78
+2026-10-06,Referral,tablet,(not set),9,5,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Sneakers,448,232,3,872.30
+2026-10-06,Cross-network,desktop,PMax_Sneakers,243,149,6,1835.18
+2026-10-06,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-06,Organic Social,mobile,(not set),264,124,1,317.98
+2026-10-06,Organic Social,desktop,(not set),92,53,3,1053.39
+2026-10-06,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1876,1086,22,5949.30
+2026-10-07,Organic Search,desktop,(not set),922,613,23,6913.49
+2026-10-07,Organic Search,tablet,(not set),51,30,0,0.00
+2026-10-07,Direct,mobile,(not set),1025,619,11,2990.41
+2026-10-07,Direct,desktop,(not set),731,510,24,7950.20
+2026-10-07,Direct,tablet,(not set),36,23,0,0.00
+2026-10-07,Paid Search,mobile,PasUsor_Brand_Search,297,168,7,1910.61
+2026-10-07,Paid Search,desktop,PasUsor_Brand_Search,155,102,7,2249.82
+2026-10-07,Paid Search,tablet,PasUsor_Brand_Search,10,6,1,526.46
+2026-10-07,Paid Search,mobile,Search_Sneakers_Generic,535,312,4,1277.69
+2026-10-07,Paid Search,desktop,Search_Sneakers_Generic,284,188,5,1442.44
+2026-10-07,Paid Search,tablet,Search_Sneakers_Generic,15,8,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Sneakers,503,242,0,0.00
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Sneakers,224,116,5,1684.62
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-07,Paid Social,mobile,PasUsor_Retargeting,358,167,9,2021.20
+2026-10-07,Paid Social,desktop,PasUsor_Retargeting,133,69,3,890.25
+2026-10-07,Paid Social,tablet,PasUsor_Retargeting,10,5,1,204.28
+2026-10-07,Email,mobile,(not set),345,250,8,2212.70
+2026-10-07,Email,desktop,(not set),244,210,6,1919.02
+2026-10-07,Email,tablet,(not set),12,9,0,0.00
+2026-10-07,Referral,mobile,(not set),217,128,3,709.14
+2026-10-07,Referral,desktop,(not set),162,114,3,922.84
+2026-10-07,Referral,tablet,(not set),9,6,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Sneakers,446,240,7,1779.93
+2026-10-07,Cross-network,desktop,PMax_Sneakers,209,128,0,0.00
+2026-10-07,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-10-07,Organic Social,mobile,(not set),273,137,0,0.00
+2026-10-07,Organic Social,desktop,(not set),98,60,0,0.00
+2026-10-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1624,918,21,5394.97
+2026-10-08,Organic Search,desktop,(not set),956,677,18,5955.04
+2026-10-08,Organic Search,tablet,(not set),49,30,2,480.06
+2026-10-08,Direct,mobile,(not set),1023,631,18,4684.65
+2026-10-08,Direct,desktop,(not set),660,468,15,4903.53
+2026-10-08,Direct,tablet,(not set),36,22,0,0.00
+2026-10-08,Paid Search,mobile,PasUsor_Brand_Search,264,151,12,3394.36
+2026-10-08,Paid Search,desktop,PasUsor_Brand_Search,139,90,6,1509.54
+2026-10-08,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-08,Paid Search,mobile,Search_Sneakers_Generic,483,284,6,1473.97
+2026-10-08,Paid Search,desktop,Search_Sneakers_Generic,314,212,9,2411.15
+2026-10-08,Paid Search,tablet,Search_Sneakers_Generic,18,10,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Sneakers,486,219,1,185.97
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Sneakers,183,100,0,0.00
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-08,Paid Social,mobile,PasUsor_Retargeting,349,162,2,791.06
+2026-10-08,Paid Social,desktop,PasUsor_Retargeting,129,68,2,591.13
+2026-10-08,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-08,Email,mobile,(not set),294,202,6,1347.82
+2026-10-08,Email,desktop,(not set),259,221,8,2347.06
+2026-10-08,Email,tablet,(not set),12,9,0,0.00
+2026-10-08,Referral,mobile,(not set),209,115,1,254.85
+2026-10-08,Referral,desktop,(not set),154,107,2,556.72
+2026-10-08,Referral,tablet,(not set),8,5,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Sneakers,409,214,4,879.42
+2026-10-08,Cross-network,desktop,PMax_Sneakers,194,123,3,1181.49
+2026-10-08,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-08,Organic Social,mobile,(not set),242,121,0,0.00
+2026-10-08,Organic Social,desktop,(not set),85,50,0,0.00
+2026-10-08,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1555,897,17,4492.64
+2026-10-09,Organic Search,desktop,(not set),907,627,23,6831.67
+2026-10-09,Organic Search,tablet,(not set),47,28,1,244.52
+2026-10-09,Direct,mobile,(not set),905,528,16,4665.28
+2026-10-09,Direct,desktop,(not set),560,401,9,2860.81
+2026-10-09,Direct,tablet,(not set),32,20,0,0.00
+2026-10-09,Paid Search,mobile,PasUsor_Brand_Search,294,175,9,2405.93
+2026-10-09,Paid Search,desktop,PasUsor_Brand_Search,148,98,11,3424.78
+2026-10-09,Paid Search,tablet,PasUsor_Brand_Search,8,4,1,488.03
+2026-10-09,Paid Search,mobile,Search_Sneakers_Generic,517,290,4,1452.99
+2026-10-09,Paid Search,desktop,Search_Sneakers_Generic,275,194,6,1830.71
+2026-10-09,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Sneakers,518,239,1,285.76
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Sneakers,206,107,1,341.69
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-10-09,Paid Social,mobile,PasUsor_Retargeting,312,149,3,558.50
+2026-10-09,Paid Social,desktop,PasUsor_Retargeting,123,70,1,122.87
+2026-10-09,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-09,Email,mobile,(not set),295,211,3,908.07
+2026-10-09,Email,desktop,(not set),207,181,5,2012.09
+2026-10-09,Email,tablet,(not set),12,8,0,0.00
+2026-10-09,Referral,mobile,(not set),198,108,3,749.00
+2026-10-09,Referral,desktop,(not set),134,90,1,524.23
+2026-10-09,Referral,tablet,(not set),8,5,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Sneakers,415,225,3,1008.72
+2026-10-09,Cross-network,desktop,PMax_Sneakers,221,138,4,1133.09
+2026-10-09,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-09,Organic Social,mobile,(not set),228,107,2,536.32
+2026-10-09,Organic Social,desktop,(not set),84,49,1,432.08
+2026-10-09,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1443,854,11,2743.98
+2026-10-10,Organic Search,desktop,(not set),872,557,18,5944.45
+2026-10-10,Organic Search,tablet,(not set),53,34,1,287.45
+2026-10-10,Direct,mobile,(not set),939,565,10,2618.61
+2026-10-10,Direct,desktop,(not set),522,371,11,3843.18
+2026-10-10,Direct,tablet,(not set),32,21,0,0.00
+2026-10-10,Paid Search,mobile,PasUsor_Brand_Search,235,133,7,1819.35
+2026-10-10,Paid Search,desktop,PasUsor_Brand_Search,133,92,9,2617.00
+2026-10-10,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-10,Paid Search,mobile,Search_Sneakers_Generic,464,265,4,1087.42
+2026-10-10,Paid Search,desktop,Search_Sneakers_Generic,284,187,2,978.06
+2026-10-10,Paid Search,tablet,Search_Sneakers_Generic,16,10,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Sneakers,433,205,1,238.73
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Sneakers,158,93,0,0.00
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Sneakers,13,7,0,0.00
+2026-10-10,Paid Social,mobile,PasUsor_Retargeting,294,133,3,571.91
+2026-10-10,Paid Social,desktop,PasUsor_Retargeting,111,64,3,998.97
+2026-10-10,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-10,Email,mobile,(not set),283,195,1,336.64
+2026-10-10,Email,desktop,(not set),250,203,6,1887.59
+2026-10-10,Email,tablet,(not set),11,7,0,0.00
+2026-10-10,Referral,mobile,(not set),212,126,3,884.49
+2026-10-10,Referral,desktop,(not set),143,97,5,2062.48
+2026-10-10,Referral,tablet,(not set),7,4,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Sneakers,395,206,8,2042.77
+2026-10-10,Cross-network,desktop,PMax_Sneakers,205,135,4,1172.12
+2026-10-10,Cross-network,tablet,PMax_Sneakers,11,6,1,352.96
+2026-10-10,Organic Social,mobile,(not set),206,102,3,793.17
+2026-10-10,Organic Social,desktop,(not set),93,53,3,854.86
+2026-10-10,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1809,1031,16,4002.71
+2026-10-11,Organic Search,desktop,(not set),1009,675,24,7041.46
+2026-10-11,Organic Search,tablet,(not set),55,34,1,381.61
+2026-10-11,Direct,mobile,(not set),1081,671,9,2311.20
+2026-10-11,Direct,desktop,(not set),628,462,9,2974.95
+2026-10-11,Direct,tablet,(not set),40,26,0,0.00
+2026-10-11,Paid Search,mobile,PasUsor_Brand_Search,340,187,6,1610.21
+2026-10-11,Paid Search,desktop,PasUsor_Brand_Search,186,122,8,2382.43
+2026-10-11,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-11,Paid Search,mobile,Search_Sneakers_Generic,510,287,9,2541.78
+2026-10-11,Paid Search,desktop,Search_Sneakers_Generic,309,206,7,1969.04
+2026-10-11,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Sneakers,604,270,2,460.29
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Sneakers,236,126,2,572.50
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-11,Paid Social,mobile,PasUsor_Retargeting,331,145,2,539.18
+2026-10-11,Paid Social,desktop,PasUsor_Retargeting,135,71,5,1635.53
+2026-10-11,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-11,Email,mobile,(not set),360,247,2,594.03
+2026-10-11,Email,desktop,(not set),316,256,9,2945.10
+2026-10-11,Email,tablet,(not set),15,10,1,236.45
+2026-10-11,Referral,mobile,(not set),260,138,3,889.45
+2026-10-11,Referral,desktop,(not set),167,112,3,775.74
+2026-10-11,Referral,tablet,(not set),10,6,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Sneakers,423,222,3,938.82
+2026-10-11,Cross-network,desktop,PMax_Sneakers,240,149,6,1998.59
+2026-10-11,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-10-11,Organic Social,mobile,(not set),242,122,1,219.06
+2026-10-11,Organic Social,desktop,(not set),110,65,0,0.00
+2026-10-11,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1808,1050,19,5539.11
+2026-10-12,Organic Search,desktop,(not set),910,589,18,5791.55
+2026-10-12,Organic Search,tablet,(not set),53,30,0,0.00
+2026-10-12,Direct,mobile,(not set),1021,635,12,3276.35
+2026-10-12,Direct,desktop,(not set),595,426,17,5305.31
+2026-10-12,Direct,tablet,(not set),35,23,3,805.08
+2026-10-12,Paid Search,mobile,PasUsor_Brand_Search,305,172,7,1638.73
+2026-10-12,Paid Search,desktop,PasUsor_Brand_Search,175,121,5,1250.25
+2026-10-12,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-12,Paid Search,mobile,Search_Sneakers_Generic,555,319,3,887.10
+2026-10-12,Paid Search,desktop,Search_Sneakers_Generic,317,205,6,1652.86
+2026-10-12,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Sneakers,578,258,2,292.36
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Sneakers,212,119,0,0.00
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Sneakers,16,8,0,0.00
+2026-10-12,Paid Social,mobile,PasUsor_Retargeting,334,161,3,764.92
+2026-10-12,Paid Social,desktop,PasUsor_Retargeting,141,74,2,676.06
+2026-10-12,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-12,Email,mobile,(not set),341,248,3,1112.55
+2026-10-12,Email,desktop,(not set),277,236,10,3456.87
+2026-10-12,Email,tablet,(not set),12,8,0,0.00
+2026-10-12,Referral,mobile,(not set),251,145,2,385.67
+2026-10-12,Referral,desktop,(not set),145,97,8,2735.33
+2026-10-12,Referral,tablet,(not set),8,5,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Sneakers,440,235,3,691.46
+2026-10-12,Cross-network,desktop,PMax_Sneakers,236,142,6,1498.39
+2026-10-12,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-10-12,Organic Social,mobile,(not set),248,124,0,0.00
+2026-10-12,Organic Social,desktop,(not set),83,48,0,0.00
+2026-10-12,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1680,929,17,4557.42
+2026-10-13,Organic Search,desktop,(not set),974,647,22,6617.92
+2026-10-13,Organic Search,tablet,(not set),50,30,1,386.08
+2026-10-13,Direct,mobile,(not set),1104,668,17,4278.85
+2026-10-13,Direct,desktop,(not set),699,486,15,4941.62
+2026-10-13,Direct,tablet,(not set),33,21,0,0.00
+2026-10-13,Paid Search,mobile,PasUsor_Brand_Search,290,171,3,1030.99
+2026-10-13,Paid Search,desktop,PasUsor_Brand_Search,177,126,10,3188.95
+2026-10-13,Paid Search,tablet,PasUsor_Brand_Search,11,7,0,0.00
+2026-10-13,Paid Search,mobile,Search_Sneakers_Generic,529,323,5,1236.90
+2026-10-13,Paid Search,desktop,Search_Sneakers_Generic,297,206,9,3054.08
+2026-10-13,Paid Search,tablet,Search_Sneakers_Generic,20,12,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Sneakers,519,224,4,1138.06
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Sneakers,202,116,1,281.87
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-13,Paid Social,mobile,PasUsor_Retargeting,348,157,6,1446.54
+2026-10-13,Paid Social,desktop,PasUsor_Retargeting,150,75,4,1397.33
+2026-10-13,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-13,Email,mobile,(not set),345,237,12,3264.77
+2026-10-13,Email,desktop,(not set),260,219,7,2117.91
+2026-10-13,Email,tablet,(not set),11,8,0,0.00
+2026-10-13,Referral,mobile,(not set),205,123,4,1460.66
+2026-10-13,Referral,desktop,(not set),157,111,3,1000.33
+2026-10-13,Referral,tablet,(not set),8,5,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Sneakers,421,229,2,709.91
+2026-10-13,Cross-network,desktop,PMax_Sneakers,222,143,7,2153.21
+2026-10-13,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-13,Organic Social,mobile,(not set),236,118,0,0.00
+2026-10-13,Organic Social,desktop,(not set),82,45,0,0.00
+2026-10-13,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1782,1019,20,5952.51
+2026-10-14,Organic Search,desktop,(not set),1041,712,34,10668.76
+2026-10-14,Organic Search,tablet,(not set),54,33,2,748.84
+2026-10-14,Direct,mobile,(not set),1149,697,17,4392.72
+2026-10-14,Direct,desktop,(not set),650,481,13,4661.76
+2026-10-14,Direct,tablet,(not set),35,21,1,199.51
+2026-10-14,Paid Search,mobile,PasUsor_Brand_Search,299,174,9,2675.96
+2026-10-14,Paid Search,desktop,PasUsor_Brand_Search,165,115,8,2377.20
+2026-10-14,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-14,Paid Search,mobile,Search_Sneakers_Generic,566,332,4,1264.95
+2026-10-14,Paid Search,desktop,Search_Sneakers_Generic,288,197,5,1714.62
+2026-10-14,Paid Search,tablet,Search_Sneakers_Generic,21,13,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Sneakers,514,240,3,757.16
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Sneakers,194,106,4,1134.88
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-14,Paid Social,mobile,PasUsor_Retargeting,370,171,4,1008.02
+2026-10-14,Paid Social,desktop,PasUsor_Retargeting,144,82,3,837.76
+2026-10-14,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-14,Email,mobile,(not set),324,225,6,1756.65
+2026-10-14,Email,desktop,(not set),277,230,8,2672.01
+2026-10-14,Email,tablet,(not set),15,11,0,0.00
+2026-10-14,Referral,mobile,(not set),230,137,1,321.19
+2026-10-14,Referral,desktop,(not set),166,118,1,406.30
+2026-10-14,Referral,tablet,(not set),9,5,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Sneakers,479,249,4,1109.87
+2026-10-14,Cross-network,desktop,PMax_Sneakers,228,145,2,849.41
+2026-10-14,Cross-network,tablet,PMax_Sneakers,14,8,1,398.94
+2026-10-14,Organic Social,mobile,(not set),236,124,0,0.00
+2026-10-14,Organic Social,desktop,(not set),89,50,0,0.00
+2026-10-14,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1518,863,16,4190.00
+2026-10-15,Organic Search,desktop,(not set),883,627,25,7339.54
+2026-10-15,Organic Search,tablet,(not set),56,33,3,698.70
+2026-10-15,Direct,mobile,(not set),1018,638,14,3827.95
+2026-10-15,Direct,desktop,(not set),576,420,16,4993.88
+2026-10-15,Direct,tablet,(not set),37,22,1,352.69
+2026-10-15,Paid Search,mobile,PasUsor_Brand_Search,287,165,9,2628.08
+2026-10-15,Paid Search,desktop,PasUsor_Brand_Search,155,107,8,3003.57
+2026-10-15,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-10-15,Paid Search,mobile,Search_Sneakers_Generic,545,293,7,2008.28
+2026-10-15,Paid Search,desktop,Search_Sneakers_Generic,301,206,6,2229.75
+2026-10-15,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Sneakers,515,244,4,1116.17
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Sneakers,214,125,1,167.70
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-15,Paid Social,mobile,PasUsor_Retargeting,401,185,5,1329.18
+2026-10-15,Paid Social,desktop,PasUsor_Retargeting,130,71,1,300.51
+2026-10-15,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-15,Email,mobile,(not set),326,232,3,832.08
+2026-10-15,Email,desktop,(not set),239,209,12,4020.27
+2026-10-15,Email,tablet,(not set),12,9,3,1164.47
+2026-10-15,Referral,mobile,(not set),256,144,2,678.51
+2026-10-15,Referral,desktop,(not set),156,97,3,1067.70
+2026-10-15,Referral,tablet,(not set),8,5,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Sneakers,418,212,2,622.16
+2026-10-15,Cross-network,desktop,PMax_Sneakers,212,125,3,1182.23
+2026-10-15,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-15,Organic Social,mobile,(not set),204,101,1,150.18
+2026-10-15,Organic Social,desktop,(not set),85,48,0,0.00
+2026-10-15,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1653,984,24,6780.94
+2026-10-16,Organic Search,desktop,(not set),876,597,26,8026.64
+2026-10-16,Organic Search,tablet,(not set),45,27,0,0.00
+2026-10-16,Direct,mobile,(not set),949,569,13,4095.84
+2026-10-16,Direct,desktop,(not set),574,410,13,3928.90
+2026-10-16,Direct,tablet,(not set),33,21,2,532.73
+2026-10-16,Paid Search,mobile,PasUsor_Brand_Search,259,141,3,849.71
+2026-10-16,Paid Search,desktop,PasUsor_Brand_Search,161,105,4,1144.49
+2026-10-16,Paid Search,tablet,PasUsor_Brand_Search,8,5,1,561.87
+2026-10-16,Paid Search,mobile,Search_Sneakers_Generic,527,303,6,1339.47
+2026-10-16,Paid Search,desktop,Search_Sneakers_Generic,304,199,15,4374.35
+2026-10-16,Paid Search,tablet,Search_Sneakers_Generic,15,9,2,465.11
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Sneakers,413,196,4,896.68
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Sneakers,207,111,5,1237.17
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-10-16,Paid Social,mobile,PasUsor_Retargeting,332,155,6,1553.46
+2026-10-16,Paid Social,desktop,PasUsor_Retargeting,115,63,3,786.85
+2026-10-16,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-16,Email,mobile,(not set),330,229,5,1461.04
+2026-10-16,Email,desktop,(not set),281,232,5,1631.42
+2026-10-16,Email,tablet,(not set),11,8,0,0.00
+2026-10-16,Referral,mobile,(not set),206,114,1,263.19
+2026-10-16,Referral,desktop,(not set),132,88,0,0.00
+2026-10-16,Referral,tablet,(not set),8,5,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Sneakers,430,224,4,991.15
+2026-10-16,Cross-network,desktop,PMax_Sneakers,220,134,3,905.60
+2026-10-16,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-16,Organic Social,mobile,(not set),231,114,0,0.00
+2026-10-16,Organic Social,desktop,(not set),87,50,1,343.47
+2026-10-16,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1502,842,19,4834.37
+2026-10-17,Organic Search,desktop,(not set),834,550,20,6220.16
+2026-10-17,Organic Search,tablet,(not set),48,29,1,155.04
+2026-10-17,Direct,mobile,(not set),1053,612,14,4130.20
+2026-10-17,Direct,desktop,(not set),664,491,23,7902.95
+2026-10-17,Direct,tablet,(not set),29,18,0,0.00
+2026-10-17,Paid Search,mobile,PasUsor_Brand_Search,254,149,7,1438.93
+2026-10-17,Paid Search,desktop,PasUsor_Brand_Search,139,96,4,1095.26
+2026-10-17,Paid Search,tablet,PasUsor_Brand_Search,8,5,1,340.94
+2026-10-17,Paid Search,mobile,Search_Sneakers_Generic,466,270,4,1278.14
+2026-10-17,Paid Search,desktop,Search_Sneakers_Generic,249,170,4,1094.80
+2026-10-17,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Sneakers,444,206,3,888.81
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Sneakers,187,107,0,0.00
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,1,317.23
+2026-10-17,Paid Social,mobile,PasUsor_Retargeting,302,144,6,1173.16
+2026-10-17,Paid Social,desktop,PasUsor_Retargeting,111,63,0,0.00
+2026-10-17,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-17,Email,mobile,(not set),274,191,4,918.13
+2026-10-17,Email,desktop,(not set),245,207,8,2836.60
+2026-10-17,Email,tablet,(not set),11,8,0,0.00
+2026-10-17,Referral,mobile,(not set),212,127,1,289.99
+2026-10-17,Referral,desktop,(not set),130,84,2,564.67
+2026-10-17,Referral,tablet,(not set),7,4,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Sneakers,400,204,6,1451.29
+2026-10-17,Cross-network,desktop,PMax_Sneakers,194,126,4,1431.86
+2026-10-17,Cross-network,tablet,PMax_Sneakers,12,6,0,0.00
+2026-10-17,Organic Social,mobile,(not set),226,114,1,437.18
+2026-10-17,Organic Social,desktop,(not set),84,48,3,675.32
+2026-10-17,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1685,987,26,6125.93
+2026-10-18,Organic Search,desktop,(not set),1063,718,33,10849.29
+2026-10-18,Organic Search,tablet,(not set),54,32,0,0.00
+2026-10-18,Direct,mobile,(not set),1061,634,13,3174.46
+2026-10-18,Direct,desktop,(not set),628,437,9,2955.99
+2026-10-18,Direct,tablet,(not set),38,25,0,0.00
+2026-10-18,Paid Search,mobile,PasUsor_Brand_Search,311,158,11,2914.60
+2026-10-18,Paid Search,desktop,PasUsor_Brand_Search,171,112,8,2725.82
+2026-10-18,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-18,Paid Search,mobile,Search_Sneakers_Generic,557,314,4,1331.73
+2026-10-18,Paid Search,desktop,Search_Sneakers_Generic,327,222,7,2071.03
+2026-10-18,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Sneakers,648,298,3,779.91
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Sneakers,216,120,2,806.79
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-18,Paid Social,mobile,PasUsor_Retargeting,326,151,2,715.23
+2026-10-18,Paid Social,desktop,PasUsor_Retargeting,125,68,0,0.00
+2026-10-18,Paid Social,tablet,PasUsor_Retargeting,9,4,1,320.96
+2026-10-18,Email,mobile,(not set),342,242,4,913.56
+2026-10-18,Email,desktop,(not set),241,200,9,2797.83
+2026-10-18,Email,tablet,(not set),14,9,0,0.00
+2026-10-18,Referral,mobile,(not set),240,144,3,896.10
+2026-10-18,Referral,desktop,(not set),183,127,4,1389.13
+2026-10-18,Referral,tablet,(not set),9,5,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Sneakers,505,271,6,1632.87
+2026-10-18,Cross-network,desktop,PMax_Sneakers,236,144,5,1552.38
+2026-10-18,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-18,Organic Social,mobile,(not set),256,125,0,0.00
+2026-10-18,Organic Social,desktop,(not set),106,65,1,462.65
+2026-10-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1642,963,20,5637.08
+2026-10-19,Organic Search,desktop,(not set),1086,731,23,6435.75
+2026-10-19,Organic Search,tablet,(not set),62,37,1,284.23
+2026-10-19,Direct,mobile,(not set),1125,706,16,4749.54
+2026-10-19,Direct,desktop,(not set),637,460,13,4441.47
+2026-10-19,Direct,tablet,(not set),35,22,1,204.28
+2026-10-19,Paid Search,mobile,PasUsor_Brand_Search,286,156,5,1274.99
+2026-10-19,Paid Search,desktop,PasUsor_Brand_Search,171,123,11,3676.24
+2026-10-19,Paid Search,tablet,PasUsor_Brand_Search,10,6,1,353.42
+2026-10-19,Paid Search,mobile,Search_Sneakers_Generic,564,313,5,1270.62
+2026-10-19,Paid Search,desktop,Search_Sneakers_Generic,334,226,9,2569.40
+2026-10-19,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Sneakers,537,266,2,381.48
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Sneakers,185,101,2,481.55
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-19,Paid Social,mobile,PasUsor_Retargeting,369,174,5,1086.25
+2026-10-19,Paid Social,desktop,PasUsor_Retargeting,145,78,1,227.27
+2026-10-19,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-19,Email,mobile,(not set),367,255,7,1756.21
+2026-10-19,Email,desktop,(not set),248,218,8,2718.87
+2026-10-19,Email,tablet,(not set),12,9,0,0.00
+2026-10-19,Referral,mobile,(not set),231,125,3,914.59
+2026-10-19,Referral,desktop,(not set),159,109,7,2432.97
+2026-10-19,Referral,tablet,(not set),10,6,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Sneakers,399,208,3,785.14
+2026-10-19,Cross-network,desktop,PMax_Sneakers,205,127,5,1722.82
+2026-10-19,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-19,Organic Social,mobile,(not set),230,114,0,0.00
+2026-10-19,Organic Social,desktop,(not set),96,56,1,204.19
+2026-10-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1747,966,17,4208.92
+2026-10-20,Organic Search,desktop,(not set),935,642,14,4689.35
+2026-10-20,Organic Search,tablet,(not set),48,30,1,234.87
+2026-10-20,Direct,mobile,(not set),968,569,14,4031.54
+2026-10-20,Direct,desktop,(not set),689,491,17,5277.03
+2026-10-20,Direct,tablet,(not set),32,20,0,0.00
+2026-10-20,Paid Search,mobile,PasUsor_Brand_Search,339,189,9,2571.57
+2026-10-20,Paid Search,desktop,PasUsor_Brand_Search,161,111,3,1012.83
+2026-10-20,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-10-20,Paid Search,mobile,Search_Sneakers_Generic,435,246,4,955.06
+2026-10-20,Paid Search,desktop,Search_Sneakers_Generic,355,238,11,3393.24
+2026-10-20,Paid Search,tablet,Search_Sneakers_Generic,17,10,1,198.24
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Sneakers,522,237,3,675.78
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Sneakers,201,111,0,0.00
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-20,Paid Social,mobile,PasUsor_Retargeting,352,158,4,973.82
+2026-10-20,Paid Social,desktop,PasUsor_Retargeting,140,80,5,1612.81
+2026-10-20,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-20,Email,mobile,(not set),336,230,6,1975.82
+2026-10-20,Email,desktop,(not set),254,214,14,4700.09
+2026-10-20,Email,tablet,(not set),12,9,0,0.00
+2026-10-20,Referral,mobile,(not set),246,143,3,703.24
+2026-10-20,Referral,desktop,(not set),163,114,7,1998.94
+2026-10-20,Referral,tablet,(not set),8,5,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Sneakers,394,208,3,712.25
+2026-10-20,Cross-network,desktop,PMax_Sneakers,205,131,6,1641.44
+2026-10-20,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-10-20,Organic Social,mobile,(not set),235,113,0,0.00
+2026-10-20,Organic Social,desktop,(not set),88,51,1,241.97
+2026-10-20,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-21,Organic Search,mobile,(not set),1834,1093,27,6796.11
+2026-10-21,Organic Search,desktop,(not set),946,631,14,4344.36
+2026-10-21,Organic Search,tablet,(not set),53,33,1,200.01
+2026-10-21,Direct,mobile,(not set),1013,610,14,4060.09
+2026-10-21,Direct,desktop,(not set),614,427,6,2158.35
+2026-10-21,Direct,tablet,(not set),34,21,1,337.14
+2026-10-21,Paid Search,mobile,PasUsor_Brand_Search,304,179,12,3056.36
+2026-10-21,Paid Search,desktop,PasUsor_Brand_Search,183,128,7,2380.22
+2026-10-21,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-21,Paid Search,mobile,Search_Sneakers_Generic,531,302,2,531.91
+2026-10-21,Paid Search,desktop,Search_Sneakers_Generic,354,230,8,2081.43
+2026-10-21,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Sneakers,536,241,7,1747.24
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Sneakers,197,104,1,376.69
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-21,Paid Social,mobile,PasUsor_Retargeting,357,163,5,1279.59
+2026-10-21,Paid Social,desktop,PasUsor_Retargeting,154,80,3,1014.12
+2026-10-21,Paid Social,tablet,PasUsor_Retargeting,9,5,0,0.00
+2026-10-21,Email,mobile,(not set),316,216,2,566.11
+2026-10-21,Email,desktop,(not set),256,205,7,2558.24
+2026-10-21,Email,tablet,(not set),12,8,0,0.00
+2026-10-21,Referral,mobile,(not set),217,122,1,281.21
+2026-10-21,Referral,desktop,(not set),170,120,4,1304.88
+2026-10-21,Referral,tablet,(not set),9,5,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Sneakers,447,231,6,1702.30
+2026-10-21,Cross-network,desktop,PMax_Sneakers,222,136,4,1411.16
+2026-10-21,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-21,Organic Social,mobile,(not set),239,116,1,221.46
+2026-10-21,Organic Social,desktop,(not set),90,53,3,792.43
+2026-10-21,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1501,855,24,7034.21
+2026-10-22,Organic Search,desktop,(not set),862,582,20,6514.78
+2026-10-22,Organic Search,tablet,(not set),59,35,0,0.00
+2026-10-22,Direct,mobile,(not set),1070,654,12,4065.54
+2026-10-22,Direct,desktop,(not set),658,460,16,4525.42
+2026-10-22,Direct,tablet,(not set),36,23,1,307.85
+2026-10-22,Paid Search,mobile,PasUsor_Brand_Search,248,140,7,1464.85
+2026-10-22,Paid Search,desktop,PasUsor_Brand_Search,170,112,6,1943.42
+2026-10-22,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-22,Paid Search,mobile,Search_Sneakers_Generic,550,335,7,2066.43
+2026-10-22,Paid Search,desktop,Search_Sneakers_Generic,310,199,5,1530.77
+2026-10-22,Paid Search,tablet,Search_Sneakers_Generic,16,9,1,295.82
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Sneakers,545,255,4,1067.87
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Sneakers,192,106,2,658.29
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-22,Paid Social,mobile,PasUsor_Retargeting,293,128,3,737.75
+2026-10-22,Paid Social,desktop,PasUsor_Retargeting,120,64,2,578.17
+2026-10-22,Paid Social,tablet,PasUsor_Retargeting,9,5,0,0.00
+2026-10-22,Email,mobile,(not set),296,216,7,2030.22
+2026-10-22,Email,desktop,(not set),247,201,12,4085.55
+2026-10-22,Email,tablet,(not set),12,8,0,0.00
+2026-10-22,Referral,mobile,(not set),224,128,5,1296.20
+2026-10-22,Referral,desktop,(not set),146,94,2,740.79
+2026-10-22,Referral,tablet,(not set),7,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Sneakers,409,215,5,1319.48
+2026-10-22,Cross-network,desktop,PMax_Sneakers,208,126,1,228.57
+2026-10-22,Cross-network,tablet,PMax_Sneakers,14,7,0,0.00
+2026-10-22,Organic Social,mobile,(not set),253,125,1,161.78
+2026-10-22,Organic Social,desktop,(not set),94,55,0,0.00
+2026-10-22,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1425,809,21,5388.86
+2026-10-23,Organic Search,desktop,(not set),785,533,24,6858.74
+2026-10-23,Organic Search,tablet,(not set),47,30,0,0.00
+2026-10-23,Direct,mobile,(not set),1100,695,11,3596.09
+2026-10-23,Direct,desktop,(not set),615,440,16,5203.11
+2026-10-23,Direct,tablet,(not set),34,23,0,0.00
+2026-10-23,Paid Search,mobile,PasUsor_Brand_Search,281,161,1,274.96
+2026-10-23,Paid Search,desktop,PasUsor_Brand_Search,136,91,9,3255.70
+2026-10-23,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-10-23,Paid Search,mobile,Search_Sneakers_Generic,569,319,6,1433.39
+2026-10-23,Paid Search,desktop,Search_Sneakers_Generic,300,194,5,1573.82
+2026-10-23,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Sneakers,437,203,2,400.81
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Sneakers,203,110,3,902.00
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-10-23,Paid Social,mobile,PasUsor_Retargeting,336,148,2,550.69
+2026-10-23,Paid Social,desktop,PasUsor_Retargeting,118,64,2,963.49
+2026-10-23,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-23,Email,mobile,(not set),289,210,6,1982.08
+2026-10-23,Email,desktop,(not set),220,181,6,2033.67
+2026-10-23,Email,tablet,(not set),10,7,1,193.12
+2026-10-23,Referral,mobile,(not set),239,140,0,0.00
+2026-10-23,Referral,desktop,(not set),136,92,3,863.54
+2026-10-23,Referral,tablet,(not set),8,5,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Sneakers,408,211,3,569.82
+2026-10-23,Cross-network,desktop,PMax_Sneakers,195,126,6,2093.13
+2026-10-23,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-23,Organic Social,mobile,(not set),255,134,1,264.54
+2026-10-23,Organic Social,desktop,(not set),89,50,2,414.62
+2026-10-23,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1506,832,13,3548.66
+2026-10-24,Organic Search,desktop,(not set),807,539,19,5244.70
+2026-10-24,Organic Search,tablet,(not set),48,29,0,0.00
+2026-10-24,Direct,mobile,(not set),1015,627,13,3620.42
+2026-10-24,Direct,desktop,(not set),562,412,10,4128.75
+2026-10-24,Direct,tablet,(not set),31,19,0,0.00
+2026-10-24,Paid Search,mobile,PasUsor_Brand_Search,263,154,4,962.32
+2026-10-24,Paid Search,desktop,PasUsor_Brand_Search,155,108,5,1823.38
+2026-10-24,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,416.76
+2026-10-24,Paid Search,mobile,Search_Sneakers_Generic,559,320,4,1025.98
+2026-10-24,Paid Search,desktop,Search_Sneakers_Generic,291,195,6,1816.90
+2026-10-24,Paid Search,tablet,Search_Sneakers_Generic,16,10,1,242.43
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Sneakers,437,208,3,631.79
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Sneakers,184,99,1,166.22
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-24,Paid Social,mobile,PasUsor_Retargeting,300,140,2,440.34
+2026-10-24,Paid Social,desktop,PasUsor_Retargeting,118,64,5,1494.97
+2026-10-24,Paid Social,tablet,PasUsor_Retargeting,9,4,1,347.56
+2026-10-24,Email,mobile,(not set),319,229,4,1122.19
+2026-10-24,Email,desktop,(not set),242,204,13,3786.71
+2026-10-24,Email,tablet,(not set),12,8,1,292.29
+2026-10-24,Referral,mobile,(not set),204,123,3,582.69
+2026-10-24,Referral,desktop,(not set),151,107,6,1664.28
+2026-10-24,Referral,tablet,(not set),8,5,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Sneakers,405,216,5,1048.56
+2026-10-24,Cross-network,desktop,PMax_Sneakers,196,122,4,1283.11
+2026-10-24,Cross-network,tablet,PMax_Sneakers,12,7,3,582.33
+2026-10-24,Organic Social,mobile,(not set),199,99,1,365.79
+2026-10-24,Organic Social,desktop,(not set),71,40,1,229.58
+2026-10-24,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1803,1054,19,5187.34
+2026-10-25,Organic Search,desktop,(not set),1156,791,32,9956.88
+2026-10-25,Organic Search,tablet,(not set),55,32,1,737.92
+2026-10-25,Direct,mobile,(not set),1100,670,15,4401.55
+2026-10-25,Direct,desktop,(not set),679,517,21,6963.00
+2026-10-25,Direct,tablet,(not set),38,24,1,194.13
+2026-10-25,Paid Search,mobile,PasUsor_Brand_Search,308,176,7,1949.82
+2026-10-25,Paid Search,desktop,PasUsor_Brand_Search,187,123,5,1644.14
+2026-10-25,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-25,Paid Search,mobile,Search_Sneakers_Generic,598,332,6,1679.80
+2026-10-25,Paid Search,desktop,Search_Sneakers_Generic,306,208,3,742.08
+2026-10-25,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Sneakers,604,284,9,1893.11
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Sneakers,220,118,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Sneakers,16,7,0,0.00
+2026-10-25,Paid Social,mobile,PasUsor_Retargeting,363,162,2,508.35
+2026-10-25,Paid Social,desktop,PasUsor_Retargeting,121,66,2,510.51
+2026-10-25,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-25,Email,mobile,(not set),402,262,7,1785.44
+2026-10-25,Email,desktop,(not set),274,225,12,3939.52
+2026-10-25,Email,tablet,(not set),13,9,2,448.92
+2026-10-25,Referral,mobile,(not set),240,141,3,665.72
+2026-10-25,Referral,desktop,(not set),175,121,3,1192.65
+2026-10-25,Referral,tablet,(not set),9,5,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Sneakers,450,236,4,1026.84
+2026-10-25,Cross-network,desktop,PMax_Sneakers,205,132,1,392.54
+2026-10-25,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-10-25,Organic Social,mobile,(not set),238,119,2,489.51
+2026-10-25,Organic Social,desktop,(not set),97,56,1,445.42
+2026-10-25,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1801,994,19,5089.22
+2026-10-26,Organic Search,desktop,(not set),842,588,20,7110.83
+2026-10-26,Organic Search,tablet,(not set),50,32,1,235.47
+2026-10-26,Direct,mobile,(not set),1161,738,21,5877.55
+2026-10-26,Direct,desktop,(not set),664,463,21,7083.46
+2026-10-26,Direct,tablet,(not set),43,28,0,0.00
+2026-10-26,Paid Search,mobile,PasUsor_Brand_Search,272,157,2,512.90
+2026-10-26,Paid Search,desktop,PasUsor_Brand_Search,177,117,6,2077.92
+2026-10-26,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-10-26,Paid Search,mobile,Search_Sneakers_Generic,547,305,3,991.79
+2026-10-26,Paid Search,desktop,Search_Sneakers_Generic,304,208,7,2150.88
+2026-10-26,Paid Search,tablet,Search_Sneakers_Generic,20,12,1,252.54
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Sneakers,517,251,2,430.09
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Sneakers,191,102,2,719.05
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-10-26,Paid Social,mobile,PasUsor_Retargeting,322,153,6,1540.24
+2026-10-26,Paid Social,desktop,PasUsor_Retargeting,137,73,3,819.83
+2026-10-26,Paid Social,tablet,PasUsor_Retargeting,9,4,1,302.24
+2026-10-26,Email,mobile,(not set),341,234,6,1668.64
+2026-10-26,Email,desktop,(not set),231,187,9,2795.27
+2026-10-26,Email,tablet,(not set),12,8,0,0.00
+2026-10-26,Referral,mobile,(not set),239,141,3,596.26
+2026-10-26,Referral,desktop,(not set),177,125,0,0.00
+2026-10-26,Referral,tablet,(not set),8,5,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Sneakers,428,222,4,859.48
+2026-10-26,Cross-network,desktop,PMax_Sneakers,221,142,4,1064.62
+2026-10-26,Cross-network,tablet,PMax_Sneakers,13,7,1,407.95
+2026-10-26,Organic Social,mobile,(not set),264,131,4,899.82
+2026-10-26,Organic Social,desktop,(not set),98,55,1,321.89
+2026-10-26,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1649,898,28,7936.25
+2026-10-27,Organic Search,desktop,(not set),829,569,24,6934.75
+2026-10-27,Organic Search,tablet,(not set),43,25,2,482.98
+2026-10-27,Direct,mobile,(not set),1057,653,15,4061.52
+2026-10-27,Direct,desktop,(not set),653,489,21,7270.05
+2026-10-27,Direct,tablet,(not set),37,24,0,0.00
+2026-10-27,Paid Search,mobile,PasUsor_Brand_Search,282,162,10,2964.50
+2026-10-27,Paid Search,desktop,PasUsor_Brand_Search,176,110,8,2251.60
+2026-10-27,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,229.35
+2026-10-27,Paid Search,mobile,Search_Sneakers_Generic,586,333,6,1644.73
+2026-10-27,Paid Search,desktop,Search_Sneakers_Generic,294,205,7,2591.68
+2026-10-27,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Sneakers,526,246,3,1080.73
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Sneakers,184,102,2,467.48
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-10-27,Paid Social,mobile,PasUsor_Retargeting,321,150,6,1518.96
+2026-10-27,Paid Social,desktop,PasUsor_Retargeting,140,76,3,1111.62
+2026-10-27,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-27,Email,mobile,(not set),355,250,5,1374.27
+2026-10-27,Email,desktop,(not set),233,195,9,3349.18
+2026-10-27,Email,tablet,(not set),12,8,1,201.21
+2026-10-27,Referral,mobile,(not set),217,130,1,360.48
+2026-10-27,Referral,desktop,(not set),159,113,1,366.66
+2026-10-27,Referral,tablet,(not set),8,5,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Sneakers,487,252,3,712.37
+2026-10-27,Cross-network,desktop,PMax_Sneakers,218,138,6,2092.95
+2026-10-27,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-10-27,Organic Social,mobile,(not set),210,104,0,0.00
+2026-10-27,Organic Social,desktop,(not set),85,51,3,829.01
+2026-10-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1790,988,30,7989.27
+2026-10-28,Organic Search,desktop,(not set),998,698,19,6026.37
+2026-10-28,Organic Search,tablet,(not set),53,30,0,0.00
+2026-10-28,Direct,mobile,(not set),986,619,17,5324.16
+2026-10-28,Direct,desktop,(not set),614,435,19,6606.86
+2026-10-28,Direct,tablet,(not set),38,25,0,0.00
+2026-10-28,Paid Search,mobile,PasUsor_Brand_Search,299,172,6,1919.44
+2026-10-28,Paid Search,desktop,PasUsor_Brand_Search,180,127,9,2836.75
+2026-10-28,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-10-28,Paid Search,mobile,Search_Sneakers_Generic,545,300,6,1500.27
+2026-10-28,Paid Search,desktop,Search_Sneakers_Generic,337,229,2,434.18
+2026-10-28,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Sneakers,648,311,4,999.81
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Sneakers,192,104,3,1228.87
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-28,Paid Social,mobile,PasUsor_Retargeting,329,155,1,376.06
+2026-10-28,Paid Social,desktop,PasUsor_Retargeting,124,68,5,1051.24
+2026-10-28,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-10-28,Email,mobile,(not set),322,212,8,2159.13
+2026-10-28,Email,desktop,(not set),237,192,6,1777.40
+2026-10-28,Email,tablet,(not set),13,9,0,0.00
+2026-10-28,Referral,mobile,(not set),224,130,2,608.00
+2026-10-28,Referral,desktop,(not set),149,101,2,522.53
+2026-10-28,Referral,tablet,(not set),8,5,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Sneakers,551,282,5,1266.85
+2026-10-28,Cross-network,desktop,PMax_Sneakers,246,154,5,1689.31
+2026-10-28,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-10-28,Organic Social,mobile,(not set),219,104,0,0.00
+2026-10-28,Organic Social,desktop,(not set),101,59,3,853.94
+2026-10-28,Organic Social,tablet,(not set),7,4,1,191.04
+2026-10-29,Organic Search,mobile,(not set),1580,907,19,4949.91
+2026-10-29,Organic Search,desktop,(not set),876,617,22,7180.76
+2026-10-29,Organic Search,tablet,(not set),55,32,0,0.00
+2026-10-29,Direct,mobile,(not set),1053,636,15,4575.33
+2026-10-29,Direct,desktop,(not set),668,487,21,7377.75
+2026-10-29,Direct,tablet,(not set),31,20,0,0.00
+2026-10-29,Paid Search,mobile,PasUsor_Brand_Search,252,139,5,1450.09
+2026-10-29,Paid Search,desktop,PasUsor_Brand_Search,159,107,6,1538.10
+2026-10-29,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-10-29,Paid Search,mobile,Search_Sneakers_Generic,473,268,9,2239.60
+2026-10-29,Paid Search,desktop,Search_Sneakers_Generic,317,214,5,1509.66
+2026-10-29,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Sneakers,509,247,2,516.95
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Sneakers,208,114,0,0.00
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-10-29,Paid Social,mobile,PasUsor_Retargeting,315,151,6,1374.57
+2026-10-29,Paid Social,desktop,PasUsor_Retargeting,131,68,0,0.00
+2026-10-29,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-10-29,Email,mobile,(not set),317,225,6,1637.44
+2026-10-29,Email,desktop,(not set),223,185,4,1133.72
+2026-10-29,Email,tablet,(not set),13,9,1,192.74
+2026-10-29,Referral,mobile,(not set),230,135,6,1654.46
+2026-10-29,Referral,desktop,(not set),155,109,6,2053.81
+2026-10-29,Referral,tablet,(not set),8,5,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Sneakers,442,234,2,637.20
+2026-10-29,Cross-network,desktop,PMax_Sneakers,221,144,4,885.64
+2026-10-29,Cross-network,tablet,PMax_Sneakers,13,7,1,422.60
+2026-10-29,Organic Social,mobile,(not set),241,113,1,176.80
+2026-10-29,Organic Social,desktop,(not set),90,51,0,0.00
+2026-10-29,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1563,928,18,5459.44
+2026-10-30,Organic Search,desktop,(not set),744,507,11,3008.03
+2026-10-30,Organic Search,tablet,(not set),46,27,1,233.17
+2026-10-30,Direct,mobile,(not set),1030,604,9,2947.89
+2026-10-30,Direct,desktop,(not set),627,433,11,3195.90
+2026-10-30,Direct,tablet,(not set),35,23,0,0.00
+2026-10-30,Paid Search,mobile,PasUsor_Brand_Search,274,149,7,1814.19
+2026-10-30,Paid Search,desktop,PasUsor_Brand_Search,146,99,7,2412.80
+2026-10-30,Paid Search,tablet,PasUsor_Brand_Search,8,5,1,232.06
+2026-10-30,Paid Search,mobile,Search_Sneakers_Generic,574,332,7,2163.07
+2026-10-30,Paid Search,desktop,Search_Sneakers_Generic,282,185,4,1398.30
+2026-10-30,Paid Search,tablet,Search_Sneakers_Generic,15,9,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Sneakers,482,211,3,564.49
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Sneakers,179,101,1,266.03
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-10-30,Paid Social,mobile,PasUsor_Retargeting,332,146,6,1189.81
+2026-10-30,Paid Social,desktop,PasUsor_Retargeting,133,76,6,1468.94
+2026-10-30,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-30,Email,mobile,(not set),273,194,4,1058.10
+2026-10-30,Email,desktop,(not set),210,169,10,3320.21
+2026-10-30,Email,tablet,(not set),10,7,0,0.00
+2026-10-30,Referral,mobile,(not set),208,119,1,501.18
+2026-10-30,Referral,desktop,(not set),164,108,5,1814.75
+2026-10-30,Referral,tablet,(not set),7,4,1,126.86
+2026-10-30,Cross-network,mobile,PMax_Sneakers,475,267,5,1351.18
+2026-10-30,Cross-network,desktop,PMax_Sneakers,207,138,4,1246.56
+2026-10-30,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-10-30,Organic Social,mobile,(not set),217,104,0,0.00
+2026-10-30,Organic Social,desktop,(not set),101,60,1,374.99
+2026-10-30,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1377,835,13,2898.91
+2026-10-31,Organic Search,desktop,(not set),888,609,19,5259.90
+2026-10-31,Organic Search,tablet,(not set),44,26,0,0.00
+2026-10-31,Direct,mobile,(not set),912,563,11,3308.26
+2026-10-31,Direct,desktop,(not set),629,462,10,3457.05
+2026-10-31,Direct,tablet,(not set),34,21,0,0.00
+2026-10-31,Paid Search,mobile,PasUsor_Brand_Search,245,150,7,1552.79
+2026-10-31,Paid Search,desktop,PasUsor_Brand_Search,164,112,11,3302.53
+2026-10-31,Paid Search,tablet,PasUsor_Brand_Search,8,5,1,322.65
+2026-10-31,Paid Search,mobile,Search_Sneakers_Generic,488,277,5,1378.00
+2026-10-31,Paid Search,desktop,Search_Sneakers_Generic,294,194,6,1938.70
+2026-10-31,Paid Search,tablet,Search_Sneakers_Generic,15,9,1,332.66
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Sneakers,458,213,2,454.99
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Sneakers,186,96,1,290.45
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-10-31,Paid Social,mobile,PasUsor_Retargeting,324,153,3,1144.74
+2026-10-31,Paid Social,desktop,PasUsor_Retargeting,111,59,9,3028.08
+2026-10-31,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-10-31,Email,mobile,(not set),266,179,7,1861.69
+2026-10-31,Email,desktop,(not set),235,200,11,4089.56
+2026-10-31,Email,tablet,(not set),10,7,0,0.00
+2026-10-31,Referral,mobile,(not set),199,112,1,285.98
+2026-10-31,Referral,desktop,(not set),134,91,2,651.51
+2026-10-31,Referral,tablet,(not set),7,4,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Sneakers,369,193,0,0.00
+2026-10-31,Cross-network,desktop,PMax_Sneakers,205,130,7,2476.33
+2026-10-31,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-10-31,Organic Social,mobile,(not set),210,110,1,346.50
+2026-10-31,Organic Social,desktop,(not set),96,58,0,0.00
+2026-10-31,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1595,914,15,3576.96
+2026-11-01,Organic Search,desktop,(not set),1111,799,18,6317.27
+2026-11-01,Organic Search,tablet,(not set),54,32,1,275.88
+2026-11-01,Direct,mobile,(not set),1176,715,17,4583.44
+2026-11-01,Direct,desktop,(not set),792,569,24,7885.88
+2026-11-01,Direct,tablet,(not set),39,25,0,0.00
+2026-11-01,Paid Search,mobile,PasUsor_Brand_Search,326,175,7,1397.10
+2026-11-01,Paid Search,desktop,PasUsor_Brand_Search,179,121,10,3498.91
+2026-11-01,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-01,Paid Search,mobile,Search_Sneakers_Generic,584,306,15,4320.60
+2026-11-01,Paid Search,desktop,Search_Sneakers_Generic,356,243,17,5384.31
+2026-11-01,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Sneakers,516,241,2,632.81
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Sneakers,215,125,0,0.00
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,1,193.03
+2026-11-01,Paid Social,mobile,PasUsor_Retargeting,322,136,2,560.94
+2026-11-01,Paid Social,desktop,PasUsor_Retargeting,128,74,0,0.00
+2026-11-01,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-01,Email,mobile,(not set),601,400,13,3598.11
+2026-11-01,Email,desktop,(not set),508,414,23,8308.83
+2026-11-01,Email,tablet,(not set),22,15,0,0.00
+2026-11-01,Referral,mobile,(not set),257,142,2,517.48
+2026-11-01,Referral,desktop,(not set),154,107,4,1289.93
+2026-11-01,Referral,tablet,(not set),10,6,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Sneakers,519,271,3,610.94
+2026-11-01,Cross-network,desktop,PMax_Sneakers,250,159,6,2028.96
+2026-11-01,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-11-01,Organic Social,mobile,(not set),253,122,0,0.00
+2026-11-01,Organic Social,desktop,(not set),92,55,2,676.13
+2026-11-01,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1675,931,24,6817.46
+2026-11-02,Organic Search,desktop,(not set),816,584,18,5815.41
+2026-11-02,Organic Search,tablet,(not set),57,36,1,191.30
+2026-11-02,Direct,mobile,(not set),1105,661,11,3058.94
+2026-11-02,Direct,desktop,(not set),567,419,22,6665.76
+2026-11-02,Direct,tablet,(not set),39,26,0,0.00
+2026-11-02,Paid Search,mobile,PasUsor_Brand_Search,315,180,8,1944.52
+2026-11-02,Paid Search,desktop,PasUsor_Brand_Search,170,110,10,2998.85
+2026-11-02,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-02,Paid Search,mobile,Search_Sneakers_Generic,610,341,5,1277.95
+2026-11-02,Paid Search,desktop,Search_Sneakers_Generic,332,217,13,3938.99
+2026-11-02,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Sneakers,484,231,2,499.65
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Sneakers,183,96,3,788.85
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Sneakers,12,5,0,0.00
+2026-11-02,Paid Social,mobile,PasUsor_Retargeting,313,145,3,850.66
+2026-11-02,Paid Social,desktop,PasUsor_Retargeting,152,83,1,214.62
+2026-11-02,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-02,Email,mobile,(not set),594,402,6,1998.09
+2026-11-02,Email,desktop,(not set),455,362,21,6742.74
+2026-11-02,Email,tablet,(not set),23,16,0,0.00
+2026-11-02,Referral,mobile,(not set),251,149,7,2062.25
+2026-11-02,Referral,desktop,(not set),153,107,2,720.36
+2026-11-02,Referral,tablet,(not set),8,5,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Sneakers,488,267,4,1118.42
+2026-11-02,Cross-network,desktop,PMax_Sneakers,223,144,3,843.05
+2026-11-02,Cross-network,tablet,PMax_Sneakers,13,7,1,153.31
+2026-11-02,Organic Social,mobile,(not set),224,113,0,0.00
+2026-11-02,Organic Social,desktop,(not set),120,73,2,939.06
+2026-11-02,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1677,976,14,3785.49
+2026-11-03,Organic Search,desktop,(not set),961,650,27,8956.28
+2026-11-03,Organic Search,tablet,(not set),53,31,1,389.74
+2026-11-03,Direct,mobile,(not set),1139,745,19,5530.26
+2026-11-03,Direct,desktop,(not set),656,450,17,6042.39
+2026-11-03,Direct,tablet,(not set),37,23,1,139.26
+2026-11-03,Paid Search,mobile,PasUsor_Brand_Search,303,172,15,4489.60
+2026-11-03,Paid Search,desktop,PasUsor_Brand_Search,156,110,8,2282.48
+2026-11-03,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,499.58
+2026-11-03,Paid Search,mobile,Search_Sneakers_Generic,555,316,15,4183.00
+2026-11-03,Paid Search,desktop,Search_Sneakers_Generic,345,233,15,4016.35
+2026-11-03,Paid Search,tablet,Search_Sneakers_Generic,21,13,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Sneakers,526,244,1,201.03
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Sneakers,196,108,0,0.00
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-03,Paid Social,mobile,PasUsor_Retargeting,310,135,2,371.53
+2026-11-03,Paid Social,desktop,PasUsor_Retargeting,125,70,2,648.85
+2026-11-03,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-03,Email,mobile,(not set),542,375,11,2961.63
+2026-11-03,Email,desktop,(not set),456,360,16,5059.57
+2026-11-03,Email,tablet,(not set),18,13,0,0.00
+2026-11-03,Referral,mobile,(not set),215,137,3,688.96
+2026-11-03,Referral,desktop,(not set),169,114,1,270.98
+2026-11-03,Referral,tablet,(not set),8,5,1,344.83
+2026-11-03,Cross-network,mobile,PMax_Sneakers,500,269,5,1258.85
+2026-11-03,Cross-network,desktop,PMax_Sneakers,216,141,7,2004.55
+2026-11-03,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-11-03,Organic Social,mobile,(not set),264,131,1,217.29
+2026-11-03,Organic Social,desktop,(not set),90,53,2,664.98
+2026-11-03,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1522,905,12,3072.67
+2026-11-04,Organic Search,desktop,(not set),1085,740,28,8475.48
+2026-11-04,Organic Search,tablet,(not set),57,33,1,332.81
+2026-11-04,Direct,mobile,(not set),1145,696,17,4301.59
+2026-11-04,Direct,desktop,(not set),633,446,19,6065.57
+2026-11-04,Direct,tablet,(not set),41,26,0,0.00
+2026-11-04,Paid Search,mobile,PasUsor_Brand_Search,302,168,4,1076.70
+2026-11-04,Paid Search,desktop,PasUsor_Brand_Search,164,112,8,2581.43
+2026-11-04,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-04,Paid Search,mobile,Search_Sneakers_Generic,560,305,12,2927.64
+2026-11-04,Paid Search,desktop,Search_Sneakers_Generic,290,190,12,3680.32
+2026-11-04,Paid Search,tablet,Search_Sneakers_Generic,18,11,1,253.09
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Sneakers,519,247,5,1356.85
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Sneakers,224,121,5,1462.17
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Sneakers,13,7,0,0.00
+2026-11-04,Paid Social,mobile,PasUsor_Retargeting,331,155,3,855.44
+2026-11-04,Paid Social,desktop,PasUsor_Retargeting,128,71,0,0.00
+2026-11-04,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-04,Email,mobile,(not set),522,381,11,3245.30
+2026-11-04,Email,desktop,(not set),471,379,14,4439.04
+2026-11-04,Email,tablet,(not set),21,15,0,0.00
+2026-11-04,Referral,mobile,(not set),227,129,1,153.04
+2026-11-04,Referral,desktop,(not set),170,111,4,1427.70
+2026-11-04,Referral,tablet,(not set),9,5,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Sneakers,477,249,3,931.42
+2026-11-04,Cross-network,desktop,PMax_Sneakers,228,143,4,1650.47
+2026-11-04,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-11-04,Organic Social,mobile,(not set),271,133,1,206.32
+2026-11-04,Organic Social,desktop,(not set),103,63,2,554.86
+2026-11-04,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1568,936,7,1813.88
+2026-11-05,Organic Search,desktop,(not set),986,671,27,9046.03
+2026-11-05,Organic Search,tablet,(not set),52,31,0,0.00
+2026-11-05,Direct,mobile,(not set),1088,639,13,3412.26
+2026-11-05,Direct,desktop,(not set),686,485,17,6132.61
+2026-11-05,Direct,tablet,(not set),36,24,4,1308.21
+2026-11-05,Paid Search,mobile,PasUsor_Brand_Search,306,172,6,1267.50
+2026-11-05,Paid Search,desktop,PasUsor_Brand_Search,164,110,6,2002.06
+2026-11-05,Paid Search,tablet,PasUsor_Brand_Search,9,5,2,638.11
+2026-11-05,Paid Search,mobile,Search_Sneakers_Generic,601,350,17,5078.45
+2026-11-05,Paid Search,desktop,Search_Sneakers_Generic,320,216,18,5678.49
+2026-11-05,Paid Search,tablet,Search_Sneakers_Generic,16,10,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Sneakers,474,227,0,0.00
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Sneakers,183,99,1,335.38
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-11-05,Paid Social,mobile,PasUsor_Retargeting,303,143,2,557.54
+2026-11-05,Paid Social,desktop,PasUsor_Retargeting,125,70,0,0.00
+2026-11-05,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-05,Email,mobile,(not set),571,405,9,2857.63
+2026-11-05,Email,desktop,(not set),375,315,16,4964.99
+2026-11-05,Email,tablet,(not set),19,14,0,0.00
+2026-11-05,Referral,mobile,(not set),222,126,2,525.05
+2026-11-05,Referral,desktop,(not set),154,104,6,2341.30
+2026-11-05,Referral,tablet,(not set),6,4,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Sneakers,446,239,3,785.52
+2026-11-05,Cross-network,desktop,PMax_Sneakers,224,140,6,1895.97
+2026-11-05,Cross-network,tablet,PMax_Sneakers,11,6,0,0.00
+2026-11-05,Organic Social,mobile,(not set),233,123,2,581.82
+2026-11-05,Organic Social,desktop,(not set),97,58,2,626.58
+2026-11-05,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1531,896,20,5205.14
+2026-11-06,Organic Search,desktop,(not set),930,632,17,4478.46
+2026-11-06,Organic Search,tablet,(not set),51,30,0,0.00
+2026-11-06,Direct,mobile,(not set),1053,648,13,3230.76
+2026-11-06,Direct,desktop,(not set),713,508,18,5954.03
+2026-11-06,Direct,tablet,(not set),34,22,1,260.51
+2026-11-06,Paid Search,mobile,PasUsor_Brand_Search,260,155,4,1102.76
+2026-11-06,Paid Search,desktop,PasUsor_Brand_Search,160,111,9,2445.24
+2026-11-06,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-06,Paid Search,mobile,Search_Sneakers_Generic,488,277,12,3293.49
+2026-11-06,Paid Search,desktop,Search_Sneakers_Generic,272,179,14,3771.95
+2026-11-06,Paid Search,tablet,Search_Sneakers_Generic,15,9,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Sneakers,442,210,3,941.90
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Sneakers,190,109,3,672.75
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-11-06,Paid Social,mobile,PasUsor_Retargeting,290,141,1,298.40
+2026-11-06,Paid Social,desktop,PasUsor_Retargeting,130,71,1,350.68
+2026-11-06,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-06,Email,mobile,(not set),500,343,10,2700.51
+2026-11-06,Email,desktop,(not set),328,252,16,5165.00
+2026-11-06,Email,tablet,(not set),20,14,1,517.11
+2026-11-06,Referral,mobile,(not set),217,123,3,904.46
+2026-11-06,Referral,desktop,(not set),154,103,3,1329.60
+2026-11-06,Referral,tablet,(not set),8,5,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Sneakers,385,224,6,1366.09
+2026-11-06,Cross-network,desktop,PMax_Sneakers,209,131,2,401.25
+2026-11-06,Cross-network,tablet,PMax_Sneakers,13,7,1,282.53
+2026-11-06,Organic Social,mobile,(not set),191,94,1,190.26
+2026-11-06,Organic Social,desktop,(not set),91,49,1,207.20
+2026-11-06,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1492,900,18,5192.71
+2026-11-07,Organic Search,desktop,(not set),865,573,19,5178.92
+2026-11-07,Organic Search,tablet,(not set),48,28,0,0.00
+2026-11-07,Direct,mobile,(not set),871,519,13,3495.98
+2026-11-07,Direct,desktop,(not set),627,460,23,7283.86
+2026-11-07,Direct,tablet,(not set),36,24,0,0.00
+2026-11-07,Paid Search,mobile,PasUsor_Brand_Search,275,155,9,2263.50
+2026-11-07,Paid Search,desktop,PasUsor_Brand_Search,152,100,2,649.37
+2026-11-07,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-11-07,Paid Search,mobile,Search_Sneakers_Generic,526,298,12,3262.60
+2026-11-07,Paid Search,desktop,Search_Sneakers_Generic,308,194,14,4269.08
+2026-11-07,Paid Search,tablet,Search_Sneakers_Generic,17,11,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Sneakers,488,217,1,264.75
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Sneakers,174,99,2,576.41
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-11-07,Paid Social,mobile,PasUsor_Retargeting,302,140,3,728.18
+2026-11-07,Paid Social,desktop,PasUsor_Retargeting,109,60,0,0.00
+2026-11-07,Paid Social,tablet,PasUsor_Retargeting,7,3,0,0.00
+2026-11-07,Email,mobile,(not set),497,349,6,1700.22
+2026-11-07,Email,desktop,(not set),377,293,18,6381.33
+2026-11-07,Email,tablet,(not set),17,12,0,0.00
+2026-11-07,Referral,mobile,(not set),202,117,1,221.78
+2026-11-07,Referral,desktop,(not set),148,99,2,770.11
+2026-11-07,Referral,tablet,(not set),7,4,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Sneakers,416,227,6,1488.83
+2026-11-07,Cross-network,desktop,PMax_Sneakers,187,117,4,1401.85
+2026-11-07,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-11-07,Organic Social,mobile,(not set),236,110,3,664.04
+2026-11-07,Organic Social,desktop,(not set),85,48,1,210.16
+2026-11-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1978,1110,11,3021.01
+2026-11-08,Organic Search,desktop,(not set),1018,679,13,3740.48
+2026-11-08,Organic Search,tablet,(not set),58,35,2,556.41
+2026-11-08,Direct,mobile,(not set),1252,770,24,6428.95
+2026-11-08,Direct,desktop,(not set),723,504,15,5057.16
+2026-11-08,Direct,tablet,(not set),42,27,0,0.00
+2026-11-08,Paid Search,mobile,PasUsor_Brand_Search,314,180,10,3173.94
+2026-11-08,Paid Search,desktop,PasUsor_Brand_Search,191,130,12,3738.01
+2026-11-08,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-08,Paid Search,mobile,Search_Sneakers_Generic,670,392,12,4152.26
+2026-11-08,Paid Search,desktop,Search_Sneakers_Generic,273,183,10,3077.74
+2026-11-08,Paid Search,tablet,Search_Sneakers_Generic,20,12,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Sneakers,533,246,3,595.88
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Sneakers,227,127,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Sneakers,15,7,0,0.00
+2026-11-08,Paid Social,mobile,PasUsor_Retargeting,332,152,2,553.40
+2026-11-08,Paid Social,desktop,PasUsor_Retargeting,137,72,1,238.03
+2026-11-08,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-08,Email,mobile,(not set),632,420,8,2090.89
+2026-11-08,Email,desktop,(not set),455,367,10,3484.44
+2026-11-08,Email,tablet,(not set),19,13,2,616.09
+2026-11-08,Referral,mobile,(not set),205,116,0,0.00
+2026-11-08,Referral,desktop,(not set),160,104,1,230.20
+2026-11-08,Referral,tablet,(not set),8,5,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Sneakers,553,285,7,1794.03
+2026-11-08,Cross-network,desktop,PMax_Sneakers,250,160,9,3272.36
+2026-11-08,Cross-network,tablet,PMax_Sneakers,16,9,0,0.00
+2026-11-08,Organic Social,mobile,(not set),239,114,0,0.00
+2026-11-08,Organic Social,desktop,(not set),102,62,2,359.57
+2026-11-08,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1779,1119,23,5912.74
+2026-11-09,Organic Search,desktop,(not set),1049,713,26,8400.74
+2026-11-09,Organic Search,tablet,(not set),55,34,0,0.00
+2026-11-09,Direct,mobile,(not set),1134,681,13,4037.19
+2026-11-09,Direct,desktop,(not set),685,504,14,5022.55
+2026-11-09,Direct,tablet,(not set),36,22,1,190.27
+2026-11-09,Paid Search,mobile,PasUsor_Brand_Search,315,180,6,1594.28
+2026-11-09,Paid Search,desktop,PasUsor_Brand_Search,180,121,13,3927.29
+2026-11-09,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Sneakers_Generic,563,327,8,1923.84
+2026-11-09,Paid Search,desktop,Search_Sneakers_Generic,335,228,21,6920.03
+2026-11-09,Paid Search,tablet,Search_Sneakers_Generic,17,10,2,565.74
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Sneakers,490,224,3,834.18
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Sneakers,184,102,4,898.76
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Sneakers,14,6,0,0.00
+2026-11-09,Paid Social,mobile,PasUsor_Retargeting,362,161,0,0.00
+2026-11-09,Paid Social,desktop,PasUsor_Retargeting,132,75,2,500.33
+2026-11-09,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-09,Email,mobile,(not set),552,383,14,3733.72
+2026-11-09,Email,desktop,(not set),447,360,17,5273.28
+2026-11-09,Email,tablet,(not set),22,16,1,282.23
+2026-11-09,Referral,mobile,(not set),226,131,1,202.09
+2026-11-09,Referral,desktop,(not set),148,99,4,1001.19
+2026-11-09,Referral,tablet,(not set),8,5,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Sneakers,436,231,5,1447.83
+2026-11-09,Cross-network,desktop,PMax_Sneakers,217,139,3,1138.17
+2026-11-09,Cross-network,tablet,PMax_Sneakers,13,8,0,0.00
+2026-11-09,Organic Social,mobile,(not set),295,142,1,276.32
+2026-11-09,Organic Social,desktop,(not set),86,50,1,263.65
+2026-11-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1634,985,22,5719.84
+2026-11-10,Organic Search,desktop,(not set),1026,727,28,8964.21
+2026-11-10,Organic Search,tablet,(not set),53,31,1,265.51
+2026-11-10,Direct,mobile,(not set),1145,705,20,5543.06
+2026-11-10,Direct,desktop,(not set),715,512,16,5048.60
+2026-11-10,Direct,tablet,(not set),35,23,0,0.00
+2026-11-10,Paid Search,mobile,PasUsor_Brand_Search,321,178,7,1927.42
+2026-11-10,Paid Search,desktop,PasUsor_Brand_Search,176,126,11,3457.30
+2026-11-10,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-10,Paid Search,mobile,Search_Sneakers_Generic,566,327,12,3007.83
+2026-11-10,Paid Search,desktop,Search_Sneakers_Generic,322,239,14,3664.19
+2026-11-10,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Sneakers,541,237,2,675.31
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Sneakers,214,116,1,190.77
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Sneakers,14,6,0,0.00
+2026-11-10,Paid Social,mobile,PasUsor_Retargeting,338,157,4,839.60
+2026-11-10,Paid Social,desktop,PasUsor_Retargeting,134,71,2,337.51
+2026-11-10,Paid Social,tablet,PasUsor_Retargeting,9,4,1,133.85
+2026-11-10,Email,mobile,(not set),567,381,8,2598.24
+2026-11-10,Email,desktop,(not set),411,345,5,1355.28
+2026-11-10,Email,tablet,(not set),19,14,0,0.00
+2026-11-10,Referral,mobile,(not set),208,122,2,502.66
+2026-11-10,Referral,desktop,(not set),169,117,3,1084.38
+2026-11-10,Referral,tablet,(not set),7,4,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Sneakers,480,267,4,996.22
+2026-11-10,Cross-network,desktop,PMax_Sneakers,193,120,2,482.60
+2026-11-10,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-11-10,Organic Social,mobile,(not set),244,107,1,183.99
+2026-11-10,Organic Social,desktop,(not set),89,51,0,0.00
+2026-11-10,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1900,1094,27,7267.45
+2026-11-11,Organic Search,desktop,(not set),924,639,15,4821.34
+2026-11-11,Organic Search,tablet,(not set),47,29,0,0.00
+2026-11-11,Direct,mobile,(not set),1142,683,15,3530.92
+2026-11-11,Direct,desktop,(not set),701,512,13,3293.68
+2026-11-11,Direct,tablet,(not set),37,24,1,206.52
+2026-11-11,Paid Search,mobile,PasUsor_Brand_Search,312,178,5,1297.03
+2026-11-11,Paid Search,desktop,PasUsor_Brand_Search,149,99,7,2095.72
+2026-11-11,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-11,Paid Search,mobile,Search_Sneakers_Generic,586,324,10,2556.82
+2026-11-11,Paid Search,desktop,Search_Sneakers_Generic,342,241,16,5744.67
+2026-11-11,Paid Search,tablet,Search_Sneakers_Generic,19,11,1,204.81
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Sneakers,529,266,3,1085.19
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Sneakers,186,106,1,157.53
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,1,221.75
+2026-11-11,Paid Social,mobile,PasUsor_Retargeting,324,159,2,733.04
+2026-11-11,Paid Social,desktop,PasUsor_Retargeting,128,71,1,303.05
+2026-11-11,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-11,Email,mobile,(not set),575,374,6,1600.06
+2026-11-11,Email,desktop,(not set),470,387,12,3298.14
+2026-11-11,Email,tablet,(not set),17,13,0,0.00
+2026-11-11,Referral,mobile,(not set),193,115,1,307.56
+2026-11-11,Referral,desktop,(not set),155,104,3,735.99
+2026-11-11,Referral,tablet,(not set),8,5,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Sneakers,425,231,4,1302.87
+2026-11-11,Cross-network,desktop,PMax_Sneakers,235,154,5,1852.74
+2026-11-11,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-11-11,Organic Social,mobile,(not set),266,134,3,811.22
+2026-11-11,Organic Social,desktop,(not set),94,55,2,432.99
+2026-11-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1810,1029,22,6088.07
+2026-11-12,Organic Search,desktop,(not set),923,603,28,8167.72
+2026-11-12,Organic Search,tablet,(not set),56,31,0,0.00
+2026-11-12,Direct,mobile,(not set),1068,652,13,3635.05
+2026-11-12,Direct,desktop,(not set),649,472,18,4892.71
+2026-11-12,Direct,tablet,(not set),41,25,2,473.13
+2026-11-12,Paid Search,mobile,PasUsor_Brand_Search,286,158,3,732.33
+2026-11-12,Paid Search,desktop,PasUsor_Brand_Search,151,108,7,2271.28
+2026-11-12,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-12,Paid Search,mobile,Search_Sneakers_Generic,517,288,18,4906.61
+2026-11-12,Paid Search,desktop,Search_Sneakers_Generic,295,201,18,5781.42
+2026-11-12,Paid Search,tablet,Search_Sneakers_Generic,16,9,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Sneakers,482,224,2,411.22
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Sneakers,199,113,4,1287.58
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-12,Paid Social,mobile,PasUsor_Retargeting,301,140,2,647.20
+2026-11-12,Paid Social,desktop,PasUsor_Retargeting,123,67,1,231.30
+2026-11-12,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-12,Email,mobile,(not set),465,313,10,2269.26
+2026-11-12,Email,desktop,(not set),432,352,18,5428.12
+2026-11-12,Email,tablet,(not set),19,13,1,281.33
+2026-11-12,Referral,mobile,(not set),229,125,0,0.00
+2026-11-12,Referral,desktop,(not set),167,117,5,1843.42
+2026-11-12,Referral,tablet,(not set),8,5,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Sneakers,482,258,2,544.32
+2026-11-12,Cross-network,desktop,PMax_Sneakers,189,125,3,888.09
+2026-11-12,Cross-network,tablet,PMax_Sneakers,12,6,0,0.00
+2026-11-12,Organic Social,mobile,(not set),210,101,1,187.25
+2026-11-12,Organic Social,desktop,(not set),98,56,1,201.76
+2026-11-12,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1665,932,20,5023.80
+2026-11-13,Organic Search,desktop,(not set),788,499,17,4999.98
+2026-11-13,Organic Search,tablet,(not set),54,31,0,0.00
+2026-11-13,Direct,mobile,(not set),930,552,12,3659.34
+2026-11-13,Direct,desktop,(not set),572,408,13,4428.94
+2026-11-13,Direct,tablet,(not set),31,19,0,0.00
+2026-11-13,Paid Search,mobile,PasUsor_Brand_Search,258,150,6,1855.94
+2026-11-13,Paid Search,desktop,PasUsor_Brand_Search,158,105,4,1145.23
+2026-11-13,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-11-13,Paid Search,mobile,Search_Sneakers_Generic,554,324,9,2368.63
+2026-11-13,Paid Search,desktop,Search_Sneakers_Generic,286,192,7,2794.49
+2026-11-13,Paid Search,tablet,Search_Sneakers_Generic,16,10,1,326.78
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Sneakers,497,242,0,0.00
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Sneakers,165,88,2,648.86
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-11-13,Paid Social,mobile,PasUsor_Retargeting,293,132,4,1249.87
+2026-11-13,Paid Social,desktop,PasUsor_Retargeting,131,70,1,335.62
+2026-11-13,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-13,Email,mobile,(not set),515,364,13,3477.90
+2026-11-13,Email,desktop,(not set),355,293,10,3258.96
+2026-11-13,Email,tablet,(not set),18,14,2,569.80
+2026-11-13,Referral,mobile,(not set),198,115,1,473.21
+2026-11-13,Referral,desktop,(not set),155,106,6,1496.30
+2026-11-13,Referral,tablet,(not set),8,5,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Sneakers,495,260,5,1300.07
+2026-11-13,Cross-network,desktop,PMax_Sneakers,182,110,3,864.71
+2026-11-13,Cross-network,tablet,PMax_Sneakers,12,7,0,0.00
+2026-11-13,Organic Social,mobile,(not set),238,124,1,230.98
+2026-11-13,Organic Social,desktop,(not set),81,47,1,264.59
+2026-11-13,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1602,942,23,6209.69
+2026-11-14,Organic Search,desktop,(not set),813,560,21,6524.89
+2026-11-14,Organic Search,tablet,(not set),54,33,3,771.45
+2026-11-14,Direct,mobile,(not set),1028,630,8,1999.79
+2026-11-14,Direct,desktop,(not set),547,399,13,3810.57
+2026-11-14,Direct,tablet,(not set),35,23,0,0.00
+2026-11-14,Paid Search,mobile,PasUsor_Brand_Search,280,160,7,1479.15
+2026-11-14,Paid Search,desktop,PasUsor_Brand_Search,152,109,6,1626.35
+2026-11-14,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-14,Paid Search,mobile,Search_Sneakers_Generic,454,264,16,4089.60
+2026-11-14,Paid Search,desktop,Search_Sneakers_Generic,285,197,11,4063.35
+2026-11-14,Paid Search,tablet,Search_Sneakers_Generic,15,8,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Sneakers,468,207,0,0.00
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Sneakers,184,101,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-11-14,Paid Social,mobile,PasUsor_Retargeting,332,154,2,626.63
+2026-11-14,Paid Social,desktop,PasUsor_Retargeting,111,62,1,314.55
+2026-11-14,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-14,Email,mobile,(not set),479,330,11,2823.60
+2026-11-14,Email,desktop,(not set),371,323,17,5117.03
+2026-11-14,Email,tablet,(not set),20,15,0,0.00
+2026-11-14,Referral,mobile,(not set),204,124,1,343.52
+2026-11-14,Referral,desktop,(not set),137,94,2,551.53
+2026-11-14,Referral,tablet,(not set),7,4,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Sneakers,355,188,4,1319.90
+2026-11-14,Cross-network,desktop,PMax_Sneakers,199,135,4,925.44
+2026-11-14,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-11-14,Organic Social,mobile,(not set),222,108,0,0.00
+2026-11-14,Organic Social,desktop,(not set),96,56,2,549.57
+2026-11-14,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1744,985,29,8268.56
+2026-11-15,Organic Search,desktop,(not set),944,657,28,8490.90
+2026-11-15,Organic Search,tablet,(not set),63,37,3,599.78
+2026-11-15,Direct,mobile,(not set),1115,683,16,4403.73
+2026-11-15,Direct,desktop,(not set),685,516,18,6676.50
+2026-11-15,Direct,tablet,(not set),39,25,3,894.80
+2026-11-15,Paid Search,mobile,PasUsor_Brand_Search,292,168,5,1277.35
+2026-11-15,Paid Search,desktop,PasUsor_Brand_Search,203,142,2,636.32
+2026-11-15,Paid Search,tablet,PasUsor_Brand_Search,11,6,0,0.00
+2026-11-15,Paid Search,mobile,Search_Sneakers_Generic,614,332,10,2644.00
+2026-11-15,Paid Search,desktop,Search_Sneakers_Generic,348,237,3,779.20
+2026-11-15,Paid Search,tablet,Search_Sneakers_Generic,20,12,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Sneakers,499,225,4,1137.64
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Sneakers,197,114,0,0.00
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-11-15,Paid Social,mobile,PasUsor_Retargeting,358,162,1,365.12
+2026-11-15,Paid Social,desktop,PasUsor_Retargeting,141,74,0,0.00
+2026-11-15,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-15,Email,mobile,(not set),585,412,8,2341.50
+2026-11-15,Email,desktop,(not set),465,387,14,4472.38
+2026-11-15,Email,tablet,(not set),22,16,1,238.16
+2026-11-15,Referral,mobile,(not set),222,128,2,595.08
+2026-11-15,Referral,desktop,(not set),179,125,6,1840.17
+2026-11-15,Referral,tablet,(not set),9,6,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Sneakers,468,257,8,2238.68
+2026-11-15,Cross-network,desktop,PMax_Sneakers,252,163,3,954.36
+2026-11-15,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-11-15,Organic Social,mobile,(not set),288,142,1,279.46
+2026-11-15,Organic Social,desktop,(not set),84,50,0,0.00
+2026-11-15,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1854,1074,25,6613.89
+2026-11-16,Organic Search,desktop,(not set),988,667,25,7819.02
+2026-11-16,Organic Search,tablet,(not set),51,31,0,0.00
+2026-11-16,Direct,mobile,(not set),1164,652,17,4803.59
+2026-11-16,Direct,desktop,(not set),695,492,20,6491.39
+2026-11-16,Direct,tablet,(not set),37,24,1,340.15
+2026-11-16,Paid Search,mobile,PasUsor_Brand_Search,344,185,6,1747.19
+2026-11-16,Paid Search,desktop,PasUsor_Brand_Search,197,133,7,2262.65
+2026-11-16,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-16,Paid Search,mobile,Search_Sneakers_Generic,623,349,17,4946.47
+2026-11-16,Paid Search,desktop,Search_Sneakers_Generic,336,222,15,4342.47
+2026-11-16,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Sneakers,550,261,4,803.88
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Sneakers,216,121,3,972.10
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-11-16,Paid Social,mobile,PasUsor_Retargeting,332,150,1,444.85
+2026-11-16,Paid Social,desktop,PasUsor_Retargeting,142,78,4,1070.94
+2026-11-16,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-16,Email,mobile,(not set),616,436,6,1457.52
+2026-11-16,Email,desktop,(not set),458,379,20,5722.14
+2026-11-16,Email,tablet,(not set),21,16,0,0.00
+2026-11-16,Referral,mobile,(not set),226,129,5,1076.39
+2026-11-16,Referral,desktop,(not set),162,106,5,2040.13
+2026-11-16,Referral,tablet,(not set),10,6,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Sneakers,489,264,7,2599.95
+2026-11-16,Cross-network,desktop,PMax_Sneakers,213,138,3,992.99
+2026-11-16,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-11-16,Organic Social,mobile,(not set),228,110,0,0.00
+2026-11-16,Organic Social,desktop,(not set),91,53,1,296.20
+2026-11-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-17,Organic Search,mobile,(not set),2036,1168,19,5133.20
+2026-11-17,Organic Search,desktop,(not set),1029,729,18,5478.39
+2026-11-17,Organic Search,tablet,(not set),55,35,2,599.22
+2026-11-17,Direct,mobile,(not set),1136,716,18,5161.02
+2026-11-17,Direct,desktop,(not set),735,476,21,7257.94
+2026-11-17,Direct,tablet,(not set),40,25,1,272.07
+2026-11-17,Paid Search,mobile,PasUsor_Brand_Search,285,165,9,2363.96
+2026-11-17,Paid Search,desktop,PasUsor_Brand_Search,157,104,5,1633.61
+2026-11-17,Paid Search,tablet,PasUsor_Brand_Search,9,6,0,0.00
+2026-11-17,Paid Search,mobile,Search_Sneakers_Generic,539,330,10,2553.10
+2026-11-17,Paid Search,desktop,Search_Sneakers_Generic,311,208,9,3104.50
+2026-11-17,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Sneakers,499,243,6,1219.09
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Sneakers,201,112,8,2353.95
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Sneakers,14,6,0,0.00
+2026-11-17,Paid Social,mobile,PasUsor_Retargeting,350,167,4,736.70
+2026-11-17,Paid Social,desktop,PasUsor_Retargeting,116,65,0,0.00
+2026-11-17,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-17,Email,mobile,(not set),523,373,15,4580.58
+2026-11-17,Email,desktop,(not set),378,298,11,3505.10
+2026-11-17,Email,tablet,(not set),20,14,0,0.00
+2026-11-17,Referral,mobile,(not set),226,131,2,539.29
+2026-11-17,Referral,desktop,(not set),174,121,3,1049.75
+2026-11-17,Referral,tablet,(not set),8,5,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Sneakers,480,255,2,472.83
+2026-11-17,Cross-network,desktop,PMax_Sneakers,210,131,5,1863.79
+2026-11-17,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-11-17,Organic Social,mobile,(not set),257,128,0,0.00
+2026-11-17,Organic Social,desktop,(not set),98,55,1,318.69
+2026-11-17,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1759,1008,33,9472.77
+2026-11-18,Organic Search,desktop,(not set),979,629,21,6733.30
+2026-11-18,Organic Search,tablet,(not set),51,30,0,0.00
+2026-11-18,Direct,mobile,(not set),1150,698,19,5258.70
+2026-11-18,Direct,desktop,(not set),789,573,20,6795.33
+2026-11-18,Direct,tablet,(not set),38,24,1,387.44
+2026-11-18,Paid Search,mobile,PasUsor_Brand_Search,348,198,4,936.66
+2026-11-18,Paid Search,desktop,PasUsor_Brand_Search,181,119,15,4315.01
+2026-11-18,Paid Search,tablet,PasUsor_Brand_Search,10,6,1,454.70
+2026-11-18,Paid Search,mobile,Search_Sneakers_Generic,610,350,16,3994.66
+2026-11-18,Paid Search,desktop,Search_Sneakers_Generic,307,211,17,4782.29
+2026-11-18,Paid Search,tablet,Search_Sneakers_Generic,20,12,1,270.89
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Sneakers,527,230,4,1307.76
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Sneakers,212,114,2,554.15
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-18,Paid Social,mobile,PasUsor_Retargeting,354,162,0,0.00
+2026-11-18,Paid Social,desktop,PasUsor_Retargeting,138,75,2,692.20
+2026-11-18,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-18,Email,mobile,(not set),506,356,11,3363.52
+2026-11-18,Email,desktop,(not set),393,323,14,4450.56
+2026-11-18,Email,tablet,(not set),22,16,1,269.15
+2026-11-18,Referral,mobile,(not set),244,142,6,1586.82
+2026-11-18,Referral,desktop,(not set),157,105,3,960.46
+2026-11-18,Referral,tablet,(not set),8,5,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Sneakers,468,253,4,1238.18
+2026-11-18,Cross-network,desktop,PMax_Sneakers,228,146,4,1222.39
+2026-11-18,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-11-18,Organic Social,mobile,(not set),276,133,1,233.37
+2026-11-18,Organic Social,desktop,(not set),97,56,3,1036.40
+2026-11-18,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1551,946,22,5735.25
+2026-11-19,Organic Search,desktop,(not set),1101,791,31,10098.15
+2026-11-19,Organic Search,tablet,(not set),57,34,1,198.32
+2026-11-19,Direct,mobile,(not set),1139,697,18,4336.22
+2026-11-19,Direct,desktop,(not set),572,421,13,3803.47
+2026-11-19,Direct,tablet,(not set),39,26,3,869.78
+2026-11-19,Paid Search,mobile,PasUsor_Brand_Search,281,158,3,879.63
+2026-11-19,Paid Search,desktop,PasUsor_Brand_Search,173,122,4,1186.45
+2026-11-19,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-19,Paid Search,mobile,Search_Sneakers_Generic,563,318,10,2205.10
+2026-11-19,Paid Search,desktop,Search_Sneakers_Generic,294,202,10,2944.60
+2026-11-19,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Sneakers,497,235,4,1181.12
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Sneakers,171,90,1,215.44
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-19,Paid Social,mobile,PasUsor_Retargeting,295,130,4,870.77
+2026-11-19,Paid Social,desktop,PasUsor_Retargeting,119,62,2,433.98
+2026-11-19,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-19,Email,mobile,(not set),480,326,4,1106.04
+2026-11-19,Email,desktop,(not set),436,352,18,5870.92
+2026-11-19,Email,tablet,(not set),19,14,1,464.13
+2026-11-19,Referral,mobile,(not set),232,133,2,454.57
+2026-11-19,Referral,desktop,(not set),141,93,3,794.08
+2026-11-19,Referral,tablet,(not set),8,5,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Sneakers,486,254,5,1328.29
+2026-11-19,Cross-network,desktop,PMax_Sneakers,235,148,3,1045.82
+2026-11-19,Cross-network,tablet,PMax_Sneakers,13,8,0,0.00
+2026-11-19,Organic Social,mobile,(not set),250,120,2,378.28
+2026-11-19,Organic Social,desktop,(not set),82,49,0,0.00
+2026-11-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1452,841,15,4394.84
+2026-11-20,Organic Search,desktop,(not set),962,637,28,8652.21
+2026-11-20,Organic Search,tablet,(not set),50,29,0,0.00
+2026-11-20,Direct,mobile,(not set),1009,569,10,2722.02
+2026-11-20,Direct,desktop,(not set),612,448,15,5057.03
+2026-11-20,Direct,tablet,(not set),34,22,1,395.82
+2026-11-20,Paid Search,mobile,PasUsor_Brand_Search,291,160,9,2499.56
+2026-11-20,Paid Search,desktop,PasUsor_Brand_Search,156,105,7,1776.13
+2026-11-20,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-20,Paid Search,mobile,Search_Sneakers_Generic,533,302,11,2707.50
+2026-11-20,Paid Search,desktop,Search_Sneakers_Generic,314,219,9,2773.48
+2026-11-20,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Sneakers,455,207,4,1357.27
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Sneakers,183,102,2,442.21
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-20,Paid Social,mobile,PasUsor_Retargeting,326,156,1,208.88
+2026-11-20,Paid Social,desktop,PasUsor_Retargeting,119,64,0,0.00
+2026-11-20,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-20,Email,mobile,(not set),507,361,10,2859.91
+2026-11-20,Email,desktop,(not set),380,310,14,5083.40
+2026-11-20,Email,tablet,(not set),19,14,0,0.00
+2026-11-20,Referral,mobile,(not set),202,119,1,307.23
+2026-11-20,Referral,desktop,(not set),155,103,1,442.56
+2026-11-20,Referral,tablet,(not set),8,5,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Sneakers,443,233,7,1910.60
+2026-11-20,Cross-network,desktop,PMax_Sneakers,218,140,5,1573.11
+2026-11-20,Cross-network,tablet,PMax_Sneakers,12,6,0,0.00
+2026-11-20,Organic Social,mobile,(not set),229,117,2,429.34
+2026-11-20,Organic Social,desktop,(not set),100,63,1,267.77
+2026-11-20,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1520,880,15,4588.10
+2026-11-21,Organic Search,desktop,(not set),946,648,31,10655.44
+2026-11-21,Organic Search,tablet,(not set),51,31,1,289.05
+2026-11-21,Direct,mobile,(not set),971,601,13,3517.74
+2026-11-21,Direct,desktop,(not set),616,466,17,4772.36
+2026-11-21,Direct,tablet,(not set),35,22,3,1009.03
+2026-11-21,Paid Search,mobile,PasUsor_Brand_Search,265,154,9,2184.29
+2026-11-21,Paid Search,desktop,PasUsor_Brand_Search,155,102,2,543.00
+2026-11-21,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,177.34
+2026-11-21,Paid Search,mobile,Search_Sneakers_Generic,452,259,11,3103.95
+2026-11-21,Paid Search,desktop,Search_Sneakers_Generic,275,187,15,5148.18
+2026-11-21,Paid Search,tablet,Search_Sneakers_Generic,15,9,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Sneakers,470,216,2,455.68
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Sneakers,171,94,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Sneakers,12,6,0,0.00
+2026-11-21,Paid Social,mobile,PasUsor_Retargeting,311,144,2,377.65
+2026-11-21,Paid Social,desktop,PasUsor_Retargeting,105,59,2,520.70
+2026-11-21,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-21,Email,mobile,(not set),474,333,8,2266.66
+2026-11-21,Email,desktop,(not set),369,318,20,6040.70
+2026-11-21,Email,tablet,(not set),18,13,1,199.88
+2026-11-21,Referral,mobile,(not set),219,126,1,269.44
+2026-11-21,Referral,desktop,(not set),140,97,0,0.00
+2026-11-21,Referral,tablet,(not set),7,5,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Sneakers,469,252,4,1105.33
+2026-11-21,Cross-network,desktop,PMax_Sneakers,188,120,5,1571.80
+2026-11-21,Cross-network,tablet,PMax_Sneakers,12,6,0,0.00
+2026-11-21,Organic Social,mobile,(not set),220,112,1,418.58
+2026-11-21,Organic Social,desktop,(not set),79,48,2,600.69
+2026-11-21,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1800,983,26,6854.20
+2026-11-22,Organic Search,desktop,(not set),993,693,26,8788.12
+2026-11-22,Organic Search,tablet,(not set),58,36,4,994.64
+2026-11-22,Direct,mobile,(not set),1292,800,11,3315.89
+2026-11-22,Direct,desktop,(not set),749,538,11,3561.74
+2026-11-22,Direct,tablet,(not set),38,25,1,154.27
+2026-11-22,Paid Search,mobile,PasUsor_Brand_Search,328,188,8,2250.57
+2026-11-22,Paid Search,desktop,PasUsor_Brand_Search,183,120,10,2682.64
+2026-11-22,Paid Search,tablet,PasUsor_Brand_Search,11,7,0,0.00
+2026-11-22,Paid Search,mobile,Search_Sneakers_Generic,601,347,13,3934.77
+2026-11-22,Paid Search,desktop,Search_Sneakers_Generic,329,223,15,4411.91
+2026-11-22,Paid Search,tablet,Search_Sneakers_Generic,21,12,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Sneakers,498,229,2,599.38
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Sneakers,220,116,2,763.00
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-22,Paid Social,mobile,PasUsor_Retargeting,337,152,2,368.75
+2026-11-22,Paid Social,desktop,PasUsor_Retargeting,134,73,2,671.13
+2026-11-22,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-22,Email,mobile,(not set),573,386,13,4031.86
+2026-11-22,Email,desktop,(not set),459,392,16,5196.54
+2026-11-22,Email,tablet,(not set),21,14,0,0.00
+2026-11-22,Referral,mobile,(not set),224,129,4,1135.70
+2026-11-22,Referral,desktop,(not set),177,121,3,889.83
+2026-11-22,Referral,tablet,(not set),8,5,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Sneakers,530,286,3,920.09
+2026-11-22,Cross-network,desktop,PMax_Sneakers,258,158,4,1253.12
+2026-11-22,Cross-network,tablet,PMax_Sneakers,14,7,0,0.00
+2026-11-22,Organic Social,mobile,(not set),265,129,6,1572.99
+2026-11-22,Organic Social,desktop,(not set),106,62,5,2123.77
+2026-11-22,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1824,1064,30,8672.85
+2026-11-23,Organic Search,desktop,(not set),990,697,22,6667.36
+2026-11-23,Organic Search,tablet,(not set),58,34,0,0.00
+2026-11-23,Direct,mobile,(not set),1142,698,15,4760.19
+2026-11-23,Direct,desktop,(not set),699,493,23,7768.96
+2026-11-23,Direct,tablet,(not set),34,22,0,0.00
+2026-11-23,Paid Search,mobile,PasUsor_Brand_Search,315,179,10,3047.62
+2026-11-23,Paid Search,desktop,PasUsor_Brand_Search,153,108,9,2418.67
+2026-11-23,Paid Search,tablet,PasUsor_Brand_Search,10,6,1,392.52
+2026-11-23,Paid Search,mobile,Search_Sneakers_Generic,601,316,7,1867.65
+2026-11-23,Paid Search,desktop,Search_Sneakers_Generic,304,193,10,3512.03
+2026-11-23,Paid Search,tablet,Search_Sneakers_Generic,18,10,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Sneakers,470,218,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Sneakers,229,125,3,773.12
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Sneakers,13,7,0,0.00
+2026-11-23,Paid Social,mobile,PasUsor_Retargeting,323,152,1,236.16
+2026-11-23,Paid Social,desktop,PasUsor_Retargeting,127,69,0,0.00
+2026-11-23,Paid Social,tablet,PasUsor_Retargeting,9,5,0,0.00
+2026-11-23,Email,mobile,(not set),505,352,10,3212.82
+2026-11-23,Email,desktop,(not set),468,389,14,4486.22
+2026-11-23,Email,tablet,(not set),18,13,0,0.00
+2026-11-23,Referral,mobile,(not set),248,132,2,663.94
+2026-11-23,Referral,desktop,(not set),154,113,3,971.58
+2026-11-23,Referral,tablet,(not set),9,6,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Sneakers,479,262,5,1350.93
+2026-11-23,Cross-network,desktop,PMax_Sneakers,224,146,2,633.28
+2026-11-23,Cross-network,tablet,PMax_Sneakers,15,9,0,0.00
+2026-11-23,Organic Social,mobile,(not set),236,115,1,281.24
+2026-11-23,Organic Social,desktop,(not set),101,61,3,1163.22
+2026-11-23,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1749,983,24,6289.30
+2026-11-24,Organic Search,desktop,(not set),1053,690,26,9108.04
+2026-11-24,Organic Search,tablet,(not set),56,33,0,0.00
+2026-11-24,Direct,mobile,(not set),1147,682,12,3323.24
+2026-11-24,Direct,desktop,(not set),760,541,22,6770.84
+2026-11-24,Direct,tablet,(not set),36,21,0,0.00
+2026-11-24,Paid Search,mobile,PasUsor_Brand_Search,320,185,8,1757.76
+2026-11-24,Paid Search,desktop,PasUsor_Brand_Search,150,98,4,1060.56
+2026-11-24,Paid Search,tablet,PasUsor_Brand_Search,9,5,1,305.81
+2026-11-24,Paid Search,mobile,Search_Sneakers_Generic,552,307,12,2947.45
+2026-11-24,Paid Search,desktop,Search_Sneakers_Generic,312,214,9,2479.51
+2026-11-24,Paid Search,tablet,Search_Sneakers_Generic,20,12,1,185.66
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Sneakers,566,257,4,1056.52
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Sneakers,205,114,5,1383.16
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Sneakers,14,6,0,0.00
+2026-11-24,Paid Social,mobile,PasUsor_Retargeting,336,148,1,368.46
+2026-11-24,Paid Social,desktop,PasUsor_Retargeting,141,77,2,387.25
+2026-11-24,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-24,Email,mobile,(not set),510,371,9,2355.72
+2026-11-24,Email,desktop,(not set),352,294,17,5529.36
+2026-11-24,Email,tablet,(not set),20,14,1,330.69
+2026-11-24,Referral,mobile,(not set),237,138,4,965.94
+2026-11-24,Referral,desktop,(not set),159,106,4,1240.45
+2026-11-24,Referral,tablet,(not set),8,5,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Sneakers,451,238,4,1061.77
+2026-11-24,Cross-network,desktop,PMax_Sneakers,200,136,5,1564.79
+2026-11-24,Cross-network,tablet,PMax_Sneakers,14,8,0,0.00
+2026-11-24,Organic Social,mobile,(not set),262,129,4,913.53
+2026-11-24,Organic Social,desktop,(not set),95,55,0,0.00
+2026-11-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1922,1161,22,6067.07
+2026-11-25,Organic Search,desktop,(not set),956,691,20,5936.62
+2026-11-25,Organic Search,tablet,(not set),53,33,0,0.00
+2026-11-25,Direct,mobile,(not set),995,634,11,3268.31
+2026-11-25,Direct,desktop,(not set),766,559,23,7091.63
+2026-11-25,Direct,tablet,(not set),34,22,0,0.00
+2026-11-25,Paid Search,mobile,PasUsor_Brand_Search,310,170,9,2688.17
+2026-11-25,Paid Search,desktop,PasUsor_Brand_Search,185,123,10,2901.89
+2026-11-25,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-25,Paid Search,mobile,Search_Sneakers_Generic,539,292,16,3661.45
+2026-11-25,Paid Search,desktop,Search_Sneakers_Generic,305,196,7,2008.05
+2026-11-25,Paid Search,tablet,Search_Sneakers_Generic,19,12,1,202.32
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Sneakers,558,246,1,233.18
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Sneakers,210,117,4,947.77
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-11-25,Paid Social,mobile,PasUsor_Retargeting,338,160,1,206.33
+2026-11-25,Paid Social,desktop,PasUsor_Retargeting,112,62,0,0.00
+2026-11-25,Paid Social,tablet,PasUsor_Retargeting,9,4,0,0.00
+2026-11-25,Email,mobile,(not set),564,394,9,2418.68
+2026-11-25,Email,desktop,(not set),407,352,18,5982.61
+2026-11-25,Email,tablet,(not set),24,17,1,354.05
+2026-11-25,Referral,mobile,(not set),253,147,2,518.65
+2026-11-25,Referral,desktop,(not set),161,104,5,1623.44
+2026-11-25,Referral,tablet,(not set),9,5,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Sneakers,493,264,6,1369.48
+2026-11-25,Cross-network,desktop,PMax_Sneakers,223,147,9,3528.29
+2026-11-25,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-11-25,Organic Social,mobile,(not set),255,121,3,522.78
+2026-11-25,Organic Social,desktop,(not set),101,59,1,235.21
+2026-11-25,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1673,950,17,4967.31
+2026-11-26,Organic Search,desktop,(not set),920,657,19,6156.19
+2026-11-26,Organic Search,tablet,(not set),63,37,0,0.00
+2026-11-26,Direct,mobile,(not set),975,566,14,3709.86
+2026-11-26,Direct,desktop,(not set),642,454,18,5200.43
+2026-11-26,Direct,tablet,(not set),33,21,0,0.00
+2026-11-26,Paid Search,mobile,PasUsor_Brand_Search,314,181,9,2280.26
+2026-11-26,Paid Search,desktop,PasUsor_Brand_Search,159,103,12,3523.67
+2026-11-26,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Sneakers_Generic,538,299,9,2410.41
+2026-11-26,Paid Search,desktop,Search_Sneakers_Generic,311,211,6,1828.98
+2026-11-26,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Sneakers,454,210,2,485.44
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Sneakers,213,111,1,206.31
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,0,0.00
+2026-11-26,Paid Social,mobile,PasUsor_Retargeting,295,135,1,201.18
+2026-11-26,Paid Social,desktop,PasUsor_Retargeting,123,71,1,199.05
+2026-11-26,Paid Social,tablet,PasUsor_Retargeting,10,5,0,0.00
+2026-11-26,Email,mobile,(not set),517,375,10,2727.94
+2026-11-26,Email,desktop,(not set),372,304,11,3174.79
+2026-11-26,Email,tablet,(not set),21,15,1,529.71
+2026-11-26,Referral,mobile,(not set),210,125,2,453.19
+2026-11-26,Referral,desktop,(not set),158,107,2,892.79
+2026-11-26,Referral,tablet,(not set),7,4,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Sneakers,478,255,2,393.73
+2026-11-26,Cross-network,desktop,PMax_Sneakers,199,124,1,241.53
+2026-11-26,Cross-network,tablet,PMax_Sneakers,15,8,0,0.00
+2026-11-26,Organic Social,mobile,(not set),235,111,1,167.69
+2026-11-26,Organic Social,desktop,(not set),84,48,2,820.92
+2026-11-26,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1609,870,19,5126.56
+2026-11-27,Organic Search,desktop,(not set),1059,747,23,6963.61
+2026-11-27,Organic Search,tablet,(not set),53,33,0,0.00
+2026-11-27,Direct,mobile,(not set),977,619,13,4190.37
+2026-11-27,Direct,desktop,(not set),660,482,18,5924.64
+2026-11-27,Direct,tablet,(not set),31,19,1,342.70
+2026-11-27,Paid Search,mobile,PasUsor_Brand_Search,293,171,9,2299.08
+2026-11-27,Paid Search,desktop,PasUsor_Brand_Search,159,105,8,2667.61
+2026-11-27,Paid Search,tablet,PasUsor_Brand_Search,9,5,0,0.00
+2026-11-27,Paid Search,mobile,Search_Sneakers_Generic,480,266,11,3574.22
+2026-11-27,Paid Search,desktop,Search_Sneakers_Generic,246,159,8,2748.31
+2026-11-27,Paid Search,tablet,Search_Sneakers_Generic,17,10,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Sneakers,505,239,2,386.74
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Sneakers,184,101,2,550.26
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,0,0.00
+2026-11-27,Paid Social,mobile,PasUsor_Retargeting,325,156,1,396.48
+2026-11-27,Paid Social,desktop,PasUsor_Retargeting,131,71,4,1235.92
+2026-11-27,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-27,Email,mobile,(not set),556,376,11,2768.45
+2026-11-27,Email,desktop,(not set),356,290,13,4537.49
+2026-11-27,Email,tablet,(not set),18,13,1,363.88
+2026-11-27,Referral,mobile,(not set),213,121,1,297.05
+2026-11-27,Referral,desktop,(not set),163,114,2,516.33
+2026-11-27,Referral,tablet,(not set),8,5,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Sneakers,462,238,3,512.09
+2026-11-27,Cross-network,desktop,PMax_Sneakers,210,133,4,1223.59
+2026-11-27,Cross-network,tablet,PMax_Sneakers,13,7,1,337.25
+2026-11-27,Organic Social,mobile,(not set),215,105,1,316.98
+2026-11-27,Organic Social,desktop,(not set),87,50,4,1179.38
+2026-11-27,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-28,Organic Search,mobile,(not set),1456,835,23,6136.02
+2026-11-28,Organic Search,desktop,(not set),786,515,14,4207.73
+2026-11-28,Organic Search,tablet,(not set),53,32,1,273.57
+2026-11-28,Direct,mobile,(not set),1008,595,16,4901.25
+2026-11-28,Direct,desktop,(not set),594,411,16,4906.71
+2026-11-28,Direct,tablet,(not set),35,23,0,0.00
+2026-11-28,Paid Search,mobile,PasUsor_Brand_Search,304,169,6,1311.93
+2026-11-28,Paid Search,desktop,PasUsor_Brand_Search,129,87,5,1807.00
+2026-11-28,Paid Search,tablet,PasUsor_Brand_Search,8,5,0,0.00
+2026-11-28,Paid Search,mobile,Search_Sneakers_Generic,496,274,16,4178.58
+2026-11-28,Paid Search,desktop,Search_Sneakers_Generic,282,196,16,4822.49
+2026-11-28,Paid Search,tablet,Search_Sneakers_Generic,15,9,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Sneakers,411,187,2,445.61
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Sneakers,174,96,2,398.85
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Sneakers,11,5,0,0.00
+2026-11-28,Paid Social,mobile,PasUsor_Retargeting,339,168,2,441.47
+2026-11-28,Paid Social,desktop,PasUsor_Retargeting,122,70,1,353.09
+2026-11-28,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-28,Email,mobile,(not set),479,341,9,2741.84
+2026-11-28,Email,desktop,(not set),401,325,13,4456.63
+2026-11-28,Email,tablet,(not set),18,13,0,0.00
+2026-11-28,Referral,mobile,(not set),185,109,3,555.91
+2026-11-28,Referral,desktop,(not set),152,103,5,1817.12
+2026-11-28,Referral,tablet,(not set),7,4,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Sneakers,442,235,2,615.13
+2026-11-28,Cross-network,desktop,PMax_Sneakers,216,137,2,643.22
+2026-11-28,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-11-28,Organic Social,mobile,(not set),218,108,0,0.00
+2026-11-28,Organic Social,desktop,(not set),86,51,0,0.00
+2026-11-28,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-29,Organic Search,mobile,(not set),2003,1115,24,5983.24
+2026-11-29,Organic Search,desktop,(not set),1143,784,12,3751.72
+2026-11-29,Organic Search,tablet,(not set),59,35,1,342.53
+2026-11-29,Direct,mobile,(not set),1389,864,17,4098.03
+2026-11-29,Direct,desktop,(not set),838,635,22,7276.79
+2026-11-29,Direct,tablet,(not set),40,25,0,0.00
+2026-11-29,Paid Search,mobile,PasUsor_Brand_Search,342,194,3,606.04
+2026-11-29,Paid Search,desktop,PasUsor_Brand_Search,174,123,6,1973.83
+2026-11-29,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-29,Paid Search,mobile,Search_Sneakers_Generic,553,311,6,1317.95
+2026-11-29,Paid Search,desktop,Search_Sneakers_Generic,323,213,12,4059.22
+2026-11-29,Paid Search,tablet,Search_Sneakers_Generic,19,11,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Sneakers,581,278,5,1316.85
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Sneakers,246,139,1,215.74
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Sneakers,14,7,1,293.78
+2026-11-29,Paid Social,mobile,PasUsor_Retargeting,371,157,1,214.67
+2026-11-29,Paid Social,desktop,PasUsor_Retargeting,139,79,4,1312.30
+2026-11-29,Paid Social,tablet,PasUsor_Retargeting,9,4,1,225.95
+2026-11-29,Email,mobile,(not set),640,426,12,3378.72
+2026-11-29,Email,desktop,(not set),471,364,14,4918.47
+2026-11-29,Email,tablet,(not set),24,18,1,197.79
+2026-11-29,Referral,mobile,(not set),253,140,0,0.00
+2026-11-29,Referral,desktop,(not set),152,104,6,1946.23
+2026-11-29,Referral,tablet,(not set),9,5,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Sneakers,445,231,3,948.52
+2026-11-29,Cross-network,desktop,PMax_Sneakers,227,149,3,1316.57
+2026-11-29,Cross-network,tablet,PMax_Sneakers,14,7,0,0.00
+2026-11-29,Organic Social,mobile,(not set),249,124,0,0.00
+2026-11-29,Organic Social,desktop,(not set),112,68,1,346.43
+2026-11-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1781,1028,17,4775.76
+2026-11-30,Organic Search,desktop,(not set),974,672,20,6003.23
+2026-11-30,Organic Search,tablet,(not set),56,34,0,0.00
+2026-11-30,Direct,mobile,(not set),1064,609,17,4628.32
+2026-11-30,Direct,desktop,(not set),658,470,25,8857.22
+2026-11-30,Direct,tablet,(not set),34,21,0,0.00
+2026-11-30,Paid Search,mobile,PasUsor_Brand_Search,301,168,8,1936.08
+2026-11-30,Paid Search,desktop,PasUsor_Brand_Search,173,118,8,2735.65
+2026-11-30,Paid Search,tablet,PasUsor_Brand_Search,10,6,0,0.00
+2026-11-30,Paid Search,mobile,Search_Sneakers_Generic,589,341,5,1384.55
+2026-11-30,Paid Search,desktop,Search_Sneakers_Generic,322,217,12,3391.52
+2026-11-30,Paid Search,tablet,Search_Sneakers_Generic,18,11,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Sneakers,546,256,3,910.17
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Sneakers,199,107,2,359.87
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Sneakers,13,6,1,385.45
+2026-11-30,Paid Social,mobile,PasUsor_Retargeting,380,172,1,303.27
+2026-11-30,Paid Social,desktop,PasUsor_Retargeting,122,66,2,612.92
+2026-11-30,Paid Social,tablet,PasUsor_Retargeting,8,4,0,0.00
+2026-11-30,Email,mobile,(not set),597,411,10,2644.17
+2026-11-30,Email,desktop,(not set),398,330,15,4983.05
+2026-11-30,Email,tablet,(not set),22,16,0,0.00
+2026-11-30,Referral,mobile,(not set),232,132,2,395.25
+2026-11-30,Referral,desktop,(not set),151,97,4,1260.93
+2026-11-30,Referral,tablet,(not set),8,5,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Sneakers,476,258,9,2832.55
+2026-11-30,Cross-network,desktop,PMax_Sneakers,222,138,6,1827.39
+2026-11-30,Cross-network,tablet,PMax_Sneakers,13,7,0,0.00
+2026-11-30,Organic Social,mobile,(not set),255,126,2,462.50
+2026-11-30,Organic Social,desktop,(not set),89,49,3,613.47
+2026-11-30,Organic Social,tablet,(not set),6,3,0,0.00

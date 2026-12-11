@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P1",
+    "kind": "tracking_gap",
+    "label": "Măsurarea se oprește: zile fără evenimente cheie (14 noiembrie, 15 noiembrie)",
+    "factIds": [
+      "anomaly.zero-key-events",
+      "anomaly.zero-key-events.sessions"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "channel_traffic_drop",
+    "label": "Sesiunile din canalul Recomandare scad față de octombrie",
+    "factIds": [
+      "channel.referral.sessions.delta",
+      "channel.referral.revenue.delta"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "spend_up_no_revenue",
+    "label": "Cost în creștere, fără venit în plus: Meta_Retargeting_Unelte",
+    "factIds": [
+      "campaign.m2.ad-cost.delta",
+      "campaign.m2.roas.delta"
+    ]
+  }
+]

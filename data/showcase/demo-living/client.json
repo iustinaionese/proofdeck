@@ -1,0 +1,29 @@
+{
+  "id": "demo-living",
+  "name": "Demo Living",
+  "pseudonym": "Clientul A",
+  "brandVariants": [
+    "DemoLiving",
+    "demoliving.ro"
+  ],
+  "industry": "Magazin online de mobilă și decorațiuni",
+  "audience": "Directorul de marketing al clientului",
+  "goal": "Vânzări profitabile după Black Friday, cu bugetul de publicitate sub control.",
+  "current": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "previous": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "windows": [
+    {
+      "id": "bf-week",
+      "label": "săptămâna Black Friday",
+      "from": "2026-11-02",
+      "to": "2026-11-08"
+    }
+  ],
+  "seed": 20261130
+}

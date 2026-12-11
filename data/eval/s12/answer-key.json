@@ -1,0 +1,21 @@
+[
+  {
+    "id": "P1",
+    "kind": "new_campaign",
+    "label": "Campanie nouă din 10 noiembrie: Meta_Lansare_Rame",
+    "factIds": [
+      "anomaly.new-campaign.m1",
+      "campaign.m1.ad-cost.cur",
+      "campaign.m1.roas.cur"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "channel_traffic_rise",
+    "label": "Sesiunile din canalul Căutare organică cresc față de octombrie",
+    "factIds": [
+      "channel.organic-search.sessions.delta",
+      "channel.organic-search.revenue.delta"
+    ]
+  }
+]

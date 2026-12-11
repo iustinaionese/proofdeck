@@ -1,0 +1,1648 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1591,895,26,4415.14
+2026-10-01,Organic Search,desktop,(not set),849,558,38,6638.62
+2026-10-01,Organic Search,tablet,(not set),48,28,0,0.00
+2026-10-01,Direct,mobile,(not set),1138,717,25,4181.88
+2026-10-01,Direct,desktop,(not set),518,377,24,4415.65
+2026-10-01,Direct,tablet,(not set),34,23,0,0.00
+2026-10-01,Paid Search,mobile,NaturaBeauty_Brand_Search,295,167,20,3216.92
+2026-10-01,Paid Search,desktop,NaturaBeauty_Brand_Search,160,105,8,1771.02
+2026-10-01,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,2,366.20
+2026-10-01,Paid Search,mobile,Search_Ingrijire_Generic,529,314,7,1003.13
+2026-10-01,Paid Search,desktop,Search_Ingrijire_Generic,292,190,9,2059.23
+2026-10-01,Paid Search,tablet,Search_Ingrijire_Generic,16,10,2,346.64
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Ingrijire,448,215,3,419.24
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Ingrijire,149,87,3,659.51
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Retargeting_Ingrijire,276,127,3,406.90
+2026-10-01,Paid Social,desktop,Meta_Retargeting_Ingrijire,103,57,4,872.98
+2026-10-01,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-01,Email,mobile,(not set),289,219,5,801.13
+2026-10-01,Email,desktop,(not set),182,147,9,1743.27
+2026-10-01,Email,tablet,(not set),10,7,1,186.02
+2026-10-01,Referral,mobile,(not set),216,132,2,372.59
+2026-10-01,Referral,desktop,(not set),142,96,6,1243.31
+2026-10-01,Referral,tablet,(not set),7,4,0,0.00
+2026-10-01,Organic Social,mobile,(not set),307,155,1,115.00
+2026-10-01,Organic Social,desktop,(not set),129,77,2,292.12
+2026-10-01,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1617,950,25,3838.03
+2026-10-02,Organic Search,desktop,(not set),868,614,38,7109.81
+2026-10-02,Organic Search,tablet,(not set),50,30,2,261.38
+2026-10-02,Direct,mobile,(not set),1044,650,21,3483.53
+2026-10-02,Direct,desktop,(not set),654,469,31,5507.97
+2026-10-02,Direct,tablet,(not set),35,21,0,0.00
+2026-10-02,Paid Search,mobile,NaturaBeauty_Brand_Search,271,161,9,1590.10
+2026-10-02,Paid Search,desktop,NaturaBeauty_Brand_Search,161,107,19,3405.77
+2026-10-02,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,135.21
+2026-10-02,Paid Search,mobile,Search_Ingrijire_Generic,542,320,13,2229.12
+2026-10-02,Paid Search,desktop,Search_Ingrijire_Generic,291,217,11,2321.03
+2026-10-02,Paid Search,tablet,Search_Ingrijire_Generic,15,9,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Ingrijire,463,224,4,606.36
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Ingrijire,153,86,2,339.27
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Retargeting_Ingrijire,276,134,1,159.99
+2026-10-02,Paid Social,desktop,Meta_Retargeting_Ingrijire,93,52,6,1075.87
+2026-10-02,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-02,Email,mobile,(not set),263,179,9,1694.72
+2026-10-02,Email,desktop,(not set),205,172,11,1727.90
+2026-10-02,Email,tablet,(not set),10,7,0,0.00
+2026-10-02,Referral,mobile,(not set),212,126,6,839.00
+2026-10-02,Referral,desktop,(not set),146,103,6,937.25
+2026-10-02,Referral,tablet,(not set),6,3,0,0.00
+2026-10-02,Organic Social,mobile,(not set),356,181,2,251.76
+2026-10-02,Organic Social,desktop,(not set),104,63,4,575.30
+2026-10-02,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1606,916,31,4865.77
+2026-10-03,Organic Search,desktop,(not set),757,534,27,4664.07
+2026-10-03,Organic Search,tablet,(not set),41,24,0,0.00
+2026-10-03,Direct,mobile,(not set),995,662,21,3405.00
+2026-10-03,Direct,desktop,(not set),523,387,15,2785.19
+2026-10-03,Direct,tablet,(not set),33,21,0,0.00
+2026-10-03,Paid Search,mobile,NaturaBeauty_Brand_Search,248,148,5,932.00
+2026-10-03,Paid Search,desktop,NaturaBeauty_Brand_Search,148,98,8,1762.95
+2026-10-03,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-10-03,Paid Search,mobile,Search_Ingrijire_Generic,444,263,10,1628.11
+2026-10-03,Paid Search,desktop,Search_Ingrijire_Generic,238,150,6,1207.76
+2026-10-03,Paid Search,tablet,Search_Ingrijire_Generic,15,9,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Ingrijire,355,169,3,435.08
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Ingrijire,125,65,2,327.10
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Ingrijire,9,4,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Retargeting_Ingrijire,256,120,5,1007.94
+2026-10-03,Paid Social,desktop,Meta_Retargeting_Ingrijire,95,50,3,642.79
+2026-10-03,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-10-03,Email,mobile,(not set),251,172,9,1307.54
+2026-10-03,Email,desktop,(not set),214,179,12,2397.64
+2026-10-03,Email,tablet,(not set),10,7,1,169.82
+2026-10-03,Referral,mobile,(not set),177,110,3,561.23
+2026-10-03,Referral,desktop,(not set),157,107,7,1442.28
+2026-10-03,Referral,tablet,(not set),6,4,0,0.00
+2026-10-03,Organic Social,mobile,(not set),280,147,1,102.37
+2026-10-03,Organic Social,desktop,(not set),112,61,2,223.87
+2026-10-03,Organic Social,tablet,(not set),7,4,1,118.07
+2026-10-04,Organic Search,mobile,(not set),1976,1211,30,5239.18
+2026-10-04,Organic Search,desktop,(not set),935,658,34,6749.12
+2026-10-04,Organic Search,tablet,(not set),52,33,0,0.00
+2026-10-04,Direct,mobile,(not set),1121,670,29,4553.41
+2026-10-04,Direct,desktop,(not set),732,532,35,6027.24
+2026-10-04,Direct,tablet,(not set),39,24,1,162.66
+2026-10-04,Paid Search,mobile,NaturaBeauty_Brand_Search,301,177,9,1327.27
+2026-10-04,Paid Search,desktop,NaturaBeauty_Brand_Search,171,113,15,2821.45
+2026-10-04,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-04,Paid Search,mobile,Search_Ingrijire_Generic,580,331,7,1100.52
+2026-10-04,Paid Search,desktop,Search_Ingrijire_Generic,321,210,11,2182.59
+2026-10-04,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Ingrijire,436,200,4,656.84
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Ingrijire,186,105,2,348.74
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Retargeting_Ingrijire,305,140,9,1383.98
+2026-10-04,Paid Social,desktop,Meta_Retargeting_Ingrijire,127,72,5,947.17
+2026-10-04,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-04,Email,mobile,(not set),286,199,8,1332.61
+2026-10-04,Email,desktop,(not set),248,200,16,3154.97
+2026-10-04,Email,tablet,(not set),11,8,1,194.88
+2026-10-04,Referral,mobile,(not set),211,127,3,462.03
+2026-10-04,Referral,desktop,(not set),148,101,9,1640.64
+2026-10-04,Referral,tablet,(not set),8,5,0,0.00
+2026-10-04,Organic Social,mobile,(not set),350,181,3,497.49
+2026-10-04,Organic Social,desktop,(not set),126,71,2,296.22
+2026-10-04,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1638,935,31,4932.47
+2026-10-05,Organic Search,desktop,(not set),875,596,32,5614.65
+2026-10-05,Organic Search,tablet,(not set),59,35,0,0.00
+2026-10-05,Direct,mobile,(not set),996,636,27,4290.76
+2026-10-05,Direct,desktop,(not set),645,466,20,3638.93
+2026-10-05,Direct,tablet,(not set),39,25,1,216.24
+2026-10-05,Paid Search,mobile,NaturaBeauty_Brand_Search,316,184,10,1651.53
+2026-10-05,Paid Search,desktop,NaturaBeauty_Brand_Search,177,120,10,1726.96
+2026-10-05,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,99.85
+2026-10-05,Paid Search,mobile,Search_Ingrijire_Generic,621,361,6,1016.42
+2026-10-05,Paid Search,desktop,Search_Ingrijire_Generic,314,211,11,2089.79
+2026-10-05,Paid Search,tablet,Search_Ingrijire_Generic,18,10,1,137.04
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Ingrijire,363,176,4,550.18
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Ingrijire,149,84,1,205.90
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Retargeting_Ingrijire,250,122,5,594.92
+2026-10-05,Paid Social,desktop,Meta_Retargeting_Ingrijire,96,54,1,172.53
+2026-10-05,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-05,Email,mobile,(not set),296,217,5,839.41
+2026-10-05,Email,desktop,(not set),232,202,13,2370.24
+2026-10-05,Email,tablet,(not set),10,7,0,0.00
+2026-10-05,Referral,mobile,(not set),222,136,5,858.04
+2026-10-05,Referral,desktop,(not set),144,96,5,764.90
+2026-10-05,Referral,tablet,(not set),8,5,0,0.00
+2026-10-05,Organic Social,mobile,(not set),344,169,2,173.44
+2026-10-05,Organic Social,desktop,(not set),133,75,3,488.38
+2026-10-05,Organic Social,tablet,(not set),10,5,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1520,961,23,3358.28
+2026-10-06,Organic Search,desktop,(not set),829,571,30,5559.03
+2026-10-06,Organic Search,tablet,(not set),49,29,1,214.84
+2026-10-06,Direct,mobile,(not set),1107,682,22,4124.48
+2026-10-06,Direct,desktop,(not set),591,436,31,5657.14
+2026-10-06,Direct,tablet,(not set),35,21,0,0.00
+2026-10-06,Paid Search,mobile,NaturaBeauty_Brand_Search,303,180,10,1550.47
+2026-10-06,Paid Search,desktop,NaturaBeauty_Brand_Search,171,114,13,2304.66
+2026-10-06,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,170.95
+2026-10-06,Paid Search,mobile,Search_Ingrijire_Generic,436,244,5,733.57
+2026-10-06,Paid Search,desktop,Search_Ingrijire_Generic,292,195,10,1850.03
+2026-10-06,Paid Search,tablet,Search_Ingrijire_Generic,17,10,1,81.77
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Ingrijire,391,184,4,713.83
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Ingrijire,145,77,2,306.74
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Retargeting_Ingrijire,293,145,6,894.96
+2026-10-06,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,54,2,373.08
+2026-10-06,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,1,140.94
+2026-10-06,Email,mobile,(not set),309,228,7,1422.98
+2026-10-06,Email,desktop,(not set),226,183,11,1995.64
+2026-10-06,Email,tablet,(not set),12,9,1,156.73
+2026-10-06,Referral,mobile,(not set),214,126,5,647.21
+2026-10-06,Referral,desktop,(not set),143,97,8,1541.56
+2026-10-06,Referral,tablet,(not set),8,5,1,257.08
+2026-10-06,Organic Social,mobile,(not set),355,186,4,675.09
+2026-10-06,Organic Social,desktop,(not set),128,76,3,594.35
+2026-10-06,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1483,905,38,5797.75
+2026-10-07,Organic Search,desktop,(not set),929,627,37,6878.90
+2026-10-07,Organic Search,tablet,(not set),49,29,2,467.51
+2026-10-07,Direct,mobile,(not set),1088,691,18,2619.36
+2026-10-07,Direct,desktop,(not set),675,479,34,6407.87
+2026-10-07,Direct,tablet,(not set),37,23,1,170.00
+2026-10-07,Paid Search,mobile,NaturaBeauty_Brand_Search,310,185,15,2124.38
+2026-10-07,Paid Search,desktop,NaturaBeauty_Brand_Search,175,119,14,2738.71
+2026-10-07,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-10-07,Paid Search,mobile,Search_Ingrijire_Generic,546,314,7,972.39
+2026-10-07,Paid Search,desktop,Search_Ingrijire_Generic,280,193,6,972.20
+2026-10-07,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Ingrijire,395,194,4,503.97
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Ingrijire,159,89,2,569.25
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,1,133.07
+2026-10-07,Paid Social,mobile,Meta_Retargeting_Ingrijire,238,118,4,514.00
+2026-10-07,Paid Social,desktop,Meta_Retargeting_Ingrijire,112,61,2,411.56
+2026-10-07,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,1,136.86
+2026-10-07,Email,mobile,(not set),307,219,6,939.31
+2026-10-07,Email,desktop,(not set),234,195,17,3000.15
+2026-10-07,Email,tablet,(not set),11,8,0,0.00
+2026-10-07,Referral,mobile,(not set),256,157,7,1093.36
+2026-10-07,Referral,desktop,(not set),148,94,8,1681.14
+2026-10-07,Referral,tablet,(not set),8,5,1,184.16
+2026-10-07,Organic Social,mobile,(not set),296,145,4,404.44
+2026-10-07,Organic Social,desktop,(not set),118,69,3,485.10
+2026-10-07,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1662,949,38,6151.91
+2026-10-08,Organic Search,desktop,(not set),928,618,39,7462.06
+2026-10-08,Organic Search,tablet,(not set),49,29,2,394.52
+2026-10-08,Direct,mobile,(not set),1084,638,24,3728.10
+2026-10-08,Direct,desktop,(not set),650,452,32,6117.42
+2026-10-08,Direct,tablet,(not set),34,23,0,0.00
+2026-10-08,Paid Search,mobile,NaturaBeauty_Brand_Search,275,166,13,1788.80
+2026-10-08,Paid Search,desktop,NaturaBeauty_Brand_Search,158,107,11,1902.04
+2026-10-08,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-08,Paid Search,mobile,Search_Ingrijire_Generic,452,266,4,594.89
+2026-10-08,Paid Search,desktop,Search_Ingrijire_Generic,269,183,10,1795.36
+2026-10-08,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Ingrijire,477,220,7,1036.16
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Ingrijire,150,86,2,317.69
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Retargeting_Ingrijire,282,127,2,296.59
+2026-10-08,Paid Social,desktop,Meta_Retargeting_Ingrijire,119,68,2,224.55
+2026-10-08,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,4,0,0.00
+2026-10-08,Email,mobile,(not set),267,199,3,481.76
+2026-10-08,Email,desktop,(not set),207,174,13,2300.98
+2026-10-08,Email,tablet,(not set),11,8,1,159.15
+2026-10-08,Referral,mobile,(not set),213,127,3,392.05
+2026-10-08,Referral,desktop,(not set),120,83,5,840.53
+2026-10-08,Referral,tablet,(not set),7,4,0,0.00
+2026-10-08,Organic Social,mobile,(not set),286,142,3,506.64
+2026-10-08,Organic Social,desktop,(not set),131,81,5,752.41
+2026-10-08,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1620,964,33,4875.54
+2026-10-09,Organic Search,desktop,(not set),789,541,20,3793.86
+2026-10-09,Organic Search,tablet,(not set),47,28,0,0.00
+2026-10-09,Direct,mobile,(not set),887,552,15,2437.45
+2026-10-09,Direct,desktop,(not set),548,384,18,3155.13
+2026-10-09,Direct,tablet,(not set),33,21,1,221.82
+2026-10-09,Paid Search,mobile,NaturaBeauty_Brand_Search,294,176,9,1499.47
+2026-10-09,Paid Search,desktop,NaturaBeauty_Brand_Search,133,88,10,1883.95
+2026-10-09,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-09,Paid Search,mobile,Search_Ingrijire_Generic,527,322,6,998.89
+2026-10-09,Paid Search,desktop,Search_Ingrijire_Generic,271,189,10,1732.50
+2026-10-09,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Ingrijire,429,214,3,404.93
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Ingrijire,185,107,1,184.27
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Retargeting_Ingrijire,307,151,6,737.02
+2026-10-09,Paid Social,desktop,Meta_Retargeting_Ingrijire,111,64,3,432.48
+2026-10-09,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-09,Email,mobile,(not set),280,205,8,1355.49
+2026-10-09,Email,desktop,(not set),208,178,7,1693.85
+2026-10-09,Email,tablet,(not set),11,8,0,0.00
+2026-10-09,Referral,mobile,(not set),198,123,2,257.30
+2026-10-09,Referral,desktop,(not set),125,88,7,1555.54
+2026-10-09,Referral,tablet,(not set),6,4,0,0.00
+2026-10-09,Organic Social,mobile,(not set),326,162,2,404.96
+2026-10-09,Organic Social,desktop,(not set),102,62,4,532.27
+2026-10-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1580,891,35,5266.89
+2026-10-10,Organic Search,desktop,(not set),746,534,28,5021.82
+2026-10-10,Organic Search,tablet,(not set),53,35,2,410.55
+2026-10-10,Direct,mobile,(not set),1081,672,23,3622.12
+2026-10-10,Direct,desktop,(not set),642,462,37,7433.93
+2026-10-10,Direct,tablet,(not set),34,22,2,327.22
+2026-10-10,Paid Search,mobile,NaturaBeauty_Brand_Search,285,169,16,2494.42
+2026-10-10,Paid Search,desktop,NaturaBeauty_Brand_Search,141,94,6,1105.82
+2026-10-10,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-10-10,Paid Search,mobile,Search_Ingrijire_Generic,516,289,12,2050.88
+2026-10-10,Paid Search,desktop,Search_Ingrijire_Generic,250,178,9,1997.76
+2026-10-10,Paid Search,tablet,Search_Ingrijire_Generic,14,8,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Ingrijire,355,172,4,1022.65
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Ingrijire,132,75,1,134.18
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Retargeting_Ingrijire,265,126,8,1044.71
+2026-10-10,Paid Social,desktop,Meta_Retargeting_Ingrijire,86,46,3,588.77
+2026-10-10,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-10-10,Email,mobile,(not set),245,180,6,843.10
+2026-10-10,Email,desktop,(not set),205,166,11,1855.99
+2026-10-10,Email,tablet,(not set),9,7,0,0.00
+2026-10-10,Referral,mobile,(not set),177,106,1,148.86
+2026-10-10,Referral,desktop,(not set),120,83,4,732.36
+2026-10-10,Referral,tablet,(not set),7,4,0,0.00
+2026-10-10,Organic Social,mobile,(not set),281,140,2,225.75
+2026-10-10,Organic Social,desktop,(not set),112,67,3,419.77
+2026-10-10,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1862,1109,35,5999.44
+2026-10-11,Organic Search,desktop,(not set),1087,701,57,10178.98
+2026-10-11,Organic Search,tablet,(not set),50,30,0,0.00
+2026-10-11,Direct,mobile,(not set),1253,772,35,5868.55
+2026-10-11,Direct,desktop,(not set),784,581,39,8035.28
+2026-10-11,Direct,tablet,(not set),33,21,0,0.00
+2026-10-11,Paid Search,mobile,NaturaBeauty_Brand_Search,294,175,6,957.50
+2026-10-11,Paid Search,desktop,NaturaBeauty_Brand_Search,159,103,11,2173.45
+2026-10-11,Paid Search,tablet,NaturaBeauty_Brand_Search,11,6,0,0.00
+2026-10-11,Paid Search,mobile,Search_Ingrijire_Generic,655,368,12,2056.66
+2026-10-11,Paid Search,desktop,Search_Ingrijire_Generic,311,211,10,1966.70
+2026-10-11,Paid Search,tablet,Search_Ingrijire_Generic,16,10,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Ingrijire,455,219,1,183.40
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Ingrijire,155,89,2,385.03
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Ingrijire,13,7,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Retargeting_Ingrijire,320,155,7,1059.73
+2026-10-11,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,61,5,847.16
+2026-10-11,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-11,Email,mobile,(not set),282,214,13,1998.79
+2026-10-11,Email,desktop,(not set),245,203,15,2489.01
+2026-10-11,Email,tablet,(not set),13,9,0,0.00
+2026-10-11,Referral,mobile,(not set),193,113,2,327.32
+2026-10-11,Referral,desktop,(not set),157,108,5,839.77
+2026-10-11,Referral,tablet,(not set),8,5,0,0.00
+2026-10-11,Organic Social,mobile,(not set),428,218,8,1214.76
+2026-10-11,Organic Social,desktop,(not set),129,73,3,579.93
+2026-10-11,Organic Social,tablet,(not set),11,6,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1610,1005,33,5142.04
+2026-10-12,Organic Search,desktop,(not set),951,662,28,4990.12
+2026-10-12,Organic Search,tablet,(not set),52,32,2,387.30
+2026-10-12,Direct,mobile,(not set),1080,662,28,4619.40
+2026-10-12,Direct,desktop,(not set),672,516,28,5084.69
+2026-10-12,Direct,tablet,(not set),37,23,0,0.00
+2026-10-12,Paid Search,mobile,NaturaBeauty_Brand_Search,273,160,4,542.69
+2026-10-12,Paid Search,desktop,NaturaBeauty_Brand_Search,162,112,8,1364.21
+2026-10-12,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,153.99
+2026-10-12,Paid Search,mobile,Search_Ingrijire_Generic,480,285,9,1488.23
+2026-10-12,Paid Search,desktop,Search_Ingrijire_Generic,312,208,9,1459.30
+2026-10-12,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Ingrijire,460,228,5,665.68
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Ingrijire,154,84,1,200.92
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Retargeting_Ingrijire,271,123,1,131.55
+2026-10-12,Paid Social,desktop,Meta_Retargeting_Ingrijire,103,58,6,969.70
+2026-10-12,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-12,Email,mobile,(not set),339,241,8,1219.32
+2026-10-12,Email,desktop,(not set),234,195,15,2689.54
+2026-10-12,Email,tablet,(not set),11,8,0,0.00
+2026-10-12,Referral,mobile,(not set),214,125,3,423.79
+2026-10-12,Referral,desktop,(not set),150,104,4,613.25
+2026-10-12,Referral,tablet,(not set),7,4,1,180.14
+2026-10-12,Organic Social,mobile,(not set),352,179,6,783.72
+2026-10-12,Organic Social,desktop,(not set),109,65,2,377.38
+2026-10-12,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1497,875,34,5030.81
+2026-10-13,Organic Search,desktop,(not set),857,618,32,6053.07
+2026-10-13,Organic Search,tablet,(not set),52,30,1,114.17
+2026-10-13,Direct,mobile,(not set),1038,649,30,5345.27
+2026-10-13,Direct,desktop,(not set),691,503,32,5945.86
+2026-10-13,Direct,tablet,(not set),41,26,1,173.07
+2026-10-13,Paid Search,mobile,NaturaBeauty_Brand_Search,298,171,12,1778.94
+2026-10-13,Paid Search,desktop,NaturaBeauty_Brand_Search,160,109,6,1211.57
+2026-10-13,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,145.05
+2026-10-13,Paid Search,mobile,Search_Ingrijire_Generic,514,283,8,1495.36
+2026-10-13,Paid Search,desktop,Search_Ingrijire_Generic,306,210,8,1359.25
+2026-10-13,Paid Search,tablet,Search_Ingrijire_Generic,16,10,1,130.19
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Ingrijire,404,203,1,181.76
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Ingrijire,168,90,0,0.00
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Retargeting_Ingrijire,292,139,5,758.96
+2026-10-13,Paid Social,desktop,Meta_Retargeting_Ingrijire,113,63,8,1133.52
+2026-10-13,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-13,Email,mobile,(not set),298,219,13,1895.93
+2026-10-13,Email,desktop,(not set),184,161,6,1275.64
+2026-10-13,Email,tablet,(not set),11,8,1,223.80
+2026-10-13,Referral,mobile,(not set),227,135,5,698.52
+2026-10-13,Referral,desktop,(not set),126,88,4,763.03
+2026-10-13,Referral,tablet,(not set),8,5,0,0.00
+2026-10-13,Organic Social,mobile,(not set),294,151,5,700.76
+2026-10-13,Organic Social,desktop,(not set),124,71,3,411.95
+2026-10-13,Organic Social,tablet,(not set),9,4,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1667,986,41,7132.42
+2026-10-14,Organic Search,desktop,(not set),1061,740,52,10062.84
+2026-10-14,Organic Search,tablet,(not set),54,33,0,0.00
+2026-10-14,Direct,mobile,(not set),1171,689,24,3744.22
+2026-10-14,Direct,desktop,(not set),679,482,30,5907.53
+2026-10-14,Direct,tablet,(not set),38,24,1,231.26
+2026-10-14,Paid Search,mobile,NaturaBeauty_Brand_Search,289,159,14,2511.96
+2026-10-14,Paid Search,desktop,NaturaBeauty_Brand_Search,142,97,11,1859.17
+2026-10-14,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-14,Paid Search,mobile,Search_Ingrijire_Generic,503,295,6,852.90
+2026-10-14,Paid Search,desktop,Search_Ingrijire_Generic,284,189,10,1930.04
+2026-10-14,Paid Search,tablet,Search_Ingrijire_Generic,18,10,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Ingrijire,398,190,1,104.94
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Ingrijire,171,99,2,400.05
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Retargeting_Ingrijire,271,140,6,847.39
+2026-10-14,Paid Social,desktop,Meta_Retargeting_Ingrijire,115,64,2,354.42
+2026-10-14,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-14,Email,mobile,(not set),286,191,9,1804.15
+2026-10-14,Email,desktop,(not set),246,209,7,1180.60
+2026-10-14,Email,tablet,(not set),10,7,3,514.67
+2026-10-14,Referral,mobile,(not set),207,116,4,585.17
+2026-10-14,Referral,desktop,(not set),140,100,8,1481.31
+2026-10-14,Referral,tablet,(not set),8,5,0,0.00
+2026-10-14,Organic Social,mobile,(not set),338,173,3,449.60
+2026-10-14,Organic Social,desktop,(not set),145,84,7,1043.73
+2026-10-14,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1598,945,33,5143.02
+2026-10-15,Organic Search,desktop,(not set),983,675,36,6435.61
+2026-10-15,Organic Search,tablet,(not set),53,33,1,136.68
+2026-10-15,Direct,mobile,(not set),1003,647,26,4638.67
+2026-10-15,Direct,desktop,(not set),627,455,34,6851.71
+2026-10-15,Direct,tablet,(not set),35,22,1,79.00
+2026-10-15,Paid Search,mobile,NaturaBeauty_Brand_Search,330,183,14,2388.42
+2026-10-15,Paid Search,desktop,NaturaBeauty_Brand_Search,164,111,16,2775.24
+2026-10-15,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,1,129.98
+2026-10-15,Paid Search,mobile,Search_Ingrijire_Generic,494,283,4,751.94
+2026-10-15,Paid Search,desktop,Search_Ingrijire_Generic,269,186,10,1732.67
+2026-10-15,Paid Search,tablet,Search_Ingrijire_Generic,16,9,1,426.77
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Ingrijire,423,198,3,542.36
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Ingrijire,171,99,5,865.39
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,2,296.02
+2026-10-15,Paid Social,mobile,Meta_Retargeting_Ingrijire,274,133,4,634.39
+2026-10-15,Paid Social,desktop,Meta_Retargeting_Ingrijire,86,48,6,963.37
+2026-10-15,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-15,Email,mobile,(not set),239,161,8,1308.18
+2026-10-15,Email,desktop,(not set),202,171,15,2952.71
+2026-10-15,Email,tablet,(not set),10,7,0,0.00
+2026-10-15,Referral,mobile,(not set),197,111,6,829.89
+2026-10-15,Referral,desktop,(not set),124,83,3,598.69
+2026-10-15,Referral,tablet,(not set),7,4,0,0.00
+2026-10-15,Organic Social,mobile,(not set),301,153,1,244.78
+2026-10-15,Organic Social,desktop,(not set),145,86,3,417.33
+2026-10-15,Organic Social,tablet,(not set),9,4,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1758,1023,34,5245.93
+2026-10-16,Organic Search,desktop,(not set),826,572,37,6407.84
+2026-10-16,Organic Search,tablet,(not set),51,31,2,424.20
+2026-10-16,Direct,mobile,(not set),1067,670,19,3063.25
+2026-10-16,Direct,desktop,(not set),661,488,26,4859.91
+2026-10-16,Direct,tablet,(not set),34,22,0,0.00
+2026-10-16,Paid Search,mobile,NaturaBeauty_Brand_Search,254,146,10,1407.24
+2026-10-16,Paid Search,desktop,NaturaBeauty_Brand_Search,157,112,11,2057.43
+2026-10-16,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-10-16,Paid Search,mobile,Search_Ingrijire_Generic,501,291,6,868.32
+2026-10-16,Paid Search,desktop,Search_Ingrijire_Generic,295,193,11,2014.32
+2026-10-16,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Ingrijire,415,191,2,208.20
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Ingrijire,152,84,1,118.54
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Retargeting_Ingrijire,265,124,5,657.29
+2026-10-16,Paid Social,desktop,Meta_Retargeting_Ingrijire,97,57,2,309.25
+2026-10-16,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-16,Email,mobile,(not set),282,203,8,1368.75
+2026-10-16,Email,desktop,(not set),205,173,12,2242.09
+2026-10-16,Email,tablet,(not set),11,8,2,322.02
+2026-10-16,Referral,mobile,(not set),191,114,4,656.27
+2026-10-16,Referral,desktop,(not set),132,92,2,357.89
+2026-10-16,Referral,tablet,(not set),7,4,0,0.00
+2026-10-16,Organic Social,mobile,(not set),306,168,4,796.58
+2026-10-16,Organic Social,desktop,(not set),115,66,3,513.35
+2026-10-16,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1754,1030,27,4183.60
+2026-10-17,Organic Search,desktop,(not set),815,561,33,6275.31
+2026-10-17,Organic Search,tablet,(not set),51,30,1,133.27
+2026-10-17,Direct,mobile,(not set),955,616,26,4040.21
+2026-10-17,Direct,desktop,(not set),643,477,33,6275.68
+2026-10-17,Direct,tablet,(not set),31,20,0,0.00
+2026-10-17,Paid Search,mobile,NaturaBeauty_Brand_Search,243,142,7,1042.68
+2026-10-17,Paid Search,desktop,NaturaBeauty_Brand_Search,143,97,8,1256.57
+2026-10-17,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,108.03
+2026-10-17,Paid Search,mobile,Search_Ingrijire_Generic,533,320,8,1095.00
+2026-10-17,Paid Search,desktop,Search_Ingrijire_Generic,248,167,12,1980.96
+2026-10-17,Paid Search,tablet,Search_Ingrijire_Generic,14,8,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Ingrijire,416,192,1,162.55
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Ingrijire,141,79,2,332.13
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Retargeting_Ingrijire,258,118,2,173.69
+2026-10-17,Paid Social,desktop,Meta_Retargeting_Ingrijire,92,51,3,590.34
+2026-10-17,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-10-17,Email,mobile,(not set),257,182,10,1305.73
+2026-10-17,Email,desktop,(not set),194,162,14,2656.25
+2026-10-17,Email,tablet,(not set),9,7,2,282.28
+2026-10-17,Referral,mobile,(not set),200,116,3,419.27
+2026-10-17,Referral,desktop,(not set),142,99,6,1050.79
+2026-10-17,Referral,tablet,(not set),6,4,1,105.62
+2026-10-17,Organic Social,mobile,(not set),302,155,1,153.31
+2026-10-17,Organic Social,desktop,(not set),119,70,1,119.35
+2026-10-17,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1794,1085,39,5789.92
+2026-10-18,Organic Search,desktop,(not set),997,644,45,7853.79
+2026-10-18,Organic Search,tablet,(not set),66,40,2,456.85
+2026-10-18,Direct,mobile,(not set),1254,754,22,3726.59
+2026-10-18,Direct,desktop,(not set),731,514,30,5784.60
+2026-10-18,Direct,tablet,(not set),37,23,1,174.57
+2026-10-18,Paid Search,mobile,NaturaBeauty_Brand_Search,293,172,13,1915.97
+2026-10-18,Paid Search,desktop,NaturaBeauty_Brand_Search,194,126,20,3722.90
+2026-10-18,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-18,Paid Search,mobile,Search_Ingrijire_Generic,579,316,2,449.14
+2026-10-18,Paid Search,desktop,Search_Ingrijire_Generic,310,203,7,1571.66
+2026-10-18,Paid Search,tablet,Search_Ingrijire_Generic,18,10,2,407.51
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Ingrijire,433,206,3,530.19
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Ingrijire,158,83,3,433.02
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Retargeting_Ingrijire,328,156,4,591.96
+2026-10-18,Paid Social,desktop,Meta_Retargeting_Ingrijire,124,69,5,765.24
+2026-10-18,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-18,Email,mobile,(not set),276,194,7,1198.38
+2026-10-18,Email,desktop,(not set),231,185,15,3067.86
+2026-10-18,Email,tablet,(not set),11,8,0,0.00
+2026-10-18,Referral,mobile,(not set),193,111,1,187.57
+2026-10-18,Referral,desktop,(not set),164,116,6,1434.46
+2026-10-18,Referral,tablet,(not set),8,5,0,0.00
+2026-10-18,Organic Social,mobile,(not set),349,176,2,270.00
+2026-10-18,Organic Social,desktop,(not set),133,76,3,561.62
+2026-10-18,Organic Social,tablet,(not set),10,5,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1683,964,25,3802.53
+2026-10-19,Organic Search,desktop,(not set),886,637,41,7337.32
+2026-10-19,Organic Search,tablet,(not set),53,31,4,572.49
+2026-10-19,Direct,mobile,(not set),1013,626,23,4080.94
+2026-10-19,Direct,desktop,(not set),679,486,36,7052.62
+2026-10-19,Direct,tablet,(not set),36,22,2,246.81
+2026-10-19,Paid Search,mobile,NaturaBeauty_Brand_Search,279,160,6,883.95
+2026-10-19,Paid Search,desktop,NaturaBeauty_Brand_Search,138,97,19,3400.44
+2026-10-19,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,165.51
+2026-10-19,Paid Search,mobile,Search_Ingrijire_Generic,572,336,9,1339.30
+2026-10-19,Paid Search,desktop,Search_Ingrijire_Generic,288,198,18,3292.96
+2026-10-19,Paid Search,tablet,Search_Ingrijire_Generic,19,11,2,252.26
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Ingrijire,442,203,3,517.99
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Ingrijire,178,103,2,297.85
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Retargeting_Ingrijire,317,151,6,814.98
+2026-10-19,Paid Social,desktop,Meta_Retargeting_Ingrijire,95,51,2,649.85
+2026-10-19,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-19,Email,mobile,(not set),341,243,14,2490.41
+2026-10-19,Email,desktop,(not set),232,194,13,2276.34
+2026-10-19,Email,tablet,(not set),10,7,0,0.00
+2026-10-19,Referral,mobile,(not set),220,129,4,751.91
+2026-10-19,Referral,desktop,(not set),130,89,5,950.98
+2026-10-19,Referral,tablet,(not set),7,4,1,126.28
+2026-10-19,Organic Social,mobile,(not set),339,165,1,113.66
+2026-10-19,Organic Social,desktop,(not set),138,82,2,404.98
+2026-10-19,Organic Social,tablet,(not set),9,4,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1577,981,26,4152.29
+2026-10-20,Organic Search,desktop,(not set),1011,680,44,8532.13
+2026-10-20,Organic Search,tablet,(not set),56,33,2,252.14
+2026-10-20,Direct,mobile,(not set),1001,644,21,3543.86
+2026-10-20,Direct,desktop,(not set),639,454,33,6153.72
+2026-10-20,Direct,tablet,(not set),35,21,0,0.00
+2026-10-20,Paid Search,mobile,NaturaBeauty_Brand_Search,282,163,10,1248.48
+2026-10-20,Paid Search,desktop,NaturaBeauty_Brand_Search,158,105,10,1599.34
+2026-10-20,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,320.76
+2026-10-20,Paid Search,mobile,Search_Ingrijire_Generic,519,302,6,879.89
+2026-10-20,Paid Search,desktop,Search_Ingrijire_Generic,253,169,7,1417.88
+2026-10-20,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Ingrijire,406,188,0,0.00
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Ingrijire,155,86,3,443.06
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Retargeting_Ingrijire,285,134,6,734.47
+2026-10-20,Paid Social,desktop,Meta_Retargeting_Ingrijire,105,59,5,776.72
+2026-10-20,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-20,Email,mobile,(not set),283,198,10,1610.23
+2026-10-20,Email,desktop,(not set),217,178,9,1767.09
+2026-10-20,Email,tablet,(not set),11,8,1,199.93
+2026-10-20,Referral,mobile,(not set),188,113,2,271.37
+2026-10-20,Referral,desktop,(not set),161,107,8,1358.19
+2026-10-20,Referral,tablet,(not set),7,4,0,0.00
+2026-10-20,Organic Social,mobile,(not set),325,169,3,428.89
+2026-10-20,Organic Social,desktop,(not set),126,73,2,322.05
+2026-10-20,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-21,Organic Search,mobile,(not set),1505,882,30,4916.13
+2026-10-21,Organic Search,desktop,(not set),979,707,33,6036.38
+2026-10-21,Organic Search,tablet,(not set),53,33,2,279.55
+2026-10-21,Direct,mobile,(not set),1037,665,30,4507.61
+2026-10-21,Direct,desktop,(not set),693,509,39,7278.85
+2026-10-21,Direct,tablet,(not set),37,21,2,260.45
+2026-10-21,Paid Search,mobile,NaturaBeauty_Brand_Search,273,162,10,1839.77
+2026-10-21,Paid Search,desktop,NaturaBeauty_Brand_Search,153,101,16,3051.96
+2026-10-21,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,2,295.07
+2026-10-21,Paid Search,mobile,Search_Ingrijire_Generic,482,277,7,901.22
+2026-10-21,Paid Search,desktop,Search_Ingrijire_Generic,290,208,4,612.26
+2026-10-21,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Ingrijire,422,201,2,384.06
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Ingrijire,166,92,2,277.99
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Retargeting_Ingrijire,281,137,3,344.85
+2026-10-21,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,62,1,170.60
+2026-10-21,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-21,Email,mobile,(not set),299,217,4,574.73
+2026-10-21,Email,desktop,(not set),249,204,10,1766.41
+2026-10-21,Email,tablet,(not set),11,8,2,296.83
+2026-10-21,Referral,mobile,(not set),199,115,4,598.81
+2026-10-21,Referral,desktop,(not set),146,104,4,700.56
+2026-10-21,Referral,tablet,(not set),7,4,0,0.00
+2026-10-21,Organic Social,mobile,(not set),324,162,2,349.91
+2026-10-21,Organic Social,desktop,(not set),127,75,2,307.07
+2026-10-21,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1669,950,28,4212.35
+2026-10-22,Organic Search,desktop,(not set),1013,705,31,5826.82
+2026-10-22,Organic Search,tablet,(not set),52,33,2,438.51
+2026-10-22,Direct,mobile,(not set),1247,815,29,5267.49
+2026-10-22,Direct,desktop,(not set),687,482,37,6564.58
+2026-10-22,Direct,tablet,(not set),39,24,2,246.78
+2026-10-22,Paid Search,mobile,NaturaBeauty_Brand_Search,282,161,7,1404.11
+2026-10-22,Paid Search,desktop,NaturaBeauty_Brand_Search,147,105,14,2389.11
+2026-10-22,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-10-22,Paid Search,mobile,Search_Ingrijire_Generic,565,345,7,993.60
+2026-10-22,Paid Search,desktop,Search_Ingrijire_Generic,321,216,9,1671.53
+2026-10-22,Paid Search,tablet,Search_Ingrijire_Generic,15,9,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Ingrijire,413,211,0,0.00
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Ingrijire,161,94,2,285.30
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Retargeting_Ingrijire,278,134,1,219.49
+2026-10-22,Paid Social,desktop,Meta_Retargeting_Ingrijire,111,61,2,347.65
+2026-10-22,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-22,Email,mobile,(not set),266,185,10,1334.51
+2026-10-22,Email,desktop,(not set),217,170,5,965.14
+2026-10-22,Email,tablet,(not set),11,8,0,0.00
+2026-10-22,Referral,mobile,(not set),210,123,3,622.83
+2026-10-22,Referral,desktop,(not set),154,109,6,1009.94
+2026-10-22,Referral,tablet,(not set),7,4,0,0.00
+2026-10-22,Organic Social,mobile,(not set),299,156,2,299.35
+2026-10-22,Organic Social,desktop,(not set),118,68,2,272.50
+2026-10-22,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1520,885,29,4125.40
+2026-10-23,Organic Search,desktop,(not set),960,651,37,6769.92
+2026-10-23,Organic Search,tablet,(not set),52,31,0,0.00
+2026-10-23,Direct,mobile,(not set),1008,648,28,4235.22
+2026-10-23,Direct,desktop,(not set),644,445,35,6291.22
+2026-10-23,Direct,tablet,(not set),35,22,1,131.33
+2026-10-23,Paid Search,mobile,NaturaBeauty_Brand_Search,249,148,7,1121.17
+2026-10-23,Paid Search,desktop,NaturaBeauty_Brand_Search,149,96,14,2557.86
+2026-10-23,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,146.84
+2026-10-23,Paid Search,mobile,Search_Ingrijire_Generic,464,274,8,1059.80
+2026-10-23,Paid Search,desktop,Search_Ingrijire_Generic,284,186,6,1289.97
+2026-10-23,Paid Search,tablet,Search_Ingrijire_Generic,17,10,1,128.75
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Ingrijire,378,186,3,477.30
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Ingrijire,159,88,4,636.79
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Retargeting_Ingrijire,243,112,7,928.42
+2026-10-23,Paid Social,desktop,Meta_Retargeting_Ingrijire,87,49,1,233.07
+2026-10-23,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-23,Email,mobile,(not set),290,203,9,1441.10
+2026-10-23,Email,desktop,(not set),203,165,11,2166.72
+2026-10-23,Email,tablet,(not set),12,9,1,215.18
+2026-10-23,Referral,mobile,(not set),229,142,4,781.34
+2026-10-23,Referral,desktop,(not set),138,98,4,735.36
+2026-10-23,Referral,tablet,(not set),7,4,0,0.00
+2026-10-23,Organic Social,mobile,(not set),368,178,5,586.86
+2026-10-23,Organic Social,desktop,(not set),115,71,0,0.00
+2026-10-23,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1501,867,23,3702.68
+2026-10-24,Organic Search,desktop,(not set),811,551,31,5380.66
+2026-10-24,Organic Search,tablet,(not set),50,29,0,0.00
+2026-10-24,Direct,mobile,(not set),920,581,21,3094.61
+2026-10-24,Direct,desktop,(not set),553,401,24,4551.03
+2026-10-24,Direct,tablet,(not set),29,18,1,131.62
+2026-10-24,Paid Search,mobile,NaturaBeauty_Brand_Search,243,135,11,1838.78
+2026-10-24,Paid Search,desktop,NaturaBeauty_Brand_Search,126,87,11,2355.04
+2026-10-24,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,127.65
+2026-10-24,Paid Search,mobile,Search_Ingrijire_Generic,522,311,9,1211.47
+2026-10-24,Paid Search,desktop,Search_Ingrijire_Generic,240,167,9,1549.42
+2026-10-24,Paid Search,tablet,Search_Ingrijire_Generic,14,8,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Ingrijire,398,190,4,593.21
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Ingrijire,147,78,2,311.86
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Retargeting_Ingrijire,241,119,3,384.14
+2026-10-24,Paid Social,desktop,Meta_Retargeting_Ingrijire,96,55,2,341.25
+2026-10-24,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-24,Email,mobile,(not set),267,200,3,502.88
+2026-10-24,Email,desktop,(not set),191,156,6,1156.55
+2026-10-24,Email,tablet,(not set),9,6,1,167.41
+2026-10-24,Referral,mobile,(not set),207,128,3,454.90
+2026-10-24,Referral,desktop,(not set),122,86,3,447.19
+2026-10-24,Referral,tablet,(not set),7,4,1,122.94
+2026-10-24,Organic Social,mobile,(not set),306,157,1,113.48
+2026-10-24,Organic Social,desktop,(not set),101,59,3,401.06
+2026-10-24,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1882,1137,36,5718.55
+2026-10-25,Organic Search,desktop,(not set),1041,687,43,7632.01
+2026-10-25,Organic Search,tablet,(not set),58,35,3,634.81
+2026-10-25,Direct,mobile,(not set),1251,758,39,6542.74
+2026-10-25,Direct,desktop,(not set),836,617,43,8623.39
+2026-10-25,Direct,tablet,(not set),40,26,3,580.45
+2026-10-25,Paid Search,mobile,NaturaBeauty_Brand_Search,333,188,7,1238.20
+2026-10-25,Paid Search,desktop,NaturaBeauty_Brand_Search,186,123,8,1387.95
+2026-10-25,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-10-25,Paid Search,mobile,Search_Ingrijire_Generic,528,318,7,1112.70
+2026-10-25,Paid Search,desktop,Search_Ingrijire_Generic,318,228,10,1985.81
+2026-10-25,Paid Search,tablet,Search_Ingrijire_Generic,19,11,1,152.31
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Ingrijire,428,208,1,161.82
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Ingrijire,163,89,3,509.00
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Retargeting_Ingrijire,322,155,9,1696.20
+2026-10-25,Paid Social,desktop,Meta_Retargeting_Ingrijire,116,68,8,1214.78
+2026-10-25,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-10-25,Email,mobile,(not set),309,223,5,938.20
+2026-10-25,Email,desktop,(not set),275,210,20,3911.60
+2026-10-25,Email,tablet,(not set),12,9,2,204.71
+2026-10-25,Referral,mobile,(not set),240,142,2,376.61
+2026-10-25,Referral,desktop,(not set),146,107,3,548.72
+2026-10-25,Referral,tablet,(not set),8,5,0,0.00
+2026-10-25,Organic Social,mobile,(not set),321,165,4,674.20
+2026-10-25,Organic Social,desktop,(not set),129,76,1,220.71
+2026-10-25,Organic Social,tablet,(not set),10,5,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1914,1140,39,6609.87
+2026-10-26,Organic Search,desktop,(not set),1072,755,37,6631.36
+2026-10-26,Organic Search,tablet,(not set),59,35,3,496.57
+2026-10-26,Direct,mobile,(not set),936,601,14,2217.53
+2026-10-26,Direct,desktop,(not set),716,532,24,4289.73
+2026-10-26,Direct,tablet,(not set),36,23,0,0.00
+2026-10-26,Paid Search,mobile,NaturaBeauty_Brand_Search,282,173,13,1854.21
+2026-10-26,Paid Search,desktop,NaturaBeauty_Brand_Search,147,100,17,2754.49
+2026-10-26,Paid Search,tablet,NaturaBeauty_Brand_Search,11,7,0,0.00
+2026-10-26,Paid Search,mobile,Search_Ingrijire_Generic,600,355,8,1452.87
+2026-10-26,Paid Search,desktop,Search_Ingrijire_Generic,268,187,11,1822.46
+2026-10-26,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Ingrijire,477,220,8,952.16
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Ingrijire,142,80,2,276.97
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Retargeting_Ingrijire,309,144,12,1578.25
+2026-10-26,Paid Social,desktop,Meta_Retargeting_Ingrijire,115,68,7,1036.19
+2026-10-26,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-26,Email,mobile,(not set),305,218,12,2066.11
+2026-10-26,Email,desktop,(not set),235,197,13,2557.95
+2026-10-26,Email,tablet,(not set),12,8,1,306.93
+2026-10-26,Referral,mobile,(not set),227,138,6,973.40
+2026-10-26,Referral,desktop,(not set),161,109,8,1354.25
+2026-10-26,Referral,tablet,(not set),8,5,0,0.00
+2026-10-26,Organic Social,mobile,(not set),340,170,2,237.71
+2026-10-26,Organic Social,desktop,(not set),133,75,2,311.41
+2026-10-26,Organic Social,tablet,(not set),9,5,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1730,1001,34,4977.36
+2026-10-27,Organic Search,desktop,(not set),946,647,33,5723.00
+2026-10-27,Organic Search,tablet,(not set),55,33,0,0.00
+2026-10-27,Direct,mobile,(not set),1099,702,33,5643.05
+2026-10-27,Direct,desktop,(not set),620,431,31,5603.39
+2026-10-27,Direct,tablet,(not set),38,25,1,160.23
+2026-10-27,Paid Search,mobile,NaturaBeauty_Brand_Search,299,174,8,1179.28
+2026-10-27,Paid Search,desktop,NaturaBeauty_Brand_Search,156,107,7,1326.57
+2026-10-27,Paid Search,tablet,NaturaBeauty_Brand_Search,9,6,0,0.00
+2026-10-27,Paid Search,mobile,Search_Ingrijire_Generic,489,277,6,973.28
+2026-10-27,Paid Search,desktop,Search_Ingrijire_Generic,306,199,13,2181.07
+2026-10-27,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Ingrijire,464,220,4,636.35
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Ingrijire,167,97,1,152.81
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Retargeting_Ingrijire,272,128,5,874.14
+2026-10-27,Paid Social,desktop,Meta_Retargeting_Ingrijire,85,48,3,388.76
+2026-10-27,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-27,Email,mobile,(not set),273,190,9,1330.22
+2026-10-27,Email,desktop,(not set),213,177,15,2855.83
+2026-10-27,Email,tablet,(not set),12,9,1,201.66
+2026-10-27,Referral,mobile,(not set),197,121,3,475.43
+2026-10-27,Referral,desktop,(not set),153,106,8,1482.57
+2026-10-27,Referral,tablet,(not set),7,4,0,0.00
+2026-10-27,Organic Social,mobile,(not set),303,149,1,215.16
+2026-10-27,Organic Social,desktop,(not set),123,78,3,457.49
+2026-10-27,Organic Social,tablet,(not set),9,4,1,139.08
+2026-10-28,Organic Search,mobile,(not set),1897,1093,28,4088.47
+2026-10-28,Organic Search,desktop,(not set),963,659,36,6804.84
+2026-10-28,Organic Search,tablet,(not set),53,31,1,109.49
+2026-10-28,Direct,mobile,(not set),1182,707,29,4930.89
+2026-10-28,Direct,desktop,(not set),716,518,24,4566.90
+2026-10-28,Direct,tablet,(not set),38,25,0,0.00
+2026-10-28,Paid Search,mobile,NaturaBeauty_Brand_Search,305,179,8,1237.16
+2026-10-28,Paid Search,desktop,NaturaBeauty_Brand_Search,166,108,10,1901.54
+2026-10-28,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,100.97
+2026-10-28,Paid Search,mobile,Search_Ingrijire_Generic,587,355,6,996.59
+2026-10-28,Paid Search,desktop,Search_Ingrijire_Generic,256,162,11,1987.87
+2026-10-28,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Ingrijire,448,215,3,485.29
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Ingrijire,142,81,1,146.83
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Retargeting_Ingrijire,270,131,7,1050.02
+2026-10-28,Paid Social,desktop,Meta_Retargeting_Ingrijire,116,65,2,399.60
+2026-10-28,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-28,Email,mobile,(not set),317,225,10,1578.23
+2026-10-28,Email,desktop,(not set),230,193,14,2456.85
+2026-10-28,Email,tablet,(not set),12,9,0,0.00
+2026-10-28,Referral,mobile,(not set),185,108,3,549.85
+2026-10-28,Referral,desktop,(not set),144,100,6,1209.33
+2026-10-28,Referral,tablet,(not set),7,4,0,0.00
+2026-10-28,Organic Social,mobile,(not set),340,173,4,814.56
+2026-10-28,Organic Social,desktop,(not set),132,79,0,0.00
+2026-10-28,Organic Social,tablet,(not set),10,5,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1733,986,39,6104.01
+2026-10-29,Organic Search,desktop,(not set),921,591,36,6759.41
+2026-10-29,Organic Search,tablet,(not set),51,30,1,97.24
+2026-10-29,Direct,mobile,(not set),1048,630,15,2358.56
+2026-10-29,Direct,desktop,(not set),589,416,22,4312.78
+2026-10-29,Direct,tablet,(not set),35,22,0,0.00
+2026-10-29,Paid Search,mobile,NaturaBeauty_Brand_Search,300,185,10,1592.95
+2026-10-29,Paid Search,desktop,NaturaBeauty_Brand_Search,163,114,22,4031.52
+2026-10-29,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-10-29,Paid Search,mobile,Search_Ingrijire_Generic,479,286,5,1037.21
+2026-10-29,Paid Search,desktop,Search_Ingrijire_Generic,255,176,5,861.45
+2026-10-29,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Ingrijire,392,190,2,227.59
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Ingrijire,186,103,8,1385.10
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,1,128.34
+2026-10-29,Paid Social,mobile,Meta_Retargeting_Ingrijire,259,118,6,932.21
+2026-10-29,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,54,2,271.83
+2026-10-29,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,1,206.78
+2026-10-29,Email,mobile,(not set),281,196,11,1910.78
+2026-10-29,Email,desktop,(not set),241,199,14,2509.50
+2026-10-29,Email,tablet,(not set),11,8,0,0.00
+2026-10-29,Referral,mobile,(not set),212,128,6,869.03
+2026-10-29,Referral,desktop,(not set),127,85,6,1165.13
+2026-10-29,Referral,tablet,(not set),7,4,0,0.00
+2026-10-29,Organic Social,mobile,(not set),298,150,3,458.30
+2026-10-29,Organic Social,desktop,(not set),110,61,0,0.00
+2026-10-29,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1716,1047,32,5342.69
+2026-10-30,Organic Search,desktop,(not set),834,566,25,4698.09
+2026-10-30,Organic Search,tablet,(not set),47,29,4,513.66
+2026-10-30,Direct,mobile,(not set),981,602,26,3932.42
+2026-10-30,Direct,desktop,(not set),590,406,25,4080.20
+2026-10-30,Direct,tablet,(not set),30,19,0,0.00
+2026-10-30,Paid Search,mobile,NaturaBeauty_Brand_Search,263,154,7,1287.59
+2026-10-30,Paid Search,desktop,NaturaBeauty_Brand_Search,145,99,8,1794.39
+2026-10-30,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,290.47
+2026-10-30,Paid Search,mobile,Search_Ingrijire_Generic,512,315,7,948.44
+2026-10-30,Paid Search,desktop,Search_Ingrijire_Generic,298,206,7,1161.41
+2026-10-30,Paid Search,tablet,Search_Ingrijire_Generic,16,9,1,143.08
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Ingrijire,420,201,5,768.58
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Ingrijire,152,84,0,0.00
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Retargeting_Ingrijire,269,124,7,1079.03
+2026-10-30,Paid Social,desktop,Meta_Retargeting_Ingrijire,92,53,5,869.84
+2026-10-30,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-30,Email,mobile,(not set),297,208,12,2018.47
+2026-10-30,Email,desktop,(not set),231,198,12,2440.80
+2026-10-30,Email,tablet,(not set),8,6,0,0.00
+2026-10-30,Referral,mobile,(not set),204,127,2,353.62
+2026-10-30,Referral,desktop,(not set),143,106,6,920.27
+2026-10-30,Referral,tablet,(not set),7,4,1,135.12
+2026-10-30,Organic Social,mobile,(not set),324,172,2,311.70
+2026-10-30,Organic Social,desktop,(not set),132,80,0,0.00
+2026-10-30,Organic Social,tablet,(not set),10,5,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1236,687,26,4288.12
+2026-10-31,Organic Search,desktop,(not set),811,565,25,4535.43
+2026-10-31,Organic Search,tablet,(not set),40,24,2,315.68
+2026-10-31,Direct,mobile,(not set),1012,629,31,5023.97
+2026-10-31,Direct,desktop,(not set),634,426,16,3501.61
+2026-10-31,Direct,tablet,(not set),32,21,2,317.39
+2026-10-31,Paid Search,mobile,NaturaBeauty_Brand_Search,241,141,10,1853.28
+2026-10-31,Paid Search,desktop,NaturaBeauty_Brand_Search,147,105,12,2231.76
+2026-10-31,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,158.74
+2026-10-31,Paid Search,mobile,Search_Ingrijire_Generic,448,262,10,1680.61
+2026-10-31,Paid Search,desktop,Search_Ingrijire_Generic,270,179,13,2284.84
+2026-10-31,Paid Search,tablet,Search_Ingrijire_Generic,15,9,1,226.49
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Ingrijire,393,197,5,678.90
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Ingrijire,153,85,1,220.92
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Retargeting_Ingrijire,215,102,1,96.10
+2026-10-31,Paid Social,desktop,Meta_Retargeting_Ingrijire,96,54,1,137.03
+2026-10-31,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-10-31,Email,mobile,(not set),290,209,10,1312.04
+2026-10-31,Email,desktop,(not set),183,146,4,832.58
+2026-10-31,Email,tablet,(not set),9,6,0,0.00
+2026-10-31,Referral,mobile,(not set),178,107,3,418.45
+2026-10-31,Referral,desktop,(not set),124,80,5,987.62
+2026-10-31,Referral,tablet,(not set),7,4,0,0.00
+2026-10-31,Organic Social,mobile,(not set),324,163,4,504.17
+2026-10-31,Organic Social,desktop,(not set),119,72,1,150.97
+2026-10-31,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1757,1093,33,5406.20
+2026-11-01,Organic Search,desktop,(not set),887,623,35,6379.76
+2026-11-01,Organic Search,tablet,(not set),63,36,2,537.87
+2026-11-01,Direct,mobile,(not set),1050,640,28,4440.58
+2026-11-01,Direct,desktop,(not set),699,520,25,4536.16
+2026-11-01,Direct,tablet,(not set),38,24,2,337.82
+2026-11-01,Paid Search,mobile,NaturaBeauty_Brand_Search,352,208,9,1276.78
+2026-11-01,Paid Search,desktop,NaturaBeauty_Brand_Search,153,104,9,1487.36
+2026-11-01,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-01,Paid Search,mobile,Search_Ingrijire_Generic,527,305,12,1733.04
+2026-11-01,Paid Search,desktop,Search_Ingrijire_Generic,327,233,6,1136.74
+2026-11-01,Paid Search,tablet,Search_Ingrijire_Generic,18,11,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Ingrijire,454,207,2,276.71
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Ingrijire,180,104,2,446.60
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Ingrijire,13,6,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Retargeting_Ingrijire,338,165,16,2479.67
+2026-11-01,Paid Social,desktop,Meta_Retargeting_Ingrijire,117,65,6,935.81
+2026-11-01,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,1,215.22
+2026-11-01,Email,mobile,(not set),294,205,7,1420.14
+2026-11-01,Email,desktop,(not set),230,186,12,2464.57
+2026-11-01,Email,tablet,(not set),12,9,0,0.00
+2026-11-01,Referral,mobile,(not set),232,134,3,477.54
+2026-11-01,Referral,desktop,(not set),149,97,7,1360.67
+2026-11-01,Referral,tablet,(not set),8,5,0,0.00
+2026-11-01,Organic Social,mobile,(not set),365,179,4,416.85
+2026-11-01,Organic Social,desktop,(not set),132,79,0,0.00
+2026-11-01,Organic Social,tablet,(not set),10,5,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1529,891,26,4240.15
+2026-11-02,Organic Search,desktop,(not set),819,570,37,6594.42
+2026-11-02,Organic Search,tablet,(not set),54,32,1,137.70
+2026-11-02,Direct,mobile,(not set),1132,665,18,3156.07
+2026-11-02,Direct,desktop,(not set),665,470,25,4687.77
+2026-11-02,Direct,tablet,(not set),36,22,0,0.00
+2026-11-02,Paid Search,mobile,NaturaBeauty_Brand_Search,298,178,17,2569.84
+2026-11-02,Paid Search,desktop,NaturaBeauty_Brand_Search,143,98,15,2524.14
+2026-11-02,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-02,Paid Search,mobile,Search_Ingrijire_Generic,550,320,9,1295.61
+2026-11-02,Paid Search,desktop,Search_Ingrijire_Generic,311,207,10,2030.76
+2026-11-02,Paid Search,tablet,Search_Ingrijire_Generic,19,11,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Ingrijire,419,192,0,0.00
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Ingrijire,152,85,2,396.63
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Retargeting_Ingrijire,261,128,13,1922.36
+2026-11-02,Paid Social,desktop,Meta_Retargeting_Ingrijire,104,58,10,1342.33
+2026-11-02,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-02,Email,mobile,(not set),306,216,8,1254.83
+2026-11-02,Email,desktop,(not set),231,178,12,1950.70
+2026-11-02,Email,tablet,(not set),9,6,0,0.00
+2026-11-02,Referral,mobile,(not set),196,113,2,367.33
+2026-11-02,Referral,desktop,(not set),145,105,5,1109.97
+2026-11-02,Referral,tablet,(not set),7,4,0,0.00
+2026-11-02,Organic Social,mobile,(not set),375,187,4,747.21
+2026-11-02,Organic Social,desktop,(not set),139,79,2,295.68
+2026-11-02,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1781,1128,37,5973.49
+2026-11-03,Organic Search,desktop,(not set),847,597,28,4597.70
+2026-11-03,Organic Search,tablet,(not set),51,32,4,571.82
+2026-11-03,Direct,mobile,(not set),949,606,16,2532.41
+2026-11-03,Direct,desktop,(not set),650,485,30,5678.16
+2026-11-03,Direct,tablet,(not set),29,19,1,122.85
+2026-11-03,Paid Search,mobile,NaturaBeauty_Brand_Search,293,175,8,1497.95
+2026-11-03,Paid Search,desktop,NaturaBeauty_Brand_Search,130,90,14,2543.16
+2026-11-03,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-03,Paid Search,mobile,Search_Ingrijire_Generic,510,295,10,1259.49
+2026-11-03,Paid Search,desktop,Search_Ingrijire_Generic,290,197,10,1600.61
+2026-11-03,Paid Search,tablet,Search_Ingrijire_Generic,19,12,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Ingrijire,433,208,0,0.00
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Ingrijire,152,86,2,316.78
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Retargeting_Ingrijire,261,122,11,1862.53
+2026-11-03,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,61,9,1402.80
+2026-11-03,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-03,Email,mobile,(not set),295,207,7,1162.76
+2026-11-03,Email,desktop,(not set),198,165,11,2726.01
+2026-11-03,Email,tablet,(not set),10,7,0,0.00
+2026-11-03,Referral,mobile,(not set),213,129,4,777.59
+2026-11-03,Referral,desktop,(not set),152,103,6,1224.40
+2026-11-03,Referral,tablet,(not set),8,5,0,0.00
+2026-11-03,Organic Social,mobile,(not set),302,150,2,233.81
+2026-11-03,Organic Social,desktop,(not set),141,85,1,145.52
+2026-11-03,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1541,922,27,3958.05
+2026-11-04,Organic Search,desktop,(not set),858,587,29,5409.51
+2026-11-04,Organic Search,tablet,(not set),53,34,0,0.00
+2026-11-04,Direct,mobile,(not set),1004,635,21,3613.87
+2026-11-04,Direct,desktop,(not set),607,442,30,5230.57
+2026-11-04,Direct,tablet,(not set),34,21,0,0.00
+2026-11-04,Paid Search,mobile,NaturaBeauty_Brand_Search,325,182,13,1940.53
+2026-11-04,Paid Search,desktop,NaturaBeauty_Brand_Search,165,113,13,2529.29
+2026-11-04,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,138.68
+2026-11-04,Paid Search,mobile,Search_Ingrijire_Generic,542,303,3,555.81
+2026-11-04,Paid Search,desktop,Search_Ingrijire_Generic,304,209,10,1877.88
+2026-11-04,Paid Search,tablet,Search_Ingrijire_Generic,18,10,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Ingrijire,422,199,0,0.00
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Ingrijire,168,95,1,175.23
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Retargeting_Ingrijire,291,137,9,1298.99
+2026-11-04,Paid Social,desktop,Meta_Retargeting_Ingrijire,103,53,6,935.53
+2026-11-04,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-04,Email,mobile,(not set),270,179,8,1317.29
+2026-11-04,Email,desktop,(not set),219,176,11,1998.14
+2026-11-04,Email,tablet,(not set),11,8,0,0.00
+2026-11-04,Referral,mobile,(not set),216,131,6,812.64
+2026-11-04,Referral,desktop,(not set),138,98,12,2117.53
+2026-11-04,Referral,tablet,(not set),8,5,0,0.00
+2026-11-04,Organic Social,mobile,(not set),344,167,3,376.67
+2026-11-04,Organic Social,desktop,(not set),141,82,3,500.94
+2026-11-04,Organic Social,tablet,(not set),9,4,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1593,951,31,5032.32
+2026-11-05,Organic Search,desktop,(not set),861,584,49,8872.53
+2026-11-05,Organic Search,tablet,(not set),47,27,4,690.02
+2026-11-05,Direct,mobile,(not set),1075,704,21,3120.33
+2026-11-05,Direct,desktop,(not set),614,443,24,4435.14
+2026-11-05,Direct,tablet,(not set),34,21,1,146.12
+2026-11-05,Paid Search,mobile,NaturaBeauty_Brand_Search,294,178,17,2769.46
+2026-11-05,Paid Search,desktop,NaturaBeauty_Brand_Search,163,107,11,1866.35
+2026-11-05,Paid Search,tablet,NaturaBeauty_Brand_Search,9,6,1,191.91
+2026-11-05,Paid Search,mobile,Search_Ingrijire_Generic,493,278,7,1054.99
+2026-11-05,Paid Search,desktop,Search_Ingrijire_Generic,305,204,16,2799.40
+2026-11-05,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Ingrijire,404,189,3,498.29
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Ingrijire,151,81,3,533.40
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Retargeting_Ingrijire,257,125,19,2481.36
+2026-11-05,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,55,14,2223.49
+2026-11-05,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-05,Email,mobile,(not set),292,212,8,1534.48
+2026-11-05,Email,desktop,(not set),223,186,14,3107.90
+2026-11-05,Email,tablet,(not set),10,7,0,0.00
+2026-11-05,Referral,mobile,(not set),194,119,2,239.39
+2026-11-05,Referral,desktop,(not set),146,102,4,540.98
+2026-11-05,Referral,tablet,(not set),6,4,0,0.00
+2026-11-05,Organic Social,mobile,(not set),365,193,0,0.00
+2026-11-05,Organic Social,desktop,(not set),151,90,1,297.11
+2026-11-05,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1542,917,16,2305.67
+2026-11-06,Organic Search,desktop,(not set),769,539,25,4578.84
+2026-11-06,Organic Search,tablet,(not set),48,30,1,105.38
+2026-11-06,Direct,mobile,(not set),970,619,33,5351.25
+2026-11-06,Direct,desktop,(not set),556,415,31,5452.88
+2026-11-06,Direct,tablet,(not set),38,24,1,234.51
+2026-11-06,Paid Search,mobile,NaturaBeauty_Brand_Search,267,151,10,1790.95
+2026-11-06,Paid Search,desktop,NaturaBeauty_Brand_Search,149,95,9,1494.23
+2026-11-06,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-06,Paid Search,mobile,Search_Ingrijire_Generic,505,303,6,858.11
+2026-11-06,Paid Search,desktop,Search_Ingrijire_Generic,263,180,12,2013.38
+2026-11-06,Paid Search,tablet,Search_Ingrijire_Generic,18,11,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Ingrijire,411,208,2,201.96
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Ingrijire,149,83,0,0.00
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Retargeting_Ingrijire,250,119,14,1765.24
+2026-11-06,Paid Social,desktop,Meta_Retargeting_Ingrijire,97,55,9,1525.80
+2026-11-06,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-06,Email,mobile,(not set),280,196,5,732.05
+2026-11-06,Email,desktop,(not set),197,159,11,2160.11
+2026-11-06,Email,tablet,(not set),10,8,0,0.00
+2026-11-06,Referral,mobile,(not set),229,138,5,710.98
+2026-11-06,Referral,desktop,(not set),132,92,5,950.15
+2026-11-06,Referral,tablet,(not set),7,4,0,0.00
+2026-11-06,Organic Social,mobile,(not set),339,169,2,224.83
+2026-11-06,Organic Social,desktop,(not set),121,70,1,176.56
+2026-11-06,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1490,870,34,5282.25
+2026-11-07,Organic Search,desktop,(not set),796,566,36,6239.79
+2026-11-07,Organic Search,tablet,(not set),46,27,0,0.00
+2026-11-07,Direct,mobile,(not set),985,632,23,3879.03
+2026-11-07,Direct,desktop,(not set),580,408,25,4234.24
+2026-11-07,Direct,tablet,(not set),33,20,1,125.78
+2026-11-07,Paid Search,mobile,NaturaBeauty_Brand_Search,237,138,16,2440.07
+2026-11-07,Paid Search,desktop,NaturaBeauty_Brand_Search,159,109,16,2908.59
+2026-11-07,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-11-07,Paid Search,mobile,Search_Ingrijire_Generic,476,265,9,1472.00
+2026-11-07,Paid Search,desktop,Search_Ingrijire_Generic,257,174,15,2875.56
+2026-11-07,Paid Search,tablet,Search_Ingrijire_Generic,15,9,1,100.33
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Ingrijire,380,181,4,541.40
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Ingrijire,142,73,2,324.69
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Ingrijire,9,4,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Retargeting_Ingrijire,244,115,10,1625.05
+2026-11-07,Paid Social,desktop,Meta_Retargeting_Ingrijire,108,63,10,1592.44
+2026-11-07,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-07,Email,mobile,(not set),256,186,7,1054.42
+2026-11-07,Email,desktop,(not set),199,163,8,1541.84
+2026-11-07,Email,tablet,(not set),9,7,1,146.85
+2026-11-07,Referral,mobile,(not set),190,108,4,758.96
+2026-11-07,Referral,desktop,(not set),113,76,6,1362.99
+2026-11-07,Referral,tablet,(not set),6,3,0,0.00
+2026-11-07,Organic Social,mobile,(not set),314,163,1,134.27
+2026-11-07,Organic Social,desktop,(not set),104,62,4,551.82
+2026-11-07,Organic Social,tablet,(not set),9,4,1,100.29
+2026-11-08,Organic Search,mobile,(not set),1766,998,29,4231.35
+2026-11-08,Organic Search,desktop,(not set),1037,744,38,6419.18
+2026-11-08,Organic Search,tablet,(not set),53,32,0,0.00
+2026-11-08,Direct,mobile,(not set),1092,677,26,4132.56
+2026-11-08,Direct,desktop,(not set),651,463,35,6580.83
+2026-11-08,Direct,tablet,(not set),38,24,1,168.32
+2026-11-08,Paid Search,mobile,NaturaBeauty_Brand_Search,327,201,6,752.77
+2026-11-08,Paid Search,desktop,NaturaBeauty_Brand_Search,184,123,14,2553.75
+2026-11-08,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-08,Paid Search,mobile,Search_Ingrijire_Generic,669,406,9,1269.09
+2026-11-08,Paid Search,desktop,Search_Ingrijire_Generic,308,214,14,2341.97
+2026-11-08,Paid Search,tablet,Search_Ingrijire_Generic,23,14,1,184.98
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Ingrijire,434,205,1,101.43
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Ingrijire,206,117,2,396.90
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Retargeting_Ingrijire,286,133,12,1859.66
+2026-11-08,Paid Social,desktop,Meta_Retargeting_Ingrijire,108,61,7,1141.79
+2026-11-08,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,1,167.57
+2026-11-08,Email,mobile,(not set),312,225,6,1110.30
+2026-11-08,Email,desktop,(not set),246,204,11,1677.88
+2026-11-08,Email,tablet,(not set),11,8,0,0.00
+2026-11-08,Referral,mobile,(not set),208,127,1,187.03
+2026-11-08,Referral,desktop,(not set),158,109,11,1989.78
+2026-11-08,Referral,tablet,(not set),9,5,0,0.00
+2026-11-08,Organic Social,mobile,(not set),407,205,2,221.11
+2026-11-08,Organic Social,desktop,(not set),140,82,2,295.78
+2026-11-08,Organic Social,tablet,(not set),10,5,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1518,897,30,4703.22
+2026-11-09,Organic Search,desktop,(not set),899,635,34,5489.35
+2026-11-09,Organic Search,tablet,(not set),54,32,1,170.82
+2026-11-09,Direct,mobile,(not set),1156,728,31,4950.31
+2026-11-09,Direct,desktop,(not set),601,461,31,5467.21
+2026-11-09,Direct,tablet,(not set),37,23,0,0.00
+2026-11-09,Paid Search,mobile,NaturaBeauty_Brand_Search,325,180,8,1383.85
+2026-11-09,Paid Search,desktop,NaturaBeauty_Brand_Search,186,127,21,3781.47
+2026-11-09,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Ingrijire_Generic,546,318,6,1049.28
+2026-11-09,Paid Search,desktop,Search_Ingrijire_Generic,295,208,8,1270.36
+2026-11-09,Paid Search,tablet,Search_Ingrijire_Generic,18,10,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Ingrijire,396,188,2,274.33
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Ingrijire,163,91,2,306.08
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Retargeting_Ingrijire,292,131,15,2453.31
+2026-11-09,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,62,8,1322.98
+2026-11-09,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-09,Email,mobile,(not set),303,213,11,1763.43
+2026-11-09,Email,desktop,(not set),249,203,10,1859.18
+2026-11-09,Email,tablet,(not set),11,8,2,272.34
+2026-11-09,Referral,mobile,(not set),214,131,8,1167.16
+2026-11-09,Referral,desktop,(not set),139,98,7,1312.23
+2026-11-09,Referral,tablet,(not set),6,3,0,0.00
+2026-11-09,Organic Social,mobile,(not set),359,180,2,278.25
+2026-11-09,Organic Social,desktop,(not set),152,92,1,117.36
+2026-11-09,Organic Social,tablet,(not set),9,4,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1682,1045,23,3834.61
+2026-11-10,Organic Search,desktop,(not set),929,623,27,5034.08
+2026-11-10,Organic Search,tablet,(not set),51,30,0,0.00
+2026-11-10,Direct,mobile,(not set),983,587,27,4184.34
+2026-11-10,Direct,desktop,(not set),669,485,25,4553.24
+2026-11-10,Direct,tablet,(not set),33,21,0,0.00
+2026-11-10,Paid Search,mobile,NaturaBeauty_Brand_Search,277,161,8,1195.52
+2026-11-10,Paid Search,desktop,NaturaBeauty_Brand_Search,158,100,13,2306.14
+2026-11-10,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,77.14
+2026-11-10,Paid Search,mobile,Search_Ingrijire_Generic,494,274,10,1450.89
+2026-11-10,Paid Search,desktop,Search_Ingrijire_Generic,294,202,8,1378.61
+2026-11-10,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Ingrijire,407,191,1,183.09
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Ingrijire,164,89,2,271.93
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Retargeting_Ingrijire,274,131,7,901.75
+2026-11-10,Paid Social,desktop,Meta_Retargeting_Ingrijire,108,63,7,1180.12
+2026-11-10,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,4,0,0.00
+2026-11-10,Email,mobile,(not set),295,212,8,1459.43
+2026-11-10,Email,desktop,(not set),198,162,9,1903.37
+2026-11-10,Email,tablet,(not set),11,8,0,0.00
+2026-11-10,Referral,mobile,(not set),186,116,6,941.43
+2026-11-10,Referral,desktop,(not set),154,107,8,1421.97
+2026-11-10,Referral,tablet,(not set),7,4,0,0.00
+2026-11-10,Organic Social,mobile,(not set),367,186,5,771.69
+2026-11-10,Organic Social,desktop,(not set),129,74,1,215.39
+2026-11-10,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1468,879,17,2652.19
+2026-11-11,Organic Search,desktop,(not set),977,682,34,6222.06
+2026-11-11,Organic Search,tablet,(not set),57,33,2,363.84
+2026-11-11,Direct,mobile,(not set),1047,650,20,3287.46
+2026-11-11,Direct,desktop,(not set),700,510,31,5845.86
+2026-11-11,Direct,tablet,(not set),38,23,0,0.00
+2026-11-11,Paid Search,mobile,NaturaBeauty_Brand_Search,317,176,14,2364.06
+2026-11-11,Paid Search,desktop,NaturaBeauty_Brand_Search,184,130,18,3642.65
+2026-11-11,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-11,Paid Search,mobile,Search_Ingrijire_Generic,526,304,4,726.12
+2026-11-11,Paid Search,desktop,Search_Ingrijire_Generic,275,190,3,454.40
+2026-11-11,Paid Search,tablet,Search_Ingrijire_Generic,15,9,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Ingrijire,423,202,0,0.00
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Ingrijire,159,90,2,268.25
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Retargeting_Ingrijire,272,127,16,2414.09
+2026-11-11,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,56,4,732.01
+2026-11-11,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-11,Email,mobile,(not set),341,242,10,2113.30
+2026-11-11,Email,desktop,(not set),246,194,10,1711.78
+2026-11-11,Email,tablet,(not set),11,8,0,0.00
+2026-11-11,Referral,mobile,(not set),216,127,9,1353.58
+2026-11-11,Referral,desktop,(not set),132,99,6,1105.11
+2026-11-11,Referral,tablet,(not set),8,5,0,0.00
+2026-11-11,Organic Social,mobile,(not set),366,188,3,425.16
+2026-11-11,Organic Social,desktop,(not set),139,85,4,647.52
+2026-11-11,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1479,870,34,4725.78
+2026-11-12,Organic Search,desktop,(not set),842,587,34,6275.33
+2026-11-12,Organic Search,tablet,(not set),56,33,0,0.00
+2026-11-12,Direct,mobile,(not set),1067,645,28,4810.42
+2026-11-12,Direct,desktop,(not set),538,393,26,4963.79
+2026-11-12,Direct,tablet,(not set),34,22,1,224.71
+2026-11-12,Paid Search,mobile,NaturaBeauty_Brand_Search,270,156,8,1422.98
+2026-11-12,Paid Search,desktop,NaturaBeauty_Brand_Search,156,107,15,3058.39
+2026-11-12,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-11-12,Paid Search,mobile,Search_Ingrijire_Generic,525,306,10,1439.84
+2026-11-12,Paid Search,desktop,Search_Ingrijire_Generic,293,202,16,2968.39
+2026-11-12,Paid Search,tablet,Search_Ingrijire_Generic,19,11,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Ingrijire,410,192,3,447.00
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Ingrijire,161,89,1,154.79
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Retargeting_Ingrijire,245,123,6,731.71
+2026-11-12,Paid Social,desktop,Meta_Retargeting_Ingrijire,111,62,9,1492.46
+2026-11-12,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-12,Email,mobile,(not set),322,226,8,1192.71
+2026-11-12,Email,desktop,(not set),201,174,9,1763.33
+2026-11-12,Email,tablet,(not set),10,8,0,0.00
+2026-11-12,Referral,mobile,(not set),197,116,5,629.85
+2026-11-12,Referral,desktop,(not set),151,104,5,905.29
+2026-11-12,Referral,tablet,(not set),7,4,0,0.00
+2026-11-12,Organic Social,mobile,(not set),372,180,5,1153.04
+2026-11-12,Organic Social,desktop,(not set),126,75,2,432.30
+2026-11-12,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1327,749,29,4347.86
+2026-11-13,Organic Search,desktop,(not set),870,627,21,3605.36
+2026-11-13,Organic Search,tablet,(not set),52,30,1,153.71
+2026-11-13,Direct,mobile,(not set),1113,697,27,3993.37
+2026-11-13,Direct,desktop,(not set),540,410,19,3935.02
+2026-11-13,Direct,tablet,(not set),40,24,2,358.02
+2026-11-13,Paid Search,mobile,NaturaBeauty_Brand_Search,237,131,8,1032.58
+2026-11-13,Paid Search,desktop,NaturaBeauty_Brand_Search,167,119,8,1372.51
+2026-11-13,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,118.66
+2026-11-13,Paid Search,mobile,Search_Ingrijire_Generic,490,290,10,1413.45
+2026-11-13,Paid Search,desktop,Search_Ingrijire_Generic,303,211,6,1133.98
+2026-11-13,Paid Search,tablet,Search_Ingrijire_Generic,18,10,1,280.60
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Ingrijire,427,205,2,284.11
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Ingrijire,157,84,1,171.18
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Retargeting_Ingrijire,255,126,18,2847.09
+2026-11-13,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,56,9,1521.14
+2026-11-13,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,1,185.53
+2026-11-13,Email,mobile,(not set),271,191,6,1204.06
+2026-11-13,Email,desktop,(not set),217,182,9,1605.98
+2026-11-13,Email,tablet,(not set),10,7,0,0.00
+2026-11-13,Referral,mobile,(not set),194,113,0,0.00
+2026-11-13,Referral,desktop,(not set),127,90,4,818.06
+2026-11-13,Referral,tablet,(not set),7,4,0,0.00
+2026-11-13,Organic Social,mobile,(not set),281,141,0,0.00
+2026-11-13,Organic Social,desktop,(not set),134,80,0,0.00
+2026-11-13,Organic Social,tablet,(not set),8,4,1,186.61
+2026-11-14,Organic Search,mobile,(not set),1362,775,17,2554.73
+2026-11-14,Organic Search,desktop,(not set),913,585,36,6864.61
+2026-11-14,Organic Search,tablet,(not set),42,25,0,0.00
+2026-11-14,Direct,mobile,(not set),982,622,31,5110.53
+2026-11-14,Direct,desktop,(not set),595,442,32,5804.11
+2026-11-14,Direct,tablet,(not set),29,18,1,116.54
+2026-11-14,Paid Search,mobile,NaturaBeauty_Brand_Search,286,168,8,1417.48
+2026-11-14,Paid Search,desktop,NaturaBeauty_Brand_Search,147,96,10,1807.25
+2026-11-14,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,1,186.78
+2026-11-14,Paid Search,mobile,Search_Ingrijire_Generic,476,281,8,1365.60
+2026-11-14,Paid Search,desktop,Search_Ingrijire_Generic,254,177,9,1653.19
+2026-11-14,Paid Search,tablet,Search_Ingrijire_Generic,14,8,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Ingrijire,357,168,1,147.66
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Ingrijire,159,89,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Ingrijire,9,4,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Retargeting_Ingrijire,259,120,11,1405.56
+2026-11-14,Paid Social,desktop,Meta_Retargeting_Ingrijire,100,56,10,1579.26
+2026-11-14,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-11-14,Email,mobile,(not set),248,171,7,1489.80
+2026-11-14,Email,desktop,(not set),192,151,10,1945.81
+2026-11-14,Email,tablet,(not set),10,7,0,0.00
+2026-11-14,Referral,mobile,(not set),192,112,8,1540.85
+2026-11-14,Referral,desktop,(not set),118,81,1,257.80
+2026-11-14,Referral,tablet,(not set),6,3,0,0.00
+2026-11-14,Organic Social,mobile,(not set),352,190,3,507.07
+2026-11-14,Organic Social,desktop,(not set),122,74,1,112.30
+2026-11-14,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-15,Organic Search,mobile,(not set),2121,1240,34,4935.35
+2026-11-15,Organic Search,desktop,(not set),1016,675,33,6120.84
+2026-11-15,Organic Search,tablet,(not set),57,34,2,333.37
+2026-11-15,Direct,mobile,(not set),1073,663,33,5485.93
+2026-11-15,Direct,desktop,(not set),667,487,29,4978.47
+2026-11-15,Direct,tablet,(not set),35,22,1,182.31
+2026-11-15,Paid Search,mobile,NaturaBeauty_Brand_Search,344,198,14,2441.11
+2026-11-15,Paid Search,desktop,NaturaBeauty_Brand_Search,161,111,12,1885.15
+2026-11-15,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-15,Paid Search,mobile,Search_Ingrijire_Generic,579,339,10,1727.67
+2026-11-15,Paid Search,desktop,Search_Ingrijire_Generic,327,231,5,1104.31
+2026-11-15,Paid Search,tablet,Search_Ingrijire_Generic,21,13,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Ingrijire,431,204,4,675.89
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Ingrijire,175,101,2,308.46
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Retargeting_Ingrijire,275,127,15,2335.67
+2026-11-15,Paid Social,desktop,Meta_Retargeting_Ingrijire,116,64,16,2823.32
+2026-11-15,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,1,261.08
+2026-11-15,Email,mobile,(not set),294,204,8,1346.61
+2026-11-15,Email,desktop,(not set),239,202,18,3701.60
+2026-11-15,Email,tablet,(not set),11,8,1,105.47
+2026-11-15,Referral,mobile,(not set),213,124,7,929.23
+2026-11-15,Referral,desktop,(not set),140,99,5,772.48
+2026-11-15,Referral,tablet,(not set),8,5,0,0.00
+2026-11-15,Organic Social,mobile,(not set),404,206,4,508.46
+2026-11-15,Organic Social,desktop,(not set),142,84,2,312.87
+2026-11-15,Organic Social,tablet,(not set),10,5,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1762,1102,21,3008.26
+2026-11-16,Organic Search,desktop,(not set),912,640,37,6638.60
+2026-11-16,Organic Search,tablet,(not set),52,32,1,207.38
+2026-11-16,Direct,mobile,(not set),935,579,9,1157.31
+2026-11-16,Direct,desktop,(not set),676,492,36,6725.21
+2026-11-16,Direct,tablet,(not set),38,24,0,0.00
+2026-11-16,Paid Search,mobile,NaturaBeauty_Brand_Search,293,163,7,1083.05
+2026-11-16,Paid Search,desktop,NaturaBeauty_Brand_Search,156,108,7,1188.46
+2026-11-16,Paid Search,tablet,NaturaBeauty_Brand_Search,11,6,0,0.00
+2026-11-16,Paid Search,mobile,Search_Ingrijire_Generic,598,363,5,1003.76
+2026-11-16,Paid Search,desktop,Search_Ingrijire_Generic,293,196,15,2706.91
+2026-11-16,Paid Search,tablet,Search_Ingrijire_Generic,17,11,1,159.16
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Ingrijire,402,202,0,0.00
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Ingrijire,142,81,1,174.14
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Retargeting_Ingrijire,281,139,4,574.73
+2026-11-16,Paid Social,desktop,Meta_Retargeting_Ingrijire,111,58,8,1139.53
+2026-11-16,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-16,Email,mobile,(not set),299,209,6,1122.08
+2026-11-16,Email,desktop,(not set),224,184,16,3352.16
+2026-11-16,Email,tablet,(not set),13,9,1,106.55
+2026-11-16,Referral,mobile,(not set),228,135,2,354.66
+2026-11-16,Referral,desktop,(not set),120,85,9,1358.50
+2026-11-16,Referral,tablet,(not set),7,4,0,0.00
+2026-11-16,Organic Social,mobile,(not set),319,167,0,0.00
+2026-11-16,Organic Social,desktop,(not set),141,82,2,205.22
+2026-11-16,Organic Social,tablet,(not set),9,4,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1478,867,17,2936.01
+2026-11-17,Organic Search,desktop,(not set),946,636,30,5552.81
+2026-11-17,Organic Search,tablet,(not set),52,31,0,0.00
+2026-11-17,Direct,mobile,(not set),1157,714,9,1485.06
+2026-11-17,Direct,desktop,(not set),612,434,25,4642.00
+2026-11-17,Direct,tablet,(not set),33,19,1,130.67
+2026-11-17,Paid Search,mobile,NaturaBeauty_Brand_Search,280,160,10,1588.39
+2026-11-17,Paid Search,desktop,NaturaBeauty_Brand_Search,153,109,13,2667.73
+2026-11-17,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-17,Paid Search,mobile,Search_Ingrijire_Generic,527,307,3,519.37
+2026-11-17,Paid Search,desktop,Search_Ingrijire_Generic,305,198,11,1623.11
+2026-11-17,Paid Search,tablet,Search_Ingrijire_Generic,17,10,2,596.17
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Ingrijire,369,182,0,0.00
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Ingrijire,154,87,1,161.55
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Retargeting_Ingrijire,261,127,2,354.83
+2026-11-17,Paid Social,desktop,Meta_Retargeting_Ingrijire,107,58,7,1023.94
+2026-11-17,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-17,Email,mobile,(not set),231,163,4,568.84
+2026-11-17,Email,desktop,(not set),215,165,9,1926.14
+2026-11-17,Email,tablet,(not set),11,8,0,0.00
+2026-11-17,Referral,mobile,(not set),210,124,1,136.67
+2026-11-17,Referral,desktop,(not set),130,86,3,556.75
+2026-11-17,Referral,tablet,(not set),7,4,0,0.00
+2026-11-17,Organic Social,mobile,(not set),318,158,0,0.00
+2026-11-17,Organic Social,desktop,(not set),128,78,0,0.00
+2026-11-17,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1712,1045,14,2063.71
+2026-11-18,Organic Search,desktop,(not set),860,599,21,3874.56
+2026-11-18,Organic Search,tablet,(not set),54,33,1,185.77
+2026-11-18,Direct,mobile,(not set),1094,692,16,2402.77
+2026-11-18,Direct,desktop,(not set),638,447,30,5536.06
+2026-11-18,Direct,tablet,(not set),37,23,1,211.22
+2026-11-18,Paid Search,mobile,NaturaBeauty_Brand_Search,306,172,4,611.42
+2026-11-18,Paid Search,desktop,NaturaBeauty_Brand_Search,182,122,14,2634.20
+2026-11-18,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-18,Paid Search,mobile,Search_Ingrijire_Generic,598,351,4,672.69
+2026-11-18,Paid Search,desktop,Search_Ingrijire_Generic,299,211,6,1087.47
+2026-11-18,Paid Search,tablet,Search_Ingrijire_Generic,16,10,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Ingrijire,406,199,1,98.62
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Ingrijire,167,90,2,409.53
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Ingrijire,13,6,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Retargeting_Ingrijire,267,123,2,223.85
+2026-11-18,Paid Social,desktop,Meta_Retargeting_Ingrijire,112,61,7,1229.90
+2026-11-18,Paid Social,tablet,Meta_Retargeting_Ingrijire,9,4,0,0.00
+2026-11-18,Email,mobile,(not set),315,226,1,124.68
+2026-11-18,Email,desktop,(not set),216,176,7,1540.20
+2026-11-18,Email,tablet,(not set),11,8,0,0.00
+2026-11-18,Referral,mobile,(not set),228,142,2,301.84
+2026-11-18,Referral,desktop,(not set),138,96,3,409.92
+2026-11-18,Referral,tablet,(not set),7,4,0,0.00
+2026-11-18,Organic Social,mobile,(not set),373,186,1,179.82
+2026-11-18,Organic Social,desktop,(not set),126,73,2,340.26
+2026-11-18,Organic Social,tablet,(not set),10,5,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1757,1035,20,3349.77
+2026-11-19,Organic Search,desktop,(not set),913,622,25,4379.61
+2026-11-19,Organic Search,tablet,(not set),55,34,2,239.35
+2026-11-19,Direct,mobile,(not set),1074,664,13,2212.02
+2026-11-19,Direct,desktop,(not set),622,449,28,4759.13
+2026-11-19,Direct,tablet,(not set),32,20,3,515.08
+2026-11-19,Paid Search,mobile,NaturaBeauty_Brand_Search,236,136,3,486.47
+2026-11-19,Paid Search,desktop,NaturaBeauty_Brand_Search,146,101,12,2182.41
+2026-11-19,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-19,Paid Search,mobile,Search_Ingrijire_Generic,517,306,6,976.97
+2026-11-19,Paid Search,desktop,Search_Ingrijire_Generic,263,176,6,979.92
+2026-11-19,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Ingrijire,421,201,1,149.51
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Ingrijire,168,92,3,478.58
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Retargeting_Ingrijire,251,125,2,360.99
+2026-11-19,Paid Social,desktop,Meta_Retargeting_Ingrijire,106,59,8,1319.14
+2026-11-19,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,1,163.98
+2026-11-19,Email,mobile,(not set),264,187,4,670.41
+2026-11-19,Email,desktop,(not set),202,163,16,2873.84
+2026-11-19,Email,tablet,(not set),10,7,0,0.00
+2026-11-19,Referral,mobile,(not set),198,120,0,0.00
+2026-11-19,Referral,desktop,(not set),131,91,4,730.60
+2026-11-19,Referral,tablet,(not set),8,5,0,0.00
+2026-11-19,Organic Social,mobile,(not set),330,173,1,201.09
+2026-11-19,Organic Social,desktop,(not set),134,79,1,186.34
+2026-11-19,Organic Social,tablet,(not set),10,5,1,200.98
+2026-11-20,Organic Search,mobile,(not set),1518,861,20,3078.01
+2026-11-20,Organic Search,desktop,(not set),808,569,27,5154.30
+2026-11-20,Organic Search,tablet,(not set),45,25,3,353.60
+2026-11-20,Direct,mobile,(not set),1028,618,10,1819.87
+2026-11-20,Direct,desktop,(not set),652,473,22,4198.46
+2026-11-20,Direct,tablet,(not set),35,23,2,271.00
+2026-11-20,Paid Search,mobile,NaturaBeauty_Brand_Search,276,159,8,1303.94
+2026-11-20,Paid Search,desktop,NaturaBeauty_Brand_Search,130,93,8,1223.72
+2026-11-20,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,131.86
+2026-11-20,Paid Search,mobile,Search_Ingrijire_Generic,516,292,4,629.40
+2026-11-20,Paid Search,desktop,Search_Ingrijire_Generic,291,199,11,1785.19
+2026-11-20,Paid Search,tablet,Search_Ingrijire_Generic,14,8,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Ingrijire,420,198,0,0.00
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Ingrijire,141,80,1,173.66
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Retargeting_Ingrijire,271,128,8,1192.78
+2026-11-20,Paid Social,desktop,Meta_Retargeting_Ingrijire,89,50,5,647.75
+2026-11-20,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-20,Email,mobile,(not set),283,203,3,533.38
+2026-11-20,Email,desktop,(not set),186,155,3,496.77
+2026-11-20,Email,tablet,(not set),11,8,1,191.36
+2026-11-20,Referral,mobile,(not set),188,110,4,694.52
+2026-11-20,Referral,desktop,(not set),137,93,4,728.85
+2026-11-20,Referral,tablet,(not set),7,4,1,227.60
+2026-11-20,Organic Social,mobile,(not set),372,180,4,658.22
+2026-11-20,Organic Social,desktop,(not set),122,69,0,0.00
+2026-11-20,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1448,853,15,2280.20
+2026-11-21,Organic Search,desktop,(not set),821,578,30,5292.66
+2026-11-21,Organic Search,tablet,(not set),45,26,0,0.00
+2026-11-21,Direct,mobile,(not set),1005,612,3,429.31
+2026-11-21,Direct,desktop,(not set),533,380,26,4637.14
+2026-11-21,Direct,tablet,(not set),28,18,2,444.88
+2026-11-21,Paid Search,mobile,NaturaBeauty_Brand_Search,279,158,9,1420.00
+2026-11-21,Paid Search,desktop,NaturaBeauty_Brand_Search,134,95,8,1543.20
+2026-11-21,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-21,Paid Search,mobile,Search_Ingrijire_Generic,516,301,5,858.55
+2026-11-21,Paid Search,desktop,Search_Ingrijire_Generic,244,160,6,1077.56
+2026-11-21,Paid Search,tablet,Search_Ingrijire_Generic,16,10,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Ingrijire,380,174,0,0.00
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Ingrijire,141,77,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Ingrijire,9,4,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Retargeting_Ingrijire,251,121,6,767.59
+2026-11-21,Paid Social,desktop,Meta_Retargeting_Ingrijire,104,59,8,1482.87
+2026-11-21,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-11-21,Email,mobile,(not set),216,151,3,481.05
+2026-11-21,Email,desktop,(not set),188,156,7,1290.26
+2026-11-21,Email,tablet,(not set),9,7,0,0.00
+2026-11-21,Referral,mobile,(not set),195,113,1,132.47
+2026-11-21,Referral,desktop,(not set),133,90,3,473.93
+2026-11-21,Referral,tablet,(not set),6,4,0,0.00
+2026-11-21,Organic Social,mobile,(not set),310,155,2,334.49
+2026-11-21,Organic Social,desktop,(not set),125,72,2,327.46
+2026-11-21,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1751,1056,18,2729.40
+2026-11-22,Organic Search,desktop,(not set),1017,690,39,7047.46
+2026-11-22,Organic Search,tablet,(not set),54,32,0,0.00
+2026-11-22,Direct,mobile,(not set),1133,726,25,3837.50
+2026-11-22,Direct,desktop,(not set),755,553,35,6326.97
+2026-11-22,Direct,tablet,(not set),39,25,0,0.00
+2026-11-22,Paid Search,mobile,NaturaBeauty_Brand_Search,312,182,1,160.85
+2026-11-22,Paid Search,desktop,NaturaBeauty_Brand_Search,186,120,10,1802.58
+2026-11-22,Paid Search,tablet,NaturaBeauty_Brand_Search,11,6,0,0.00
+2026-11-22,Paid Search,mobile,Search_Ingrijire_Generic,558,319,2,299.70
+2026-11-22,Paid Search,desktop,Search_Ingrijire_Generic,321,214,14,2724.82
+2026-11-22,Paid Search,tablet,Search_Ingrijire_Generic,17,10,1,212.68
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Ingrijire,396,196,0,0.00
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Ingrijire,187,106,2,284.90
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,1,108.06
+2026-11-22,Paid Social,mobile,Meta_Retargeting_Ingrijire,335,161,9,1162.03
+2026-11-22,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,60,11,1609.49
+2026-11-22,Paid Social,tablet,Meta_Retargeting_Ingrijire,9,4,0,0.00
+2026-11-22,Email,mobile,(not set),325,231,6,941.24
+2026-11-22,Email,desktop,(not set),241,211,10,2119.60
+2026-11-22,Email,tablet,(not set),11,8,0,0.00
+2026-11-22,Referral,mobile,(not set),220,128,0,0.00
+2026-11-22,Referral,desktop,(not set),139,94,7,1298.04
+2026-11-22,Referral,tablet,(not set),7,4,1,122.87
+2026-11-22,Organic Social,mobile,(not set),408,203,1,90.14
+2026-11-22,Organic Social,desktop,(not set),146,86,2,402.18
+2026-11-22,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1846,1089,20,3120.18
+2026-11-23,Organic Search,desktop,(not set),1080,738,40,7470.42
+2026-11-23,Organic Search,tablet,(not set),55,32,0,0.00
+2026-11-23,Direct,mobile,(not set),1092,675,11,1796.22
+2026-11-23,Direct,desktop,(not set),610,420,33,6290.00
+2026-11-23,Direct,tablet,(not set),33,21,0,0.00
+2026-11-23,Paid Search,mobile,NaturaBeauty_Brand_Search,318,180,5,911.21
+2026-11-23,Paid Search,desktop,NaturaBeauty_Brand_Search,146,101,12,2337.25
+2026-11-23,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,1,157.29
+2026-11-23,Paid Search,mobile,Search_Ingrijire_Generic,536,310,1,148.36
+2026-11-23,Paid Search,desktop,Search_Ingrijire_Generic,311,210,9,1828.27
+2026-11-23,Paid Search,tablet,Search_Ingrijire_Generic,16,9,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Ingrijire,459,223,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Ingrijire,174,92,1,124.71
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Retargeting_Ingrijire,302,141,3,446.06
+2026-11-23,Paid Social,desktop,Meta_Retargeting_Ingrijire,110,58,12,2034.09
+2026-11-23,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-23,Email,mobile,(not set),289,209,6,934.10
+2026-11-23,Email,desktop,(not set),217,182,8,1356.50
+2026-11-23,Email,tablet,(not set),11,8,0,0.00
+2026-11-23,Referral,mobile,(not set),224,136,3,349.72
+2026-11-23,Referral,desktop,(not set),145,103,1,182.48
+2026-11-23,Referral,tablet,(not set),7,4,0,0.00
+2026-11-23,Organic Social,mobile,(not set),353,185,1,166.82
+2026-11-23,Organic Social,desktop,(not set),157,91,4,616.69
+2026-11-23,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1497,894,16,2467.36
+2026-11-24,Organic Search,desktop,(not set),819,536,33,6222.49
+2026-11-24,Organic Search,tablet,(not set),54,33,1,124.53
+2026-11-24,Direct,mobile,(not set),990,609,11,1522.41
+2026-11-24,Direct,desktop,(not set),644,464,25,4973.33
+2026-11-24,Direct,tablet,(not set),36,22,1,160.26
+2026-11-24,Paid Search,mobile,NaturaBeauty_Brand_Search,275,157,3,549.21
+2026-11-24,Paid Search,desktop,NaturaBeauty_Brand_Search,154,102,14,2836.67
+2026-11-24,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-24,Paid Search,mobile,Search_Ingrijire_Generic,519,295,3,368.99
+2026-11-24,Paid Search,desktop,Search_Ingrijire_Generic,282,191,7,1217.98
+2026-11-24,Paid Search,tablet,Search_Ingrijire_Generic,17,10,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Ingrijire,436,211,1,106.99
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Ingrijire,159,87,3,471.49
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Retargeting_Ingrijire,290,138,3,327.57
+2026-11-24,Paid Social,desktop,Meta_Retargeting_Ingrijire,108,62,8,1334.21
+2026-11-24,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-24,Email,mobile,(not set),301,219,6,834.35
+2026-11-24,Email,desktop,(not set),205,168,14,2713.08
+2026-11-24,Email,tablet,(not set),10,7,0,0.00
+2026-11-24,Referral,mobile,(not set),205,121,3,433.46
+2026-11-24,Referral,desktop,(not set),152,105,3,534.88
+2026-11-24,Referral,tablet,(not set),7,4,0,0.00
+2026-11-24,Organic Social,mobile,(not set),340,172,1,201.25
+2026-11-24,Organic Social,desktop,(not set),134,77,0,0.00
+2026-11-24,Organic Social,tablet,(not set),10,5,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1721,995,19,2876.49
+2026-11-25,Organic Search,desktop,(not set),822,556,24,4144.23
+2026-11-25,Organic Search,tablet,(not set),56,35,3,424.45
+2026-11-25,Direct,mobile,(not set),1173,697,14,2266.78
+2026-11-25,Direct,desktop,(not set),700,505,31,5949.01
+2026-11-25,Direct,tablet,(not set),35,22,0,0.00
+2026-11-25,Paid Search,mobile,NaturaBeauty_Brand_Search,310,183,4,463.32
+2026-11-25,Paid Search,desktop,NaturaBeauty_Brand_Search,166,110,11,2111.43
+2026-11-25,Paid Search,tablet,NaturaBeauty_Brand_Search,9,5,0,0.00
+2026-11-25,Paid Search,mobile,Search_Ingrijire_Generic,618,366,2,336.34
+2026-11-25,Paid Search,desktop,Search_Ingrijire_Generic,327,214,11,1853.27
+2026-11-25,Paid Search,tablet,Search_Ingrijire_Generic,18,10,1,150.81
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Ingrijire,411,198,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Ingrijire,166,93,1,124.82
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Retargeting_Ingrijire,300,144,9,1295.98
+2026-11-25,Paid Social,desktop,Meta_Retargeting_Ingrijire,106,57,2,241.27
+2026-11-25,Paid Social,tablet,Meta_Retargeting_Ingrijire,8,4,0,0.00
+2026-11-25,Email,mobile,(not set),274,196,3,432.61
+2026-11-25,Email,desktop,(not set),222,191,9,1864.29
+2026-11-25,Email,tablet,(not set),10,7,0,0.00
+2026-11-25,Referral,mobile,(not set),202,122,1,93.19
+2026-11-25,Referral,desktop,(not set),133,87,5,951.57
+2026-11-25,Referral,tablet,(not set),8,5,1,136.31
+2026-11-25,Organic Social,mobile,(not set),369,185,0,0.00
+2026-11-25,Organic Social,desktop,(not set),133,76,2,315.34
+2026-11-25,Organic Social,tablet,(not set),9,5,1,89.56
+2026-11-26,Organic Search,mobile,(not set),1652,1006,12,1675.59
+2026-11-26,Organic Search,desktop,(not set),846,594,36,6791.38
+2026-11-26,Organic Search,tablet,(not set),50,30,0,0.00
+2026-11-26,Direct,mobile,(not set),891,542,8,1164.72
+2026-11-26,Direct,desktop,(not set),601,425,23,4267.44
+2026-11-26,Direct,tablet,(not set),34,21,2,358.74
+2026-11-26,Paid Search,mobile,NaturaBeauty_Brand_Search,271,142,2,278.64
+2026-11-26,Paid Search,desktop,NaturaBeauty_Brand_Search,149,101,14,2262.57
+2026-11-26,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Ingrijire_Generic,490,280,1,153.49
+2026-11-26,Paid Search,desktop,Search_Ingrijire_Generic,307,210,8,1443.29
+2026-11-26,Paid Search,tablet,Search_Ingrijire_Generic,16,9,1,185.03
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Ingrijire,403,194,0,0.00
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Ingrijire,151,85,3,613.58
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Retargeting_Ingrijire,303,141,8,1246.37
+2026-11-26,Paid Social,desktop,Meta_Retargeting_Ingrijire,95,54,9,1627.21
+2026-11-26,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,1,214.64
+2026-11-26,Email,mobile,(not set),298,211,3,561.90
+2026-11-26,Email,desktop,(not set),210,179,6,1320.99
+2026-11-26,Email,tablet,(not set),11,7,0,0.00
+2026-11-26,Referral,mobile,(not set),217,126,3,344.63
+2026-11-26,Referral,desktop,(not set),130,92,2,326.43
+2026-11-26,Referral,tablet,(not set),7,4,0,0.00
+2026-11-26,Organic Social,mobile,(not set),346,169,2,211.79
+2026-11-26,Organic Social,desktop,(not set),132,74,1,166.46
+2026-11-26,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1528,935,8,1349.52
+2026-11-27,Organic Search,desktop,(not set),851,579,26,4979.88
+2026-11-27,Organic Search,tablet,(not set),41,26,0,0.00
+2026-11-27,Direct,mobile,(not set),1032,656,23,3679.30
+2026-11-27,Direct,desktop,(not set),640,466,33,6074.53
+2026-11-27,Direct,tablet,(not set),35,21,0,0.00
+2026-11-27,Paid Search,mobile,NaturaBeauty_Brand_Search,282,159,6,908.15
+2026-11-27,Paid Search,desktop,NaturaBeauty_Brand_Search,143,98,8,1341.95
+2026-11-27,Paid Search,tablet,NaturaBeauty_Brand_Search,8,5,2,374.26
+2026-11-27,Paid Search,mobile,Search_Ingrijire_Generic,499,288,3,422.47
+2026-11-27,Paid Search,desktop,Search_Ingrijire_Generic,262,174,10,1858.61
+2026-11-27,Paid Search,tablet,Search_Ingrijire_Generic,15,9,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Ingrijire,385,188,1,150.15
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Ingrijire,166,99,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Ingrijire,9,4,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Retargeting_Ingrijire,233,110,6,887.83
+2026-11-27,Paid Social,desktop,Meta_Retargeting_Ingrijire,105,57,9,1719.34
+2026-11-27,Paid Social,tablet,Meta_Retargeting_Ingrijire,6,3,0,0.00
+2026-11-27,Email,mobile,(not set),269,192,5,765.58
+2026-11-27,Email,desktop,(not set),230,193,14,2707.66
+2026-11-27,Email,tablet,(not set),9,6,1,87.52
+2026-11-27,Referral,mobile,(not set),187,113,1,165.78
+2026-11-27,Referral,desktop,(not set),124,84,5,914.78
+2026-11-27,Referral,tablet,(not set),7,4,0,0.00
+2026-11-27,Organic Social,mobile,(not set),296,150,4,595.21
+2026-11-27,Organic Social,desktop,(not set),127,73,4,725.67
+2026-11-27,Organic Social,tablet,(not set),9,4,1,157.99
+2026-11-28,Organic Search,mobile,(not set),1389,825,19,3107.93
+2026-11-28,Organic Search,desktop,(not set),838,551,29,5015.31
+2026-11-28,Organic Search,tablet,(not set),48,27,0,0.00
+2026-11-28,Direct,mobile,(not set),892,577,7,1364.75
+2026-11-28,Direct,desktop,(not set),601,426,25,4824.25
+2026-11-28,Direct,tablet,(not set),31,19,2,242.68
+2026-11-28,Paid Search,mobile,NaturaBeauty_Brand_Search,295,170,10,1769.78
+2026-11-28,Paid Search,desktop,NaturaBeauty_Brand_Search,148,96,12,2171.42
+2026-11-28,Paid Search,tablet,NaturaBeauty_Brand_Search,9,6,1,121.39
+2026-11-28,Paid Search,mobile,Search_Ingrijire_Generic,491,292,7,1279.32
+2026-11-28,Paid Search,desktop,Search_Ingrijire_Generic,240,163,5,792.31
+2026-11-28,Paid Search,tablet,Search_Ingrijire_Generic,15,8,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Ingrijire,441,208,1,117.30
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Ingrijire,163,90,1,190.47
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Ingrijire,10,5,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Retargeting_Ingrijire,240,112,6,886.04
+2026-11-28,Paid Social,desktop,Meta_Retargeting_Ingrijire,90,49,10,1553.33
+2026-11-28,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,0,0.00
+2026-11-28,Email,mobile,(not set),273,195,2,278.86
+2026-11-28,Email,desktop,(not set),195,168,17,3486.78
+2026-11-28,Email,tablet,(not set),11,8,0,0.00
+2026-11-28,Referral,mobile,(not set),191,108,5,698.81
+2026-11-28,Referral,desktop,(not set),131,91,6,1025.28
+2026-11-28,Referral,tablet,(not set),7,4,0,0.00
+2026-11-28,Organic Social,mobile,(not set),296,149,1,95.05
+2026-11-28,Organic Social,desktop,(not set),109,62,1,112.39
+2026-11-28,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1971,1195,18,2712.91
+2026-11-29,Organic Search,desktop,(not set),1058,746,33,6245.88
+2026-11-29,Organic Search,tablet,(not set),53,31,1,137.07
+2026-11-29,Direct,mobile,(not set),1324,844,15,2854.52
+2026-11-29,Direct,desktop,(not set),670,487,36,6978.25
+2026-11-29,Direct,tablet,(not set),34,22,0,0.00
+2026-11-29,Paid Search,mobile,NaturaBeauty_Brand_Search,339,193,7,1136.04
+2026-11-29,Paid Search,desktop,NaturaBeauty_Brand_Search,166,106,12,2699.91
+2026-11-29,Paid Search,tablet,NaturaBeauty_Brand_Search,10,6,0,0.00
+2026-11-29,Paid Search,mobile,Search_Ingrijire_Generic,592,335,5,802.31
+2026-11-29,Paid Search,desktop,Search_Ingrijire_Generic,326,223,14,2677.13
+2026-11-29,Paid Search,tablet,Search_Ingrijire_Generic,21,13,1,228.05
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Ingrijire,422,198,1,101.62
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Ingrijire,148,83,1,200.76
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Ingrijire,12,6,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Retargeting_Ingrijire,286,136,2,295.17
+2026-11-29,Paid Social,desktop,Meta_Retargeting_Ingrijire,112,64,8,1318.21
+2026-11-29,Paid Social,tablet,Meta_Retargeting_Ingrijire,7,3,1,221.52
+2026-11-29,Email,mobile,(not set),299,211,4,682.93
+2026-11-29,Email,desktop,(not set),213,169,11,1873.13
+2026-11-29,Email,tablet,(not set),11,8,0,0.00
+2026-11-29,Referral,mobile,(not set),216,130,4,707.17
+2026-11-29,Referral,desktop,(not set),147,107,9,1524.48
+2026-11-29,Referral,tablet,(not set),8,5,1,106.15
+2026-11-29,Organic Social,mobile,(not set),361,182,1,124.28
+2026-11-29,Organic Social,desktop,(not set),145,85,3,608.22
+2026-11-29,Organic Social,tablet,(not set),11,6,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1897,1072,16,2577.25
+2026-11-30,Organic Search,desktop,(not set),797,556,28,5442.52
+2026-11-30,Organic Search,tablet,(not set),53,32,2,278.20
+2026-11-30,Direct,mobile,(not set),1080,658,12,2086.54
+2026-11-30,Direct,desktop,(not set),695,488,26,4935.75
+2026-11-30,Direct,tablet,(not set),37,23,0,0.00
+2026-11-30,Paid Search,mobile,NaturaBeauty_Brand_Search,343,203,5,772.56
+2026-11-30,Paid Search,desktop,NaturaBeauty_Brand_Search,168,115,9,1432.65
+2026-11-30,Paid Search,tablet,NaturaBeauty_Brand_Search,11,6,1,140.42
+2026-11-30,Paid Search,mobile,Search_Ingrijire_Generic,547,317,5,667.80
+2026-11-30,Paid Search,desktop,Search_Ingrijire_Generic,326,223,13,2055.13
+2026-11-30,Paid Search,tablet,Search_Ingrijire_Generic,19,11,2,373.52
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Ingrijire,452,208,0,0.00
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Ingrijire,163,87,4,591.18
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Ingrijire,11,5,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Retargeting_Ingrijire,278,132,8,1446.61
+2026-11-30,Paid Social,desktop,Meta_Retargeting_Ingrijire,101,61,1,193.77
+2026-11-30,Paid Social,tablet,Meta_Retargeting_Ingrijire,9,4,1,169.36
+2026-11-30,Email,mobile,(not set),264,190,8,1243.99
+2026-11-30,Email,desktop,(not set),204,169,13,2160.60
+2026-11-30,Email,tablet,(not set),11,8,0,0.00
+2026-11-30,Referral,mobile,(not set),197,113,1,118.89
+2026-11-30,Referral,desktop,(not set),123,85,4,739.92
+2026-11-30,Referral,tablet,(not set),7,4,2,262.38
+2026-11-30,Organic Social,mobile,(not set),361,177,4,557.53
+2026-11-30,Organic Social,desktop,(not set),138,79,1,176.86
+2026-11-30,Organic Social,tablet,(not set),9,5,0,0.00

@@ -1,0 +1,2010 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1105,670,19,2051.40
+2026-10-01,Organic Search,desktop,(not set),598,382,21,2386.30
+2026-10-01,Organic Search,tablet,(not set),37,22,3,350.22
+2026-10-01,Direct,mobile,(not set),546,315,10,1355.64
+2026-10-01,Direct,desktop,(not set),346,237,20,3180.86
+2026-10-01,Direct,tablet,(not set),20,13,0,0.00
+2026-10-01,Paid Search,mobile,PaginaBooks_Brand_Search,169,89,11,1101.17
+2026-10-01,Paid Search,desktop,PaginaBooks_Brand_Search,93,63,9,1073.82
+2026-10-01,Paid Search,tablet,PaginaBooks_Brand_Search,7,4,0,0.00
+2026-10-01,Paid Search,mobile,Search_Carti_Generic,336,196,7,793.00
+2026-10-01,Paid Search,desktop,Search_Carti_Generic,158,107,4,471.86
+2026-10-01,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Carti,302,138,3,316.61
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Carti,96,50,1,91.73
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-01,Paid Social,mobile,PaginaBooks_Retargeting,189,87,2,194.45
+2026-10-01,Paid Social,desktop,PaginaBooks_Retargeting,63,33,1,127.48
+2026-10-01,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-01,Email,mobile,(not set),183,124,4,446.09
+2026-10-01,Email,desktop,(not set),149,124,9,1399.92
+2026-10-01,Email,tablet,(not set),7,5,0,0.00
+2026-10-01,Referral,mobile,(not set),163,96,1,99.77
+2026-10-01,Referral,desktop,(not set),106,72,3,414.30
+2026-10-01,Referral,tablet,(not set),6,4,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Carti,271,141,3,254.12
+2026-10-01,Cross-network,desktop,PMax_Carti,116,72,5,759.97
+2026-10-01,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-01,Organic Social,mobile,(not set),141,71,0,0.00
+2026-10-01,Organic Social,desktop,(not set),49,28,2,237.68
+2026-10-01,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-01,AI Assistant,mobile,(not set),12,8,2,212.03
+2026-10-01,AI Assistant,desktop,(not set),11,10,1,127.60
+2026-10-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-02,Organic Search,mobile,(not set),956,540,19,2215.92
+2026-10-02,Organic Search,desktop,(not set),520,344,13,1529.26
+2026-10-02,Organic Search,tablet,(not set),39,25,1,92.10
+2026-10-02,Direct,mobile,(not set),540,329,13,1421.35
+2026-10-02,Direct,desktop,(not set),341,236,12,1318.96
+2026-10-02,Direct,tablet,(not set),16,10,0,0.00
+2026-10-02,Paid Search,mobile,PaginaBooks_Brand_Search,173,93,5,701.00
+2026-10-02,Paid Search,desktop,PaginaBooks_Brand_Search,90,59,6,715.91
+2026-10-02,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-02,Paid Search,mobile,Search_Carti_Generic,319,181,2,218.47
+2026-10-02,Paid Search,desktop,Search_Carti_Generic,153,102,4,439.90
+2026-10-02,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Carti,316,142,3,405.31
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Carti,104,55,1,123.21
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-02,Paid Social,mobile,PaginaBooks_Retargeting,173,78,3,332.68
+2026-10-02,Paid Social,desktop,PaginaBooks_Retargeting,80,43,3,400.42
+2026-10-02,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-02,Email,mobile,(not set),203,138,8,1051.05
+2026-10-02,Email,desktop,(not set),123,104,10,1132.78
+2026-10-02,Email,tablet,(not set),6,4,0,0.00
+2026-10-02,Referral,mobile,(not set),168,91,0,0.00
+2026-10-02,Referral,desktop,(not set),103,71,3,307.65
+2026-10-02,Referral,tablet,(not set),5,3,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Carti,273,146,4,373.24
+2026-10-02,Cross-network,desktop,PMax_Carti,107,68,1,104.44
+2026-10-02,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-02,Organic Social,mobile,(not set),140,65,0,0.00
+2026-10-02,Organic Social,desktop,(not set),50,28,2,278.90
+2026-10-02,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-02,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-02,AI Assistant,desktop,(not set),10,9,1,180.71
+2026-10-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1130,613,22,2368.90
+2026-10-03,Organic Search,desktop,(not set),483,343,22,2454.21
+2026-10-03,Organic Search,tablet,(not set),31,19,1,126.82
+2026-10-03,Direct,mobile,(not set),534,310,11,1338.97
+2026-10-03,Direct,desktop,(not set),267,182,12,1499.82
+2026-10-03,Direct,tablet,(not set),17,11,0,0.00
+2026-10-03,Paid Search,mobile,PaginaBooks_Brand_Search,168,91,8,862.74
+2026-10-03,Paid Search,desktop,PaginaBooks_Brand_Search,86,54,9,907.10
+2026-10-03,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-03,Paid Search,mobile,Search_Carti_Generic,317,166,5,591.27
+2026-10-03,Paid Search,desktop,Search_Carti_Generic,158,110,7,888.86
+2026-10-03,Paid Search,tablet,Search_Carti_Generic,11,6,1,183.90
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Carti,265,124,2,190.63
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Carti,111,63,1,113.77
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-03,Paid Social,mobile,PaginaBooks_Retargeting,205,91,2,271.69
+2026-10-03,Paid Social,desktop,PaginaBooks_Retargeting,67,37,1,83.55
+2026-10-03,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,95.69
+2026-10-03,Email,mobile,(not set),184,127,5,586.65
+2026-10-03,Email,desktop,(not set),123,103,9,1282.36
+2026-10-03,Email,tablet,(not set),7,5,0,0.00
+2026-10-03,Referral,mobile,(not set),145,82,1,80.07
+2026-10-03,Referral,desktop,(not set),97,68,3,375.59
+2026-10-03,Referral,tablet,(not set),4,2,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Carti,247,132,4,456.34
+2026-10-03,Cross-network,desktop,PMax_Carti,116,69,3,405.27
+2026-10-03,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-03,Organic Social,mobile,(not set),123,59,0,0.00
+2026-10-03,Organic Social,desktop,(not set),48,27,1,111.03
+2026-10-03,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-03,AI Assistant,mobile,(not set),11,8,1,141.01
+2026-10-03,AI Assistant,desktop,(not set),10,9,1,95.31
+2026-10-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1288,714,22,2514.32
+2026-10-04,Organic Search,desktop,(not set),604,406,21,2478.96
+2026-10-04,Organic Search,tablet,(not set),44,27,1,164.61
+2026-10-04,Direct,mobile,(not set),553,310,16,1779.05
+2026-10-04,Direct,desktop,(not set),341,238,18,2584.91
+2026-10-04,Direct,tablet,(not set),19,12,1,66.09
+2026-10-04,Paid Search,mobile,PaginaBooks_Brand_Search,199,110,6,679.96
+2026-10-04,Paid Search,desktop,PaginaBooks_Brand_Search,101,67,5,664.40
+2026-10-04,Paid Search,tablet,PaginaBooks_Brand_Search,7,4,0,0.00
+2026-10-04,Paid Search,mobile,Search_Carti_Generic,429,241,7,792.52
+2026-10-04,Paid Search,desktop,Search_Carti_Generic,195,134,5,539.12
+2026-10-04,Paid Search,tablet,Search_Carti_Generic,13,8,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Carti,329,153,0,0.00
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Carti,111,61,4,470.56
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-04,Paid Social,mobile,PaginaBooks_Retargeting,213,93,1,80.44
+2026-10-04,Paid Social,desktop,PaginaBooks_Retargeting,75,43,3,383.07
+2026-10-04,Paid Social,tablet,PaginaBooks_Retargeting,6,3,1,102.95
+2026-10-04,Email,mobile,(not set),207,134,6,787.52
+2026-10-04,Email,desktop,(not set),149,127,6,723.32
+2026-10-04,Email,tablet,(not set),7,5,0,0.00
+2026-10-04,Referral,mobile,(not set),174,102,2,181.92
+2026-10-04,Referral,desktop,(not set),108,74,5,596.83
+2026-10-04,Referral,tablet,(not set),6,4,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Carti,291,155,6,578.54
+2026-10-04,Cross-network,desktop,PMax_Carti,127,82,4,424.05
+2026-10-04,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-10-04,Organic Social,mobile,(not set),153,77,2,275.20
+2026-10-04,Organic Social,desktop,(not set),58,33,1,136.71
+2026-10-04,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-04,AI Assistant,mobile,(not set),16,12,0,0.00
+2026-10-04,AI Assistant,desktop,(not set),12,10,2,229.95
+2026-10-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1112,657,18,1712.77
+2026-10-05,Organic Search,desktop,(not set),540,342,14,1788.59
+2026-10-05,Organic Search,tablet,(not set),33,20,1,95.35
+2026-10-05,Direct,mobile,(not set),575,331,13,1429.30
+2026-10-05,Direct,desktop,(not set),317,224,12,1518.00
+2026-10-05,Direct,tablet,(not set),19,12,0,0.00
+2026-10-05,Paid Search,mobile,PaginaBooks_Brand_Search,180,95,5,596.31
+2026-10-05,Paid Search,desktop,PaginaBooks_Brand_Search,97,63,5,707.47
+2026-10-05,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,76.68
+2026-10-05,Paid Search,mobile,Search_Carti_Generic,343,193,5,752.47
+2026-10-05,Paid Search,desktop,Search_Carti_Generic,164,111,4,435.62
+2026-10-05,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Carti,344,156,3,215.07
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Carti,119,65,0,0.00
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-05,Paid Social,mobile,PaginaBooks_Retargeting,234,107,3,290.78
+2026-10-05,Paid Social,desktop,PaginaBooks_Retargeting,73,39,0,0.00
+2026-10-05,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-05,Email,mobile,(not set),177,119,4,389.09
+2026-10-05,Email,desktop,(not set),144,114,6,810.46
+2026-10-05,Email,tablet,(not set),7,5,0,0.00
+2026-10-05,Referral,mobile,(not set),198,116,2,193.38
+2026-10-05,Referral,desktop,(not set),117,76,2,310.87
+2026-10-05,Referral,tablet,(not set),6,4,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Carti,295,149,1,87.36
+2026-10-05,Cross-network,desktop,PMax_Carti,128,77,3,504.30
+2026-10-05,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-05,Organic Social,mobile,(not set),151,71,1,280.69
+2026-10-05,Organic Social,desktop,(not set),54,31,0,0.00
+2026-10-05,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-05,AI Assistant,mobile,(not set),12,8,1,114.82
+2026-10-05,AI Assistant,desktop,(not set),12,10,1,190.91
+2026-10-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1047,598,16,1821.35
+2026-10-06,Organic Search,desktop,(not set),597,410,20,2673.39
+2026-10-06,Organic Search,tablet,(not set),36,22,0,0.00
+2026-10-06,Direct,mobile,(not set),603,363,18,1993.61
+2026-10-06,Direct,desktop,(not set),297,210,9,1159.67
+2026-10-06,Direct,tablet,(not set),18,11,0,0.00
+2026-10-06,Paid Search,mobile,PaginaBooks_Brand_Search,204,112,7,751.08
+2026-10-06,Paid Search,desktop,PaginaBooks_Brand_Search,100,65,5,634.53
+2026-10-06,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,121.21
+2026-10-06,Paid Search,mobile,Search_Carti_Generic,313,176,12,1354.76
+2026-10-06,Paid Search,desktop,Search_Carti_Generic,178,124,4,450.62
+2026-10-06,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Carti,292,133,3,322.74
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Carti,109,60,1,135.59
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-06,Paid Social,mobile,PaginaBooks_Retargeting,211,98,3,317.58
+2026-10-06,Paid Social,desktop,PaginaBooks_Retargeting,72,40,2,230.10
+2026-10-06,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-06,Email,mobile,(not set),227,153,7,873.85
+2026-10-06,Email,desktop,(not set),139,114,8,1072.67
+2026-10-06,Email,tablet,(not set),7,5,0,0.00
+2026-10-06,Referral,mobile,(not set),172,99,1,154.11
+2026-10-06,Referral,desktop,(not set),110,74,6,761.41
+2026-10-06,Referral,tablet,(not set),6,4,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Carti,282,143,1,115.85
+2026-10-06,Cross-network,desktop,PMax_Carti,110,68,5,688.69
+2026-10-06,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-06,Organic Social,mobile,(not set),130,64,0,0.00
+2026-10-06,Organic Social,desktop,(not set),47,27,0,0.00
+2026-10-06,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-06,AI Assistant,mobile,(not set),13,9,1,60.87
+2026-10-06,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1204,702,26,2766.19
+2026-10-07,Organic Search,desktop,(not set),654,430,13,1613.13
+2026-10-07,Organic Search,tablet,(not set),36,22,0,0.00
+2026-10-07,Direct,mobile,(not set),536,313,6,700.36
+2026-10-07,Direct,desktop,(not set),316,224,9,1007.22
+2026-10-07,Direct,tablet,(not set),17,11,1,117.47
+2026-10-07,Paid Search,mobile,PaginaBooks_Brand_Search,181,105,6,674.32
+2026-10-07,Paid Search,desktop,PaginaBooks_Brand_Search,107,71,7,1007.15
+2026-10-07,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-07,Paid Search,mobile,Search_Carti_Generic,371,205,2,152.08
+2026-10-07,Paid Search,desktop,Search_Carti_Generic,183,116,7,1064.17
+2026-10-07,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Carti,330,149,0,0.00
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Carti,115,61,1,140.60
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-07,Paid Social,mobile,PaginaBooks_Retargeting,200,96,0,0.00
+2026-10-07,Paid Social,desktop,PaginaBooks_Retargeting,64,35,2,217.82
+2026-10-07,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-07,Email,mobile,(not set),164,108,4,521.25
+2026-10-07,Email,desktop,(not set),131,112,7,973.22
+2026-10-07,Email,tablet,(not set),7,5,0,0.00
+2026-10-07,Referral,mobile,(not set),189,105,5,636.51
+2026-10-07,Referral,desktop,(not set),111,79,3,668.71
+2026-10-07,Referral,tablet,(not set),6,4,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Carti,299,156,3,248.98
+2026-10-07,Cross-network,desktop,PMax_Carti,121,73,5,536.24
+2026-10-07,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-07,Organic Social,mobile,(not set),132,64,1,48.34
+2026-10-07,Organic Social,desktop,(not set),52,30,1,157.86
+2026-10-07,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-07,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-07,AI Assistant,desktop,(not set),10,8,0,0.00
+2026-10-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1072,621,18,1975.80
+2026-10-08,Organic Search,desktop,(not set),568,388,21,2709.39
+2026-10-08,Organic Search,tablet,(not set),34,21,0,0.00
+2026-10-08,Direct,mobile,(not set),577,344,11,1125.37
+2026-10-08,Direct,desktop,(not set),290,200,14,1984.83
+2026-10-08,Direct,tablet,(not set),20,13,0,0.00
+2026-10-08,Paid Search,mobile,PaginaBooks_Brand_Search,164,93,7,786.88
+2026-10-08,Paid Search,desktop,PaginaBooks_Brand_Search,82,53,4,485.68
+2026-10-08,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-08,Paid Search,mobile,Search_Carti_Generic,343,187,8,883.03
+2026-10-08,Paid Search,desktop,Search_Carti_Generic,198,135,6,740.03
+2026-10-08,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Carti,318,141,2,247.18
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Carti,110,56,1,84.56
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-08,Paid Social,mobile,PaginaBooks_Retargeting,198,89,2,195.94
+2026-10-08,Paid Social,desktop,PaginaBooks_Retargeting,62,32,3,400.30
+2026-10-08,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-08,Email,mobile,(not set),172,114,6,720.32
+2026-10-08,Email,desktop,(not set),123,101,5,601.42
+2026-10-08,Email,tablet,(not set),6,4,0,0.00
+2026-10-08,Referral,mobile,(not set),184,105,2,220.52
+2026-10-08,Referral,desktop,(not set),119,86,3,389.08
+2026-10-08,Referral,tablet,(not set),6,4,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Carti,235,122,5,583.63
+2026-10-08,Cross-network,desktop,PMax_Carti,123,79,3,325.40
+2026-10-08,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-08,Organic Social,mobile,(not set),155,79,2,179.33
+2026-10-08,Organic Social,desktop,(not set),56,32,1,103.15
+2026-10-08,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-08,AI Assistant,mobile,(not set),13,9,1,102.34
+2026-10-08,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1049,568,22,2479.62
+2026-10-09,Organic Search,desktop,(not set),598,421,18,2629.82
+2026-10-09,Organic Search,tablet,(not set),35,22,0,0.00
+2026-10-09,Direct,mobile,(not set),562,337,6,704.35
+2026-10-09,Direct,desktop,(not set),293,219,8,1014.39
+2026-10-09,Direct,tablet,(not set),18,11,2,212.01
+2026-10-09,Paid Search,mobile,PaginaBooks_Brand_Search,183,100,11,1235.49
+2026-10-09,Paid Search,desktop,PaginaBooks_Brand_Search,90,60,4,486.34
+2026-10-09,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-09,Paid Search,mobile,Search_Carti_Generic,333,183,6,667.64
+2026-10-09,Paid Search,desktop,Search_Carti_Generic,157,106,4,686.62
+2026-10-09,Paid Search,tablet,Search_Carti_Generic,12,7,1,138.09
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Carti,293,136,4,305.10
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Carti,111,58,2,206.43
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-09,Paid Social,mobile,PaginaBooks_Retargeting,214,94,2,191.58
+2026-10-09,Paid Social,desktop,PaginaBooks_Retargeting,66,35,2,197.22
+2026-10-09,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-09,Email,mobile,(not set),176,116,5,737.54
+2026-10-09,Email,desktop,(not set),138,110,10,1219.29
+2026-10-09,Email,tablet,(not set),6,4,0,0.00
+2026-10-09,Referral,mobile,(not set),172,98,3,411.24
+2026-10-09,Referral,desktop,(not set),111,75,5,706.19
+2026-10-09,Referral,tablet,(not set),6,4,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Carti,281,142,7,911.88
+2026-10-09,Cross-network,desktop,PMax_Carti,116,76,4,663.97
+2026-10-09,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-09,Organic Social,mobile,(not set),122,59,0,0.00
+2026-10-09,Organic Social,desktop,(not set),52,30,0,0.00
+2026-10-09,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-09,AI Assistant,mobile,(not set),12,8,0,0.00
+2026-10-09,AI Assistant,desktop,(not set),10,8,3,330.56
+2026-10-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1093,609,14,1661.88
+2026-10-10,Organic Search,desktop,(not set),612,409,28,4069.03
+2026-10-10,Organic Search,tablet,(not set),29,18,0,0.00
+2026-10-10,Direct,mobile,(not set),480,280,7,952.45
+2026-10-10,Direct,desktop,(not set),318,236,8,814.03
+2026-10-10,Direct,tablet,(not set),16,10,0,0.00
+2026-10-10,Paid Search,mobile,PaginaBooks_Brand_Search,151,84,10,1111.17
+2026-10-10,Paid Search,desktop,PaginaBooks_Brand_Search,92,61,4,650.42
+2026-10-10,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,1,99.81
+2026-10-10,Paid Search,mobile,Search_Carti_Generic,326,174,5,596.21
+2026-10-10,Paid Search,desktop,Search_Carti_Generic,159,105,4,426.17
+2026-10-10,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Carti,265,122,1,101.81
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Carti,103,57,2,214.56
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-10,Paid Social,mobile,PaginaBooks_Retargeting,213,97,3,330.35
+2026-10-10,Paid Social,desktop,PaginaBooks_Retargeting,66,36,1,89.12
+2026-10-10,Paid Social,tablet,PaginaBooks_Retargeting,5,3,0,0.00
+2026-10-10,Email,mobile,(not set),188,129,5,467.59
+2026-10-10,Email,desktop,(not set),122,98,6,768.78
+2026-10-10,Email,tablet,(not set),7,5,0,0.00
+2026-10-10,Referral,mobile,(not set),136,77,0,0.00
+2026-10-10,Referral,desktop,(not set),99,66,1,72.14
+2026-10-10,Referral,tablet,(not set),6,4,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Carti,237,121,3,244.84
+2026-10-10,Cross-network,desktop,PMax_Carti,125,78,4,524.04
+2026-10-10,Cross-network,tablet,PMax_Carti,7,4,1,108.56
+2026-10-10,Organic Social,mobile,(not set),147,68,0,0.00
+2026-10-10,Organic Social,desktop,(not set),46,27,2,252.81
+2026-10-10,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-10,AI Assistant,mobile,(not set),13,10,0,0.00
+2026-10-10,AI Assistant,desktop,(not set),10,9,1,90.10
+2026-10-11,Organic Search,mobile,(not set),1284,711,24,2506.66
+2026-10-11,Organic Search,desktop,(not set),573,391,21,2743.08
+2026-10-11,Organic Search,tablet,(not set),37,21,1,162.95
+2026-10-11,Direct,mobile,(not set),551,328,9,893.41
+2026-10-11,Direct,desktop,(not set),303,214,11,1600.72
+2026-10-11,Direct,tablet,(not set),19,12,1,124.59
+2026-10-11,Paid Search,mobile,PaginaBooks_Brand_Search,197,112,3,478.26
+2026-10-11,Paid Search,desktop,PaginaBooks_Brand_Search,107,69,9,924.34
+2026-10-11,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-11,Paid Search,mobile,Search_Carti_Generic,355,196,6,640.33
+2026-10-11,Paid Search,desktop,Search_Carti_Generic,184,119,2,255.69
+2026-10-11,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Carti,294,136,1,92.63
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Carti,111,60,0,0.00
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-11,Paid Social,mobile,PaginaBooks_Retargeting,207,89,3,351.81
+2026-10-11,Paid Social,desktop,PaginaBooks_Retargeting,80,47,3,243.50
+2026-10-11,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-11,Email,mobile,(not set),226,156,9,910.73
+2026-10-11,Email,desktop,(not set),135,106,6,717.94
+2026-10-11,Email,tablet,(not set),8,6,0,0.00
+2026-10-11,Referral,mobile,(not set),188,107,3,466.49
+2026-10-11,Referral,desktop,(not set),125,84,2,235.93
+2026-10-11,Referral,tablet,(not set),6,4,1,129.03
+2026-10-11,Cross-network,mobile,PMax_Carti,305,153,4,388.96
+2026-10-11,Cross-network,desktop,PMax_Carti,139,92,7,811.44
+2026-10-11,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-11,Organic Social,mobile,(not set),146,74,1,128.03
+2026-10-11,Organic Social,desktop,(not set),55,31,0,0.00
+2026-10-11,Organic Social,tablet,(not set),4,2,1,112.96
+2026-10-11,AI Assistant,mobile,(not set),16,12,0,0.00
+2026-10-11,AI Assistant,desktop,(not set),11,10,1,175.13
+2026-10-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1244,711,28,2989.79
+2026-10-12,Organic Search,desktop,(not set),587,410,19,2579.70
+2026-10-12,Organic Search,tablet,(not set),37,22,0,0.00
+2026-10-12,Direct,mobile,(not set),565,324,7,775.62
+2026-10-12,Direct,desktop,(not set),325,231,13,1551.17
+2026-10-12,Direct,tablet,(not set),18,11,0,0.00
+2026-10-12,Paid Search,mobile,PaginaBooks_Brand_Search,186,98,4,464.70
+2026-10-12,Paid Search,desktop,PaginaBooks_Brand_Search,95,63,13,1534.00
+2026-10-12,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-12,Paid Search,mobile,Search_Carti_Generic,326,175,6,609.05
+2026-10-12,Paid Search,desktop,Search_Carti_Generic,209,144,9,1052.82
+2026-10-12,Paid Search,tablet,Search_Carti_Generic,12,7,1,177.76
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Carti,311,149,2,230.73
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Carti,113,64,1,54.57
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-12,Paid Social,mobile,PaginaBooks_Retargeting,197,86,3,344.59
+2026-10-12,Paid Social,desktop,PaginaBooks_Retargeting,78,44,3,332.14
+2026-10-12,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-12,Email,mobile,(not set),185,125,7,665.98
+2026-10-12,Email,desktop,(not set),125,102,6,693.68
+2026-10-12,Email,tablet,(not set),6,4,1,90.70
+2026-10-12,Referral,mobile,(not set),183,106,6,612.31
+2026-10-12,Referral,desktop,(not set),100,70,2,261.48
+2026-10-12,Referral,tablet,(not set),7,4,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Carti,278,145,3,294.42
+2026-10-12,Cross-network,desktop,PMax_Carti,114,72,6,808.07
+2026-10-12,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-12,Organic Social,mobile,(not set),134,67,1,61.36
+2026-10-12,Organic Social,desktop,(not set),50,30,1,177.41
+2026-10-12,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-12,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-12,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-10-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-13,Organic Search,mobile,(not set),994,585,20,2151.13
+2026-10-13,Organic Search,desktop,(not set),503,341,12,1572.05
+2026-10-13,Organic Search,tablet,(not set),32,18,0,0.00
+2026-10-13,Direct,mobile,(not set),519,306,8,1005.00
+2026-10-13,Direct,desktop,(not set),311,219,8,933.83
+2026-10-13,Direct,tablet,(not set),17,10,0,0.00
+2026-10-13,Paid Search,mobile,PaginaBooks_Brand_Search,169,93,1,78.88
+2026-10-13,Paid Search,desktop,PaginaBooks_Brand_Search,95,62,6,922.01
+2026-10-13,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,106.91
+2026-10-13,Paid Search,mobile,Search_Carti_Generic,363,193,8,1012.25
+2026-10-13,Paid Search,desktop,Search_Carti_Generic,168,115,6,620.50
+2026-10-13,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Carti,317,144,6,669.09
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Carti,106,58,1,149.86
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-13,Paid Social,mobile,PaginaBooks_Retargeting,178,82,2,182.38
+2026-10-13,Paid Social,desktop,PaginaBooks_Retargeting,72,40,2,273.17
+2026-10-13,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-13,Email,mobile,(not set),197,137,3,297.49
+2026-10-13,Email,desktop,(not set),125,100,10,1234.14
+2026-10-13,Email,tablet,(not set),7,5,0,0.00
+2026-10-13,Referral,mobile,(not set),169,96,1,123.19
+2026-10-13,Referral,desktop,(not set),109,74,2,295.68
+2026-10-13,Referral,tablet,(not set),6,3,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Carti,282,153,1,119.95
+2026-10-13,Cross-network,desktop,PMax_Carti,118,74,6,782.37
+2026-10-13,Cross-network,tablet,PMax_Carti,8,5,1,150.29
+2026-10-13,Organic Social,mobile,(not set),145,72,1,78.32
+2026-10-13,Organic Social,desktop,(not set),52,30,1,93.93
+2026-10-13,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-13,AI Assistant,mobile,(not set),13,9,1,76.78
+2026-10-13,AI Assistant,desktop,(not set),10,9,1,154.61
+2026-10-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1089,591,12,1386.68
+2026-10-14,Organic Search,desktop,(not set),597,397,17,2414.85
+2026-10-14,Organic Search,tablet,(not set),32,19,0,0.00
+2026-10-14,Direct,mobile,(not set),533,309,6,735.10
+2026-10-14,Direct,desktop,(not set),322,229,14,2041.61
+2026-10-14,Direct,tablet,(not set),19,13,0,0.00
+2026-10-14,Paid Search,mobile,PaginaBooks_Brand_Search,180,96,7,768.08
+2026-10-14,Paid Search,desktop,PaginaBooks_Brand_Search,115,78,9,1205.57
+2026-10-14,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-14,Paid Search,mobile,Search_Carti_Generic,324,176,7,803.49
+2026-10-14,Paid Search,desktop,Search_Carti_Generic,167,113,7,922.12
+2026-10-14,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Carti,328,146,1,86.33
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Carti,108,60,0,0.00
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-14,Paid Social,mobile,PaginaBooks_Retargeting,175,79,5,535.09
+2026-10-14,Paid Social,desktop,PaginaBooks_Retargeting,75,44,6,652.11
+2026-10-14,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-14,Email,mobile,(not set),206,138,5,576.51
+2026-10-14,Email,desktop,(not set),134,111,10,1212.27
+2026-10-14,Email,tablet,(not set),6,4,2,205.38
+2026-10-14,Referral,mobile,(not set),183,105,2,245.37
+2026-10-14,Referral,desktop,(not set),123,86,5,697.93
+2026-10-14,Referral,tablet,(not set),7,4,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Carti,266,139,2,230.01
+2026-10-14,Cross-network,desktop,PMax_Carti,124,76,5,523.92
+2026-10-14,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-14,Organic Social,mobile,(not set),143,71,1,59.59
+2026-10-14,Organic Social,desktop,(not set),46,26,0,0.00
+2026-10-14,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-14,AI Assistant,mobile,(not set),14,9,0,0.00
+2026-10-14,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1082,618,13,1299.97
+2026-10-15,Organic Search,desktop,(not set),544,364,23,2947.68
+2026-10-15,Organic Search,tablet,(not set),33,20,0,0.00
+2026-10-15,Direct,mobile,(not set),544,309,10,1038.38
+2026-10-15,Direct,desktop,(not set),292,203,12,1446.29
+2026-10-15,Direct,tablet,(not set),18,12,0,0.00
+2026-10-15,Paid Search,mobile,PaginaBooks_Brand_Search,158,86,3,302.95
+2026-10-15,Paid Search,desktop,PaginaBooks_Brand_Search,86,58,4,462.04
+2026-10-15,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-10-15,Paid Search,mobile,Search_Carti_Generic,299,165,6,574.53
+2026-10-15,Paid Search,desktop,Search_Carti_Generic,165,103,4,487.44
+2026-10-15,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Carti,322,147,3,273.75
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Carti,117,64,1,149.59
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-15,Paid Social,mobile,PaginaBooks_Retargeting,214,97,4,480.72
+2026-10-15,Paid Social,desktop,PaginaBooks_Retargeting,73,41,2,182.42
+2026-10-15,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-15,Email,mobile,(not set),173,118,1,78.08
+2026-10-15,Email,desktop,(not set),118,93,10,1268.65
+2026-10-15,Email,tablet,(not set),6,4,0,0.00
+2026-10-15,Referral,mobile,(not set),175,99,2,135.30
+2026-10-15,Referral,desktop,(not set),112,76,1,85.26
+2026-10-15,Referral,tablet,(not set),6,4,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Carti,276,133,2,206.54
+2026-10-15,Cross-network,desktop,PMax_Carti,115,70,5,766.82
+2026-10-15,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-15,Organic Social,mobile,(not set),147,72,1,61.14
+2026-10-15,Organic Social,desktop,(not set),48,28,1,105.46
+2026-10-15,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-15,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-15,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-10-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1039,586,23,2405.90
+2026-10-16,Organic Search,desktop,(not set),604,418,21,2821.38
+2026-10-16,Organic Search,tablet,(not set),35,20,0,0.00
+2026-10-16,Direct,mobile,(not set),492,294,7,960.33
+2026-10-16,Direct,desktop,(not set),326,224,11,1106.14
+2026-10-16,Direct,tablet,(not set),16,10,1,97.47
+2026-10-16,Paid Search,mobile,PaginaBooks_Brand_Search,182,101,3,353.39
+2026-10-16,Paid Search,desktop,PaginaBooks_Brand_Search,91,62,11,1258.80
+2026-10-16,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-16,Paid Search,mobile,Search_Carti_Generic,329,192,3,352.91
+2026-10-16,Paid Search,desktop,Search_Carti_Generic,157,104,3,458.24
+2026-10-16,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Carti,305,138,1,160.77
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Carti,95,52,2,195.62
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Carti,7,4,0,0.00
+2026-10-16,Paid Social,mobile,PaginaBooks_Retargeting,190,84,0,0.00
+2026-10-16,Paid Social,desktop,PaginaBooks_Retargeting,67,36,1,80.05
+2026-10-16,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-16,Email,mobile,(not set),179,113,5,691.98
+2026-10-16,Email,desktop,(not set),125,108,4,450.30
+2026-10-16,Email,tablet,(not set),7,5,0,0.00
+2026-10-16,Referral,mobile,(not set),174,95,3,285.11
+2026-10-16,Referral,desktop,(not set),107,69,2,196.64
+2026-10-16,Referral,tablet,(not set),6,4,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Carti,282,148,2,192.41
+2026-10-16,Cross-network,desktop,PMax_Carti,120,77,4,391.54
+2026-10-16,Cross-network,tablet,PMax_Carti,8,4,1,224.26
+2026-10-16,Organic Social,mobile,(not set),143,65,1,120.78
+2026-10-16,Organic Social,desktop,(not set),49,27,0,0.00
+2026-10-16,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-16,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-16,AI Assistant,desktop,(not set),9,8,0,0.00
+2026-10-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1091,643,20,2297.43
+2026-10-17,Organic Search,desktop,(not set),613,429,17,2304.72
+2026-10-17,Organic Search,tablet,(not set),34,20,1,117.60
+2026-10-17,Direct,mobile,(not set),479,298,8,798.95
+2026-10-17,Direct,desktop,(not set),281,197,10,1399.55
+2026-10-17,Direct,tablet,(not set),17,10,0,0.00
+2026-10-17,Paid Search,mobile,PaginaBooks_Brand_Search,165,96,6,668.45
+2026-10-17,Paid Search,desktop,PaginaBooks_Brand_Search,79,50,5,915.68
+2026-10-17,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-17,Paid Search,mobile,Search_Carti_Generic,308,169,4,394.38
+2026-10-17,Paid Search,desktop,Search_Carti_Generic,151,102,4,430.51
+2026-10-17,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Carti,271,120,3,327.05
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Carti,92,53,1,105.07
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-17,Paid Social,mobile,PaginaBooks_Retargeting,182,83,6,637.23
+2026-10-17,Paid Social,desktop,PaginaBooks_Retargeting,65,38,1,111.33
+2026-10-17,Paid Social,tablet,PaginaBooks_Retargeting,4,2,0,0.00
+2026-10-17,Email,mobile,(not set),166,115,0,0.00
+2026-10-17,Email,desktop,(not set),127,107,2,219.86
+2026-10-17,Email,tablet,(not set),7,5,1,81.03
+2026-10-17,Referral,mobile,(not set),135,76,8,879.64
+2026-10-17,Referral,desktop,(not set),87,61,3,364.02
+2026-10-17,Referral,tablet,(not set),6,4,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Carti,271,141,2,149.72
+2026-10-17,Cross-network,desktop,PMax_Carti,106,67,4,464.21
+2026-10-17,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-17,Organic Social,mobile,(not set),130,63,0,0.00
+2026-10-17,Organic Social,desktop,(not set),42,25,2,185.09
+2026-10-17,Organic Social,tablet,(not set),3,1,0,0.00
+2026-10-17,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-17,AI Assistant,desktop,(not set),10,8,1,112.07
+2026-10-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1218,668,19,2015.75
+2026-10-18,Organic Search,desktop,(not set),632,424,15,1634.74
+2026-10-18,Organic Search,tablet,(not set),40,24,1,104.63
+2026-10-18,Direct,mobile,(not set),603,344,10,1284.14
+2026-10-18,Direct,desktop,(not set),307,230,14,1497.38
+2026-10-18,Direct,tablet,(not set),20,12,0,0.00
+2026-10-18,Paid Search,mobile,PaginaBooks_Brand_Search,199,110,7,804.64
+2026-10-18,Paid Search,desktop,PaginaBooks_Brand_Search,92,62,6,663.81
+2026-10-18,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-18,Paid Search,mobile,Search_Carti_Generic,384,205,7,787.57
+2026-10-18,Paid Search,desktop,Search_Carti_Generic,202,138,3,461.39
+2026-10-18,Paid Search,tablet,Search_Carti_Generic,12,7,1,93.30
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Carti,307,129,3,227.20
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Carti,103,55,1,76.11
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-18,Paid Social,mobile,PaginaBooks_Retargeting,210,97,5,405.13
+2026-10-18,Paid Social,desktop,PaginaBooks_Retargeting,71,36,0,0.00
+2026-10-18,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-18,Email,mobile,(not set),221,146,4,553.19
+2026-10-18,Email,desktop,(not set),142,123,7,874.27
+2026-10-18,Email,tablet,(not set),9,6,0,0.00
+2026-10-18,Referral,mobile,(not set),166,94,0,0.00
+2026-10-18,Referral,desktop,(not set),122,78,5,740.15
+2026-10-18,Referral,tablet,(not set),6,4,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Carti,272,131,5,507.24
+2026-10-18,Cross-network,desktop,PMax_Carti,132,82,6,681.18
+2026-10-18,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-18,Organic Social,mobile,(not set),151,72,1,76.24
+2026-10-18,Organic Social,desktop,(not set),63,36,2,319.87
+2026-10-18,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-18,AI Assistant,mobile,(not set),16,11,2,215.05
+2026-10-18,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-10-18,AI Assistant,tablet,(not set),1,1,1,124.69
+2026-10-19,Organic Search,mobile,(not set),1089,634,31,3740.03
+2026-10-19,Organic Search,desktop,(not set),528,371,19,2536.84
+2026-10-19,Organic Search,tablet,(not set),35,22,1,117.27
+2026-10-19,Direct,mobile,(not set),636,381,11,1206.88
+2026-10-19,Direct,desktop,(not set),310,225,14,1842.23
+2026-10-19,Direct,tablet,(not set),19,11,2,180.45
+2026-10-19,Paid Search,mobile,PaginaBooks_Brand_Search,192,112,6,602.47
+2026-10-19,Paid Search,desktop,PaginaBooks_Brand_Search,94,63,3,485.28
+2026-10-19,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-19,Paid Search,mobile,Search_Carti_Generic,363,186,2,207.57
+2026-10-19,Paid Search,desktop,Search_Carti_Generic,199,128,7,833.45
+2026-10-19,Paid Search,tablet,Search_Carti_Generic,9,5,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Carti,302,132,2,216.72
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Carti,132,72,4,541.42
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-19,Paid Social,mobile,PaginaBooks_Retargeting,202,95,3,263.61
+2026-10-19,Paid Social,desktop,PaginaBooks_Retargeting,69,35,2,203.88
+2026-10-19,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-19,Email,mobile,(not set),184,126,4,408.23
+2026-10-19,Email,desktop,(not set),140,119,11,1219.98
+2026-10-19,Email,tablet,(not set),6,4,1,78.04
+2026-10-19,Referral,mobile,(not set),169,98,1,71.54
+2026-10-19,Referral,desktop,(not set),107,74,3,332.85
+2026-10-19,Referral,tablet,(not set),6,4,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Carti,312,154,4,374.45
+2026-10-19,Cross-network,desktop,PMax_Carti,122,80,6,530.39
+2026-10-19,Cross-network,tablet,PMax_Carti,8,5,0,0.00
+2026-10-19,Organic Social,mobile,(not set),159,79,4,376.28
+2026-10-19,Organic Social,desktop,(not set),54,32,0,0.00
+2026-10-19,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-19,AI Assistant,mobile,(not set),15,11,0,0.00
+2026-10-19,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1084,612,9,851.85
+2026-10-20,Organic Search,desktop,(not set),506,349,16,2064.15
+2026-10-20,Organic Search,tablet,(not set),36,21,0,0.00
+2026-10-20,Direct,mobile,(not set),555,337,10,1237.74
+2026-10-20,Direct,desktop,(not set),307,211,13,1898.80
+2026-10-20,Direct,tablet,(not set),20,12,0,0.00
+2026-10-20,Paid Search,mobile,PaginaBooks_Brand_Search,194,106,3,273.95
+2026-10-20,Paid Search,desktop,PaginaBooks_Brand_Search,100,69,11,1388.81
+2026-10-20,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,96.45
+2026-10-20,Paid Search,mobile,Search_Carti_Generic,322,177,2,187.68
+2026-10-20,Paid Search,desktop,Search_Carti_Generic,151,99,4,478.76
+2026-10-20,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Carti,305,135,2,231.89
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Carti,104,58,4,466.29
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-20,Paid Social,mobile,PaginaBooks_Retargeting,203,88,5,395.80
+2026-10-20,Paid Social,desktop,PaginaBooks_Retargeting,69,37,0,0.00
+2026-10-20,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-20,Email,mobile,(not set),173,120,8,975.20
+2026-10-20,Email,desktop,(not set),119,101,6,688.10
+2026-10-20,Email,tablet,(not set),7,5,0,0.00
+2026-10-20,Referral,mobile,(not set),151,90,5,541.01
+2026-10-20,Referral,desktop,(not set),107,74,4,546.61
+2026-10-20,Referral,tablet,(not set),6,4,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Carti,266,138,4,447.25
+2026-10-20,Cross-network,desktop,PMax_Carti,122,74,4,403.03
+2026-10-20,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-20,Organic Social,mobile,(not set),147,72,2,156.08
+2026-10-20,Organic Social,desktop,(not set),54,33,0,0.00
+2026-10-20,Organic Social,tablet,(not set),4,2,1,95.75
+2026-10-20,AI Assistant,mobile,(not set),14,10,1,131.21
+2026-10-20,AI Assistant,desktop,(not set),11,9,2,315.45
+2026-10-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-21,Organic Search,mobile,(not set),978,602,10,1030.57
+2026-10-21,Organic Search,desktop,(not set),625,407,19,2434.46
+2026-10-21,Organic Search,tablet,(not set),31,19,0,0.00
+2026-10-21,Direct,mobile,(not set),599,361,10,1122.57
+2026-10-21,Direct,desktop,(not set),277,194,12,1744.51
+2026-10-21,Direct,tablet,(not set),20,12,1,85.18
+2026-10-21,Paid Search,mobile,PaginaBooks_Brand_Search,194,111,8,831.42
+2026-10-21,Paid Search,desktop,PaginaBooks_Brand_Search,92,66,8,878.99
+2026-10-21,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-21,Paid Search,mobile,Search_Carti_Generic,384,203,9,957.18
+2026-10-21,Paid Search,desktop,Search_Carti_Generic,173,119,9,1113.04
+2026-10-21,Paid Search,tablet,Search_Carti_Generic,11,7,1,67.39
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Carti,305,142,2,229.38
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Carti,108,59,1,115.98
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-21,Paid Social,mobile,PaginaBooks_Retargeting,227,102,4,411.34
+2026-10-21,Paid Social,desktop,PaginaBooks_Retargeting,75,43,6,543.49
+2026-10-21,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-21,Email,mobile,(not set),175,127,5,630.87
+2026-10-21,Email,desktop,(not set),149,120,4,701.81
+2026-10-21,Email,tablet,(not set),7,5,0,0.00
+2026-10-21,Referral,mobile,(not set),158,88,3,386.31
+2026-10-21,Referral,desktop,(not set),120,79,3,456.04
+2026-10-21,Referral,tablet,(not set),6,4,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Carti,269,143,3,287.45
+2026-10-21,Cross-network,desktop,PMax_Carti,127,79,2,268.56
+2026-10-21,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-10-21,Organic Social,mobile,(not set),162,78,1,94.14
+2026-10-21,Organic Social,desktop,(not set),47,29,0,0.00
+2026-10-21,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-21,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-21,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1012,565,15,1893.37
+2026-10-22,Organic Search,desktop,(not set),617,422,17,2130.30
+2026-10-22,Organic Search,tablet,(not set),36,23,0,0.00
+2026-10-22,Direct,mobile,(not set),532,314,8,876.65
+2026-10-22,Direct,desktop,(not set),270,190,6,786.97
+2026-10-22,Direct,tablet,(not set),18,11,0,0.00
+2026-10-22,Paid Search,mobile,PaginaBooks_Brand_Search,207,122,10,1121.52
+2026-10-22,Paid Search,desktop,PaginaBooks_Brand_Search,102,72,8,936.50
+2026-10-22,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,175.31
+2026-10-22,Paid Search,mobile,Search_Carti_Generic,333,181,7,634.53
+2026-10-22,Paid Search,desktop,Search_Carti_Generic,159,107,7,1131.45
+2026-10-22,Paid Search,tablet,Search_Carti_Generic,9,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Carti,273,124,4,439.79
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Carti,117,60,1,189.92
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-22,Paid Social,mobile,PaginaBooks_Retargeting,181,83,1,135.24
+2026-10-22,Paid Social,desktop,PaginaBooks_Retargeting,70,38,1,125.95
+2026-10-22,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-22,Email,mobile,(not set),190,123,3,383.72
+2026-10-22,Email,desktop,(not set),131,108,5,561.11
+2026-10-22,Email,tablet,(not set),7,5,0,0.00
+2026-10-22,Referral,mobile,(not set),182,105,3,316.92
+2026-10-22,Referral,desktop,(not set),105,71,4,482.52
+2026-10-22,Referral,tablet,(not set),6,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Carti,313,165,5,641.48
+2026-10-22,Cross-network,desktop,PMax_Carti,112,69,2,203.86
+2026-10-22,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-22,Organic Social,mobile,(not set),156,77,2,234.00
+2026-10-22,Organic Social,desktop,(not set),45,26,1,96.99
+2026-10-22,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-22,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-22,AI Assistant,desktop,(not set),10,9,1,208.78
+2026-10-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1145,626,16,1731.85
+2026-10-23,Organic Search,desktop,(not set),629,436,14,1802.68
+2026-10-23,Organic Search,tablet,(not set),32,18,1,129.62
+2026-10-23,Direct,mobile,(not set),528,320,14,1509.43
+2026-10-23,Direct,desktop,(not set),322,219,8,890.35
+2026-10-23,Direct,tablet,(not set),18,11,0,0.00
+2026-10-23,Paid Search,mobile,PaginaBooks_Brand_Search,200,116,9,814.21
+2026-10-23,Paid Search,desktop,PaginaBooks_Brand_Search,84,52,4,490.96
+2026-10-23,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-23,Paid Search,mobile,Search_Carti_Generic,335,183,7,613.49
+2026-10-23,Paid Search,desktop,Search_Carti_Generic,165,109,6,736.72
+2026-10-23,Paid Search,tablet,Search_Carti_Generic,9,5,1,125.07
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Carti,287,129,3,347.54
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Carti,105,57,1,98.74
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-23,Paid Social,mobile,PaginaBooks_Retargeting,201,92,4,391.28
+2026-10-23,Paid Social,desktop,PaginaBooks_Retargeting,69,40,3,428.72
+2026-10-23,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-23,Email,mobile,(not set),171,114,3,374.03
+2026-10-23,Email,desktop,(not set),120,98,6,866.64
+2026-10-23,Email,tablet,(not set),7,5,1,92.04
+2026-10-23,Referral,mobile,(not set),171,93,2,201.07
+2026-10-23,Referral,desktop,(not set),107,73,2,315.93
+2026-10-23,Referral,tablet,(not set),6,4,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Carti,287,148,4,505.21
+2026-10-23,Cross-network,desktop,PMax_Carti,120,74,3,455.59
+2026-10-23,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-23,Organic Social,mobile,(not set),120,55,3,276.83
+2026-10-23,Organic Social,desktop,(not set),49,28,4,532.02
+2026-10-23,Organic Social,tablet,(not set),3,2,0,0.00
+2026-10-23,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-23,AI Assistant,desktop,(not set),11,10,1,154.80
+2026-10-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1103,578,23,2669.63
+2026-10-24,Organic Search,desktop,(not set),500,331,19,2438.72
+2026-10-24,Organic Search,tablet,(not set),32,20,0,0.00
+2026-10-24,Direct,mobile,(not set),588,347,7,661.15
+2026-10-24,Direct,desktop,(not set),265,182,10,1374.48
+2026-10-24,Direct,tablet,(not set),16,10,1,65.14
+2026-10-24,Paid Search,mobile,PaginaBooks_Brand_Search,152,81,4,441.74
+2026-10-24,Paid Search,desktop,PaginaBooks_Brand_Search,84,56,4,551.17
+2026-10-24,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-24,Paid Search,mobile,Search_Carti_Generic,353,190,2,281.78
+2026-10-24,Paid Search,desktop,Search_Carti_Generic,174,116,5,719.44
+2026-10-24,Paid Search,tablet,Search_Carti_Generic,9,5,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Carti,255,116,0,0.00
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Carti,98,53,1,72.88
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-24,Paid Social,mobile,PaginaBooks_Retargeting,203,93,0,0.00
+2026-10-24,Paid Social,desktop,PaginaBooks_Retargeting,72,41,2,243.00
+2026-10-24,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-24,Email,mobile,(not set),181,121,3,413.16
+2026-10-24,Email,desktop,(not set),129,105,1,162.11
+2026-10-24,Email,tablet,(not set),7,5,0,0.00
+2026-10-24,Referral,mobile,(not set),153,89,1,105.82
+2026-10-24,Referral,desktop,(not set),94,64,3,273.03
+2026-10-24,Referral,tablet,(not set),5,3,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Carti,216,112,5,631.97
+2026-10-24,Cross-network,desktop,PMax_Carti,107,64,3,295.90
+2026-10-24,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-24,Organic Social,mobile,(not set),127,60,0,0.00
+2026-10-24,Organic Social,desktop,(not set),49,28,1,94.95
+2026-10-24,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-24,AI Assistant,mobile,(not set),12,8,0,0.00
+2026-10-24,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1166,661,16,1710.11
+2026-10-25,Organic Search,desktop,(not set),659,459,21,2357.81
+2026-10-25,Organic Search,tablet,(not set),36,20,3,358.60
+2026-10-25,Direct,mobile,(not set),596,338,10,1133.34
+2026-10-25,Direct,desktop,(not set),406,309,22,2875.32
+2026-10-25,Direct,tablet,(not set),17,11,0,0.00
+2026-10-25,Paid Search,mobile,PaginaBooks_Brand_Search,201,110,7,816.65
+2026-10-25,Paid Search,desktop,PaginaBooks_Brand_Search,102,72,10,1541.08
+2026-10-25,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,1,89.86
+2026-10-25,Paid Search,mobile,Search_Carti_Generic,336,183,3,363.47
+2026-10-25,Paid Search,desktop,Search_Carti_Generic,200,131,3,359.79
+2026-10-25,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Carti,315,133,2,278.81
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Carti,118,66,5,683.16
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-10-25,Paid Social,mobile,PaginaBooks_Retargeting,196,92,4,379.87
+2026-10-25,Paid Social,desktop,PaginaBooks_Retargeting,78,42,1,128.96
+2026-10-25,Paid Social,tablet,PaginaBooks_Retargeting,6,3,1,72.37
+2026-10-25,Email,mobile,(not set),221,153,9,1100.96
+2026-10-25,Email,desktop,(not set),148,118,8,942.31
+2026-10-25,Email,tablet,(not set),7,5,0,0.00
+2026-10-25,Referral,mobile,(not set),172,95,5,590.99
+2026-10-25,Referral,desktop,(not set),113,76,5,446.04
+2026-10-25,Referral,tablet,(not set),6,4,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Carti,276,143,3,316.65
+2026-10-25,Cross-network,desktop,PMax_Carti,126,83,2,221.85
+2026-10-25,Cross-network,tablet,PMax_Carti,8,5,0,0.00
+2026-10-25,Organic Social,mobile,(not set),171,83,2,219.74
+2026-10-25,Organic Social,desktop,(not set),50,30,0,0.00
+2026-10-25,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-25,AI Assistant,mobile,(not set),15,10,0,0.00
+2026-10-25,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-10-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1039,570,15,1513.95
+2026-10-26,Organic Search,desktop,(not set),529,349,22,2537.72
+2026-10-26,Organic Search,tablet,(not set),33,20,1,118.52
+2026-10-26,Direct,mobile,(not set),517,310,11,1344.29
+2026-10-26,Direct,desktop,(not set),318,224,13,1774.33
+2026-10-26,Direct,tablet,(not set),20,12,1,115.96
+2026-10-26,Paid Search,mobile,PaginaBooks_Brand_Search,181,99,5,527.92
+2026-10-26,Paid Search,desktop,PaginaBooks_Brand_Search,108,73,3,380.99
+2026-10-26,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-26,Paid Search,mobile,Search_Carti_Generic,355,200,3,437.19
+2026-10-26,Paid Search,desktop,Search_Carti_Generic,184,120,5,716.57
+2026-10-26,Paid Search,tablet,Search_Carti_Generic,11,7,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Carti,260,123,3,266.86
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Carti,109,60,1,90.33
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-26,Paid Social,mobile,PaginaBooks_Retargeting,205,91,2,193.13
+2026-10-26,Paid Social,desktop,PaginaBooks_Retargeting,74,40,2,288.37
+2026-10-26,Paid Social,tablet,PaginaBooks_Retargeting,5,3,0,0.00
+2026-10-26,Email,mobile,(not set),202,136,9,824.18
+2026-10-26,Email,desktop,(not set),135,109,9,1246.98
+2026-10-26,Email,tablet,(not set),7,5,0,0.00
+2026-10-26,Referral,mobile,(not set),195,109,2,269.96
+2026-10-26,Referral,desktop,(not set),105,70,2,263.14
+2026-10-26,Referral,tablet,(not set),6,4,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Carti,259,137,5,604.79
+2026-10-26,Cross-network,desktop,PMax_Carti,127,78,2,133.01
+2026-10-26,Cross-network,tablet,PMax_Carti,8,5,0,0.00
+2026-10-26,Organic Social,mobile,(not set),140,66,0,0.00
+2026-10-26,Organic Social,desktop,(not set),54,31,2,306.89
+2026-10-26,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-26,AI Assistant,mobile,(not set),15,11,1,81.18
+2026-10-26,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1299,738,23,2410.92
+2026-10-27,Organic Search,desktop,(not set),559,375,15,1915.15
+2026-10-27,Organic Search,tablet,(not set),38,24,1,93.20
+2026-10-27,Direct,mobile,(not set),537,315,9,964.70
+2026-10-27,Direct,desktop,(not set),321,222,9,1270.59
+2026-10-27,Direct,tablet,(not set),18,12,1,146.10
+2026-10-27,Paid Search,mobile,PaginaBooks_Brand_Search,158,87,3,323.96
+2026-10-27,Paid Search,desktop,PaginaBooks_Brand_Search,84,55,4,378.31
+2026-10-27,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-27,Paid Search,mobile,Search_Carti_Generic,343,187,4,490.05
+2026-10-27,Paid Search,desktop,Search_Carti_Generic,193,131,3,343.45
+2026-10-27,Paid Search,tablet,Search_Carti_Generic,11,7,1,85.26
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Carti,297,137,4,420.06
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Carti,106,56,0,0.00
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-10-27,Paid Social,mobile,PaginaBooks_Retargeting,226,107,1,118.99
+2026-10-27,Paid Social,desktop,PaginaBooks_Retargeting,68,38,1,85.46
+2026-10-27,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-27,Email,mobile,(not set),183,121,1,79.81
+2026-10-27,Email,desktop,(not set),142,116,6,845.54
+2026-10-27,Email,tablet,(not set),7,5,0,0.00
+2026-10-27,Referral,mobile,(not set),151,86,1,115.21
+2026-10-27,Referral,desktop,(not set),92,63,6,616.62
+2026-10-27,Referral,tablet,(not set),6,4,1,139.73
+2026-10-27,Cross-network,mobile,PMax_Carti,238,126,5,533.39
+2026-10-27,Cross-network,desktop,PMax_Carti,127,76,2,170.60
+2026-10-27,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-27,Organic Social,mobile,(not set),127,58,0,0.00
+2026-10-27,Organic Social,desktop,(not set),50,28,2,265.49
+2026-10-27,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-27,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-27,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1295,705,24,2732.46
+2026-10-28,Organic Search,desktop,(not set),678,458,25,3182.65
+2026-10-28,Organic Search,tablet,(not set),33,19,2,188.85
+2026-10-28,Direct,mobile,(not set),483,287,5,519.63
+2026-10-28,Direct,desktop,(not set),306,229,7,848.57
+2026-10-28,Direct,tablet,(not set),19,12,2,194.38
+2026-10-28,Paid Search,mobile,PaginaBooks_Brand_Search,177,102,4,418.21
+2026-10-28,Paid Search,desktop,PaginaBooks_Brand_Search,96,64,6,648.57
+2026-10-28,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-28,Paid Search,mobile,Search_Carti_Generic,336,182,3,336.53
+2026-10-28,Paid Search,desktop,Search_Carti_Generic,203,135,5,614.67
+2026-10-28,Paid Search,tablet,Search_Carti_Generic,9,6,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Carti,328,144,1,45.87
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Carti,113,61,0,0.00
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Carti,9,5,0,0.00
+2026-10-28,Paid Social,mobile,PaginaBooks_Retargeting,177,82,1,75.19
+2026-10-28,Paid Social,desktop,PaginaBooks_Retargeting,75,42,3,335.31
+2026-10-28,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-10-28,Email,mobile,(not set),206,134,2,270.96
+2026-10-28,Email,desktop,(not set),134,115,8,1172.24
+2026-10-28,Email,tablet,(not set),7,5,0,0.00
+2026-10-28,Referral,mobile,(not set),161,94,4,440.71
+2026-10-28,Referral,desktop,(not set),112,79,4,455.24
+2026-10-28,Referral,tablet,(not set),6,4,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Carti,269,139,5,521.35
+2026-10-28,Cross-network,desktop,PMax_Carti,121,76,5,688.42
+2026-10-28,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-10-28,Organic Social,mobile,(not set),157,74,2,161.23
+2026-10-28,Organic Social,desktop,(not set),46,27,0,0.00
+2026-10-28,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-28,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-28,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-10-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1084,596,20,2100.91
+2026-10-29,Organic Search,desktop,(not set),565,386,15,1965.66
+2026-10-29,Organic Search,tablet,(not set),36,21,2,232.89
+2026-10-29,Direct,mobile,(not set),564,335,11,1063.24
+2026-10-29,Direct,desktop,(not set),315,233,11,1254.61
+2026-10-29,Direct,tablet,(not set),19,12,0,0.00
+2026-10-29,Paid Search,mobile,PaginaBooks_Brand_Search,170,96,5,521.95
+2026-10-29,Paid Search,desktop,PaginaBooks_Brand_Search,85,56,9,1089.19
+2026-10-29,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-10-29,Paid Search,mobile,Search_Carti_Generic,293,157,1,85.28
+2026-10-29,Paid Search,desktop,Search_Carti_Generic,166,106,4,463.89
+2026-10-29,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Carti,313,149,1,92.23
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Carti,99,52,1,129.07
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Carti,7,3,1,115.36
+2026-10-29,Paid Social,mobile,PaginaBooks_Retargeting,206,90,1,96.86
+2026-10-29,Paid Social,desktop,PaginaBooks_Retargeting,66,34,1,81.76
+2026-10-29,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,140.01
+2026-10-29,Email,mobile,(not set),202,138,2,238.29
+2026-10-29,Email,desktop,(not set),124,98,6,798.42
+2026-10-29,Email,tablet,(not set),7,5,0,0.00
+2026-10-29,Referral,mobile,(not set),162,92,3,354.57
+2026-10-29,Referral,desktop,(not set),106,71,3,367.26
+2026-10-29,Referral,tablet,(not set),6,4,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Carti,235,120,3,295.64
+2026-10-29,Cross-network,desktop,PMax_Carti,108,68,4,473.94
+2026-10-29,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-29,Organic Social,mobile,(not set),148,69,1,98.48
+2026-10-29,Organic Social,desktop,(not set),52,29,0,0.00
+2026-10-29,Organic Social,tablet,(not set),3,2,1,101.66
+2026-10-29,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-10-29,AI Assistant,desktop,(not set),13,11,2,217.83
+2026-10-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1156,700,21,2286.40
+2026-10-30,Organic Search,desktop,(not set),610,404,21,2783.93
+2026-10-30,Organic Search,tablet,(not set),36,21,1,68.91
+2026-10-30,Direct,mobile,(not set),524,324,6,544.47
+2026-10-30,Direct,desktop,(not set),311,208,16,2143.96
+2026-10-30,Direct,tablet,(not set),18,11,0,0.00
+2026-10-30,Paid Search,mobile,PaginaBooks_Brand_Search,185,103,4,461.17
+2026-10-30,Paid Search,desktop,PaginaBooks_Brand_Search,90,59,7,936.14
+2026-10-30,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,1,126.12
+2026-10-30,Paid Search,mobile,Search_Carti_Generic,328,184,5,597.00
+2026-10-30,Paid Search,desktop,Search_Carti_Generic,182,124,6,773.00
+2026-10-30,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Carti,286,129,3,286.79
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Carti,99,51,2,306.86
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-30,Paid Social,mobile,PaginaBooks_Retargeting,217,98,1,81.41
+2026-10-30,Paid Social,desktop,PaginaBooks_Retargeting,75,41,0,0.00
+2026-10-30,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-30,Email,mobile,(not set),196,132,8,832.61
+2026-10-30,Email,desktop,(not set),125,101,2,227.90
+2026-10-30,Email,tablet,(not set),6,4,0,0.00
+2026-10-30,Referral,mobile,(not set),170,103,0,0.00
+2026-10-30,Referral,desktop,(not set),96,65,3,386.36
+2026-10-30,Referral,tablet,(not set),6,4,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Carti,310,162,5,462.94
+2026-10-30,Cross-network,desktop,PMax_Carti,117,71,4,520.38
+2026-10-30,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-30,Organic Social,mobile,(not set),168,76,0,0.00
+2026-10-30,Organic Social,desktop,(not set),46,28,1,122.17
+2026-10-30,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-30,AI Assistant,mobile,(not set),13,9,0,0.00
+2026-10-30,AI Assistant,desktop,(not set),11,10,1,98.37
+2026-10-31,Organic Search,mobile,(not set),1092,595,22,2309.72
+2026-10-31,Organic Search,desktop,(not set),561,399,17,2122.88
+2026-10-31,Organic Search,tablet,(not set),30,18,1,67.86
+2026-10-31,Direct,mobile,(not set),532,326,9,912.60
+2026-10-31,Direct,desktop,(not set),289,205,15,1992.45
+2026-10-31,Direct,tablet,(not set),17,11,1,243.70
+2026-10-31,Paid Search,mobile,PaginaBooks_Brand_Search,154,83,6,838.64
+2026-10-31,Paid Search,desktop,PaginaBooks_Brand_Search,104,71,8,1002.11
+2026-10-31,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-10-31,Paid Search,mobile,Search_Carti_Generic,288,162,3,370.45
+2026-10-31,Paid Search,desktop,Search_Carti_Generic,180,122,4,494.75
+2026-10-31,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Carti,311,146,2,157.02
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Carti,93,51,1,98.41
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-10-31,Paid Social,mobile,PaginaBooks_Retargeting,188,81,3,250.22
+2026-10-31,Paid Social,desktop,PaginaBooks_Retargeting,68,38,2,216.11
+2026-10-31,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-10-31,Email,mobile,(not set),189,127,6,766.59
+2026-10-31,Email,desktop,(not set),116,93,5,675.64
+2026-10-31,Email,tablet,(not set),6,5,0,0.00
+2026-10-31,Referral,mobile,(not set),170,93,3,421.68
+2026-10-31,Referral,desktop,(not set),109,73,5,593.02
+2026-10-31,Referral,tablet,(not set),6,4,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Carti,272,140,5,640.75
+2026-10-31,Cross-network,desktop,PMax_Carti,105,63,3,399.25
+2026-10-31,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-10-31,Organic Social,mobile,(not set),143,69,1,89.59
+2026-10-31,Organic Social,desktop,(not set),39,22,0,0.00
+2026-10-31,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-31,AI Assistant,mobile,(not set),13,9,2,234.63
+2026-10-31,AI Assistant,desktop,(not set),10,9,1,155.06
+2026-10-31,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-01,Organic Search,mobile,(not set),977,550,13,1406.55
+2026-11-01,Organic Search,desktop,(not set),595,419,22,2859.68
+2026-11-01,Organic Search,tablet,(not set),36,21,1,158.82
+2026-11-01,Direct,mobile,(not set),654,392,13,1413.14
+2026-11-01,Direct,desktop,(not set),344,250,10,1254.64
+2026-11-01,Direct,tablet,(not set),21,13,0,0.00
+2026-11-01,Paid Search,mobile,PaginaBooks_Brand_Search,197,109,7,794.56
+2026-11-01,Paid Search,desktop,PaginaBooks_Brand_Search,98,62,6,917.45
+2026-11-01,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-01,Paid Search,mobile,Search_Carti_Generic,382,202,2,214.51
+2026-11-01,Paid Search,desktop,Search_Carti_Generic,210,145,3,377.34
+2026-11-01,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Carti,332,147,2,155.69
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Carti,124,69,1,97.90
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-01,Paid Social,mobile,PaginaBooks_Retargeting,216,103,4,355.76
+2026-11-01,Paid Social,desktop,PaginaBooks_Retargeting,84,47,6,703.76
+2026-11-01,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-01,Email,mobile,(not set),195,128,8,901.48
+2026-11-01,Email,desktop,(not set),139,118,5,696.11
+2026-11-01,Email,tablet,(not set),7,5,0,0.00
+2026-11-01,Referral,mobile,(not set),157,83,9,1108.44
+2026-11-01,Referral,desktop,(not set),119,79,1,99.22
+2026-11-01,Referral,tablet,(not set),6,4,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Carti,310,159,7,696.48
+2026-11-01,Cross-network,desktop,PMax_Carti,134,81,5,695.98
+2026-11-01,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-01,Organic Social,mobile,(not set),170,81,0,0.00
+2026-11-01,Organic Social,desktop,(not set),66,37,3,325.98
+2026-11-01,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-01,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-01,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1071,600,16,1628.58
+2026-11-02,Organic Search,desktop,(not set),541,378,15,1992.35
+2026-11-02,Organic Search,tablet,(not set),32,19,0,0.00
+2026-11-02,Direct,mobile,(not set),556,335,11,1271.69
+2026-11-02,Direct,desktop,(not set),339,244,6,706.17
+2026-11-02,Direct,tablet,(not set),20,12,1,99.94
+2026-11-02,Paid Search,mobile,PaginaBooks_Brand_Search,189,107,9,1084.80
+2026-11-02,Paid Search,desktop,PaginaBooks_Brand_Search,106,74,5,658.04
+2026-11-02,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,113.16
+2026-11-02,Paid Search,mobile,Search_Carti_Generic,336,182,4,327.07
+2026-11-02,Paid Search,desktop,Search_Carti_Generic,188,125,1,119.48
+2026-11-02,Paid Search,tablet,Search_Carti_Generic,11,7,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Carti,325,145,2,189.30
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Carti,110,59,2,230.33
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-02,Paid Social,mobile,PaginaBooks_Retargeting,210,96,2,188.44
+2026-11-02,Paid Social,desktop,PaginaBooks_Retargeting,76,42,4,466.04
+2026-11-02,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-02,Email,mobile,(not set),186,123,5,584.29
+2026-11-02,Email,desktop,(not set),144,114,3,423.31
+2026-11-02,Email,tablet,(not set),8,6,0,0.00
+2026-11-02,Referral,mobile,(not set),205,115,5,557.39
+2026-11-02,Referral,desktop,(not set),112,74,2,224.17
+2026-11-02,Referral,tablet,(not set),7,4,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Carti,298,162,9,931.23
+2026-11-02,Cross-network,desktop,PMax_Carti,129,83,7,873.84
+2026-11-02,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-02,Organic Social,mobile,(not set),147,70,2,255.72
+2026-11-02,Organic Social,desktop,(not set),52,30,0,0.00
+2026-11-02,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-02,AI Assistant,mobile,(not set),18,13,0,0.00
+2026-11-02,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-03,Organic Search,mobile,(not set),987,530,15,1525.39
+2026-11-03,Organic Search,desktop,(not set),549,364,25,3240.42
+2026-11-03,Organic Search,tablet,(not set),35,20,0,0.00
+2026-11-03,Direct,mobile,(not set),560,331,12,1375.65
+2026-11-03,Direct,desktop,(not set),295,210,12,1386.10
+2026-11-03,Direct,tablet,(not set),20,12,0,0.00
+2026-11-03,Paid Search,mobile,PaginaBooks_Brand_Search,210,115,11,1268.10
+2026-11-03,Paid Search,desktop,PaginaBooks_Brand_Search,92,56,7,1024.59
+2026-11-03,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,2,246.77
+2026-11-03,Paid Search,mobile,Search_Carti_Generic,376,207,5,537.97
+2026-11-03,Paid Search,desktop,Search_Carti_Generic,167,109,3,346.75
+2026-11-03,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Carti,302,135,1,103.56
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Carti,90,47,1,125.46
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-03,Paid Social,mobile,PaginaBooks_Retargeting,190,88,1,49.72
+2026-11-03,Paid Social,desktop,PaginaBooks_Retargeting,62,32,3,434.44
+2026-11-03,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,93.64
+2026-11-03,Email,mobile,(not set),179,112,10,1267.39
+2026-11-03,Email,desktop,(not set),123,98,3,430.05
+2026-11-03,Email,tablet,(not set),7,5,0,0.00
+2026-11-03,Referral,mobile,(not set),179,100,1,96.51
+2026-11-03,Referral,desktop,(not set),107,72,3,474.61
+2026-11-03,Referral,tablet,(not set),6,4,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Carti,282,145,5,592.65
+2026-11-03,Cross-network,desktop,PMax_Carti,121,74,7,886.48
+2026-11-03,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-03,Organic Social,mobile,(not set),134,61,0,0.00
+2026-11-03,Organic Social,desktop,(not set),55,34,1,119.82
+2026-11-03,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-03,AI Assistant,mobile,(not set),16,11,0,0.00
+2026-11-03,AI Assistant,desktop,(not set),13,11,1,93.34
+2026-11-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1130,606,23,2531.14
+2026-11-04,Organic Search,desktop,(not set),556,375,18,2421.62
+2026-11-04,Organic Search,tablet,(not set),30,18,1,102.19
+2026-11-04,Direct,mobile,(not set),585,350,7,758.87
+2026-11-04,Direct,desktop,(not set),356,252,8,989.12
+2026-11-04,Direct,tablet,(not set),21,13,2,307.14
+2026-11-04,Paid Search,mobile,PaginaBooks_Brand_Search,181,102,9,900.73
+2026-11-04,Paid Search,desktop,PaginaBooks_Brand_Search,100,67,7,1042.14
+2026-11-04,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-04,Paid Search,mobile,Search_Carti_Generic,371,200,1,166.76
+2026-11-04,Paid Search,desktop,Search_Carti_Generic,176,112,3,436.49
+2026-11-04,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Carti,317,144,1,121.92
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Carti,110,61,1,136.35
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-04,Paid Social,mobile,PaginaBooks_Retargeting,207,93,8,657.54
+2026-11-04,Paid Social,desktop,PaginaBooks_Retargeting,74,39,3,356.68
+2026-11-04,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-04,Email,mobile,(not set),182,126,3,326.42
+2026-11-04,Email,desktop,(not set),128,103,5,636.83
+2026-11-04,Email,tablet,(not set),7,5,0,0.00
+2026-11-04,Referral,mobile,(not set),180,101,2,168.28
+2026-11-04,Referral,desktop,(not set),96,64,3,340.73
+2026-11-04,Referral,tablet,(not set),6,3,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Carti,281,149,9,1006.58
+2026-11-04,Cross-network,desktop,PMax_Carti,126,78,7,785.01
+2026-11-04,Cross-network,tablet,PMax_Carti,9,5,1,88.41
+2026-11-04,Organic Social,mobile,(not set),146,66,3,299.12
+2026-11-04,Organic Social,desktop,(not set),56,33,1,103.08
+2026-11-04,Organic Social,tablet,(not set),3,2,0,0.00
+2026-11-04,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-04,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-05,Organic Search,mobile,(not set),984,566,19,2082.32
+2026-11-05,Organic Search,desktop,(not set),580,404,23,3000.57
+2026-11-05,Organic Search,tablet,(not set),35,22,1,101.84
+2026-11-05,Direct,mobile,(not set),529,317,14,1845.90
+2026-11-05,Direct,desktop,(not set),313,228,10,1329.02
+2026-11-05,Direct,tablet,(not set),16,10,1,110.03
+2026-11-05,Paid Search,mobile,PaginaBooks_Brand_Search,164,91,7,748.86
+2026-11-05,Paid Search,desktop,PaginaBooks_Brand_Search,90,62,2,227.94
+2026-11-05,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-05,Paid Search,mobile,Search_Carti_Generic,295,164,1,161.83
+2026-11-05,Paid Search,desktop,Search_Carti_Generic,179,116,2,335.28
+2026-11-05,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Carti,298,137,1,95.74
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Carti,93,53,1,79.71
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-05,Paid Social,mobile,PaginaBooks_Retargeting,192,86,0,0.00
+2026-11-05,Paid Social,desktop,PaginaBooks_Retargeting,72,40,4,481.59
+2026-11-05,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-05,Email,mobile,(not set),204,138,5,566.17
+2026-11-05,Email,desktop,(not set),134,108,10,1184.94
+2026-11-05,Email,tablet,(not set),6,4,0,0.00
+2026-11-05,Referral,mobile,(not set),166,99,1,86.67
+2026-11-05,Referral,desktop,(not set),107,71,2,279.39
+2026-11-05,Referral,tablet,(not set),6,3,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Carti,273,137,12,1243.19
+2026-11-05,Cross-network,desktop,PMax_Carti,119,79,7,803.40
+2026-11-05,Cross-network,tablet,PMax_Carti,8,4,1,120.08
+2026-11-05,Organic Social,mobile,(not set),145,70,0,0.00
+2026-11-05,Organic Social,desktop,(not set),56,32,1,102.53
+2026-11-05,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-05,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-05,AI Assistant,desktop,(not set),13,11,1,153.54
+2026-11-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1092,647,11,1119.94
+2026-11-06,Organic Search,desktop,(not set),548,375,16,1946.62
+2026-11-06,Organic Search,tablet,(not set),32,19,2,299.76
+2026-11-06,Direct,mobile,(not set),624,362,9,1067.71
+2026-11-06,Direct,desktop,(not set),294,212,13,1606.89
+2026-11-06,Direct,tablet,(not set),18,11,0,0.00
+2026-11-06,Paid Search,mobile,PaginaBooks_Brand_Search,194,111,6,490.67
+2026-11-06,Paid Search,desktop,PaginaBooks_Brand_Search,87,60,6,716.51
+2026-11-06,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-06,Paid Search,mobile,Search_Carti_Generic,378,208,6,644.71
+2026-11-06,Paid Search,desktop,Search_Carti_Generic,183,114,6,575.53
+2026-11-06,Paid Search,tablet,Search_Carti_Generic,11,7,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Carti,342,162,2,194.58
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Carti,105,54,2,248.77
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-06,Paid Social,mobile,PaginaBooks_Retargeting,197,88,2,245.19
+2026-11-06,Paid Social,desktop,PaginaBooks_Retargeting,69,39,3,349.17
+2026-11-06,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-06,Email,mobile,(not set),186,129,2,247.10
+2026-11-06,Email,desktop,(not set),131,106,3,469.75
+2026-11-06,Email,tablet,(not set),6,4,1,84.43
+2026-11-06,Referral,mobile,(not set),177,98,2,203.68
+2026-11-06,Referral,desktop,(not set),105,72,0,0.00
+2026-11-06,Referral,tablet,(not set),6,4,1,66.86
+2026-11-06,Cross-network,mobile,PMax_Carti,290,156,4,488.90
+2026-11-06,Cross-network,desktop,PMax_Carti,127,75,8,1028.98
+2026-11-06,Cross-network,tablet,PMax_Carti,8,4,1,130.91
+2026-11-06,Organic Social,mobile,(not set),147,69,1,116.89
+2026-11-06,Organic Social,desktop,(not set),47,28,0,0.00
+2026-11-06,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-06,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-06,AI Assistant,desktop,(not set),12,10,2,206.97
+2026-11-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-07,Organic Search,mobile,(not set),937,534,12,1340.13
+2026-11-07,Organic Search,desktop,(not set),584,397,17,2014.32
+2026-11-07,Organic Search,tablet,(not set),33,20,2,273.18
+2026-11-07,Direct,mobile,(not set),528,305,15,1746.90
+2026-11-07,Direct,desktop,(not set),258,187,8,1129.17
+2026-11-07,Direct,tablet,(not set),19,12,0,0.00
+2026-11-07,Paid Search,mobile,PaginaBooks_Brand_Search,173,98,5,581.05
+2026-11-07,Paid Search,desktop,PaginaBooks_Brand_Search,90,62,8,801.16
+2026-11-07,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-07,Paid Search,mobile,Search_Carti_Generic,311,174,1,75.89
+2026-11-07,Paid Search,desktop,Search_Carti_Generic,149,98,2,267.31
+2026-11-07,Paid Search,tablet,Search_Carti_Generic,9,5,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Carti,276,122,1,109.92
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Carti,101,56,1,135.84
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-07,Paid Social,mobile,PaginaBooks_Retargeting,182,79,4,443.23
+2026-11-07,Paid Social,desktop,PaginaBooks_Retargeting,57,32,0,0.00
+2026-11-07,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-07,Email,mobile,(not set),177,120,6,688.61
+2026-11-07,Email,desktop,(not set),123,102,9,1193.16
+2026-11-07,Email,tablet,(not set),6,4,0,0.00
+2026-11-07,Referral,mobile,(not set),162,95,3,274.40
+2026-11-07,Referral,desktop,(not set),96,66,1,78.97
+2026-11-07,Referral,tablet,(not set),6,4,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Carti,240,127,3,374.25
+2026-11-07,Cross-network,desktop,PMax_Carti,118,74,9,1308.46
+2026-11-07,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-11-07,Organic Social,mobile,(not set),124,58,0,0.00
+2026-11-07,Organic Social,desktop,(not set),48,27,0,0.00
+2026-11-07,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-07,AI Assistant,mobile,(not set),18,13,1,103.63
+2026-11-07,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-11-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1188,682,24,2483.02
+2026-11-08,Organic Search,desktop,(not set),679,469,15,1868.48
+2026-11-08,Organic Search,tablet,(not set),34,20,0,0.00
+2026-11-08,Direct,mobile,(not set),610,373,15,1527.94
+2026-11-08,Direct,desktop,(not set),383,283,5,585.08
+2026-11-08,Direct,tablet,(not set),20,12,2,196.49
+2026-11-08,Paid Search,mobile,PaginaBooks_Brand_Search,218,124,7,783.70
+2026-11-08,Paid Search,desktop,PaginaBooks_Brand_Search,99,73,6,831.29
+2026-11-08,Paid Search,tablet,PaginaBooks_Brand_Search,7,4,0,0.00
+2026-11-08,Paid Search,mobile,Search_Carti_Generic,346,187,2,157.80
+2026-11-08,Paid Search,desktop,Search_Carti_Generic,194,131,4,385.11
+2026-11-08,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Carti,307,136,0,0.00
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Carti,124,66,2,212.10
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-08,Paid Social,mobile,PaginaBooks_Retargeting,205,89,4,392.32
+2026-11-08,Paid Social,desktop,PaginaBooks_Retargeting,72,40,1,108.09
+2026-11-08,Paid Social,tablet,PaginaBooks_Retargeting,6,3,1,133.54
+2026-11-08,Email,mobile,(not set),203,131,5,637.90
+2026-11-08,Email,desktop,(not set),152,125,9,1456.55
+2026-11-08,Email,tablet,(not set),6,5,0,0.00
+2026-11-08,Referral,mobile,(not set),175,102,5,490.88
+2026-11-08,Referral,desktop,(not set),109,72,4,459.45
+2026-11-08,Referral,tablet,(not set),6,4,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Carti,286,155,7,647.43
+2026-11-08,Cross-network,desktop,PMax_Carti,122,81,4,420.37
+2026-11-08,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-08,Organic Social,mobile,(not set),157,74,0,0.00
+2026-11-08,Organic Social,desktop,(not set),57,33,0,0.00
+2026-11-08,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-08,AI Assistant,mobile,(not set),18,13,1,90.58
+2026-11-08,AI Assistant,desktop,(not set),15,13,0,0.00
+2026-11-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-09,Organic Search,mobile,(not set),960,552,17,1524.32
+2026-11-09,Organic Search,desktop,(not set),547,376,18,2134.60
+2026-11-09,Organic Search,tablet,(not set),34,21,0,0.00
+2026-11-09,Direct,mobile,(not set),583,365,13,1625.24
+2026-11-09,Direct,desktop,(not set),330,244,8,1020.01
+2026-11-09,Direct,tablet,(not set),19,12,1,88.28
+2026-11-09,Paid Search,mobile,PaginaBooks_Brand_Search,197,109,4,466.20
+2026-11-09,Paid Search,desktop,PaginaBooks_Brand_Search,95,62,8,938.75
+2026-11-09,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-11-09,Paid Search,mobile,Search_Carti_Generic,355,190,3,287.30
+2026-11-09,Paid Search,desktop,Search_Carti_Generic,204,137,4,486.74
+2026-11-09,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Carti,332,147,1,68.64
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Carti,112,59,2,299.61
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-09,Paid Social,mobile,PaginaBooks_Retargeting,196,84,2,171.76
+2026-11-09,Paid Social,desktop,PaginaBooks_Retargeting,72,37,3,335.67
+2026-11-09,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-09,Email,mobile,(not set),171,112,4,714.92
+2026-11-09,Email,desktop,(not set),135,109,10,1563.62
+2026-11-09,Email,tablet,(not set),7,5,0,0.00
+2026-11-09,Referral,mobile,(not set),150,87,3,271.11
+2026-11-09,Referral,desktop,(not set),114,77,5,616.62
+2026-11-09,Referral,tablet,(not set),7,4,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Carti,295,162,4,356.55
+2026-11-09,Cross-network,desktop,PMax_Carti,135,84,7,884.17
+2026-11-09,Cross-network,tablet,PMax_Carti,8,5,0,0.00
+2026-11-09,Organic Social,mobile,(not set),168,81,1,96.19
+2026-11-09,Organic Social,desktop,(not set),58,33,1,53.18
+2026-11-09,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-09,AI Assistant,mobile,(not set),16,12,0,0.00
+2026-11-09,AI Assistant,desktop,(not set),15,12,0,0.00
+2026-11-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1070,601,21,2036.60
+2026-11-10,Organic Search,desktop,(not set),478,301,15,2009.52
+2026-11-10,Organic Search,tablet,(not set),35,21,0,0.00
+2026-11-10,Direct,mobile,(not set),552,327,8,886.01
+2026-11-10,Direct,desktop,(not set),285,214,16,2078.81
+2026-11-10,Direct,tablet,(not set),22,14,1,150.30
+2026-11-10,Paid Search,mobile,PaginaBooks_Brand_Search,176,99,5,584.56
+2026-11-10,Paid Search,desktop,PaginaBooks_Brand_Search,97,61,9,1127.33
+2026-11-10,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-11-10,Paid Search,mobile,Search_Carti_Generic,364,195,3,218.49
+2026-11-10,Paid Search,desktop,Search_Carti_Generic,185,134,2,228.51
+2026-11-10,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Carti,298,136,1,69.11
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Carti,113,62,2,300.99
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Carti,7,4,1,78.95
+2026-11-10,Paid Social,mobile,PaginaBooks_Retargeting,188,88,2,206.73
+2026-11-10,Paid Social,desktop,PaginaBooks_Retargeting,70,37,2,216.36
+2026-11-10,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,137.84
+2026-11-10,Email,mobile,(not set),209,145,5,478.99
+2026-11-10,Email,desktop,(not set),120,100,5,605.54
+2026-11-10,Email,tablet,(not set),7,5,0,0.00
+2026-11-10,Referral,mobile,(not set),165,93,4,366.17
+2026-11-10,Referral,desktop,(not set),121,84,5,760.19
+2026-11-10,Referral,tablet,(not set),5,3,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Carti,257,141,6,632.06
+2026-11-10,Cross-network,desktop,PMax_Carti,117,70,4,468.31
+2026-11-10,Cross-network,tablet,PMax_Carti,9,5,1,143.56
+2026-11-10,Organic Social,mobile,(not set),141,63,1,117.61
+2026-11-10,Organic Social,desktop,(not set),58,32,0,0.00
+2026-11-10,Organic Social,tablet,(not set),4,2,1,87.93
+2026-11-10,AI Assistant,mobile,(not set),16,11,0,0.00
+2026-11-10,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1202,657,25,2914.97
+2026-11-11,Organic Search,desktop,(not set),607,419,16,2121.02
+2026-11-11,Organic Search,tablet,(not set),38,23,0,0.00
+2026-11-11,Direct,mobile,(not set),569,342,13,1481.34
+2026-11-11,Direct,desktop,(not set),357,267,21,3072.84
+2026-11-11,Direct,tablet,(not set),20,13,0,0.00
+2026-11-11,Paid Search,mobile,PaginaBooks_Brand_Search,188,108,5,559.27
+2026-11-11,Paid Search,desktop,PaginaBooks_Brand_Search,97,66,6,927.26
+2026-11-11,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,1,132.00
+2026-11-11,Paid Search,mobile,Search_Carti_Generic,356,195,3,306.79
+2026-11-11,Paid Search,desktop,Search_Carti_Generic,181,122,3,397.53
+2026-11-11,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Carti,330,146,4,376.57
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Carti,115,63,2,221.23
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-11,Paid Social,mobile,PaginaBooks_Retargeting,213,96,4,401.96
+2026-11-11,Paid Social,desktop,PaginaBooks_Retargeting,77,43,3,336.34
+2026-11-11,Paid Social,tablet,PaginaBooks_Retargeting,5,3,0,0.00
+2026-11-11,Email,mobile,(not set),176,124,6,728.26
+2026-11-11,Email,desktop,(not set),127,105,6,798.83
+2026-11-11,Email,tablet,(not set),7,5,0,0.00
+2026-11-11,Referral,mobile,(not set),164,91,3,287.75
+2026-11-11,Referral,desktop,(not set),120,80,2,196.22
+2026-11-11,Referral,tablet,(not set),6,4,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Carti,295,155,5,529.22
+2026-11-11,Cross-network,desktop,PMax_Carti,123,80,9,1152.97
+2026-11-11,Cross-network,tablet,PMax_Carti,8,5,0,0.00
+2026-11-11,Organic Social,mobile,(not set),148,70,1,127.86
+2026-11-11,Organic Social,desktop,(not set),46,27,1,109.42
+2026-11-11,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-11,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-11,AI Assistant,desktop,(not set),14,12,2,280.31
+2026-11-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1138,648,17,1804.03
+2026-11-12,Organic Search,desktop,(not set),529,347,24,2921.82
+2026-11-12,Organic Search,tablet,(not set),31,18,0,0.00
+2026-11-12,Direct,mobile,(not set),521,315,3,320.10
+2026-11-12,Direct,desktop,(not set),347,244,10,1149.64
+2026-11-12,Direct,tablet,(not set),18,11,0,0.00
+2026-11-12,Paid Search,mobile,PaginaBooks_Brand_Search,174,96,1,109.83
+2026-11-12,Paid Search,desktop,PaginaBooks_Brand_Search,89,60,4,559.23
+2026-11-12,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-12,Paid Search,mobile,Search_Carti_Generic,329,185,2,299.95
+2026-11-12,Paid Search,desktop,Search_Carti_Generic,152,101,3,296.10
+2026-11-12,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Carti,258,116,3,293.60
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Carti,114,65,2,236.82
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-12,Paid Social,mobile,PaginaBooks_Retargeting,201,89,5,475.60
+2026-11-12,Paid Social,desktop,PaginaBooks_Retargeting,76,43,4,492.36
+2026-11-12,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-12,Email,mobile,(not set),178,127,3,334.80
+2026-11-12,Email,desktop,(not set),146,120,10,1245.95
+2026-11-12,Email,tablet,(not set),7,5,0,0.00
+2026-11-12,Referral,mobile,(not set),184,107,4,446.01
+2026-11-12,Referral,desktop,(not set),99,65,1,78.51
+2026-11-12,Referral,tablet,(not set),5,3,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Carti,284,148,4,441.18
+2026-11-12,Cross-network,desktop,PMax_Carti,109,66,6,642.92
+2026-11-12,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-11-12,Organic Social,mobile,(not set),141,69,1,89.57
+2026-11-12,Organic Social,desktop,(not set),56,31,1,110.16
+2026-11-12,Organic Social,tablet,(not set),4,2,1,138.85
+2026-11-12,AI Assistant,mobile,(not set),16,11,0,0.00
+2026-11-12,AI Assistant,desktop,(not set),14,12,1,178.38
+2026-11-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1027,585,13,1417.43
+2026-11-13,Organic Search,desktop,(not set),506,352,13,1755.55
+2026-11-13,Organic Search,tablet,(not set),35,22,0,0.00
+2026-11-13,Direct,mobile,(not set),621,361,13,1347.92
+2026-11-13,Direct,desktop,(not set),315,221,17,1786.34
+2026-11-13,Direct,tablet,(not set),17,11,0,0.00
+2026-11-13,Paid Search,mobile,PaginaBooks_Brand_Search,174,94,5,614.59
+2026-11-13,Paid Search,desktop,PaginaBooks_Brand_Search,99,66,5,563.73
+2026-11-13,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,1,267.86
+2026-11-13,Paid Search,mobile,Search_Carti_Generic,351,197,2,170.02
+2026-11-13,Paid Search,desktop,Search_Carti_Generic,143,92,3,304.85
+2026-11-13,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Carti,306,147,3,276.90
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Carti,108,61,3,422.94
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-13,Paid Social,mobile,PaginaBooks_Retargeting,194,83,6,624.79
+2026-11-13,Paid Social,desktop,PaginaBooks_Retargeting,64,36,0,0.00
+2026-11-13,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-13,Email,mobile,(not set),212,143,6,718.02
+2026-11-13,Email,desktop,(not set),129,106,5,617.17
+2026-11-13,Email,tablet,(not set),5,3,0,0.00
+2026-11-13,Referral,mobile,(not set),177,106,4,439.04
+2026-11-13,Referral,desktop,(not set),111,77,5,553.50
+2026-11-13,Referral,tablet,(not set),6,4,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Carti,274,141,9,916.69
+2026-11-13,Cross-network,desktop,PMax_Carti,115,70,7,964.76
+2026-11-13,Cross-network,tablet,PMax_Carti,7,4,1,85.41
+2026-11-13,Organic Social,mobile,(not set),149,75,1,145.57
+2026-11-13,Organic Social,desktop,(not set),43,24,1,134.57
+2026-11-13,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-13,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-13,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-11-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1046,599,24,2332.69
+2026-11-14,Organic Search,desktop,(not set),571,391,24,2934.75
+2026-11-14,Organic Search,tablet,(not set),35,21,0,0.00
+2026-11-14,Direct,mobile,(not set),542,327,4,424.91
+2026-11-14,Direct,desktop,(not set),316,233,9,1141.89
+2026-11-14,Direct,tablet,(not set),17,11,1,310.63
+2026-11-14,Paid Search,mobile,PaginaBooks_Brand_Search,173,94,5,475.94
+2026-11-14,Paid Search,desktop,PaginaBooks_Brand_Search,90,62,3,388.31
+2026-11-14,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-14,Paid Search,mobile,Search_Carti_Generic,304,170,3,292.50
+2026-11-14,Paid Search,desktop,Search_Carti_Generic,160,107,5,916.14
+2026-11-14,Paid Search,tablet,Search_Carti_Generic,10,6,1,93.16
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Carti,301,137,2,130.80
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Carti,97,51,2,264.58
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-14,Paid Social,mobile,PaginaBooks_Retargeting,179,78,3,254.21
+2026-11-14,Paid Social,desktop,PaginaBooks_Retargeting,71,38,1,110.96
+2026-11-14,Paid Social,tablet,PaginaBooks_Retargeting,4,2,0,0.00
+2026-11-14,Email,mobile,(not set),171,115,5,609.23
+2026-11-14,Email,desktop,(not set),121,102,7,953.99
+2026-11-14,Email,tablet,(not set),7,5,1,133.22
+2026-11-14,Referral,mobile,(not set),146,88,1,131.55
+2026-11-14,Referral,desktop,(not set),100,64,1,88.93
+2026-11-14,Referral,tablet,(not set),5,3,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Carti,265,137,7,989.98
+2026-11-14,Cross-network,desktop,PMax_Carti,127,81,6,901.84
+2026-11-14,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-11-14,Organic Social,mobile,(not set),138,69,2,294.09
+2026-11-14,Organic Social,desktop,(not set),44,26,1,95.98
+2026-11-14,Organic Social,tablet,(not set),3,2,0,0.00
+2026-11-14,AI Assistant,mobile,(not set),17,12,1,81.13
+2026-11-14,AI Assistant,desktop,(not set),13,11,1,110.26
+2026-11-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1052,603,22,2374.91
+2026-11-15,Organic Search,desktop,(not set),616,406,22,2952.83
+2026-11-15,Organic Search,tablet,(not set),40,25,1,147.86
+2026-11-15,Direct,mobile,(not set),604,366,11,1332.25
+2026-11-15,Direct,desktop,(not set),371,258,7,916.14
+2026-11-15,Direct,tablet,(not set),22,13,1,79.94
+2026-11-15,Paid Search,mobile,PaginaBooks_Brand_Search,206,117,15,1731.70
+2026-11-15,Paid Search,desktop,PaginaBooks_Brand_Search,91,61,6,839.57
+2026-11-15,Paid Search,tablet,PaginaBooks_Brand_Search,7,4,1,119.08
+2026-11-15,Paid Search,mobile,Search_Carti_Generic,352,193,2,287.55
+2026-11-15,Paid Search,desktop,Search_Carti_Generic,169,112,6,942.41
+2026-11-15,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Carti,352,155,1,84.66
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Carti,113,65,0,0.00
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-15,Paid Social,mobile,PaginaBooks_Retargeting,217,97,5,529.87
+2026-11-15,Paid Social,desktop,PaginaBooks_Retargeting,77,43,3,356.73
+2026-11-15,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-15,Email,mobile,(not set),198,140,5,519.74
+2026-11-15,Email,desktop,(not set),150,122,6,909.03
+2026-11-15,Email,tablet,(not set),8,6,1,120.35
+2026-11-15,Referral,mobile,(not set),192,111,3,284.42
+2026-11-15,Referral,desktop,(not set),115,79,1,76.13
+2026-11-15,Referral,tablet,(not set),7,4,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Carti,344,178,7,779.51
+2026-11-15,Cross-network,desktop,PMax_Carti,139,87,10,1195.83
+2026-11-15,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-11-15,Organic Social,mobile,(not set),167,80,0,0.00
+2026-11-15,Organic Social,desktop,(not set),53,31,0,0.00
+2026-11-15,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-15,AI Assistant,mobile,(not set),19,14,0,0.00
+2026-11-15,AI Assistant,desktop,(not set),17,14,1,122.91
+2026-11-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1050,599,8,980.51
+2026-11-16,Organic Search,desktop,(not set),570,379,22,2857.72
+2026-11-16,Organic Search,tablet,(not set),34,20,1,144.13
+2026-11-16,Direct,mobile,(not set),590,358,7,726.54
+2026-11-16,Direct,desktop,(not set),337,236,16,2492.50
+2026-11-16,Direct,tablet,(not set),18,12,0,0.00
+2026-11-16,Paid Search,mobile,PaginaBooks_Brand_Search,188,110,2,234.27
+2026-11-16,Paid Search,desktop,PaginaBooks_Brand_Search,84,54,4,625.81
+2026-11-16,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,214.02
+2026-11-16,Paid Search,mobile,Search_Carti_Generic,334,174,0,0.00
+2026-11-16,Paid Search,desktop,Search_Carti_Generic,165,108,0,0.00
+2026-11-16,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Carti,323,146,1,140.68
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Carti,114,62,2,185.77
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-16,Paid Social,mobile,PaginaBooks_Retargeting,198,93,3,366.41
+2026-11-16,Paid Social,desktop,PaginaBooks_Retargeting,73,40,3,423.46
+2026-11-16,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-16,Email,mobile,(not set),178,121,3,319.60
+2026-11-16,Email,desktop,(not set),131,111,3,345.38
+2026-11-16,Email,tablet,(not set),6,5,0,0.00
+2026-11-16,Referral,mobile,(not set),192,113,2,223.13
+2026-11-16,Referral,desktop,(not set),121,84,2,311.85
+2026-11-16,Referral,tablet,(not set),6,4,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Carti,288,155,4,483.52
+2026-11-16,Cross-network,desktop,PMax_Carti,132,80,6,685.25
+2026-11-16,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-11-16,Organic Social,mobile,(not set),152,75,0,0.00
+2026-11-16,Organic Social,desktop,(not set),62,37,0,0.00
+2026-11-16,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-16,AI Assistant,mobile,(not set),17,13,1,111.58
+2026-11-16,AI Assistant,desktop,(not set),14,11,1,82.42
+2026-11-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1158,665,14,1587.76
+2026-11-17,Organic Search,desktop,(not set),477,316,13,1650.78
+2026-11-17,Organic Search,tablet,(not set),34,21,0,0.00
+2026-11-17,Direct,mobile,(not set),522,308,5,595.36
+2026-11-17,Direct,desktop,(not set),301,215,9,1102.10
+2026-11-17,Direct,tablet,(not set),21,13,1,115.53
+2026-11-17,Paid Search,mobile,PaginaBooks_Brand_Search,174,94,1,102.87
+2026-11-17,Paid Search,desktop,PaginaBooks_Brand_Search,91,61,7,968.83
+2026-11-17,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-17,Paid Search,mobile,Search_Carti_Generic,366,203,1,107.53
+2026-11-17,Paid Search,desktop,Search_Carti_Generic,185,125,0,0.00
+2026-11-17,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Carti,311,139,3,243.30
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Carti,110,59,1,77.30
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-17,Paid Social,mobile,PaginaBooks_Retargeting,205,94,2,224.89
+2026-11-17,Paid Social,desktop,PaginaBooks_Retargeting,69,36,1,89.48
+2026-11-17,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,149.87
+2026-11-17,Email,mobile,(not set),177,121,3,330.87
+2026-11-17,Email,desktop,(not set),121,97,8,1179.01
+2026-11-17,Email,tablet,(not set),7,5,1,94.19
+2026-11-17,Referral,mobile,(not set),177,96,3,297.73
+2026-11-17,Referral,desktop,(not set),108,74,3,305.19
+2026-11-17,Referral,tablet,(not set),6,4,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Carti,269,140,3,231.24
+2026-11-17,Cross-network,desktop,PMax_Carti,125,74,6,843.20
+2026-11-17,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-17,Organic Social,mobile,(not set),153,70,1,77.27
+2026-11-17,Organic Social,desktop,(not set),52,31,1,172.45
+2026-11-17,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-17,AI Assistant,mobile,(not set),17,12,2,229.13
+2026-11-17,AI Assistant,desktop,(not set),13,11,2,200.24
+2026-11-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1095,597,10,1084.09
+2026-11-18,Organic Search,desktop,(not set),553,363,16,2106.51
+2026-11-18,Organic Search,tablet,(not set),31,18,4,437.92
+2026-11-18,Direct,mobile,(not set),530,322,5,470.72
+2026-11-18,Direct,desktop,(not set),315,222,9,1333.49
+2026-11-18,Direct,tablet,(not set),21,13,0,0.00
+2026-11-18,Paid Search,mobile,PaginaBooks_Brand_Search,179,101,0,0.00
+2026-11-18,Paid Search,desktop,PaginaBooks_Brand_Search,105,72,2,388.99
+2026-11-18,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,1,117.38
+2026-11-18,Paid Search,mobile,Search_Carti_Generic,355,200,2,158.70
+2026-11-18,Paid Search,desktop,Search_Carti_Generic,184,124,2,322.97
+2026-11-18,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Carti,283,134,0,0.00
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Carti,115,62,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-18,Paid Social,mobile,PaginaBooks_Retargeting,235,103,4,348.58
+2026-11-18,Paid Social,desktop,PaginaBooks_Retargeting,67,37,2,181.71
+2026-11-18,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-18,Email,mobile,(not set),170,115,3,240.88
+2026-11-18,Email,desktop,(not set),114,99,5,704.80
+2026-11-18,Email,tablet,(not set),8,5,0,0.00
+2026-11-18,Referral,mobile,(not set),163,95,1,145.35
+2026-11-18,Referral,desktop,(not set),110,75,6,759.06
+2026-11-18,Referral,tablet,(not set),6,4,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Carti,292,144,6,682.26
+2026-11-18,Cross-network,desktop,PMax_Carti,116,73,4,482.53
+2026-11-18,Cross-network,tablet,PMax_Carti,10,6,0,0.00
+2026-11-18,Organic Social,mobile,(not set),173,86,2,176.36
+2026-11-18,Organic Social,desktop,(not set),53,30,2,286.98
+2026-11-18,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-18,AI Assistant,mobile,(not set),15,10,0,0.00
+2026-11-18,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-19,Organic Search,mobile,(not set),980,585,5,489.84
+2026-11-19,Organic Search,desktop,(not set),525,339,24,3000.15
+2026-11-19,Organic Search,tablet,(not set),32,19,2,249.73
+2026-11-19,Direct,mobile,(not set),599,371,4,465.75
+2026-11-19,Direct,desktop,(not set),297,217,11,1165.10
+2026-11-19,Direct,tablet,(not set),17,11,0,0.00
+2026-11-19,Paid Search,mobile,PaginaBooks_Brand_Search,191,107,5,614.60
+2026-11-19,Paid Search,desktop,PaginaBooks_Brand_Search,100,67,7,944.21
+2026-11-19,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-19,Paid Search,mobile,Search_Carti_Generic,290,164,1,85.38
+2026-11-19,Paid Search,desktop,Search_Carti_Generic,182,119,2,254.38
+2026-11-19,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Carti,264,120,1,101.20
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Carti,99,54,3,404.54
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-19,Paid Social,mobile,PaginaBooks_Retargeting,196,84,5,450.24
+2026-11-19,Paid Social,desktop,PaginaBooks_Retargeting,70,39,1,106.18
+2026-11-19,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-19,Email,mobile,(not set),173,118,2,271.25
+2026-11-19,Email,desktop,(not set),129,108,9,1080.01
+2026-11-19,Email,tablet,(not set),6,4,0,0.00
+2026-11-19,Referral,mobile,(not set),168,93,0,0.00
+2026-11-19,Referral,desktop,(not set),104,68,3,463.06
+2026-11-19,Referral,tablet,(not set),6,4,1,126.62
+2026-11-19,Cross-network,mobile,PMax_Carti,276,142,2,182.67
+2026-11-19,Cross-network,desktop,PMax_Carti,119,76,7,818.50
+2026-11-19,Cross-network,tablet,PMax_Carti,8,4,2,268.70
+2026-11-19,Organic Social,mobile,(not set),147,68,0,0.00
+2026-11-19,Organic Social,desktop,(not set),61,34,1,116.14
+2026-11-19,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-19,AI Assistant,mobile,(not set),16,11,1,101.54
+2026-11-19,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-20,Organic Search,mobile,(not set),986,563,9,880.94
+2026-11-20,Organic Search,desktop,(not set),531,366,24,3024.18
+2026-11-20,Organic Search,tablet,(not set),34,21,1,112.17
+2026-11-20,Direct,mobile,(not set),548,335,4,498.39
+2026-11-20,Direct,desktop,(not set),336,243,12,1267.88
+2026-11-20,Direct,tablet,(not set),20,13,0,0.00
+2026-11-20,Paid Search,mobile,PaginaBooks_Brand_Search,195,104,3,306.05
+2026-11-20,Paid Search,desktop,PaginaBooks_Brand_Search,99,70,9,1138.59
+2026-11-20,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-20,Paid Search,mobile,Search_Carti_Generic,382,220,0,0.00
+2026-11-20,Paid Search,desktop,Search_Carti_Generic,180,120,0,0.00
+2026-11-20,Paid Search,tablet,Search_Carti_Generic,11,6,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Carti,333,146,3,376.89
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Carti,108,56,1,112.58
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-20,Paid Social,mobile,PaginaBooks_Retargeting,202,89,4,491.70
+2026-11-20,Paid Social,desktop,PaginaBooks_Retargeting,77,43,2,148.75
+2026-11-20,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-20,Email,mobile,(not set),164,110,2,282.81
+2026-11-20,Email,desktop,(not set),120,105,1,228.70
+2026-11-20,Email,tablet,(not set),7,5,0,0.00
+2026-11-20,Referral,mobile,(not set),173,97,1,130.53
+2026-11-20,Referral,desktop,(not set),105,70,3,428.99
+2026-11-20,Referral,tablet,(not set),6,4,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Carti,299,156,4,449.50
+2026-11-20,Cross-network,desktop,PMax_Carti,119,73,10,1340.58
+2026-11-20,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-11-20,Organic Social,mobile,(not set),138,68,1,87.79
+2026-11-20,Organic Social,desktop,(not set),50,28,1,156.56
+2026-11-20,Organic Social,tablet,(not set),3,1,0,0.00
+2026-11-20,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-20,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1020,584,14,1630.54
+2026-11-21,Organic Search,desktop,(not set),511,341,16,2267.38
+2026-11-21,Organic Search,tablet,(not set),34,20,0,0.00
+2026-11-21,Direct,mobile,(not set),549,321,7,813.72
+2026-11-21,Direct,desktop,(not set),288,199,12,1474.40
+2026-11-21,Direct,tablet,(not set),17,11,0,0.00
+2026-11-21,Paid Search,mobile,PaginaBooks_Brand_Search,179,101,5,525.53
+2026-11-21,Paid Search,desktop,PaginaBooks_Brand_Search,100,68,6,655.11
+2026-11-21,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-21,Paid Search,mobile,Search_Carti_Generic,335,180,0,0.00
+2026-11-21,Paid Search,desktop,Search_Carti_Generic,164,112,3,392.31
+2026-11-21,Paid Search,tablet,Search_Carti_Generic,9,5,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Carti,261,120,2,183.07
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Carti,88,47,1,155.95
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-21,Paid Social,mobile,PaginaBooks_Retargeting,179,77,2,218.79
+2026-11-21,Paid Social,desktop,PaginaBooks_Retargeting,69,39,3,355.75
+2026-11-21,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-21,Email,mobile,(not set),166,110,1,185.26
+2026-11-21,Email,desktop,(not set),126,106,3,346.16
+2026-11-21,Email,tablet,(not set),6,4,0,0.00
+2026-11-21,Referral,mobile,(not set),184,104,1,168.96
+2026-11-21,Referral,desktop,(not set),106,73,1,119.45
+2026-11-21,Referral,tablet,(not set),5,3,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Carti,264,140,5,579.22
+2026-11-21,Cross-network,desktop,PMax_Carti,129,78,7,914.11
+2026-11-21,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-11-21,Organic Social,mobile,(not set),160,76,0,0.00
+2026-11-21,Organic Social,desktop,(not set),46,27,2,250.55
+2026-11-21,Organic Social,tablet,(not set),3,1,0,0.00
+2026-11-21,AI Assistant,mobile,(not set),14,10,0,0.00
+2026-11-21,AI Assistant,desktop,(not set),11,9,1,122.63
+2026-11-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1233,701,10,1017.34
+2026-11-22,Organic Search,desktop,(not set),599,404,22,2923.70
+2026-11-22,Organic Search,tablet,(not set),37,21,0,0.00
+2026-11-22,Direct,mobile,(not set),600,358,8,859.63
+2026-11-22,Direct,desktop,(not set),336,242,16,2197.65
+2026-11-22,Direct,tablet,(not set),18,11,1,107.28
+2026-11-22,Paid Search,mobile,PaginaBooks_Brand_Search,186,106,2,254.30
+2026-11-22,Paid Search,desktop,PaginaBooks_Brand_Search,104,68,12,1634.40
+2026-11-22,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-22,Paid Search,mobile,Search_Carti_Generic,404,220,3,241.38
+2026-11-22,Paid Search,desktop,Search_Carti_Generic,196,138,4,460.24
+2026-11-22,Paid Search,tablet,Search_Carti_Generic,11,7,1,176.79
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Carti,371,164,0,0.00
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Carti,122,67,2,168.38
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-22,Paid Social,mobile,PaginaBooks_Retargeting,234,106,5,515.70
+2026-11-22,Paid Social,desktop,PaginaBooks_Retargeting,80,44,5,653.95
+2026-11-22,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-22,Email,mobile,(not set),201,136,0,0.00
+2026-11-22,Email,desktop,(not set),133,105,7,953.86
+2026-11-22,Email,tablet,(not set),8,6,2,261.11
+2026-11-22,Referral,mobile,(not set),198,109,1,92.80
+2026-11-22,Referral,desktop,(not set),106,71,1,183.69
+2026-11-22,Referral,tablet,(not set),7,4,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Carti,330,172,5,496.84
+2026-11-22,Cross-network,desktop,PMax_Carti,130,82,6,683.15
+2026-11-22,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-22,Organic Social,mobile,(not set),151,74,1,118.17
+2026-11-22,Organic Social,desktop,(not set),57,33,0,0.00
+2026-11-22,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-22,AI Assistant,mobile,(not set),16,12,0,0.00
+2026-11-22,AI Assistant,desktop,(not set),13,11,1,133.63
+2026-11-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1169,640,17,1963.12
+2026-11-23,Organic Search,desktop,(not set),529,358,18,2360.17
+2026-11-23,Organic Search,tablet,(not set),32,20,1,111.37
+2026-11-23,Direct,mobile,(not set),591,363,2,211.60
+2026-11-23,Direct,desktop,(not set),342,248,22,3034.23
+2026-11-23,Direct,tablet,(not set),21,13,0,0.00
+2026-11-23,Paid Search,mobile,PaginaBooks_Brand_Search,197,111,2,261.86
+2026-11-23,Paid Search,desktop,PaginaBooks_Brand_Search,100,68,7,770.98
+2026-11-23,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,1,60.61
+2026-11-23,Paid Search,mobile,Search_Carti_Generic,356,194,3,320.95
+2026-11-23,Paid Search,desktop,Search_Carti_Generic,194,124,2,240.78
+2026-11-23,Paid Search,tablet,Search_Carti_Generic,13,7,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Carti,329,154,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Carti,107,59,0,0.00
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-23,Paid Social,mobile,PaginaBooks_Retargeting,204,90,2,144.03
+2026-11-23,Paid Social,desktop,PaginaBooks_Retargeting,72,38,3,387.37
+2026-11-23,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-23,Email,mobile,(not set),193,134,0,0.00
+2026-11-23,Email,desktop,(not set),131,107,4,430.61
+2026-11-23,Email,tablet,(not set),7,5,0,0.00
+2026-11-23,Referral,mobile,(not set),199,111,0,0.00
+2026-11-23,Referral,desktop,(not set),109,76,3,400.91
+2026-11-23,Referral,tablet,(not set),7,4,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Carti,294,154,5,524.17
+2026-11-23,Cross-network,desktop,PMax_Carti,127,85,5,558.05
+2026-11-23,Cross-network,tablet,PMax_Carti,10,5,1,85.60
+2026-11-23,Organic Social,mobile,(not set),168,82,0,0.00
+2026-11-23,Organic Social,desktop,(not set),51,30,2,369.83
+2026-11-23,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-23,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-23,AI Assistant,desktop,(not set),15,13,1,172.06
+2026-11-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1030,551,3,297.60
+2026-11-24,Organic Search,desktop,(not set),641,447,24,3170.39
+2026-11-24,Organic Search,tablet,(not set),35,20,1,113.13
+2026-11-24,Direct,mobile,(not set),571,341,5,611.25
+2026-11-24,Direct,desktop,(not set),360,247,15,2077.92
+2026-11-24,Direct,tablet,(not set),20,13,0,0.00
+2026-11-24,Paid Search,mobile,PaginaBooks_Brand_Search,187,99,1,110.05
+2026-11-24,Paid Search,desktop,PaginaBooks_Brand_Search,103,67,3,383.94
+2026-11-24,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-24,Paid Search,mobile,Search_Carti_Generic,379,221,6,675.07
+2026-11-24,Paid Search,desktop,Search_Carti_Generic,175,114,1,72.04
+2026-11-24,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Carti,281,127,1,160.02
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Carti,113,62,2,185.94
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Carti,7,3,0,0.00
+2026-11-24,Paid Social,mobile,PaginaBooks_Retargeting,203,91,1,115.95
+2026-11-24,Paid Social,desktop,PaginaBooks_Retargeting,69,38,1,122.32
+2026-11-24,Paid Social,tablet,PaginaBooks_Retargeting,5,2,1,61.72
+2026-11-24,Email,mobile,(not set),220,143,3,295.43
+2026-11-24,Email,desktop,(not set),129,104,3,470.96
+2026-11-24,Email,tablet,(not set),6,4,0,0.00
+2026-11-24,Referral,mobile,(not set),168,96,1,183.37
+2026-11-24,Referral,desktop,(not set),106,70,2,253.52
+2026-11-24,Referral,tablet,(not set),6,4,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Carti,289,151,2,213.87
+2026-11-24,Cross-network,desktop,PMax_Carti,123,78,4,513.67
+2026-11-24,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-24,Organic Social,mobile,(not set),159,72,0,0.00
+2026-11-24,Organic Social,desktop,(not set),52,31,1,103.60
+2026-11-24,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-24,AI Assistant,mobile,(not set),18,13,0,0.00
+2026-11-24,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1239,686,5,810.95
+2026-11-25,Organic Search,desktop,(not set),526,349,18,2145.77
+2026-11-25,Organic Search,tablet,(not set),34,21,2,162.00
+2026-11-25,Direct,mobile,(not set),637,396,6,738.52
+2026-11-25,Direct,desktop,(not set),378,272,18,2500.82
+2026-11-25,Direct,tablet,(not set),19,12,0,0.00
+2026-11-25,Paid Search,mobile,PaginaBooks_Brand_Search,205,119,8,834.59
+2026-11-25,Paid Search,desktop,PaginaBooks_Brand_Search,108,70,12,1317.64
+2026-11-25,Paid Search,tablet,PaginaBooks_Brand_Search,6,3,0,0.00
+2026-11-25,Paid Search,mobile,Search_Carti_Generic,352,195,1,103.03
+2026-11-25,Paid Search,desktop,Search_Carti_Generic,163,111,4,564.89
+2026-11-25,Paid Search,tablet,Search_Carti_Generic,11,7,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Carti,321,148,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Carti,91,49,1,123.69
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-25,Paid Social,mobile,PaginaBooks_Retargeting,220,100,1,51.13
+2026-11-25,Paid Social,desktop,PaginaBooks_Retargeting,69,38,1,100.50
+2026-11-25,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-25,Email,mobile,(not set),190,129,2,220.02
+2026-11-25,Email,desktop,(not set),133,110,4,604.38
+2026-11-25,Email,tablet,(not set),7,5,1,157.66
+2026-11-25,Referral,mobile,(not set),172,100,2,259.82
+2026-11-25,Referral,desktop,(not set),120,80,4,610.23
+2026-11-25,Referral,tablet,(not set),6,3,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Carti,264,134,2,304.50
+2026-11-25,Cross-network,desktop,PMax_Carti,134,78,5,535.56
+2026-11-25,Cross-network,tablet,PMax_Carti,8,4,0,0.00
+2026-11-25,Organic Social,mobile,(not set),151,73,0,0.00
+2026-11-25,Organic Social,desktop,(not set),52,30,1,81.39
+2026-11-25,Organic Social,tablet,(not set),3,2,0,0.00
+2026-11-25,AI Assistant,mobile,(not set),20,14,0,0.00
+2026-11-25,AI Assistant,desktop,(not set),15,13,2,261.74
+2026-11-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-26,Organic Search,mobile,(not set),947,510,6,678.02
+2026-11-26,Organic Search,desktop,(not set),604,411,15,1765.89
+2026-11-26,Organic Search,tablet,(not set),31,20,0,0.00
+2026-11-26,Direct,mobile,(not set),600,358,5,537.40
+2026-11-26,Direct,desktop,(not set),355,266,20,2168.60
+2026-11-26,Direct,tablet,(not set),16,10,0,0.00
+2026-11-26,Paid Search,mobile,PaginaBooks_Brand_Search,183,99,5,567.31
+2026-11-26,Paid Search,desktop,PaginaBooks_Brand_Search,95,64,5,624.34
+2026-11-26,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-26,Paid Search,mobile,Search_Carti_Generic,362,200,2,230.70
+2026-11-26,Paid Search,desktop,Search_Carti_Generic,160,105,3,381.95
+2026-11-26,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Carti,316,144,1,78.50
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Carti,100,55,1,77.22
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-26,Paid Social,mobile,PaginaBooks_Retargeting,168,74,2,152.27
+2026-11-26,Paid Social,desktop,PaginaBooks_Retargeting,66,36,1,119.02
+2026-11-26,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-26,Email,mobile,(not set),190,126,5,554.21
+2026-11-26,Email,desktop,(not set),128,106,8,1188.82
+2026-11-26,Email,tablet,(not set),6,4,1,100.47
+2026-11-26,Referral,mobile,(not set),175,101,2,273.47
+2026-11-26,Referral,desktop,(not set),104,71,2,254.26
+2026-11-26,Referral,tablet,(not set),6,4,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Carti,295,155,4,433.11
+2026-11-26,Cross-network,desktop,PMax_Carti,129,81,6,735.89
+2026-11-26,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-26,Organic Social,mobile,(not set),148,69,0,0.00
+2026-11-26,Organic Social,desktop,(not set),52,31,1,189.02
+2026-11-26,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-26,AI Assistant,mobile,(not set),17,12,0,0.00
+2026-11-26,AI Assistant,desktop,(not set),15,13,1,79.44
+2026-11-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1056,564,9,932.61
+2026-11-27,Organic Search,desktop,(not set),540,360,29,3760.72
+2026-11-27,Organic Search,tablet,(not set),31,19,0,0.00
+2026-11-27,Direct,mobile,(not set),559,332,6,771.61
+2026-11-27,Direct,desktop,(not set),325,243,8,952.26
+2026-11-27,Direct,tablet,(not set),19,11,0,0.00
+2026-11-27,Paid Search,mobile,PaginaBooks_Brand_Search,170,93,3,282.71
+2026-11-27,Paid Search,desktop,PaginaBooks_Brand_Search,98,63,5,707.74
+2026-11-27,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-27,Paid Search,mobile,Search_Carti_Generic,319,178,1,105.03
+2026-11-27,Paid Search,desktop,Search_Carti_Generic,162,105,2,236.28
+2026-11-27,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Carti,304,141,1,79.07
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Carti,108,60,2,234.47
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Carti,8,4,0,0.00
+2026-11-27,Paid Social,mobile,PaginaBooks_Retargeting,172,76,4,344.76
+2026-11-27,Paid Social,desktop,PaginaBooks_Retargeting,73,38,3,352.50
+2026-11-27,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-27,Email,mobile,(not set),190,126,3,354.97
+2026-11-27,Email,desktop,(not set),148,125,9,963.55
+2026-11-27,Email,tablet,(not set),8,6,1,112.31
+2026-11-27,Referral,mobile,(not set),165,97,1,69.95
+2026-11-27,Referral,desktop,(not set),104,69,4,363.99
+2026-11-27,Referral,tablet,(not set),6,4,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Carti,264,139,6,594.03
+2026-11-27,Cross-network,desktop,PMax_Carti,121,74,8,879.12
+2026-11-27,Cross-network,tablet,PMax_Carti,8,4,1,79.01
+2026-11-27,Organic Social,mobile,(not set),145,71,0,0.00
+2026-11-27,Organic Social,desktop,(not set),53,30,0,0.00
+2026-11-27,Organic Social,tablet,(not set),3,2,0,0.00
+2026-11-27,AI Assistant,mobile,(not set),16,12,0,0.00
+2026-11-27,AI Assistant,desktop,(not set),14,12,2,348.59
+2026-11-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-28,Organic Search,mobile,(not set),995,567,8,772.40
+2026-11-28,Organic Search,desktop,(not set),582,384,19,2409.87
+2026-11-28,Organic Search,tablet,(not set),31,19,0,0.00
+2026-11-28,Direct,mobile,(not set),543,313,2,228.43
+2026-11-28,Direct,desktop,(not set),277,207,8,953.04
+2026-11-28,Direct,tablet,(not set),16,11,1,131.50
+2026-11-28,Paid Search,mobile,PaginaBooks_Brand_Search,189,104,1,122.40
+2026-11-28,Paid Search,desktop,PaginaBooks_Brand_Search,91,59,6,636.16
+2026-11-28,Paid Search,tablet,PaginaBooks_Brand_Search,5,3,0,0.00
+2026-11-28,Paid Search,mobile,Search_Carti_Generic,305,174,0,0.00
+2026-11-28,Paid Search,desktop,Search_Carti_Generic,155,105,1,88.53
+2026-11-28,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Carti,267,119,1,122.52
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Carti,95,52,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Carti,7,3,1,127.61
+2026-11-28,Paid Social,mobile,PaginaBooks_Retargeting,197,89,2,159.93
+2026-11-28,Paid Social,desktop,PaginaBooks_Retargeting,70,39,2,162.89
+2026-11-28,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-28,Email,mobile,(not set),171,119,2,162.57
+2026-11-28,Email,desktop,(not set),130,103,6,762.72
+2026-11-28,Email,tablet,(not set),6,4,0,0.00
+2026-11-28,Referral,mobile,(not set),163,96,4,423.22
+2026-11-28,Referral,desktop,(not set),108,73,5,604.10
+2026-11-28,Referral,tablet,(not set),5,3,1,151.53
+2026-11-28,Cross-network,mobile,PMax_Carti,281,150,5,646.97
+2026-11-28,Cross-network,desktop,PMax_Carti,109,67,6,1121.13
+2026-11-28,Cross-network,tablet,PMax_Carti,7,4,0,0.00
+2026-11-28,Organic Social,mobile,(not set),148,73,1,124.51
+2026-11-28,Organic Social,desktop,(not set),43,25,0,0.00
+2026-11-28,Organic Social,tablet,(not set),3,2,0,0.00
+2026-11-28,AI Assistant,mobile,(not set),16,11,0,0.00
+2026-11-28,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1023,604,9,862.61
+2026-11-29,Organic Search,desktop,(not set),588,392,18,1965.68
+2026-11-29,Organic Search,tablet,(not set),36,22,2,255.34
+2026-11-29,Direct,mobile,(not set),645,380,6,636.95
+2026-11-29,Direct,desktop,(not set),318,242,13,1728.49
+2026-11-29,Direct,tablet,(not set),21,13,0,0.00
+2026-11-29,Paid Search,mobile,PaginaBooks_Brand_Search,202,114,4,533.65
+2026-11-29,Paid Search,desktop,PaginaBooks_Brand_Search,109,74,4,593.88
+2026-11-29,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,0,0.00
+2026-11-29,Paid Search,mobile,Search_Carti_Generic,355,203,1,75.96
+2026-11-29,Paid Search,desktop,Search_Carti_Generic,191,126,5,643.61
+2026-11-29,Paid Search,tablet,Search_Carti_Generic,12,7,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Carti,346,163,2,216.27
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Carti,114,61,2,252.69
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-29,Paid Social,mobile,PaginaBooks_Retargeting,234,107,2,219.36
+2026-11-29,Paid Social,desktop,PaginaBooks_Retargeting,80,45,6,727.31
+2026-11-29,Paid Social,tablet,PaginaBooks_Retargeting,5,2,0,0.00
+2026-11-29,Email,mobile,(not set),217,148,0,0.00
+2026-11-29,Email,desktop,(not set),138,107,10,1262.36
+2026-11-29,Email,tablet,(not set),7,5,0,0.00
+2026-11-29,Referral,mobile,(not set),178,104,1,90.31
+2026-11-29,Referral,desktop,(not set),112,75,2,239.36
+2026-11-29,Referral,tablet,(not set),6,3,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Carti,311,155,7,628.51
+2026-11-29,Cross-network,desktop,PMax_Carti,123,74,10,1187.84
+2026-11-29,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-29,Organic Social,mobile,(not set),162,77,2,148.82
+2026-11-29,Organic Social,desktop,(not set),56,33,2,268.38
+2026-11-29,Organic Social,tablet,(not set),3,2,1,133.86
+2026-11-29,AI Assistant,mobile,(not set),21,14,0,0.00
+2026-11-29,AI Assistant,desktop,(not set),13,11,1,183.49
+2026-11-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1098,584,6,713.85
+2026-11-30,Organic Search,desktop,(not set),540,363,12,1684.92
+2026-11-30,Organic Search,tablet,(not set),36,21,1,87.30
+2026-11-30,Direct,mobile,(not set),646,391,5,503.42
+2026-11-30,Direct,desktop,(not set),325,244,9,1423.52
+2026-11-30,Direct,tablet,(not set),19,12,1,149.12
+2026-11-30,Paid Search,mobile,PaginaBooks_Brand_Search,199,109,1,95.58
+2026-11-30,Paid Search,desktop,PaginaBooks_Brand_Search,90,60,3,330.19
+2026-11-30,Paid Search,tablet,PaginaBooks_Brand_Search,6,4,2,211.12
+2026-11-30,Paid Search,mobile,Search_Carti_Generic,344,183,2,215.38
+2026-11-30,Paid Search,desktop,Search_Carti_Generic,167,112,5,659.09
+2026-11-30,Paid Search,tablet,Search_Carti_Generic,10,6,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Carti,307,134,4,374.29
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Carti,98,53,2,173.27
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Carti,9,4,0,0.00
+2026-11-30,Paid Social,mobile,PaginaBooks_Retargeting,208,96,2,191.44
+2026-11-30,Paid Social,desktop,PaginaBooks_Retargeting,68,39,2,240.63
+2026-11-30,Paid Social,tablet,PaginaBooks_Retargeting,6,3,0,0.00
+2026-11-30,Email,mobile,(not set),192,134,3,318.54
+2026-11-30,Email,desktop,(not set),146,118,5,751.18
+2026-11-30,Email,tablet,(not set),7,5,0,0.00
+2026-11-30,Referral,mobile,(not set),162,95,1,112.16
+2026-11-30,Referral,desktop,(not set),109,76,3,338.20
+2026-11-30,Referral,tablet,(not set),6,4,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Carti,288,149,3,332.41
+2026-11-30,Cross-network,desktop,PMax_Carti,143,88,5,608.53
+2026-11-30,Cross-network,tablet,PMax_Carti,9,5,0,0.00
+2026-11-30,Organic Social,mobile,(not set),160,71,1,117.00
+2026-11-30,Organic Social,desktop,(not set),52,31,0,0.00
+2026-11-30,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-30,AI Assistant,mobile,(not set),18,13,0,0.00
+2026-11-30,AI Assistant,desktop,(not set),14,12,2,225.57
+2026-11-30,AI Assistant,tablet,(not set),1,1,0,0.00

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "P1",
+    "kind": "aov_shift",
+    "label": "Valoarea medie a comenzii crește din noiembrie",
+    "factIds": [
+      "kpi.aov.delta",
+      "decomp.aov-effect"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "new_campaign",
+    "label": "Campanie nouă din 14 noiembrie: Search_Lansare_Carucioare",
+    "factIds": [
+      "anomaly.new-campaign.g4",
+      "campaign.g4.ad-cost.cur",
+      "campaign.g4.roas.cur"
+    ]
+  }
+]

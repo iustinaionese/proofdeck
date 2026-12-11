@@ -1,0 +1,1831 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1024,575,11,2503.94
+2026-10-01,Organic Search,desktop,(not set),303,209,3,740.31
+2026-10-01,Organic Search,tablet,(not set),26,16,1,284.41
+2026-10-01,Direct,mobile,(not set),762,452,9,2120.92
+2026-10-01,Direct,desktop,(not set),262,204,3,674.05
+2026-10-01,Direct,tablet,(not set),22,14,0,0.00
+2026-10-01,Paid Search,mobile,GradinaVerde_Brand_Search,180,92,5,1370.98
+2026-10-01,Paid Search,desktop,GradinaVerde_Brand_Search,51,37,3,866.12
+2026-10-01,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-01,Paid Search,mobile,Search_Unelte_Generic,318,170,3,629.62
+2026-10-01,Paid Search,desktop,Search_Unelte_Generic,94,68,0,0.00
+2026-10-01,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Unelte,312,141,1,127.73
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,0,0.00
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Retargeting_Unelte,232,101,4,996.61
+2026-10-01,Paid Social,desktop,Meta_Retargeting_Unelte,43,27,0,0.00
+2026-10-01,Paid Social,tablet,Meta_Retargeting_Unelte,5,3,0,0.00
+2026-10-01,Email,mobile,(not set),257,175,3,513.52
+2026-10-01,Email,desktop,(not set),107,89,3,641.06
+2026-10-01,Email,tablet,(not set),9,6,0,0.00
+2026-10-01,Referral,mobile,(not set),207,116,2,299.67
+2026-10-01,Referral,desktop,(not set),71,51,1,202.64
+2026-10-01,Referral,tablet,(not set),5,3,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Unelte,306,158,0,0.00
+2026-10-01,Cross-network,desktop,PMax_Unelte,79,52,0,0.00
+2026-10-01,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-01,AI Assistant,mobile,(not set),27,19,1,152.89
+2026-10-01,AI Assistant,desktop,(not set),11,10,1,339.82
+2026-10-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-02,Organic Search,mobile,(not set),988,540,8,2411.91
+2026-10-02,Organic Search,desktop,(not set),302,213,2,517.29
+2026-10-02,Organic Search,tablet,(not set),23,14,0,0.00
+2026-10-02,Direct,mobile,(not set),697,416,8,1931.48
+2026-10-02,Direct,desktop,(not set),203,151,4,1144.10
+2026-10-02,Direct,tablet,(not set),20,13,2,509.78
+2026-10-02,Paid Search,mobile,GradinaVerde_Brand_Search,165,93,6,1726.33
+2026-10-02,Paid Search,desktop,GradinaVerde_Brand_Search,46,32,4,1142.57
+2026-10-02,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-02,Paid Search,mobile,Search_Unelte_Generic,287,163,4,676.91
+2026-10-02,Paid Search,desktop,Search_Unelte_Generic,83,57,3,1013.12
+2026-10-02,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Unelte,335,144,3,481.36
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Unelte,65,38,1,241.23
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Retargeting_Unelte,210,91,1,158.62
+2026-10-02,Paid Social,desktop,Meta_Retargeting_Unelte,44,25,2,430.90
+2026-10-02,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-02,Email,mobile,(not set),233,154,4,1050.49
+2026-10-02,Email,desktop,(not set),107,96,0,0.00
+2026-10-02,Email,tablet,(not set),7,5,0,0.00
+2026-10-02,Referral,mobile,(not set),166,94,0,0.00
+2026-10-02,Referral,desktop,(not set),65,46,1,286.50
+2026-10-02,Referral,tablet,(not set),5,3,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Unelte,296,169,4,830.60
+2026-10-02,Cross-network,desktop,PMax_Unelte,76,49,2,542.36
+2026-10-02,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-02,AI Assistant,mobile,(not set),22,16,0,0.00
+2026-10-02,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-10-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-03,Organic Search,mobile,(not set),827,471,9,2298.87
+2026-10-03,Organic Search,desktop,(not set),279,207,8,2366.23
+2026-10-03,Organic Search,tablet,(not set),25,15,0,0.00
+2026-10-03,Direct,mobile,(not set),683,402,5,1491.67
+2026-10-03,Direct,desktop,(not set),211,166,5,1258.44
+2026-10-03,Direct,tablet,(not set),14,9,1,263.29
+2026-10-03,Paid Search,mobile,GradinaVerde_Brand_Search,160,87,4,990.65
+2026-10-03,Paid Search,desktop,GradinaVerde_Brand_Search,47,33,3,1112.31
+2026-10-03,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,1,177.19
+2026-10-03,Paid Search,mobile,Search_Unelte_Generic,306,160,4,950.49
+2026-10-03,Paid Search,desktop,Search_Unelte_Generic,89,64,1,353.92
+2026-10-03,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Unelte,260,115,0,0.00
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Unelte,62,37,0,0.00
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Retargeting_Unelte,200,89,3,652.77
+2026-10-03,Paid Social,desktop,Meta_Retargeting_Unelte,37,21,0,0.00
+2026-10-03,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-03,Email,mobile,(not set),233,155,1,246.67
+2026-10-03,Email,desktop,(not set),89,78,2,422.33
+2026-10-03,Email,tablet,(not set),6,4,0,0.00
+2026-10-03,Referral,mobile,(not set),181,101,3,715.30
+2026-10-03,Referral,desktop,(not set),61,44,2,712.35
+2026-10-03,Referral,tablet,(not set),5,3,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Unelte,247,128,2,459.85
+2026-10-03,Cross-network,desktop,PMax_Unelte,64,41,1,321.86
+2026-10-03,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-03,AI Assistant,mobile,(not set),21,15,0,0.00
+2026-10-03,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1119,616,16,3485.19
+2026-10-04,Organic Search,desktop,(not set),358,253,7,1417.06
+2026-10-04,Organic Search,tablet,(not set),32,20,1,291.16
+2026-10-04,Direct,mobile,(not set),709,404,7,1799.99
+2026-10-04,Direct,desktop,(not set),258,188,6,1685.53
+2026-10-04,Direct,tablet,(not set),24,15,0,0.00
+2026-10-04,Paid Search,mobile,GradinaVerde_Brand_Search,180,97,2,395.92
+2026-10-04,Paid Search,desktop,GradinaVerde_Brand_Search,60,43,2,485.76
+2026-10-04,Paid Search,tablet,GradinaVerde_Brand_Search,6,4,1,149.02
+2026-10-04,Paid Search,mobile,Search_Unelte_Generic,344,192,4,857.60
+2026-10-04,Paid Search,desktop,Search_Unelte_Generic,108,76,4,1575.70
+2026-10-04,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Unelte,346,157,1,223.17
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Unelte,69,41,0,0.00
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Retargeting_Unelte,243,109,2,394.35
+2026-10-04,Paid Social,desktop,Meta_Retargeting_Unelte,40,22,2,707.25
+2026-10-04,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-04,Email,mobile,(not set),263,174,7,1902.11
+2026-10-04,Email,desktop,(not set),110,95,4,1205.01
+2026-10-04,Email,tablet,(not set),8,6,0,0.00
+2026-10-04,Referral,mobile,(not set),194,112,1,311.78
+2026-10-04,Referral,desktop,(not set),71,53,0,0.00
+2026-10-04,Referral,tablet,(not set),6,4,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Unelte,309,151,1,295.21
+2026-10-04,Cross-network,desktop,PMax_Unelte,80,51,2,545.36
+2026-10-04,Cross-network,tablet,PMax_Unelte,9,5,0,0.00
+2026-10-04,AI Assistant,mobile,(not set),27,18,0,0.00
+2026-10-04,AI Assistant,desktop,(not set),12,11,1,334.91
+2026-10-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1054,600,13,3110.63
+2026-10-05,Organic Search,desktop,(not set),305,215,7,2116.26
+2026-10-05,Organic Search,tablet,(not set),25,15,1,337.01
+2026-10-05,Direct,mobile,(not set),752,442,8,1821.88
+2026-10-05,Direct,desktop,(not set),316,250,7,2070.78
+2026-10-05,Direct,tablet,(not set),27,17,0,0.00
+2026-10-05,Paid Search,mobile,GradinaVerde_Brand_Search,160,88,3,717.16
+2026-10-05,Paid Search,desktop,GradinaVerde_Brand_Search,51,35,3,714.78
+2026-10-05,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-05,Paid Search,mobile,Search_Unelte_Generic,325,180,4,850.48
+2026-10-05,Paid Search,desktop,Search_Unelte_Generic,101,75,1,293.55
+2026-10-05,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Unelte,315,140,1,253.29
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Unelte,64,36,1,221.56
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Retargeting_Unelte,216,91,1,175.73
+2026-10-05,Paid Social,desktop,Meta_Retargeting_Unelte,44,25,1,203.23
+2026-10-05,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-05,Email,mobile,(not set),274,179,3,630.79
+2026-10-05,Email,desktop,(not set),88,78,2,468.32
+2026-10-05,Email,tablet,(not set),7,5,0,0.00
+2026-10-05,Referral,mobile,(not set),225,122,1,234.93
+2026-10-05,Referral,desktop,(not set),67,49,0,0.00
+2026-10-05,Referral,tablet,(not set),5,3,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Unelte,310,160,1,229.71
+2026-10-05,Cross-network,desktop,PMax_Unelte,75,48,0,0.00
+2026-10-05,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-05,AI Assistant,mobile,(not set),25,17,1,269.85
+2026-10-05,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-10-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-06,Organic Search,mobile,(not set),984,573,13,3375.91
+2026-10-06,Organic Search,desktop,(not set),283,211,7,2356.32
+2026-10-06,Organic Search,tablet,(not set),26,15,2,394.66
+2026-10-06,Direct,mobile,(not set),653,371,6,1574.91
+2026-10-06,Direct,desktop,(not set),250,196,6,2099.62
+2026-10-06,Direct,tablet,(not set),20,12,0,0.00
+2026-10-06,Paid Search,mobile,GradinaVerde_Brand_Search,180,99,2,423.92
+2026-10-06,Paid Search,desktop,GradinaVerde_Brand_Search,55,40,1,278.34
+2026-10-06,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-06,Paid Search,mobile,Search_Unelte_Generic,321,168,2,716.42
+2026-10-06,Paid Search,desktop,Search_Unelte_Generic,103,69,2,379.75
+2026-10-06,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Unelte,311,133,1,211.06
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Unelte,76,43,0,0.00
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Retargeting_Unelte,217,95,0,0.00
+2026-10-06,Paid Social,desktop,Meta_Retargeting_Unelte,47,26,2,546.48
+2026-10-06,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-06,Email,mobile,(not set),229,156,4,1146.96
+2026-10-06,Email,desktop,(not set),97,82,2,788.18
+2026-10-06,Email,tablet,(not set),8,6,0,0.00
+2026-10-06,Referral,mobile,(not set),204,107,1,196.28
+2026-10-06,Referral,desktop,(not set),63,46,0,0.00
+2026-10-06,Referral,tablet,(not set),6,4,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Unelte,275,142,5,1545.20
+2026-10-06,Cross-network,desktop,PMax_Unelte,73,50,2,504.07
+2026-10-06,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-06,AI Assistant,mobile,(not set),23,16,0,0.00
+2026-10-06,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-07,Organic Search,mobile,(not set),963,544,10,3074.01
+2026-10-07,Organic Search,desktop,(not set),369,264,10,3231.47
+2026-10-07,Organic Search,tablet,(not set),27,17,0,0.00
+2026-10-07,Direct,mobile,(not set),666,365,9,2197.25
+2026-10-07,Direct,desktop,(not set),238,166,8,2251.33
+2026-10-07,Direct,tablet,(not set),22,14,1,214.52
+2026-10-07,Paid Search,mobile,GradinaVerde_Brand_Search,166,88,2,555.17
+2026-10-07,Paid Search,desktop,GradinaVerde_Brand_Search,51,36,1,377.06
+2026-10-07,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-07,Paid Search,mobile,Search_Unelte_Generic,386,205,7,1964.64
+2026-10-07,Paid Search,desktop,Search_Unelte_Generic,108,78,2,482.56
+2026-10-07,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Unelte,292,131,0,0.00
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Unelte,67,40,1,178.86
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Retargeting_Unelte,201,88,0,0.00
+2026-10-07,Paid Social,desktop,Meta_Retargeting_Unelte,46,26,1,342.45
+2026-10-07,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-07,Email,mobile,(not set),252,164,4,930.32
+2026-10-07,Email,desktop,(not set),105,87,3,866.56
+2026-10-07,Email,tablet,(not set),8,6,0,0.00
+2026-10-07,Referral,mobile,(not set),196,110,4,964.09
+2026-10-07,Referral,desktop,(not set),72,52,1,133.52
+2026-10-07,Referral,tablet,(not set),6,4,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Unelte,294,152,3,577.48
+2026-10-07,Cross-network,desktop,PMax_Unelte,71,44,2,559.69
+2026-10-07,Cross-network,tablet,PMax_Unelte,8,4,1,385.66
+2026-10-07,AI Assistant,mobile,(not set),23,17,0,0.00
+2026-10-07,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-08,Organic Search,mobile,(not set),936,525,12,3003.69
+2026-10-08,Organic Search,desktop,(not set),282,208,6,1762.01
+2026-10-08,Organic Search,tablet,(not set),25,15,0,0.00
+2026-10-08,Direct,mobile,(not set),738,423,7,1799.75
+2026-10-08,Direct,desktop,(not set),272,205,9,2210.04
+2026-10-08,Direct,tablet,(not set),19,12,1,224.59
+2026-10-08,Paid Search,mobile,GradinaVerde_Brand_Search,166,96,3,769.40
+2026-10-08,Paid Search,desktop,GradinaVerde_Brand_Search,54,38,3,1076.06
+2026-10-08,Paid Search,tablet,GradinaVerde_Brand_Search,6,4,0,0.00
+2026-10-08,Paid Search,mobile,Search_Unelte_Generic,333,178,3,619.07
+2026-10-08,Paid Search,desktop,Search_Unelte_Generic,98,67,3,1011.53
+2026-10-08,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Unelte,326,154,2,647.37
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Unelte,64,36,3,847.14
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Retargeting_Unelte,213,93,2,335.73
+2026-10-08,Paid Social,desktop,Meta_Retargeting_Unelte,47,26,1,350.51
+2026-10-08,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-08,Email,mobile,(not set),238,158,1,348.46
+2026-10-08,Email,desktop,(not set),104,91,5,1225.94
+2026-10-08,Email,tablet,(not set),8,6,0,0.00
+2026-10-08,Referral,mobile,(not set),201,111,2,532.16
+2026-10-08,Referral,desktop,(not set),77,56,1,256.55
+2026-10-08,Referral,tablet,(not set),5,3,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Unelte,310,159,6,1202.35
+2026-10-08,Cross-network,desktop,PMax_Unelte,74,49,1,211.47
+2026-10-08,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-08,AI Assistant,mobile,(not set),25,17,0,0.00
+2026-10-08,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-09,Organic Search,mobile,(not set),977,524,10,2740.63
+2026-10-09,Organic Search,desktop,(not set),271,199,5,1522.60
+2026-10-09,Organic Search,tablet,(not set),21,12,1,214.49
+2026-10-09,Direct,mobile,(not set),733,417,8,2335.44
+2026-10-09,Direct,desktop,(not set),247,180,10,2299.29
+2026-10-09,Direct,tablet,(not set),19,12,0,0.00
+2026-10-09,Paid Search,mobile,GradinaVerde_Brand_Search,176,93,3,970.92
+2026-10-09,Paid Search,desktop,GradinaVerde_Brand_Search,49,36,0,0.00
+2026-10-09,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-09,Paid Search,mobile,Search_Unelte_Generic,281,153,2,483.02
+2026-10-09,Paid Search,desktop,Search_Unelte_Generic,91,62,1,290.15
+2026-10-09,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Unelte,275,124,1,369.51
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Unelte,66,38,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Retargeting_Unelte,194,89,4,794.44
+2026-10-09,Paid Social,desktop,Meta_Retargeting_Unelte,37,21,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-09,Email,mobile,(not set),216,149,1,215.28
+2026-10-09,Email,desktop,(not set),90,80,4,1376.82
+2026-10-09,Email,tablet,(not set),8,6,0,0.00
+2026-10-09,Referral,mobile,(not set),185,103,2,505.71
+2026-10-09,Referral,desktop,(not set),69,51,1,298.67
+2026-10-09,Referral,tablet,(not set),5,3,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Unelte,248,129,1,197.40
+2026-10-09,Cross-network,desktop,PMax_Unelte,73,48,3,960.32
+2026-10-09,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-09,AI Assistant,mobile,(not set),23,16,2,415.20
+2026-10-09,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-10-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1062,615,6,1269.92
+2026-10-10,Organic Search,desktop,(not set),301,226,4,1018.12
+2026-10-10,Organic Search,tablet,(not set),23,13,0,0.00
+2026-10-10,Direct,mobile,(not set),588,338,6,1359.41
+2026-10-10,Direct,desktop,(not set),232,160,4,1226.67
+2026-10-10,Direct,tablet,(not set),19,12,0,0.00
+2026-10-10,Paid Search,mobile,GradinaVerde_Brand_Search,163,87,2,548.54
+2026-10-10,Paid Search,desktop,GradinaVerde_Brand_Search,45,31,2,471.91
+2026-10-10,Paid Search,tablet,GradinaVerde_Brand_Search,4,3,0,0.00
+2026-10-10,Paid Search,mobile,Search_Unelte_Generic,290,158,1,133.46
+2026-10-10,Paid Search,desktop,Search_Unelte_Generic,87,63,1,327.47
+2026-10-10,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Unelte,302,132,0,0.00
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Unelte,57,33,1,150.93
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Retargeting_Unelte,189,81,3,553.71
+2026-10-10,Paid Social,desktop,Meta_Retargeting_Unelte,40,22,0,0.00
+2026-10-10,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-10,Email,mobile,(not set),249,174,1,168.35
+2026-10-10,Email,desktop,(not set),102,89,4,1094.69
+2026-10-10,Email,tablet,(not set),7,5,0,0.00
+2026-10-10,Referral,mobile,(not set),171,97,2,520.81
+2026-10-10,Referral,desktop,(not set),59,45,3,765.55
+2026-10-10,Referral,tablet,(not set),5,3,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Unelte,238,124,5,1266.03
+2026-10-10,Cross-network,desktop,PMax_Unelte,62,40,0,0.00
+2026-10-10,Cross-network,tablet,PMax_Unelte,6,3,1,181.28
+2026-10-10,AI Assistant,mobile,(not set),20,14,1,195.94
+2026-10-10,AI Assistant,desktop,(not set),11,10,1,396.66
+2026-10-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1178,626,11,3080.42
+2026-10-11,Organic Search,desktop,(not set),336,248,3,830.23
+2026-10-11,Organic Search,tablet,(not set),29,18,0,0.00
+2026-10-11,Direct,mobile,(not set),811,465,8,2176.26
+2026-10-11,Direct,desktop,(not set),267,202,5,1242.14
+2026-10-11,Direct,tablet,(not set),21,13,0,0.00
+2026-10-11,Paid Search,mobile,GradinaVerde_Brand_Search,185,98,4,813.99
+2026-10-11,Paid Search,desktop,GradinaVerde_Brand_Search,56,42,2,495.35
+2026-10-11,Paid Search,tablet,GradinaVerde_Brand_Search,6,4,0,0.00
+2026-10-11,Paid Search,mobile,Search_Unelte_Generic,369,194,5,1418.33
+2026-10-11,Paid Search,desktop,Search_Unelte_Generic,98,64,2,431.51
+2026-10-11,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Unelte,337,151,0,0.00
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Unelte,70,40,0,0.00
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Retargeting_Unelte,231,105,2,532.51
+2026-10-11,Paid Social,desktop,Meta_Retargeting_Unelte,42,25,2,528.51
+2026-10-11,Paid Social,tablet,Meta_Retargeting_Unelte,5,3,0,0.00
+2026-10-11,Email,mobile,(not set),270,180,3,910.28
+2026-10-11,Email,desktop,(not set),118,102,3,891.91
+2026-10-11,Email,tablet,(not set),8,6,0,0.00
+2026-10-11,Referral,mobile,(not set),194,108,1,272.00
+2026-10-11,Referral,desktop,(not set),69,50,1,342.44
+2026-10-11,Referral,tablet,(not set),5,3,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Unelte,311,152,4,820.02
+2026-10-11,Cross-network,desktop,PMax_Unelte,82,57,1,200.73
+2026-10-11,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-11,AI Assistant,mobile,(not set),29,20,0,0.00
+2026-10-11,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-10-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1108,642,13,3285.88
+2026-10-12,Organic Search,desktop,(not set),300,214,7,2327.25
+2026-10-12,Organic Search,tablet,(not set),26,16,0,0.00
+2026-10-12,Direct,mobile,(not set),675,385,7,2030.80
+2026-10-12,Direct,desktop,(not set),253,188,7,2075.67
+2026-10-12,Direct,tablet,(not set),21,13,0,0.00
+2026-10-12,Paid Search,mobile,GradinaVerde_Brand_Search,182,106,6,1580.46
+2026-10-12,Paid Search,desktop,GradinaVerde_Brand_Search,57,40,3,905.14
+2026-10-12,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,2,541.25
+2026-10-12,Paid Search,mobile,Search_Unelte_Generic,314,175,4,1004.98
+2026-10-12,Paid Search,desktop,Search_Unelte_Generic,106,74,4,979.33
+2026-10-12,Paid Search,tablet,Search_Unelte_Generic,9,6,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Unelte,287,134,4,836.68
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Unelte,66,38,0,0.00
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Retargeting_Unelte,239,108,4,860.59
+2026-10-12,Paid Social,desktop,Meta_Retargeting_Unelte,47,27,1,238.61
+2026-10-12,Paid Social,tablet,Meta_Retargeting_Unelte,5,3,0,0.00
+2026-10-12,Email,mobile,(not set),248,160,5,1145.30
+2026-10-12,Email,desktop,(not set),109,93,3,833.51
+2026-10-12,Email,tablet,(not set),7,5,1,312.66
+2026-10-12,Referral,mobile,(not set),231,132,1,357.45
+2026-10-12,Referral,desktop,(not set),68,49,3,981.09
+2026-10-12,Referral,tablet,(not set),7,4,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Unelte,304,157,2,520.47
+2026-10-12,Cross-network,desktop,PMax_Unelte,71,47,1,188.84
+2026-10-12,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-10-12,AI Assistant,mobile,(not set),23,15,0,0.00
+2026-10-12,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-10-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-13,Organic Search,mobile,(not set),980,536,14,3746.70
+2026-10-13,Organic Search,desktop,(not set),260,183,8,2598.83
+2026-10-13,Organic Search,tablet,(not set),27,16,0,0.00
+2026-10-13,Direct,mobile,(not set),698,392,12,3323.82
+2026-10-13,Direct,desktop,(not set),237,178,5,1334.28
+2026-10-13,Direct,tablet,(not set),23,14,0,0.00
+2026-10-13,Paid Search,mobile,GradinaVerde_Brand_Search,161,89,3,795.41
+2026-10-13,Paid Search,desktop,GradinaVerde_Brand_Search,54,39,2,427.46
+2026-10-13,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-13,Paid Search,mobile,Search_Unelte_Generic,350,181,7,1743.72
+2026-10-13,Paid Search,desktop,Search_Unelte_Generic,93,65,0,0.00
+2026-10-13,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Unelte,281,125,1,299.15
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Unelte,64,38,0,0.00
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Retargeting_Unelte,191,85,3,588.32
+2026-10-13,Paid Social,desktop,Meta_Retargeting_Unelte,39,23,0,0.00
+2026-10-13,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-13,Email,mobile,(not set),258,179,2,836.62
+2026-10-13,Email,desktop,(not set),106,92,3,1424.09
+2026-10-13,Email,tablet,(not set),8,5,0,0.00
+2026-10-13,Referral,mobile,(not set),170,95,1,223.21
+2026-10-13,Referral,desktop,(not set),67,47,2,527.98
+2026-10-13,Referral,tablet,(not set),5,3,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Unelte,308,160,2,396.17
+2026-10-13,Cross-network,desktop,PMax_Unelte,77,52,2,551.02
+2026-10-13,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-13,AI Assistant,mobile,(not set),27,18,0,0.00
+2026-10-13,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1033,573,7,1675.16
+2026-10-14,Organic Search,desktop,(not set),318,214,3,774.67
+2026-10-14,Organic Search,tablet,(not set),28,16,1,377.30
+2026-10-14,Direct,mobile,(not set),661,369,7,1452.52
+2026-10-14,Direct,desktop,(not set),230,172,3,788.78
+2026-10-14,Direct,tablet,(not set),21,14,0,0.00
+2026-10-14,Paid Search,mobile,GradinaVerde_Brand_Search,180,95,5,1376.15
+2026-10-14,Paid Search,desktop,GradinaVerde_Brand_Search,44,31,0,0.00
+2026-10-14,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,1,205.39
+2026-10-14,Paid Search,mobile,Search_Unelte_Generic,283,151,2,401.52
+2026-10-14,Paid Search,desktop,Search_Unelte_Generic,100,70,2,825.83
+2026-10-14,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Unelte,284,125,4,958.50
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Unelte,60,35,0,0.00
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Retargeting_Unelte,186,86,1,301.33
+2026-10-14,Paid Social,desktop,Meta_Retargeting_Unelte,44,25,0,0.00
+2026-10-14,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-14,Email,mobile,(not set),274,185,3,584.20
+2026-10-14,Email,desktop,(not set),96,81,1,213.66
+2026-10-14,Email,tablet,(not set),7,5,0,0.00
+2026-10-14,Referral,mobile,(not set),177,96,1,260.28
+2026-10-14,Referral,desktop,(not set),65,49,0,0.00
+2026-10-14,Referral,tablet,(not set),6,4,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Unelte,276,136,2,586.23
+2026-10-14,Cross-network,desktop,PMax_Unelte,71,47,2,513.40
+2026-10-14,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-14,AI Assistant,mobile,(not set),22,14,0,0.00
+2026-10-14,AI Assistant,desktop,(not set),11,10,1,287.62
+2026-10-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1046,582,14,3888.72
+2026-10-15,Organic Search,desktop,(not set),321,229,9,3178.53
+2026-10-15,Organic Search,tablet,(not set),24,14,0,0.00
+2026-10-15,Direct,mobile,(not set),812,481,11,2773.92
+2026-10-15,Direct,desktop,(not set),225,178,4,1168.01
+2026-10-15,Direct,tablet,(not set),20,12,0,0.00
+2026-10-15,Paid Search,mobile,GradinaVerde_Brand_Search,175,99,4,815.72
+2026-10-15,Paid Search,desktop,GradinaVerde_Brand_Search,55,40,2,621.91
+2026-10-15,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-15,Paid Search,mobile,Search_Unelte_Generic,326,167,2,477.09
+2026-10-15,Paid Search,desktop,Search_Unelte_Generic,82,57,3,964.78
+2026-10-15,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Unelte,290,132,1,207.91
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Unelte,61,35,2,614.78
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Retargeting_Unelte,196,85,1,210.89
+2026-10-15,Paid Social,desktop,Meta_Retargeting_Unelte,40,23,0,0.00
+2026-10-15,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-15,Email,mobile,(not set),242,158,3,709.57
+2026-10-15,Email,desktop,(not set),108,90,3,565.18
+2026-10-15,Email,tablet,(not set),8,6,0,0.00
+2026-10-15,Referral,mobile,(not set),203,113,1,242.94
+2026-10-15,Referral,desktop,(not set),74,55,0,0.00
+2026-10-15,Referral,tablet,(not set),6,4,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Unelte,263,134,5,1306.48
+2026-10-15,Cross-network,desktop,PMax_Unelte,76,51,3,1003.60
+2026-10-15,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-15,AI Assistant,mobile,(not set),26,18,3,838.50
+2026-10-15,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-16,Organic Search,mobile,(not set),888,495,11,2615.64
+2026-10-16,Organic Search,desktop,(not set),291,201,2,505.44
+2026-10-16,Organic Search,tablet,(not set),24,14,0,0.00
+2026-10-16,Direct,mobile,(not set),669,372,6,1500.77
+2026-10-16,Direct,desktop,(not set),270,199,6,1674.81
+2026-10-16,Direct,tablet,(not set),20,13,1,249.79
+2026-10-16,Paid Search,mobile,GradinaVerde_Brand_Search,157,86,6,1405.69
+2026-10-16,Paid Search,desktop,GradinaVerde_Brand_Search,49,34,2,673.04
+2026-10-16,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-16,Paid Search,mobile,Search_Unelte_Generic,302,169,1,225.99
+2026-10-16,Paid Search,desktop,Search_Unelte_Generic,92,65,2,620.43
+2026-10-16,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Unelte,341,148,2,745.08
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,0,0.00
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Retargeting_Unelte,188,85,1,176.54
+2026-10-16,Paid Social,desktop,Meta_Retargeting_Unelte,40,24,0,0.00
+2026-10-16,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-16,Email,mobile,(not set),258,176,8,1979.92
+2026-10-16,Email,desktop,(not set),97,84,5,1439.44
+2026-10-16,Email,tablet,(not set),7,5,0,0.00
+2026-10-16,Referral,mobile,(not set),175,95,4,1118.44
+2026-10-16,Referral,desktop,(not set),70,50,1,171.36
+2026-10-16,Referral,tablet,(not set),5,3,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Unelte,264,133,6,1374.34
+2026-10-16,Cross-network,desktop,PMax_Unelte,79,54,1,498.05
+2026-10-16,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-10-16,AI Assistant,mobile,(not set),21,15,0,0.00
+2026-10-16,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-10-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-17,Organic Search,mobile,(not set),852,482,7,1889.77
+2026-10-17,Organic Search,desktop,(not set),292,211,9,2532.07
+2026-10-17,Organic Search,tablet,(not set),25,16,0,0.00
+2026-10-17,Direct,mobile,(not set),654,370,12,3510.67
+2026-10-17,Direct,desktop,(not set),204,156,3,942.53
+2026-10-17,Direct,tablet,(not set),20,12,0,0.00
+2026-10-17,Paid Search,mobile,GradinaVerde_Brand_Search,143,78,1,216.54
+2026-10-17,Paid Search,desktop,GradinaVerde_Brand_Search,41,29,0,0.00
+2026-10-17,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-17,Paid Search,mobile,Search_Unelte_Generic,316,165,1,227.01
+2026-10-17,Paid Search,desktop,Search_Unelte_Generic,90,66,2,526.05
+2026-10-17,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Unelte,259,113,2,385.81
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Unelte,57,32,1,267.22
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Retargeting_Unelte,202,89,1,172.53
+2026-10-17,Paid Social,desktop,Meta_Retargeting_Unelte,44,24,0,0.00
+2026-10-17,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-17,Email,mobile,(not set),235,159,2,440.22
+2026-10-17,Email,desktop,(not set),102,87,2,618.51
+2026-10-17,Email,tablet,(not set),7,5,0,0.00
+2026-10-17,Referral,mobile,(not set),172,94,2,457.99
+2026-10-17,Referral,desktop,(not set),66,48,0,0.00
+2026-10-17,Referral,tablet,(not set),5,3,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Unelte,223,112,5,1213.21
+2026-10-17,Cross-network,desktop,PMax_Unelte,72,52,0,0.00
+2026-10-17,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-17,AI Assistant,mobile,(not set),24,17,0,0.00
+2026-10-17,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1085,595,11,2971.80
+2026-10-18,Organic Search,desktop,(not set),343,243,7,2067.07
+2026-10-18,Organic Search,tablet,(not set),33,19,1,281.51
+2026-10-18,Direct,mobile,(not set),861,477,15,4164.38
+2026-10-18,Direct,desktop,(not set),269,210,9,2659.01
+2026-10-18,Direct,tablet,(not set),21,14,0,0.00
+2026-10-18,Paid Search,mobile,GradinaVerde_Brand_Search,207,113,6,1093.25
+2026-10-18,Paid Search,desktop,GradinaVerde_Brand_Search,52,38,1,274.58
+2026-10-18,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,1,263.41
+2026-10-18,Paid Search,mobile,Search_Unelte_Generic,372,200,4,946.75
+2026-10-18,Paid Search,desktop,Search_Unelte_Generic,113,79,3,762.39
+2026-10-18,Paid Search,tablet,Search_Unelte_Generic,9,6,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Unelte,291,124,3,689.19
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Unelte,66,40,1,214.67
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Retargeting_Unelte,232,99,3,625.58
+2026-10-18,Paid Social,desktop,Meta_Retargeting_Unelte,47,27,1,195.52
+2026-10-18,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-18,Email,mobile,(not set),276,182,5,1319.21
+2026-10-18,Email,desktop,(not set),100,85,1,334.64
+2026-10-18,Email,tablet,(not set),8,6,0,0.00
+2026-10-18,Referral,mobile,(not set),217,121,2,772.96
+2026-10-18,Referral,desktop,(not set),77,56,3,1009.44
+2026-10-18,Referral,tablet,(not set),7,4,2,733.28
+2026-10-18,Cross-network,mobile,PMax_Unelte,330,157,1,183.28
+2026-10-18,Cross-network,desktop,PMax_Unelte,80,54,3,1057.35
+2026-10-18,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-10-18,AI Assistant,mobile,(not set),28,20,0,0.00
+2026-10-18,AI Assistant,desktop,(not set),14,13,2,858.79
+2026-10-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-19,Organic Search,mobile,(not set),912,526,10,2933.12
+2026-10-19,Organic Search,desktop,(not set),272,189,6,1670.69
+2026-10-19,Organic Search,tablet,(not set),25,16,3,911.71
+2026-10-19,Direct,mobile,(not set),745,432,9,2260.85
+2026-10-19,Direct,desktop,(not set),252,189,1,185.83
+2026-10-19,Direct,tablet,(not set),19,12,1,246.16
+2026-10-19,Paid Search,mobile,GradinaVerde_Brand_Search,165,88,4,968.77
+2026-10-19,Paid Search,desktop,GradinaVerde_Brand_Search,55,41,1,287.30
+2026-10-19,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-19,Paid Search,mobile,Search_Unelte_Generic,310,170,5,1317.78
+2026-10-19,Paid Search,desktop,Search_Unelte_Generic,106,77,2,581.97
+2026-10-19,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Unelte,329,144,1,186.93
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Unelte,75,48,0,0.00
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Retargeting_Unelte,218,99,3,808.55
+2026-10-19,Paid Social,desktop,Meta_Retargeting_Unelte,44,25,0,0.00
+2026-10-19,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-19,Email,mobile,(not set),246,159,3,713.35
+2026-10-19,Email,desktop,(not set),121,108,1,188.19
+2026-10-19,Email,tablet,(not set),7,5,0,0.00
+2026-10-19,Referral,mobile,(not set),216,122,4,1011.35
+2026-10-19,Referral,desktop,(not set),63,44,1,240.73
+2026-10-19,Referral,tablet,(not set),6,4,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Unelte,303,157,4,814.38
+2026-10-19,Cross-network,desktop,PMax_Unelte,80,54,0,0.00
+2026-10-19,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-10-19,AI Assistant,mobile,(not set),24,16,1,278.75
+2026-10-19,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-20,Organic Search,mobile,(not set),897,488,13,3343.80
+2026-10-20,Organic Search,desktop,(not set),344,232,2,510.15
+2026-10-20,Organic Search,tablet,(not set),27,16,0,0.00
+2026-10-20,Direct,mobile,(not set),670,377,9,2226.52
+2026-10-20,Direct,desktop,(not set),247,191,6,1927.46
+2026-10-20,Direct,tablet,(not set),20,12,1,137.71
+2026-10-20,Paid Search,mobile,GradinaVerde_Brand_Search,196,101,3,658.26
+2026-10-20,Paid Search,desktop,GradinaVerde_Brand_Search,53,38,5,1662.30
+2026-10-20,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-20,Paid Search,mobile,Search_Unelte_Generic,315,185,8,2295.25
+2026-10-20,Paid Search,desktop,Search_Unelte_Generic,95,72,1,180.52
+2026-10-20,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Unelte,298,133,0,0.00
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Unelte,73,42,0,0.00
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Retargeting_Unelte,201,90,7,1510.96
+2026-10-20,Paid Social,desktop,Meta_Retargeting_Unelte,50,29,1,188.26
+2026-10-20,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,1,241.85
+2026-10-20,Email,mobile,(not set),238,155,8,2047.69
+2026-10-20,Email,desktop,(not set),103,89,9,2355.16
+2026-10-20,Email,tablet,(not set),7,5,0,0.00
+2026-10-20,Referral,mobile,(not set),188,104,1,297.19
+2026-10-20,Referral,desktop,(not set),67,46,1,200.43
+2026-10-20,Referral,tablet,(not set),5,3,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Unelte,278,145,2,450.81
+2026-10-20,Cross-network,desktop,PMax_Unelte,69,45,2,731.78
+2026-10-20,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-20,AI Assistant,mobile,(not set),22,15,0,0.00
+2026-10-20,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-21,Organic Search,mobile,(not set),923,522,17,4339.10
+2026-10-21,Organic Search,desktop,(not set),317,233,9,2348.43
+2026-10-21,Organic Search,tablet,(not set),23,14,0,0.00
+2026-10-21,Direct,mobile,(not set),704,387,7,1615.89
+2026-10-21,Direct,desktop,(not set),264,191,6,1506.22
+2026-10-21,Direct,tablet,(not set),21,13,0,0.00
+2026-10-21,Paid Search,mobile,GradinaVerde_Brand_Search,161,89,2,664.30
+2026-10-21,Paid Search,desktop,GradinaVerde_Brand_Search,53,40,3,927.48
+2026-10-21,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-21,Paid Search,mobile,Search_Unelte_Generic,351,202,1,243.85
+2026-10-21,Paid Search,desktop,Search_Unelte_Generic,95,69,1,401.34
+2026-10-21,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Unelte,307,135,1,196.79
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Unelte,57,34,0,0.00
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Retargeting_Unelte,206,91,0,0.00
+2026-10-21,Paid Social,desktop,Meta_Retargeting_Unelte,48,27,1,206.99
+2026-10-21,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-21,Email,mobile,(not set),246,161,2,357.45
+2026-10-21,Email,desktop,(not set),102,86,1,246.78
+2026-10-21,Email,tablet,(not set),8,6,1,238.30
+2026-10-21,Referral,mobile,(not set),180,102,0,0.00
+2026-10-21,Referral,desktop,(not set),74,55,0,0.00
+2026-10-21,Referral,tablet,(not set),5,3,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Unelte,290,142,2,533.47
+2026-10-21,Cross-network,desktop,PMax_Unelte,79,51,1,199.03
+2026-10-21,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-21,AI Assistant,mobile,(not set),23,15,0,0.00
+2026-10-21,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-22,Organic Search,mobile,(not set),953,519,12,2980.16
+2026-10-22,Organic Search,desktop,(not set),293,219,5,1571.49
+2026-10-22,Organic Search,tablet,(not set),23,14,1,450.55
+2026-10-22,Direct,mobile,(not set),813,482,13,3269.59
+2026-10-22,Direct,desktop,(not set),247,191,3,1393.79
+2026-10-22,Direct,tablet,(not set),22,14,1,278.62
+2026-10-22,Paid Search,mobile,GradinaVerde_Brand_Search,200,111,3,751.67
+2026-10-22,Paid Search,desktop,GradinaVerde_Brand_Search,49,32,2,823.20
+2026-10-22,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-22,Paid Search,mobile,Search_Unelte_Generic,342,181,7,1979.42
+2026-10-22,Paid Search,desktop,Search_Unelte_Generic,96,65,2,498.94
+2026-10-22,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Unelte,279,121,2,444.05
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Unelte,67,37,0,0.00
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,1,203.67
+2026-10-22,Paid Social,mobile,Meta_Retargeting_Unelte,215,99,2,477.25
+2026-10-22,Paid Social,desktop,Meta_Retargeting_Unelte,45,24,2,495.89
+2026-10-22,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,1,166.87
+2026-10-22,Email,mobile,(not set),250,169,4,1031.12
+2026-10-22,Email,desktop,(not set),103,90,2,519.14
+2026-10-22,Email,tablet,(not set),7,5,0,0.00
+2026-10-22,Referral,mobile,(not set),180,106,2,578.97
+2026-10-22,Referral,desktop,(not set),68,46,0,0.00
+2026-10-22,Referral,tablet,(not set),6,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Unelte,299,153,4,913.14
+2026-10-22,Cross-network,desktop,PMax_Unelte,73,47,1,280.03
+2026-10-22,Cross-network,tablet,PMax_Unelte,7,4,1,232.44
+2026-10-22,AI Assistant,mobile,(not set),25,17,0,0.00
+2026-10-22,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-10-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-23,Organic Search,mobile,(not set),923,541,8,1815.90
+2026-10-23,Organic Search,desktop,(not set),281,198,7,1862.77
+2026-10-23,Organic Search,tablet,(not set),26,16,0,0.00
+2026-10-23,Direct,mobile,(not set),685,394,12,3086.39
+2026-10-23,Direct,desktop,(not set),234,172,6,1622.89
+2026-10-23,Direct,tablet,(not set),21,12,1,152.89
+2026-10-23,Paid Search,mobile,GradinaVerde_Brand_Search,143,76,2,591.69
+2026-10-23,Paid Search,desktop,GradinaVerde_Brand_Search,48,33,4,968.58
+2026-10-23,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-23,Paid Search,mobile,Search_Unelte_Generic,273,144,3,783.60
+2026-10-23,Paid Search,desktop,Search_Unelte_Generic,97,67,1,251.64
+2026-10-23,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Unelte,289,127,0,0.00
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Unelte,59,35,0,0.00
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Retargeting_Unelte,205,94,0,0.00
+2026-10-23,Paid Social,desktop,Meta_Retargeting_Unelte,42,24,0,0.00
+2026-10-23,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-23,Email,mobile,(not set),243,170,3,592.31
+2026-10-23,Email,desktop,(not set),91,78,4,801.32
+2026-10-23,Email,tablet,(not set),8,6,0,0.00
+2026-10-23,Referral,mobile,(not set),179,93,2,531.34
+2026-10-23,Referral,desktop,(not set),68,52,1,149.49
+2026-10-23,Referral,tablet,(not set),5,3,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Unelte,282,135,5,1179.47
+2026-10-23,Cross-network,desktop,PMax_Unelte,76,52,3,832.75
+2026-10-23,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-10-23,AI Assistant,mobile,(not set),21,15,0,0.00
+2026-10-23,AI Assistant,desktop,(not set),11,10,1,334.46
+2026-10-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-24,Organic Search,mobile,(not set),885,481,10,2251.23
+2026-10-24,Organic Search,desktop,(not set),274,199,4,1068.94
+2026-10-24,Organic Search,tablet,(not set),24,14,0,0.00
+2026-10-24,Direct,mobile,(not set),624,354,6,1198.60
+2026-10-24,Direct,desktop,(not set),202,156,4,1140.91
+2026-10-24,Direct,tablet,(not set),20,13,0,0.00
+2026-10-24,Paid Search,mobile,GradinaVerde_Brand_Search,163,94,3,841.63
+2026-10-24,Paid Search,desktop,GradinaVerde_Brand_Search,53,38,2,442.08
+2026-10-24,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-24,Paid Search,mobile,Search_Unelte_Generic,286,149,4,1057.17
+2026-10-24,Paid Search,desktop,Search_Unelte_Generic,90,65,2,732.22
+2026-10-24,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Unelte,266,117,0,0.00
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Unelte,60,34,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Retargeting_Unelte,192,86,1,221.28
+2026-10-24,Paid Social,desktop,Meta_Retargeting_Unelte,36,21,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,1,365.58
+2026-10-24,Email,mobile,(not set),207,130,2,457.12
+2026-10-24,Email,desktop,(not set),97,85,2,676.98
+2026-10-24,Email,tablet,(not set),8,6,0,0.00
+2026-10-24,Referral,mobile,(not set),153,87,1,305.50
+2026-10-24,Referral,desktop,(not set),65,45,2,400.05
+2026-10-24,Referral,tablet,(not set),5,3,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Unelte,243,124,2,475.37
+2026-10-24,Cross-network,desktop,PMax_Unelte,68,43,0,0.00
+2026-10-24,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-10-24,AI Assistant,mobile,(not set),23,16,2,494.54
+2026-10-24,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-24,AI Assistant,tablet,(not set),1,1,1,296.26
+2026-10-25,Organic Search,mobile,(not set),1059,580,20,5158.01
+2026-10-25,Organic Search,desktop,(not set),362,260,6,1383.15
+2026-10-25,Organic Search,tablet,(not set),27,16,0,0.00
+2026-10-25,Direct,mobile,(not set),755,437,8,2356.74
+2026-10-25,Direct,desktop,(not set),246,195,6,1799.75
+2026-10-25,Direct,tablet,(not set),21,13,0,0.00
+2026-10-25,Paid Search,mobile,GradinaVerde_Brand_Search,171,90,4,1050.84
+2026-10-25,Paid Search,desktop,GradinaVerde_Brand_Search,57,41,6,1362.66
+2026-10-25,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-25,Paid Search,mobile,Search_Unelte_Generic,350,192,1,194.27
+2026-10-25,Paid Search,desktop,Search_Unelte_Generic,106,70,5,1340.13
+2026-10-25,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Unelte,357,157,1,241.46
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Unelte,66,37,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Retargeting_Unelte,231,106,2,407.18
+2026-10-25,Paid Social,desktop,Meta_Retargeting_Unelte,52,30,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-25,Email,mobile,(not set),263,176,6,1792.72
+2026-10-25,Email,desktop,(not set),94,83,6,1829.49
+2026-10-25,Email,tablet,(not set),9,7,2,633.05
+2026-10-25,Referral,mobile,(not set),204,111,3,723.23
+2026-10-25,Referral,desktop,(not set),81,60,2,541.66
+2026-10-25,Referral,tablet,(not set),6,4,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Unelte,318,159,2,362.45
+2026-10-25,Cross-network,desktop,PMax_Unelte,99,65,1,203.41
+2026-10-25,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-10-25,AI Assistant,mobile,(not set),25,17,0,0.00
+2026-10-25,AI Assistant,desktop,(not set),13,12,1,154.25
+2026-10-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1008,540,10,2191.72
+2026-10-26,Organic Search,desktop,(not set),303,223,5,1631.21
+2026-10-26,Organic Search,tablet,(not set),28,17,1,256.60
+2026-10-26,Direct,mobile,(not set),808,501,11,2497.23
+2026-10-26,Direct,desktop,(not set),264,194,7,1681.26
+2026-10-26,Direct,tablet,(not set),21,13,2,599.06
+2026-10-26,Paid Search,mobile,GradinaVerde_Brand_Search,184,97,3,764.84
+2026-10-26,Paid Search,desktop,GradinaVerde_Brand_Search,51,36,3,896.24
+2026-10-26,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-26,Paid Search,mobile,Search_Unelte_Generic,376,210,2,490.26
+2026-10-26,Paid Search,desktop,Search_Unelte_Generic,97,67,1,236.09
+2026-10-26,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Unelte,299,136,3,584.92
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Unelte,67,39,0,0.00
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Retargeting_Unelte,230,102,2,339.59
+2026-10-26,Paid Social,desktop,Meta_Retargeting_Unelte,47,28,2,602.74
+2026-10-26,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-26,Email,mobile,(not set),258,171,2,606.74
+2026-10-26,Email,desktop,(not set),108,91,9,3206.07
+2026-10-26,Email,tablet,(not set),8,6,0,0.00
+2026-10-26,Referral,mobile,(not set),212,117,3,937.42
+2026-10-26,Referral,desktop,(not set),71,51,0,0.00
+2026-10-26,Referral,tablet,(not set),6,4,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Unelte,299,146,3,799.39
+2026-10-26,Cross-network,desktop,PMax_Unelte,76,51,2,627.96
+2026-10-26,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-26,AI Assistant,mobile,(not set),25,16,1,189.60
+2026-10-26,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-10-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-27,Organic Search,mobile,(not set),966,525,9,2430.59
+2026-10-27,Organic Search,desktop,(not set),321,245,6,1795.30
+2026-10-27,Organic Search,tablet,(not set),28,17,3,822.43
+2026-10-27,Direct,mobile,(not set),750,437,11,2952.23
+2026-10-27,Direct,desktop,(not set),270,209,5,1458.73
+2026-10-27,Direct,tablet,(not set),22,14,1,249.14
+2026-10-27,Paid Search,mobile,GradinaVerde_Brand_Search,157,80,10,2396.37
+2026-10-27,Paid Search,desktop,GradinaVerde_Brand_Search,50,34,2,508.35
+2026-10-27,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-27,Paid Search,mobile,Search_Unelte_Generic,384,221,6,1024.16
+2026-10-27,Paid Search,desktop,Search_Unelte_Generic,101,71,4,1239.49
+2026-10-27,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Unelte,311,142,1,207.50
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Unelte,71,41,0,0.00
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Retargeting_Unelte,203,88,1,227.96
+2026-10-27,Paid Social,desktop,Meta_Retargeting_Unelte,42,24,0,0.00
+2026-10-27,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-27,Email,mobile,(not set),229,150,5,1109.67
+2026-10-27,Email,desktop,(not set),106,94,3,786.70
+2026-10-27,Email,tablet,(not set),7,5,0,0.00
+2026-10-27,Referral,mobile,(not set),206,119,2,515.47
+2026-10-27,Referral,desktop,(not set),69,48,3,726.78
+2026-10-27,Referral,tablet,(not set),6,4,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Unelte,285,146,3,768.50
+2026-10-27,Cross-network,desktop,PMax_Unelte,71,47,1,224.39
+2026-10-27,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-27,AI Assistant,mobile,(not set),22,15,0,0.00
+2026-10-27,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1078,585,9,2486.78
+2026-10-28,Organic Search,desktop,(not set),280,200,4,1173.31
+2026-10-28,Organic Search,tablet,(not set),26,15,0,0.00
+2026-10-28,Direct,mobile,(not set),632,356,9,2815.16
+2026-10-28,Direct,desktop,(not set),227,169,4,1352.95
+2026-10-28,Direct,tablet,(not set),19,12,0,0.00
+2026-10-28,Paid Search,mobile,GradinaVerde_Brand_Search,156,85,7,1687.66
+2026-10-28,Paid Search,desktop,GradinaVerde_Brand_Search,50,37,3,983.33
+2026-10-28,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-10-28,Paid Search,mobile,Search_Unelte_Generic,334,178,2,394.71
+2026-10-28,Paid Search,desktop,Search_Unelte_Generic,97,70,2,488.91
+2026-10-28,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Unelte,306,136,2,645.69
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Unelte,67,37,2,520.62
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Retargeting_Unelte,208,92,0,0.00
+2026-10-28,Paid Social,desktop,Meta_Retargeting_Unelte,43,24,0,0.00
+2026-10-28,Paid Social,tablet,Meta_Retargeting_Unelte,5,3,0,0.00
+2026-10-28,Email,mobile,(not set),243,164,5,1084.26
+2026-10-28,Email,desktop,(not set),103,90,3,930.48
+2026-10-28,Email,tablet,(not set),8,6,1,199.40
+2026-10-28,Referral,mobile,(not set),199,109,3,599.85
+2026-10-28,Referral,desktop,(not set),69,50,0,0.00
+2026-10-28,Referral,tablet,(not set),5,3,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Unelte,287,149,2,507.71
+2026-10-28,Cross-network,desktop,PMax_Unelte,69,46,2,383.35
+2026-10-28,Cross-network,tablet,PMax_Unelte,7,4,1,289.37
+2026-10-28,AI Assistant,mobile,(not set),22,15,0,0.00
+2026-10-28,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-10-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1004,577,9,2281.14
+2026-10-29,Organic Search,desktop,(not set),294,218,3,810.59
+2026-10-29,Organic Search,tablet,(not set),26,16,0,0.00
+2026-10-29,Direct,mobile,(not set),733,412,4,1361.35
+2026-10-29,Direct,desktop,(not set),260,195,6,1707.33
+2026-10-29,Direct,tablet,(not set),21,13,1,261.10
+2026-10-29,Paid Search,mobile,GradinaVerde_Brand_Search,177,94,4,970.60
+2026-10-29,Paid Search,desktop,GradinaVerde_Brand_Search,54,41,5,1176.83
+2026-10-29,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-29,Paid Search,mobile,Search_Unelte_Generic,324,175,5,1445.11
+2026-10-29,Paid Search,desktop,Search_Unelte_Generic,93,66,0,0.00
+2026-10-29,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Unelte,276,117,2,415.64
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Unelte,66,37,0,0.00
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Retargeting_Unelte,224,99,3,796.29
+2026-10-29,Paid Social,desktop,Meta_Retargeting_Unelte,46,26,0,0.00
+2026-10-29,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-10-29,Email,mobile,(not set),247,163,7,1740.41
+2026-10-29,Email,desktop,(not set),121,107,3,833.22
+2026-10-29,Email,tablet,(not set),8,6,0,0.00
+2026-10-29,Referral,mobile,(not set),213,113,4,1146.24
+2026-10-29,Referral,desktop,(not set),63,46,1,241.37
+2026-10-29,Referral,tablet,(not set),6,4,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Unelte,292,154,4,860.12
+2026-10-29,Cross-network,desktop,PMax_Unelte,80,54,2,580.99
+2026-10-29,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-10-29,AI Assistant,mobile,(not set),22,15,1,486.66
+2026-10-29,AI Assistant,desktop,(not set),12,11,2,483.29
+2026-10-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-30,Organic Search,mobile,(not set),934,524,8,1941.54
+2026-10-30,Organic Search,desktop,(not set),236,169,6,1784.70
+2026-10-30,Organic Search,tablet,(not set),27,16,0,0.00
+2026-10-30,Direct,mobile,(not set),687,409,10,2883.87
+2026-10-30,Direct,desktop,(not set),207,157,6,1686.29
+2026-10-30,Direct,tablet,(not set),19,12,0,0.00
+2026-10-30,Paid Search,mobile,GradinaVerde_Brand_Search,182,99,6,1325.39
+2026-10-30,Paid Search,desktop,GradinaVerde_Brand_Search,44,31,4,1085.68
+2026-10-30,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-10-30,Paid Search,mobile,Search_Unelte_Generic,332,172,2,427.92
+2026-10-30,Paid Search,desktop,Search_Unelte_Generic,95,67,1,363.94
+2026-10-30,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Unelte,288,122,2,247.06
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,0,0.00
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Retargeting_Unelte,216,101,2,444.10
+2026-10-30,Paid Social,desktop,Meta_Retargeting_Unelte,41,24,2,466.93
+2026-10-30,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-30,Email,mobile,(not set),257,176,5,1024.54
+2026-10-30,Email,desktop,(not set),101,92,4,1026.27
+2026-10-30,Email,tablet,(not set),7,5,0,0.00
+2026-10-30,Referral,mobile,(not set),186,100,1,212.38
+2026-10-30,Referral,desktop,(not set),72,52,3,848.50
+2026-10-30,Referral,tablet,(not set),6,4,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Unelte,263,143,3,714.08
+2026-10-30,Cross-network,desktop,PMax_Unelte,70,44,3,859.48
+2026-10-30,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-10-30,AI Assistant,mobile,(not set),24,16,0,0.00
+2026-10-30,AI Assistant,desktop,(not set),10,9,2,624.01
+2026-10-30,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-31,Organic Search,mobile,(not set),905,518,5,1038.15
+2026-10-31,Organic Search,desktop,(not set),291,205,5,1183.80
+2026-10-31,Organic Search,tablet,(not set),22,13,0,0.00
+2026-10-31,Direct,mobile,(not set),661,371,6,1206.34
+2026-10-31,Direct,desktop,(not set),198,144,5,2016.19
+2026-10-31,Direct,tablet,(not set),17,11,0,0.00
+2026-10-31,Paid Search,mobile,GradinaVerde_Brand_Search,143,85,1,277.09
+2026-10-31,Paid Search,desktop,GradinaVerde_Brand_Search,47,34,1,299.12
+2026-10-31,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,1,271.97
+2026-10-31,Paid Search,mobile,Search_Unelte_Generic,289,155,5,1014.40
+2026-10-31,Paid Search,desktop,Search_Unelte_Generic,95,65,2,905.31
+2026-10-31,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Unelte,259,109,0,0.00
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Unelte,55,32,2,451.97
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Retargeting_Unelte,193,81,4,936.72
+2026-10-31,Paid Social,desktop,Meta_Retargeting_Unelte,38,21,1,353.09
+2026-10-31,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-10-31,Email,mobile,(not set),224,149,2,650.04
+2026-10-31,Email,desktop,(not set),90,75,0,0.00
+2026-10-31,Email,tablet,(not set),6,4,1,374.87
+2026-10-31,Referral,mobile,(not set),176,99,1,189.17
+2026-10-31,Referral,desktop,(not set),60,44,1,208.37
+2026-10-31,Referral,tablet,(not set),5,3,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Unelte,273,135,3,696.28
+2026-10-31,Cross-network,desktop,PMax_Unelte,63,42,0,0.00
+2026-10-31,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-10-31,AI Assistant,mobile,(not set),20,14,1,175.69
+2026-10-31,AI Assistant,desktop,(not set),10,9,0,0.00
+2026-10-31,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1142,641,10,2684.54
+2026-11-01,Organic Search,desktop,(not set),269,197,9,2409.97
+2026-11-01,Organic Search,tablet,(not set),27,17,1,279.43
+2026-11-01,Direct,mobile,(not set),780,449,14,3557.59
+2026-11-01,Direct,desktop,(not set),265,190,8,2039.43
+2026-11-01,Direct,tablet,(not set),24,15,1,352.40
+2026-11-01,Paid Search,mobile,GradinaVerde_Brand_Search,194,102,3,802.36
+2026-11-01,Paid Search,desktop,GradinaVerde_Brand_Search,55,39,2,543.40
+2026-11-01,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-01,Paid Search,mobile,Search_Unelte_Generic,367,203,5,1369.44
+2026-11-01,Paid Search,desktop,Search_Unelte_Generic,116,84,0,0.00
+2026-11-01,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Unelte,362,164,1,215.21
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Unelte,66,40,0,0.00
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Retargeting_Unelte,231,101,2,366.08
+2026-11-01,Paid Social,desktop,Meta_Retargeting_Unelte,47,27,0,0.00
+2026-11-01,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-01,Email,mobile,(not set),291,193,1,337.94
+2026-11-01,Email,desktop,(not set),117,106,2,412.98
+2026-11-01,Email,tablet,(not set),8,6,0,0.00
+2026-11-01,Referral,mobile,(not set),154,85,4,1139.31
+2026-11-01,Referral,desktop,(not set),51,38,2,432.62
+2026-11-01,Referral,tablet,(not set),4,2,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Unelte,324,161,3,592.54
+2026-11-01,Cross-network,desktop,PMax_Unelte,91,59,1,274.27
+2026-11-01,Cross-network,tablet,PMax_Unelte,7,4,1,261.52
+2026-11-01,AI Assistant,mobile,(not set),34,23,0,0.00
+2026-11-01,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-01,AI Assistant,tablet,(not set),1,1,1,313.20
+2026-11-02,Organic Search,mobile,(not set),1245,685,20,4948.35
+2026-11-02,Organic Search,desktop,(not set),335,258,7,1956.55
+2026-11-02,Organic Search,tablet,(not set),34,19,0,0.00
+2026-11-02,Direct,mobile,(not set),733,445,9,2454.85
+2026-11-02,Direct,desktop,(not set),223,165,8,2571.64
+2026-11-02,Direct,tablet,(not set),20,12,0,0.00
+2026-11-02,Paid Search,mobile,GradinaVerde_Brand_Search,168,89,5,930.52
+2026-11-02,Paid Search,desktop,GradinaVerde_Brand_Search,52,38,2,626.81
+2026-11-02,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-02,Paid Search,mobile,Search_Unelte_Generic,329,184,1,294.02
+2026-11-02,Paid Search,desktop,Search_Unelte_Generic,97,69,5,1075.61
+2026-11-02,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Unelte,337,148,1,262.41
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Unelte,67,40,0,0.00
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Retargeting_Unelte,218,99,2,414.65
+2026-11-02,Paid Social,desktop,Meta_Retargeting_Unelte,41,23,1,259.90
+2026-11-02,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-02,Email,mobile,(not set),210,135,2,534.30
+2026-11-02,Email,desktop,(not set),106,89,2,613.73
+2026-11-02,Email,tablet,(not set),8,6,1,283.76
+2026-11-02,Referral,mobile,(not set),139,80,1,270.13
+2026-11-02,Referral,desktop,(not set),45,33,0,0.00
+2026-11-02,Referral,tablet,(not set),4,2,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Unelte,289,142,2,514.52
+2026-11-02,Cross-network,desktop,PMax_Unelte,84,57,1,272.80
+2026-11-02,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-02,AI Assistant,mobile,(not set),31,21,0,0.00
+2026-11-02,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-11-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-03,Organic Search,mobile,(not set),912,496,14,3479.94
+2026-11-03,Organic Search,desktop,(not set),323,238,10,2449.59
+2026-11-03,Organic Search,tablet,(not set),27,16,0,0.00
+2026-11-03,Direct,mobile,(not set),790,466,5,1166.10
+2026-11-03,Direct,desktop,(not set),225,174,7,2195.47
+2026-11-03,Direct,tablet,(not set),19,12,0,0.00
+2026-11-03,Paid Search,mobile,GradinaVerde_Brand_Search,185,98,4,949.25
+2026-11-03,Paid Search,desktop,GradinaVerde_Brand_Search,52,37,5,1192.49
+2026-11-03,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-03,Paid Search,mobile,Search_Unelte_Generic,320,169,6,1626.44
+2026-11-03,Paid Search,desktop,Search_Unelte_Generic,96,67,2,515.92
+2026-11-03,Paid Search,tablet,Search_Unelte_Generic,7,4,1,179.39
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Unelte,324,146,1,256.53
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,1,216.50
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Retargeting_Unelte,211,90,1,284.16
+2026-11-03,Paid Social,desktop,Meta_Retargeting_Unelte,43,24,1,200.45
+2026-11-03,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-03,Email,mobile,(not set),232,157,3,727.10
+2026-11-03,Email,desktop,(not set),104,91,3,950.65
+2026-11-03,Email,tablet,(not set),8,6,0,0.00
+2026-11-03,Referral,mobile,(not set),128,70,0,0.00
+2026-11-03,Referral,desktop,(not set),51,39,2,552.02
+2026-11-03,Referral,tablet,(not set),4,2,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Unelte,284,134,1,283.96
+2026-11-03,Cross-network,desktop,PMax_Unelte,83,52,1,175.59
+2026-11-03,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-03,AI Assistant,mobile,(not set),29,19,0,0.00
+2026-11-03,AI Assistant,desktop,(not set),12,11,1,243.15
+2026-11-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1016,549,11,2393.49
+2026-11-04,Organic Search,desktop,(not set),289,206,8,2134.15
+2026-11-04,Organic Search,tablet,(not set),28,17,1,241.51
+2026-11-04,Direct,mobile,(not set),716,401,7,1886.60
+2026-11-04,Direct,desktop,(not set),268,188,5,1344.63
+2026-11-04,Direct,tablet,(not set),18,11,1,341.87
+2026-11-04,Paid Search,mobile,GradinaVerde_Brand_Search,178,95,5,1124.41
+2026-11-04,Paid Search,desktop,GradinaVerde_Brand_Search,51,37,0,0.00
+2026-11-04,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-04,Paid Search,mobile,Search_Unelte_Generic,307,164,3,978.97
+2026-11-04,Paid Search,desktop,Search_Unelte_Generic,116,83,2,738.23
+2026-11-04,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Unelte,314,142,2,393.96
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Unelte,61,35,0,0.00
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Retargeting_Unelte,236,105,4,831.19
+2026-11-04,Paid Social,desktop,Meta_Retargeting_Unelte,47,27,0,0.00
+2026-11-04,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-04,Email,mobile,(not set),213,141,5,1200.93
+2026-11-04,Email,desktop,(not set),100,88,1,333.85
+2026-11-04,Email,tablet,(not set),7,5,0,0.00
+2026-11-04,Referral,mobile,(not set),124,67,0,0.00
+2026-11-04,Referral,desktop,(not set),50,36,0,0.00
+2026-11-04,Referral,tablet,(not set),4,2,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Unelte,291,147,2,376.95
+2026-11-04,Cross-network,desktop,PMax_Unelte,81,52,1,165.14
+2026-11-04,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-04,AI Assistant,mobile,(not set),26,18,0,0.00
+2026-11-04,AI Assistant,desktop,(not set),13,11,0,0.00
+2026-11-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-05,Organic Search,mobile,(not set),930,499,11,3367.57
+2026-11-05,Organic Search,desktop,(not set),303,220,10,2588.98
+2026-11-05,Organic Search,tablet,(not set),27,17,0,0.00
+2026-11-05,Direct,mobile,(not set),702,416,11,2484.73
+2026-11-05,Direct,desktop,(not set),234,179,7,1766.79
+2026-11-05,Direct,tablet,(not set),19,11,0,0.00
+2026-11-05,Paid Search,mobile,GradinaVerde_Brand_Search,178,96,3,691.86
+2026-11-05,Paid Search,desktop,GradinaVerde_Brand_Search,48,31,1,316.20
+2026-11-05,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-05,Paid Search,mobile,Search_Unelte_Generic,367,211,5,1019.97
+2026-11-05,Paid Search,desktop,Search_Unelte_Generic,94,69,2,488.16
+2026-11-05,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Unelte,316,141,1,210.02
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,0,0.00
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Retargeting_Unelte,194,86,1,256.78
+2026-11-05,Paid Social,desktop,Meta_Retargeting_Unelte,43,25,3,772.52
+2026-11-05,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-05,Email,mobile,(not set),240,164,2,557.62
+2026-11-05,Email,desktop,(not set),87,79,5,1380.20
+2026-11-05,Email,tablet,(not set),8,6,1,218.67
+2026-11-05,Referral,mobile,(not set),128,75,0,0.00
+2026-11-05,Referral,desktop,(not set),52,38,1,228.94
+2026-11-05,Referral,tablet,(not set),4,2,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Unelte,289,148,3,837.14
+2026-11-05,Cross-network,desktop,PMax_Unelte,85,56,0,0.00
+2026-11-05,Cross-network,tablet,PMax_Unelte,7,4,1,194.64
+2026-11-05,AI Assistant,mobile,(not set),31,22,0,0.00
+2026-11-05,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1051,578,9,2075.65
+2026-11-06,Organic Search,desktop,(not set),300,212,4,1264.13
+2026-11-06,Organic Search,tablet,(not set),28,17,0,0.00
+2026-11-06,Direct,mobile,(not set),694,374,9,2235.14
+2026-11-06,Direct,desktop,(not set),240,185,6,1705.19
+2026-11-06,Direct,tablet,(not set),18,12,0,0.00
+2026-11-06,Paid Search,mobile,GradinaVerde_Brand_Search,177,95,3,635.45
+2026-11-06,Paid Search,desktop,GradinaVerde_Brand_Search,48,34,3,608.79
+2026-11-06,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,2,701.27
+2026-11-06,Paid Search,mobile,Search_Unelte_Generic,299,159,1,219.82
+2026-11-06,Paid Search,desktop,Search_Unelte_Generic,94,66,1,208.05
+2026-11-06,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Unelte,325,146,1,199.77
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Unelte,69,39,0,0.00
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Retargeting_Unelte,194,89,2,408.90
+2026-11-06,Paid Social,desktop,Meta_Retargeting_Unelte,45,26,0,0.00
+2026-11-06,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-06,Email,mobile,(not set),202,129,6,1473.62
+2026-11-06,Email,desktop,(not set),97,79,4,1210.04
+2026-11-06,Email,tablet,(not set),7,5,0,0.00
+2026-11-06,Referral,mobile,(not set),126,73,1,235.39
+2026-11-06,Referral,desktop,(not set),48,33,0,0.00
+2026-11-06,Referral,tablet,(not set),4,2,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Unelte,297,149,4,966.18
+2026-11-06,Cross-network,desktop,PMax_Unelte,69,44,1,263.38
+2026-11-06,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-06,AI Assistant,mobile,(not set),28,20,1,174.97
+2026-11-06,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-11-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-07,Organic Search,mobile,(not set),942,515,13,3077.36
+2026-11-07,Organic Search,desktop,(not set),273,197,7,2142.86
+2026-11-07,Organic Search,tablet,(not set),29,18,1,239.47
+2026-11-07,Direct,mobile,(not set),625,381,14,3408.01
+2026-11-07,Direct,desktop,(not set),226,159,5,1464.97
+2026-11-07,Direct,tablet,(not set),17,12,1,209.93
+2026-11-07,Paid Search,mobile,GradinaVerde_Brand_Search,153,83,4,1206.93
+2026-11-07,Paid Search,desktop,GradinaVerde_Brand_Search,41,31,3,934.81
+2026-11-07,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,1,384.77
+2026-11-07,Paid Search,mobile,Search_Unelte_Generic,285,149,1,237.96
+2026-11-07,Paid Search,desktop,Search_Unelte_Generic,80,55,1,247.71
+2026-11-07,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Unelte,270,119,1,205.67
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Unelte,56,34,0,0.00
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Retargeting_Unelte,205,92,2,457.06
+2026-11-07,Paid Social,desktop,Meta_Retargeting_Unelte,39,22,1,192.75
+2026-11-07,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-07,Email,mobile,(not set),217,147,5,997.97
+2026-11-07,Email,desktop,(not set),109,94,3,937.03
+2026-11-07,Email,tablet,(not set),7,5,0,0.00
+2026-11-07,Referral,mobile,(not set),116,62,1,228.74
+2026-11-07,Referral,desktop,(not set),41,30,1,537.34
+2026-11-07,Referral,tablet,(not set),3,2,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Unelte,259,134,3,700.23
+2026-11-07,Cross-network,desktop,PMax_Unelte,77,52,1,546.54
+2026-11-07,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-07,AI Assistant,mobile,(not set),24,17,0,0.00
+2026-11-07,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-11-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1227,664,15,3493.67
+2026-11-08,Organic Search,desktop,(not set),356,253,6,2290.68
+2026-11-08,Organic Search,tablet,(not set),30,18,1,217.64
+2026-11-08,Direct,mobile,(not set),651,380,7,1449.17
+2026-11-08,Direct,desktop,(not set),257,196,5,1427.07
+2026-11-08,Direct,tablet,(not set),21,13,0,0.00
+2026-11-08,Paid Search,mobile,GradinaVerde_Brand_Search,213,119,6,1362.89
+2026-11-08,Paid Search,desktop,GradinaVerde_Brand_Search,53,37,0,0.00
+2026-11-08,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-08,Paid Search,mobile,Search_Unelte_Generic,315,169,3,858.71
+2026-11-08,Paid Search,desktop,Search_Unelte_Generic,116,80,2,544.21
+2026-11-08,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Unelte,357,154,1,175.68
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Unelte,74,43,1,301.07
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Retargeting_Unelte,227,100,0,0.00
+2026-11-08,Paid Social,desktop,Meta_Retargeting_Unelte,46,27,2,708.68
+2026-11-08,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-08,Email,mobile,(not set),247,160,1,292.93
+2026-11-08,Email,desktop,(not set),105,91,5,1609.79
+2026-11-08,Email,tablet,(not set),8,6,0,0.00
+2026-11-08,Referral,mobile,(not set),139,77,3,728.76
+2026-11-08,Referral,desktop,(not set),57,40,2,708.58
+2026-11-08,Referral,tablet,(not set),3,2,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Unelte,290,148,1,162.16
+2026-11-08,Cross-network,desktop,PMax_Unelte,91,60,3,843.04
+2026-11-08,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-11-08,AI Assistant,mobile,(not set),30,20,3,641.71
+2026-11-08,AI Assistant,desktop,(not set),15,13,0,0.00
+2026-11-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1112,633,12,2651.28
+2026-11-09,Organic Search,desktop,(not set),296,208,3,951.10
+2026-11-09,Organic Search,tablet,(not set),30,18,1,250.75
+2026-11-09,Direct,mobile,(not set),753,409,10,2774.14
+2026-11-09,Direct,desktop,(not set),247,191,4,1130.32
+2026-11-09,Direct,tablet,(not set),20,13,0,0.00
+2026-11-09,Paid Search,mobile,GradinaVerde_Brand_Search,193,104,8,1830.45
+2026-11-09,Paid Search,desktop,GradinaVerde_Brand_Search,50,35,3,945.94
+2026-11-09,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,1,212.55
+2026-11-09,Paid Search,mobile,Search_Unelte_Generic,297,167,4,1019.66
+2026-11-09,Paid Search,desktop,Search_Unelte_Generic,107,77,5,1107.79
+2026-11-09,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Unelte,317,132,1,144.96
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Unelte,71,43,1,322.74
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Retargeting_Unelte,202,90,2,400.06
+2026-11-09,Paid Social,desktop,Meta_Retargeting_Unelte,42,24,0,0.00
+2026-11-09,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,1,197.33
+2026-11-09,Email,mobile,(not set),277,184,4,894.07
+2026-11-09,Email,desktop,(not set),113,101,6,1338.08
+2026-11-09,Email,tablet,(not set),7,5,0,0.00
+2026-11-09,Referral,mobile,(not set),136,80,0,0.00
+2026-11-09,Referral,desktop,(not set),51,37,1,353.59
+2026-11-09,Referral,tablet,(not set),4,2,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Unelte,307,159,5,1180.01
+2026-11-09,Cross-network,desktop,PMax_Unelte,84,58,2,470.43
+2026-11-09,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-11-09,AI Assistant,mobile,(not set),30,21,0,0.00
+2026-11-09,AI Assistant,desktop,(not set),15,14,0,0.00
+2026-11-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1005,548,7,1304.74
+2026-11-10,Organic Search,desktop,(not set),281,199,2,598.94
+2026-11-10,Organic Search,tablet,(not set),26,16,1,311.97
+2026-11-10,Direct,mobile,(not set),671,391,9,2222.37
+2026-11-10,Direct,desktop,(not set),208,154,4,826.20
+2026-11-10,Direct,tablet,(not set),20,12,1,318.75
+2026-11-10,Paid Search,mobile,GradinaVerde_Brand_Search,147,78,3,693.73
+2026-11-10,Paid Search,desktop,GradinaVerde_Brand_Search,53,38,1,148.05
+2026-11-10,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-10,Paid Search,mobile,Search_Unelte_Generic,338,179,3,874.74
+2026-11-10,Paid Search,desktop,Search_Unelte_Generic,103,72,2,540.11
+2026-11-10,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Unelte,334,152,4,717.80
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Unelte,68,37,0,0.00
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Unelte,7,4,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Retargeting_Unelte,209,91,3,731.45
+2026-11-10,Paid Social,desktop,Meta_Retargeting_Unelte,42,23,1,307.05
+2026-11-10,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-10,Email,mobile,(not set),214,138,4,909.35
+2026-11-10,Email,desktop,(not set),101,84,1,595.58
+2026-11-10,Email,tablet,(not set),7,5,1,310.60
+2026-11-10,Referral,mobile,(not set),118,67,0,0.00
+2026-11-10,Referral,desktop,(not set),51,36,0,0.00
+2026-11-10,Referral,tablet,(not set),4,2,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Unelte,287,148,3,879.42
+2026-11-10,Cross-network,desktop,PMax_Unelte,74,50,2,788.91
+2026-11-10,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-11-10,AI Assistant,mobile,(not set),32,23,2,520.89
+2026-11-10,AI Assistant,desktop,(not set),12,11,1,242.50
+2026-11-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-11,Organic Search,mobile,(not set),929,538,12,2438.75
+2026-11-11,Organic Search,desktop,(not set),292,215,6,1839.00
+2026-11-11,Organic Search,tablet,(not set),31,19,0,0.00
+2026-11-11,Direct,mobile,(not set),742,438,10,2887.89
+2026-11-11,Direct,desktop,(not set),272,212,6,1473.28
+2026-11-11,Direct,tablet,(not set),20,13,0,0.00
+2026-11-11,Paid Search,mobile,GradinaVerde_Brand_Search,180,101,6,1463.00
+2026-11-11,Paid Search,desktop,GradinaVerde_Brand_Search,46,32,1,267.69
+2026-11-11,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-11,Paid Search,mobile,Search_Unelte_Generic,309,176,4,957.45
+2026-11-11,Paid Search,desktop,Search_Unelte_Generic,84,57,0,0.00
+2026-11-11,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Unelte,343,153,4,981.35
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Unelte,58,33,0,0.00
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Retargeting_Unelte,217,92,0,0.00
+2026-11-11,Paid Social,desktop,Meta_Retargeting_Unelte,36,21,1,318.04
+2026-11-11,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-11,Email,mobile,(not set),214,144,5,1228.22
+2026-11-11,Email,desktop,(not set),94,81,2,568.21
+2026-11-11,Email,tablet,(not set),7,5,0,0.00
+2026-11-11,Referral,mobile,(not set),139,84,3,473.50
+2026-11-11,Referral,desktop,(not set),48,36,1,269.28
+2026-11-11,Referral,tablet,(not set),4,2,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Unelte,269,137,4,952.64
+2026-11-11,Cross-network,desktop,PMax_Unelte,75,48,0,0.00
+2026-11-11,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-11,AI Assistant,mobile,(not set),26,17,0,0.00
+2026-11-11,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-11-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1054,581,13,3304.14
+2026-11-12,Organic Search,desktop,(not set),332,231,4,1298.01
+2026-11-12,Organic Search,tablet,(not set),27,16,0,0.00
+2026-11-12,Direct,mobile,(not set),753,461,10,2757.26
+2026-11-12,Direct,desktop,(not set),264,192,9,2480.72
+2026-11-12,Direct,tablet,(not set),21,13,0,0.00
+2026-11-12,Paid Search,mobile,GradinaVerde_Brand_Search,183,105,3,804.23
+2026-11-12,Paid Search,desktop,GradinaVerde_Brand_Search,54,38,2,448.97
+2026-11-12,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-12,Paid Search,mobile,Search_Unelte_Generic,319,175,5,1371.40
+2026-11-12,Paid Search,desktop,Search_Unelte_Generic,99,70,2,531.02
+2026-11-12,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Unelte,360,151,3,625.22
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Unelte,67,41,1,206.44
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Retargeting_Unelte,215,96,2,372.65
+2026-11-12,Paid Social,desktop,Meta_Retargeting_Unelte,46,25,1,395.24
+2026-11-12,Paid Social,tablet,Meta_Retargeting_Unelte,5,3,0,0.00
+2026-11-12,Email,mobile,(not set),247,160,7,1575.51
+2026-11-12,Email,desktop,(not set),98,82,9,2359.34
+2026-11-12,Email,tablet,(not set),8,5,0,0.00
+2026-11-12,Referral,mobile,(not set),131,72,1,210.85
+2026-11-12,Referral,desktop,(not set),48,35,0,0.00
+2026-11-12,Referral,tablet,(not set),4,2,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Unelte,298,152,1,163.22
+2026-11-12,Cross-network,desktop,PMax_Unelte,73,49,3,939.90
+2026-11-12,Cross-network,tablet,PMax_Unelte,6,3,1,252.14
+2026-11-12,AI Assistant,mobile,(not set),29,20,0,0.00
+2026-11-12,AI Assistant,desktop,(not set),13,12,1,387.71
+2026-11-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-13,Organic Search,mobile,(not set),948,520,12,3215.83
+2026-11-13,Organic Search,desktop,(not set),306,224,7,1841.46
+2026-11-13,Organic Search,tablet,(not set),26,16,1,145.48
+2026-11-13,Direct,mobile,(not set),660,400,4,967.73
+2026-11-13,Direct,desktop,(not set),206,157,7,1989.02
+2026-11-13,Direct,tablet,(not set),19,12,1,448.13
+2026-11-13,Paid Search,mobile,GradinaVerde_Brand_Search,175,95,2,387.67
+2026-11-13,Paid Search,desktop,GradinaVerde_Brand_Search,50,35,4,1273.13
+2026-11-13,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-13,Paid Search,mobile,Search_Unelte_Generic,298,162,3,759.88
+2026-11-13,Paid Search,desktop,Search_Unelte_Generic,82,57,4,1166.27
+2026-11-13,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Unelte,289,129,0,0.00
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Unelte,65,37,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Retargeting_Unelte,186,81,2,436.44
+2026-11-13,Paid Social,desktop,Meta_Retargeting_Unelte,38,23,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-13,Email,mobile,(not set),216,144,5,1213.88
+2026-11-13,Email,desktop,(not set),83,72,2,545.97
+2026-11-13,Email,tablet,(not set),7,5,0,0.00
+2026-11-13,Referral,mobile,(not set),123,71,2,568.35
+2026-11-13,Referral,desktop,(not set),46,32,0,0.00
+2026-11-13,Referral,tablet,(not set),3,2,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Unelte,292,147,1,220.10
+2026-11-13,Cross-network,desktop,PMax_Unelte,85,58,2,639.42
+2026-11-13,Cross-network,tablet,PMax_Unelte,8,5,0,0.00
+2026-11-13,AI Assistant,mobile,(not set),27,20,1,280.33
+2026-11-13,AI Assistant,desktop,(not set),13,12,1,514.16
+2026-11-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-14,Organic Search,mobile,(not set),965,535,0,0.00
+2026-11-14,Organic Search,desktop,(not set),273,193,0,0.00
+2026-11-14,Organic Search,tablet,(not set),22,13,0,0.00
+2026-11-14,Direct,mobile,(not set),614,360,0,0.00
+2026-11-14,Direct,desktop,(not set),181,134,0,0.00
+2026-11-14,Direct,tablet,(not set),17,11,0,0.00
+2026-11-14,Paid Search,mobile,GradinaVerde_Brand_Search,162,88,0,0.00
+2026-11-14,Paid Search,desktop,GradinaVerde_Brand_Search,44,29,0,0.00
+2026-11-14,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-14,Paid Search,mobile,Search_Unelte_Generic,278,150,0,0.00
+2026-11-14,Paid Search,desktop,Search_Unelte_Generic,85,60,0,0.00
+2026-11-14,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Unelte,308,135,0,0.00
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Unelte,61,34,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Unelte,5,2,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Retargeting_Unelte,156,70,0,0.00
+2026-11-14,Paid Social,desktop,Meta_Retargeting_Unelte,42,24,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-14,Email,mobile,(not set),246,163,0,0.00
+2026-11-14,Email,desktop,(not set),92,82,0,0.00
+2026-11-14,Email,tablet,(not set),6,4,0,0.00
+2026-11-14,Referral,mobile,(not set),120,64,0,0.00
+2026-11-14,Referral,desktop,(not set),38,28,0,0.00
+2026-11-14,Referral,tablet,(not set),4,2,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Unelte,259,131,0,0.00
+2026-11-14,Cross-network,desktop,PMax_Unelte,78,52,0,0.00
+2026-11-14,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-11-14,AI Assistant,mobile,(not set),27,19,0,0.00
+2026-11-14,AI Assistant,desktop,(not set),12,10,0,0.00
+2026-11-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1256,676,0,0.00
+2026-11-15,Organic Search,desktop,(not set),322,231,0,0.00
+2026-11-15,Organic Search,tablet,(not set),30,18,0,0.00
+2026-11-15,Direct,mobile,(not set),816,479,0,0.00
+2026-11-15,Direct,desktop,(not set),269,187,0,0.00
+2026-11-15,Direct,tablet,(not set),23,14,0,0.00
+2026-11-15,Paid Search,mobile,GradinaVerde_Brand_Search,185,99,0,0.00
+2026-11-15,Paid Search,desktop,GradinaVerde_Brand_Search,60,42,0,0.00
+2026-11-15,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-15,Paid Search,mobile,Search_Unelte_Generic,327,172,0,0.00
+2026-11-15,Paid Search,desktop,Search_Unelte_Generic,95,67,0,0.00
+2026-11-15,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Unelte,322,141,0,0.00
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Unelte,73,42,0,0.00
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Retargeting_Unelte,233,102,0,0.00
+2026-11-15,Paid Social,desktop,Meta_Retargeting_Unelte,49,28,0,0.00
+2026-11-15,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-15,Email,mobile,(not set),251,168,0,0.00
+2026-11-15,Email,desktop,(not set),104,88,0,0.00
+2026-11-15,Email,tablet,(not set),8,6,0,0.00
+2026-11-15,Referral,mobile,(not set),140,74,0,0.00
+2026-11-15,Referral,desktop,(not set),48,35,0,0.00
+2026-11-15,Referral,tablet,(not set),4,2,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Unelte,346,183,0,0.00
+2026-11-15,Cross-network,desktop,PMax_Unelte,83,55,0,0.00
+2026-11-15,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-15,AI Assistant,mobile,(not set),31,22,0,0.00
+2026-11-15,AI Assistant,desktop,(not set),16,14,0,0.00
+2026-11-15,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1052,577,5,1783.18
+2026-11-16,Organic Search,desktop,(not set),319,230,5,1336.81
+2026-11-16,Organic Search,tablet,(not set),34,20,1,218.69
+2026-11-16,Direct,mobile,(not set),705,433,4,1116.53
+2026-11-16,Direct,desktop,(not set),242,188,5,1714.94
+2026-11-16,Direct,tablet,(not set),22,14,0,0.00
+2026-11-16,Paid Search,mobile,GradinaVerde_Brand_Search,161,90,3,931.97
+2026-11-16,Paid Search,desktop,GradinaVerde_Brand_Search,52,37,3,789.20
+2026-11-16,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-16,Paid Search,mobile,Search_Unelte_Generic,365,217,4,945.72
+2026-11-16,Paid Search,desktop,Search_Unelte_Generic,106,75,0,0.00
+2026-11-16,Paid Search,tablet,Search_Unelte_Generic,10,6,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Unelte,317,149,1,247.61
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Unelte,66,39,0,0.00
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Retargeting_Unelte,209,92,1,335.16
+2026-11-16,Paid Social,desktop,Meta_Retargeting_Unelte,49,28,0,0.00
+2026-11-16,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-16,Email,mobile,(not set),268,170,3,687.92
+2026-11-16,Email,desktop,(not set),104,91,5,1240.19
+2026-11-16,Email,tablet,(not set),8,6,0,0.00
+2026-11-16,Referral,mobile,(not set),151,82,1,120.21
+2026-11-16,Referral,desktop,(not set),47,35,2,648.65
+2026-11-16,Referral,tablet,(not set),4,2,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Unelte,292,154,3,729.52
+2026-11-16,Cross-network,desktop,PMax_Unelte,80,50,3,574.52
+2026-11-16,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-16,AI Assistant,mobile,(not set),31,21,2,457.53
+2026-11-16,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-11-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1036,591,13,3407.67
+2026-11-17,Organic Search,desktop,(not set),282,208,7,2136.26
+2026-11-17,Organic Search,tablet,(not set),24,15,0,0.00
+2026-11-17,Direct,mobile,(not set),729,423,13,3438.27
+2026-11-17,Direct,desktop,(not set),248,182,4,1677.61
+2026-11-17,Direct,tablet,(not set),20,12,0,0.00
+2026-11-17,Paid Search,mobile,GradinaVerde_Brand_Search,157,83,1,245.53
+2026-11-17,Paid Search,desktop,GradinaVerde_Brand_Search,50,37,5,1460.83
+2026-11-17,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,1,270.81
+2026-11-17,Paid Search,mobile,Search_Unelte_Generic,322,176,3,591.28
+2026-11-17,Paid Search,desktop,Search_Unelte_Generic,107,77,10,3024.06
+2026-11-17,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Unelte,330,152,3,591.14
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Unelte,62,35,2,512.77
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Retargeting_Unelte,188,81,1,151.55
+2026-11-17,Paid Social,desktop,Meta_Retargeting_Unelte,50,28,2,343.12
+2026-11-17,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-17,Email,mobile,(not set),264,172,4,974.15
+2026-11-17,Email,desktop,(not set),102,88,2,657.72
+2026-11-17,Email,tablet,(not set),8,6,0,0.00
+2026-11-17,Referral,mobile,(not set),147,81,0,0.00
+2026-11-17,Referral,desktop,(not set),50,36,2,566.88
+2026-11-17,Referral,tablet,(not set),4,2,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Unelte,289,149,2,486.04
+2026-11-17,Cross-network,desktop,PMax_Unelte,74,49,0,0.00
+2026-11-17,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-17,AI Assistant,mobile,(not set),29,21,0,0.00
+2026-11-17,AI Assistant,desktop,(not set),13,12,0,0.00
+2026-11-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1036,552,4,1090.46
+2026-11-18,Organic Search,desktop,(not set),343,234,7,1898.11
+2026-11-18,Organic Search,tablet,(not set),28,17,0,0.00
+2026-11-18,Direct,mobile,(not set),772,448,10,2633.38
+2026-11-18,Direct,desktop,(not set),244,188,11,3227.75
+2026-11-18,Direct,tablet,(not set),19,13,1,179.83
+2026-11-18,Paid Search,mobile,GradinaVerde_Brand_Search,164,94,1,234.32
+2026-11-18,Paid Search,desktop,GradinaVerde_Brand_Search,58,42,0,0.00
+2026-11-18,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-18,Paid Search,mobile,Search_Unelte_Generic,379,211,0,0.00
+2026-11-18,Paid Search,desktop,Search_Unelte_Generic,94,68,7,1993.65
+2026-11-18,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Unelte,349,151,2,413.14
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Unelte,68,39,2,589.48
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Retargeting_Unelte,236,109,4,918.06
+2026-11-18,Paid Social,desktop,Meta_Retargeting_Unelte,42,24,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-18,Email,mobile,(not set),247,159,4,945.01
+2026-11-18,Email,desktop,(not set),96,79,1,286.76
+2026-11-18,Email,tablet,(not set),7,5,0,0.00
+2026-11-18,Referral,mobile,(not set),124,67,0,0.00
+2026-11-18,Referral,desktop,(not set),49,37,2,386.25
+2026-11-18,Referral,tablet,(not set),4,2,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Unelte,273,141,2,491.71
+2026-11-18,Cross-network,desktop,PMax_Unelte,76,49,2,511.56
+2026-11-18,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-18,AI Assistant,mobile,(not set),28,20,0,0.00
+2026-11-18,AI Assistant,desktop,(not set),13,11,1,469.27
+2026-11-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1047,570,6,1645.68
+2026-11-19,Organic Search,desktop,(not set),325,220,3,875.71
+2026-11-19,Organic Search,tablet,(not set),26,16,2,480.10
+2026-11-19,Direct,mobile,(not set),748,448,10,2418.59
+2026-11-19,Direct,desktop,(not set),232,173,2,445.33
+2026-11-19,Direct,tablet,(not set),20,13,0,0.00
+2026-11-19,Paid Search,mobile,GradinaVerde_Brand_Search,192,100,5,1134.22
+2026-11-19,Paid Search,desktop,GradinaVerde_Brand_Search,50,37,1,232.73
+2026-11-19,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,1,447.97
+2026-11-19,Paid Search,mobile,Search_Unelte_Generic,318,183,3,649.20
+2026-11-19,Paid Search,desktop,Search_Unelte_Generic,84,58,3,946.72
+2026-11-19,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Unelte,293,128,0,0.00
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Unelte,60,33,0,0.00
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Retargeting_Unelte,214,96,3,692.20
+2026-11-19,Paid Social,desktop,Meta_Retargeting_Unelte,44,24,2,549.36
+2026-11-19,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-19,Email,mobile,(not set),229,155,2,566.62
+2026-11-19,Email,desktop,(not set),109,98,4,1194.29
+2026-11-19,Email,tablet,(not set),7,5,0,0.00
+2026-11-19,Referral,mobile,(not set),126,71,1,289.42
+2026-11-19,Referral,desktop,(not set),47,34,0,0.00
+2026-11-19,Referral,tablet,(not set),4,2,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Unelte,343,172,2,460.50
+2026-11-19,Cross-network,desktop,PMax_Unelte,67,43,0,0.00
+2026-11-19,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-11-19,AI Assistant,mobile,(not set),30,21,1,379.61
+2026-11-19,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-20,Organic Search,mobile,(not set),955,546,12,3330.29
+2026-11-20,Organic Search,desktop,(not set),286,210,10,2927.43
+2026-11-20,Organic Search,tablet,(not set),24,15,0,0.00
+2026-11-20,Direct,mobile,(not set),614,367,8,1993.18
+2026-11-20,Direct,desktop,(not set),221,161,2,444.91
+2026-11-20,Direct,tablet,(not set),19,12,0,0.00
+2026-11-20,Paid Search,mobile,GradinaVerde_Brand_Search,160,85,3,603.09
+2026-11-20,Paid Search,desktop,GradinaVerde_Brand_Search,49,35,0,0.00
+2026-11-20,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-20,Paid Search,mobile,Search_Unelte_Generic,273,154,2,317.27
+2026-11-20,Paid Search,desktop,Search_Unelte_Generic,97,64,2,635.54
+2026-11-20,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Unelte,266,121,2,527.94
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Unelte,66,37,1,250.69
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Retargeting_Unelte,205,98,1,176.91
+2026-11-20,Paid Social,desktop,Meta_Retargeting_Unelte,38,23,3,672.19
+2026-11-20,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-20,Email,mobile,(not set),247,158,5,1292.45
+2026-11-20,Email,desktop,(not set),103,86,5,1169.09
+2026-11-20,Email,tablet,(not set),7,5,0,0.00
+2026-11-20,Referral,mobile,(not set),119,64,0,0.00
+2026-11-20,Referral,desktop,(not set),47,33,1,221.33
+2026-11-20,Referral,tablet,(not set),3,2,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Unelte,285,149,1,172.17
+2026-11-20,Cross-network,desktop,PMax_Unelte,67,44,0,0.00
+2026-11-20,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-11-20,AI Assistant,mobile,(not set),28,19,0,0.00
+2026-11-20,AI Assistant,desktop,(not set),13,12,0,0.00
+2026-11-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1066,570,8,1802.45
+2026-11-21,Organic Search,desktop,(not set),275,189,5,1539.86
+2026-11-21,Organic Search,tablet,(not set),26,15,1,510.66
+2026-11-21,Direct,mobile,(not set),679,382,7,1671.49
+2026-11-21,Direct,desktop,(not set),216,164,5,1694.93
+2026-11-21,Direct,tablet,(not set),19,11,0,0.00
+2026-11-21,Paid Search,mobile,GradinaVerde_Brand_Search,157,91,4,908.98
+2026-11-21,Paid Search,desktop,GradinaVerde_Brand_Search,45,32,4,1104.95
+2026-11-21,Paid Search,tablet,GradinaVerde_Brand_Search,4,3,0,0.00
+2026-11-21,Paid Search,mobile,Search_Unelte_Generic,257,144,2,678.79
+2026-11-21,Paid Search,desktop,Search_Unelte_Generic,79,57,1,341.63
+2026-11-21,Paid Search,tablet,Search_Unelte_Generic,7,4,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Unelte,327,144,2,383.23
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Unelte,57,34,1,208.69
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Retargeting_Unelte,167,77,3,867.96
+2026-11-21,Paid Social,desktop,Meta_Retargeting_Unelte,40,23,1,370.60
+2026-11-21,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,1,400.96
+2026-11-21,Email,mobile,(not set),218,144,3,636.98
+2026-11-21,Email,desktop,(not set),97,84,2,718.09
+2026-11-21,Email,tablet,(not set),7,5,0,0.00
+2026-11-21,Referral,mobile,(not set),101,59,1,219.70
+2026-11-21,Referral,desktop,(not set),42,31,1,431.23
+2026-11-21,Referral,tablet,(not set),4,2,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Unelte,272,144,4,1093.48
+2026-11-21,Cross-network,desktop,PMax_Unelte,62,43,1,410.68
+2026-11-21,Cross-network,tablet,PMax_Unelte,6,3,0,0.00
+2026-11-21,AI Assistant,mobile,(not set),27,19,1,161.19
+2026-11-21,AI Assistant,desktop,(not set),10,9,2,472.67
+2026-11-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1180,633,12,3238.91
+2026-11-22,Organic Search,desktop,(not set),395,284,8,2213.68
+2026-11-22,Organic Search,tablet,(not set),30,18,0,0.00
+2026-11-22,Direct,mobile,(not set),832,460,10,2474.28
+2026-11-22,Direct,desktop,(not set),272,202,4,1356.42
+2026-11-22,Direct,tablet,(not set),20,13,1,159.50
+2026-11-22,Paid Search,mobile,GradinaVerde_Brand_Search,173,94,6,1458.93
+2026-11-22,Paid Search,desktop,GradinaVerde_Brand_Search,64,43,2,824.12
+2026-11-22,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-22,Paid Search,mobile,Search_Unelte_Generic,349,189,3,665.52
+2026-11-22,Paid Search,desktop,Search_Unelte_Generic,108,78,3,838.04
+2026-11-22,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Unelte,382,157,2,615.30
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Unelte,67,37,0,0.00
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Retargeting_Unelte,242,108,2,361.39
+2026-11-22,Paid Social,desktop,Meta_Retargeting_Unelte,48,28,1,324.78
+2026-11-22,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-22,Email,mobile,(not set),238,153,2,436.97
+2026-11-22,Email,desktop,(not set),106,96,5,1072.01
+2026-11-22,Email,tablet,(not set),9,6,1,310.57
+2026-11-22,Referral,mobile,(not set),161,90,1,238.72
+2026-11-22,Referral,desktop,(not set),46,33,0,0.00
+2026-11-22,Referral,tablet,(not set),4,2,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Unelte,281,145,3,961.19
+2026-11-22,Cross-network,desktop,PMax_Unelte,83,56,1,213.44
+2026-11-22,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-22,AI Assistant,mobile,(not set),31,21,1,405.15
+2026-11-22,AI Assistant,desktop,(not set),15,14,0,0.00
+2026-11-22,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1053,589,16,3900.71
+2026-11-23,Organic Search,desktop,(not set),289,205,9,2669.39
+2026-11-23,Organic Search,tablet,(not set),30,18,1,253.61
+2026-11-23,Direct,mobile,(not set),763,465,12,3173.24
+2026-11-23,Direct,desktop,(not set),240,185,4,1360.94
+2026-11-23,Direct,tablet,(not set),19,12,0,0.00
+2026-11-23,Paid Search,mobile,GradinaVerde_Brand_Search,174,91,5,1046.51
+2026-11-23,Paid Search,desktop,GradinaVerde_Brand_Search,58,42,2,589.60
+2026-11-23,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,1,316.66
+2026-11-23,Paid Search,mobile,Search_Unelte_Generic,303,165,0,0.00
+2026-11-23,Paid Search,desktop,Search_Unelte_Generic,110,78,4,1098.83
+2026-11-23,Paid Search,tablet,Search_Unelte_Generic,9,6,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Unelte,317,143,2,503.63
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Unelte,61,34,0,0.00
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Retargeting_Unelte,200,92,4,792.94
+2026-11-23,Paid Social,desktop,Meta_Retargeting_Unelte,43,24,2,395.07
+2026-11-23,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-23,Email,mobile,(not set),249,170,4,1041.14
+2026-11-23,Email,desktop,(not set),105,90,3,1022.87
+2026-11-23,Email,tablet,(not set),7,5,0,0.00
+2026-11-23,Referral,mobile,(not set),137,76,2,555.66
+2026-11-23,Referral,desktop,(not set),52,36,2,506.57
+2026-11-23,Referral,tablet,(not set),4,2,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Unelte,358,188,5,1248.76
+2026-11-23,Cross-network,desktop,PMax_Unelte,75,49,2,573.39
+2026-11-23,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-23,AI Assistant,mobile,(not set),33,23,0,0.00
+2026-11-23,AI Assistant,desktop,(not set),14,12,0,0.00
+2026-11-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-24,Organic Search,mobile,(not set),915,509,8,2202.57
+2026-11-24,Organic Search,desktop,(not set),298,214,6,1756.25
+2026-11-24,Organic Search,tablet,(not set),25,15,0,0.00
+2026-11-24,Direct,mobile,(not set),662,375,6,1505.09
+2026-11-24,Direct,desktop,(not set),272,202,11,3206.42
+2026-11-24,Direct,tablet,(not set),20,12,0,0.00
+2026-11-24,Paid Search,mobile,GradinaVerde_Brand_Search,175,88,3,893.54
+2026-11-24,Paid Search,desktop,GradinaVerde_Brand_Search,57,40,0,0.00
+2026-11-24,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-24,Paid Search,mobile,Search_Unelte_Generic,326,184,4,1083.60
+2026-11-24,Paid Search,desktop,Search_Unelte_Generic,99,70,0,0.00
+2026-11-24,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Unelte,335,159,3,637.86
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Unelte,65,37,2,524.59
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Unelte,7,4,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Retargeting_Unelte,252,117,1,200.56
+2026-11-24,Paid Social,desktop,Meta_Retargeting_Unelte,44,26,4,1147.46
+2026-11-24,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-24,Email,mobile,(not set),241,160,4,1045.10
+2026-11-24,Email,desktop,(not set),99,85,5,1338.69
+2026-11-24,Email,tablet,(not set),7,5,1,183.12
+2026-11-24,Referral,mobile,(not set),143,75,1,280.98
+2026-11-24,Referral,desktop,(not set),50,39,3,850.67
+2026-11-24,Referral,tablet,(not set),4,3,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Unelte,320,161,1,232.54
+2026-11-24,Cross-network,desktop,PMax_Unelte,77,51,1,285.68
+2026-11-24,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-24,AI Assistant,mobile,(not set),30,21,0,0.00
+2026-11-24,AI Assistant,desktop,(not set),13,12,1,259.49
+2026-11-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1155,650,23,5239.62
+2026-11-25,Organic Search,desktop,(not set),315,233,7,1802.89
+2026-11-25,Organic Search,tablet,(not set),29,18,1,464.62
+2026-11-25,Direct,mobile,(not set),698,399,9,2437.33
+2026-11-25,Direct,desktop,(not set),239,182,3,939.52
+2026-11-25,Direct,tablet,(not set),18,11,0,0.00
+2026-11-25,Paid Search,mobile,GradinaVerde_Brand_Search,172,98,2,494.31
+2026-11-25,Paid Search,desktop,GradinaVerde_Brand_Search,51,37,2,503.49
+2026-11-25,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-25,Paid Search,mobile,Search_Unelte_Generic,323,167,1,282.97
+2026-11-25,Paid Search,desktop,Search_Unelte_Generic,92,61,2,417.67
+2026-11-25,Paid Search,tablet,Search_Unelte_Generic,9,5,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Unelte,355,159,2,401.92
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Unelte,61,35,1,273.42
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Retargeting_Unelte,213,97,3,715.05
+2026-11-25,Paid Social,desktop,Meta_Retargeting_Unelte,44,26,0,0.00
+2026-11-25,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-25,Email,mobile,(not set),236,162,2,591.07
+2026-11-25,Email,desktop,(not set),99,88,2,657.73
+2026-11-25,Email,tablet,(not set),7,5,0,0.00
+2026-11-25,Referral,mobile,(not set),137,78,0,0.00
+2026-11-25,Referral,desktop,(not set),41,29,0,0.00
+2026-11-25,Referral,tablet,(not set),4,2,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Unelte,304,157,3,931.55
+2026-11-25,Cross-network,desktop,PMax_Unelte,69,46,3,965.24
+2026-11-25,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-25,AI Assistant,mobile,(not set),26,18,0,0.00
+2026-11-25,AI Assistant,desktop,(not set),13,12,0,0.00
+2026-11-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1031,568,9,2054.83
+2026-11-26,Organic Search,desktop,(not set),324,218,11,3076.73
+2026-11-26,Organic Search,tablet,(not set),29,17,1,236.61
+2026-11-26,Direct,mobile,(not set),756,435,6,1501.35
+2026-11-26,Direct,desktop,(not set),265,203,7,2227.04
+2026-11-26,Direct,tablet,(not set),19,12,0,0.00
+2026-11-26,Paid Search,mobile,GradinaVerde_Brand_Search,171,96,2,543.53
+2026-11-26,Paid Search,desktop,GradinaVerde_Brand_Search,51,34,1,204.86
+2026-11-26,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-26,Paid Search,mobile,Search_Unelte_Generic,332,189,2,535.21
+2026-11-26,Paid Search,desktop,Search_Unelte_Generic,103,73,3,896.79
+2026-11-26,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Unelte,282,130,1,154.04
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Unelte,64,36,0,0.00
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Unelte,8,4,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Retargeting_Unelte,238,105,4,1037.90
+2026-11-26,Paid Social,desktop,Meta_Retargeting_Unelte,40,24,0,0.00
+2026-11-26,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-26,Email,mobile,(not set),254,169,5,1334.47
+2026-11-26,Email,desktop,(not set),114,98,2,733.02
+2026-11-26,Email,tablet,(not set),6,4,0,0.00
+2026-11-26,Referral,mobile,(not set),124,68,0,0.00
+2026-11-26,Referral,desktop,(not set),48,36,1,426.32
+2026-11-26,Referral,tablet,(not set),4,2,1,345.14
+2026-11-26,Cross-network,mobile,PMax_Unelte,303,154,1,294.80
+2026-11-26,Cross-network,desktop,PMax_Unelte,72,49,2,569.63
+2026-11-26,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-26,AI Assistant,mobile,(not set),31,23,0,0.00
+2026-11-26,AI Assistant,desktop,(not set),11,10,0,0.00
+2026-11-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-27,Organic Search,mobile,(not set),909,523,8,1740.05
+2026-11-27,Organic Search,desktop,(not set),293,209,11,2955.97
+2026-11-27,Organic Search,tablet,(not set),23,14,0,0.00
+2026-11-27,Direct,mobile,(not set),664,384,4,973.81
+2026-11-27,Direct,desktop,(not set),203,157,3,890.69
+2026-11-27,Direct,tablet,(not set),20,12,1,255.15
+2026-11-27,Paid Search,mobile,GradinaVerde_Brand_Search,163,88,3,869.89
+2026-11-27,Paid Search,desktop,GradinaVerde_Brand_Search,51,36,5,1593.91
+2026-11-27,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-27,Paid Search,mobile,Search_Unelte_Generic,299,163,4,1026.62
+2026-11-27,Paid Search,desktop,Search_Unelte_Generic,86,62,0,0.00
+2026-11-27,Paid Search,tablet,Search_Unelte_Generic,9,5,1,296.79
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Unelte,291,131,3,485.42
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Unelte,64,38,1,145.33
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,1,191.66
+2026-11-27,Paid Social,mobile,Meta_Retargeting_Unelte,196,88,3,686.00
+2026-11-27,Paid Social,desktop,Meta_Retargeting_Unelte,41,23,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-27,Email,mobile,(not set),209,145,4,1425.94
+2026-11-27,Email,desktop,(not set),97,79,1,203.35
+2026-11-27,Email,tablet,(not set),7,5,0,0.00
+2026-11-27,Referral,mobile,(not set),119,69,0,0.00
+2026-11-27,Referral,desktop,(not set),43,31,0,0.00
+2026-11-27,Referral,tablet,(not set),3,2,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Unelte,273,135,2,577.17
+2026-11-27,Cross-network,desktop,PMax_Unelte,71,48,2,605.57
+2026-11-27,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-27,AI Assistant,mobile,(not set),31,21,2,453.12
+2026-11-27,AI Assistant,desktop,(not set),12,10,1,267.76
+2026-11-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-28,Organic Search,mobile,(not set),945,503,11,2761.36
+2026-11-28,Organic Search,desktop,(not set),285,210,2,650.44
+2026-11-28,Organic Search,tablet,(not set),25,15,0,0.00
+2026-11-28,Direct,mobile,(not set),685,407,17,4064.35
+2026-11-28,Direct,desktop,(not set),206,157,4,885.00
+2026-11-28,Direct,tablet,(not set),19,12,0,0.00
+2026-11-28,Paid Search,mobile,GradinaVerde_Brand_Search,154,84,2,414.09
+2026-11-28,Paid Search,desktop,GradinaVerde_Brand_Search,40,28,2,568.87
+2026-11-28,Paid Search,tablet,GradinaVerde_Brand_Search,4,2,0,0.00
+2026-11-28,Paid Search,mobile,Search_Unelte_Generic,269,143,3,566.94
+2026-11-28,Paid Search,desktop,Search_Unelte_Generic,83,59,4,1399.04
+2026-11-28,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Unelte,285,129,0,0.00
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Unelte,66,38,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Unelte,6,3,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Retargeting_Unelte,162,72,0,0.00
+2026-11-28,Paid Social,desktop,Meta_Retargeting_Unelte,42,25,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Retargeting_Unelte,4,2,0,0.00
+2026-11-28,Email,mobile,(not set),192,128,4,1018.23
+2026-11-28,Email,desktop,(not set),86,73,2,634.58
+2026-11-28,Email,tablet,(not set),7,5,0,0.00
+2026-11-28,Referral,mobile,(not set),116,64,0,0.00
+2026-11-28,Referral,desktop,(not set),41,30,0,0.00
+2026-11-28,Referral,tablet,(not set),3,2,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Unelte,262,137,0,0.00
+2026-11-28,Cross-network,desktop,PMax_Unelte,77,51,2,623.51
+2026-11-28,Cross-network,tablet,PMax_Unelte,6,4,0,0.00
+2026-11-28,AI Assistant,mobile,(not set),25,17,1,228.12
+2026-11-28,AI Assistant,desktop,(not set),11,9,0,0.00
+2026-11-28,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1130,598,14,3500.47
+2026-11-29,Organic Search,desktop,(not set),349,246,5,1082.82
+2026-11-29,Organic Search,tablet,(not set),33,20,1,343.85
+2026-11-29,Direct,mobile,(not set),779,429,12,3151.88
+2026-11-29,Direct,desktop,(not set),248,198,5,1744.69
+2026-11-29,Direct,tablet,(not set),23,15,1,220.66
+2026-11-29,Paid Search,mobile,GradinaVerde_Brand_Search,197,109,9,2489.35
+2026-11-29,Paid Search,desktop,GradinaVerde_Brand_Search,56,40,1,179.92
+2026-11-29,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-29,Paid Search,mobile,Search_Unelte_Generic,328,183,2,350.32
+2026-11-29,Paid Search,desktop,Search_Unelte_Generic,110,79,3,754.83
+2026-11-29,Paid Search,tablet,Search_Unelte_Generic,9,5,1,362.26
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Unelte,329,139,1,209.71
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Unelte,71,43,0,0.00
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Unelte,7,4,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Retargeting_Unelte,246,109,3,744.93
+2026-11-29,Paid Social,desktop,Meta_Retargeting_Unelte,50,29,1,247.26
+2026-11-29,Paid Social,tablet,Meta_Retargeting_Unelte,6,3,0,0.00
+2026-11-29,Email,mobile,(not set),247,160,4,1114.04
+2026-11-29,Email,desktop,(not set),111,101,3,833.82
+2026-11-29,Email,tablet,(not set),9,6,0,0.00
+2026-11-29,Referral,mobile,(not set),135,75,1,332.35
+2026-11-29,Referral,desktop,(not set),56,42,0,0.00
+2026-11-29,Referral,tablet,(not set),4,2,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Unelte,324,161,3,816.38
+2026-11-29,Cross-network,desktop,PMax_Unelte,75,50,0,0.00
+2026-11-29,Cross-network,tablet,PMax_Unelte,8,4,0,0.00
+2026-11-29,AI Assistant,mobile,(not set),32,23,0,0.00
+2026-11-29,AI Assistant,desktop,(not set),14,12,1,353.40
+2026-11-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-30,Organic Search,mobile,(not set),943,525,9,2229.70
+2026-11-30,Organic Search,desktop,(not set),311,229,6,2083.85
+2026-11-30,Organic Search,tablet,(not set),27,16,0,0.00
+2026-11-30,Direct,mobile,(not set),730,430,6,1691.67
+2026-11-30,Direct,desktop,(not set),229,169,9,3088.82
+2026-11-30,Direct,tablet,(not set),20,13,0,0.00
+2026-11-30,Paid Search,mobile,GradinaVerde_Brand_Search,198,106,2,397.30
+2026-11-30,Paid Search,desktop,GradinaVerde_Brand_Search,53,37,1,195.18
+2026-11-30,Paid Search,tablet,GradinaVerde_Brand_Search,5,3,0,0.00
+2026-11-30,Paid Search,mobile,Search_Unelte_Generic,336,184,1,193.46
+2026-11-30,Paid Search,desktop,Search_Unelte_Generic,97,69,1,265.93
+2026-11-30,Paid Search,tablet,Search_Unelte_Generic,8,5,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Unelte,328,144,0,0.00
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Unelte,67,39,0,0.00
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Unelte,7,3,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Retargeting_Unelte,222,99,3,522.76
+2026-11-30,Paid Social,desktop,Meta_Retargeting_Unelte,49,27,1,301.15
+2026-11-30,Paid Social,tablet,Meta_Retargeting_Unelte,5,2,0,0.00
+2026-11-30,Email,mobile,(not set),264,183,3,787.94
+2026-11-30,Email,desktop,(not set),94,77,2,523.19
+2026-11-30,Email,tablet,(not set),6,4,0,0.00
+2026-11-30,Referral,mobile,(not set),138,80,1,324.21
+2026-11-30,Referral,desktop,(not set),48,34,1,141.69
+2026-11-30,Referral,tablet,(not set),4,2,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Unelte,323,164,2,483.29
+2026-11-30,Cross-network,desktop,PMax_Unelte,79,51,1,255.11
+2026-11-30,Cross-network,tablet,PMax_Unelte,7,4,0,0.00
+2026-11-30,AI Assistant,mobile,(not set),25,17,1,304.00
+2026-11-30,AI Assistant,desktop,(not set),12,11,0,0.00
+2026-11-30,AI Assistant,tablet,(not set),1,1,0,0.00

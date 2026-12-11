@@ -1,0 +1,1831 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1366,797,16,15324.42
+2026-10-01,Organic Search,desktop,(not set),797,562,8,11012.96
+2026-10-01,Organic Search,tablet,(not set),46,29,0,0.00
+2026-10-01,Direct,mobile,(not set),1135,691,9,8775.57
+2026-10-01,Direct,desktop,(not set),541,388,10,12397.67
+2026-10-01,Direct,tablet,(not set),30,18,2,2914.94
+2026-10-01,Paid Search,mobile,BirouPro_Brand_Search,341,196,6,5863.49
+2026-10-01,Paid Search,desktop,BirouPro_Brand_Search,143,96,4,3605.91
+2026-10-01,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-01,Paid Search,mobile,Search_Scaune_Generic,522,297,8,8755.03
+2026-10-01,Paid Search,desktop,Search_Scaune_Generic,281,193,4,4350.48
+2026-10-01,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Scaune,456,207,0,0.00
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Scaune,162,87,0,0.00
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Scaune,9,4,0,0.00
+2026-10-01,Paid Social,mobile,Meta_Retargeting_Scaune,323,148,2,1694.09
+2026-10-01,Paid Social,desktop,Meta_Retargeting_Scaune,109,62,2,2132.08
+2026-10-01,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-01,Email,mobile,(not set),315,209,3,3517.31
+2026-10-01,Email,desktop,(not set),233,193,0,0.00
+2026-10-01,Email,tablet,(not set),11,9,0,0.00
+2026-10-01,Referral,mobile,(not set),205,118,1,924.26
+2026-10-01,Referral,desktop,(not set),111,78,1,1455.64
+2026-10-01,Referral,tablet,(not set),7,4,0,0.00
+2026-10-01,Organic Social,mobile,(not set),243,115,0,0.00
+2026-10-01,Organic Social,desktop,(not set),81,48,0,0.00
+2026-10-01,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-01,AI Assistant,mobile,(not set),36,25,3,3197.38
+2026-10-01,AI Assistant,desktop,(not set),25,22,0,0.00
+2026-10-01,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1375,836,4,5430.79
+2026-10-02,Organic Search,desktop,(not set),745,513,15,21021.13
+2026-10-02,Organic Search,tablet,(not set),46,27,1,1452.89
+2026-10-02,Direct,mobile,(not set),964,583,6,6519.90
+2026-10-02,Direct,desktop,(not set),518,360,6,8047.99
+2026-10-02,Direct,tablet,(not set),27,18,0,0.00
+2026-10-02,Paid Search,mobile,BirouPro_Brand_Search,282,159,7,7313.45
+2026-10-02,Paid Search,desktop,BirouPro_Brand_Search,136,92,7,8743.46
+2026-10-02,Paid Search,tablet,BirouPro_Brand_Search,9,6,0,0.00
+2026-10-02,Paid Search,mobile,Search_Scaune_Generic,484,277,6,6052.96
+2026-10-02,Paid Search,desktop,Search_Scaune_Generic,289,193,2,2660.37
+2026-10-02,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Scaune,453,212,2,1682.02
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Scaune,160,91,1,657.14
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Retargeting_Scaune,323,146,0,0.00
+2026-10-02,Paid Social,desktop,Meta_Retargeting_Scaune,109,60,1,1089.69
+2026-10-02,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-02,Email,mobile,(not set),346,237,5,5552.16
+2026-10-02,Email,desktop,(not set),250,202,3,3645.88
+2026-10-02,Email,tablet,(not set),12,9,0,0.00
+2026-10-02,Referral,mobile,(not set),176,102,2,1726.70
+2026-10-02,Referral,desktop,(not set),128,90,2,2502.40
+2026-10-02,Referral,tablet,(not set),7,4,0,0.00
+2026-10-02,Organic Social,mobile,(not set),185,91,1,910.98
+2026-10-02,Organic Social,desktop,(not set),70,40,1,1503.35
+2026-10-02,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-02,AI Assistant,mobile,(not set),33,25,1,807.48
+2026-10-02,AI Assistant,desktop,(not set),28,24,0,0.00
+2026-10-02,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1439,801,7,8009.91
+2026-10-03,Organic Search,desktop,(not set),647,456,4,4351.93
+2026-10-03,Organic Search,tablet,(not set),40,23,0,0.00
+2026-10-03,Direct,mobile,(not set),964,583,9,10652.20
+2026-10-03,Direct,desktop,(not set),455,307,10,12106.96
+2026-10-03,Direct,tablet,(not set),27,17,0,0.00
+2026-10-03,Paid Search,mobile,BirouPro_Brand_Search,298,173,4,3706.67
+2026-10-03,Paid Search,desktop,BirouPro_Brand_Search,134,87,5,7842.72
+2026-10-03,Paid Search,tablet,BirouPro_Brand_Search,8,5,0,0.00
+2026-10-03,Paid Search,mobile,Search_Scaune_Generic,564,319,3,3663.49
+2026-10-03,Paid Search,desktop,Search_Scaune_Generic,224,164,5,6470.71
+2026-10-03,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Scaune,456,208,0,0.00
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Scaune,155,88,0,0.00
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Retargeting_Scaune,341,158,4,4973.27
+2026-10-03,Paid Social,desktop,Meta_Retargeting_Scaune,107,57,4,4765.10
+2026-10-03,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-03,Email,mobile,(not set),350,247,1,1583.72
+2026-10-03,Email,desktop,(not set),227,189,1,1047.18
+2026-10-03,Email,tablet,(not set),14,10,0,0.00
+2026-10-03,Referral,mobile,(not set),212,120,0,0.00
+2026-10-03,Referral,desktop,(not set),123,81,2,3142.61
+2026-10-03,Referral,tablet,(not set),7,4,0,0.00
+2026-10-03,Organic Social,mobile,(not set),239,120,0,0.00
+2026-10-03,Organic Social,desktop,(not set),81,49,1,768.82
+2026-10-03,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-03,AI Assistant,mobile,(not set),34,24,0,0.00
+2026-10-03,AI Assistant,desktop,(not set),27,23,0,0.00
+2026-10-03,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-04,Organic Search,mobile,(not set),2021,1211,15,15609.46
+2026-10-04,Organic Search,desktop,(not set),912,648,13,14732.09
+2026-10-04,Organic Search,tablet,(not set),55,32,0,0.00
+2026-10-04,Direct,mobile,(not set),1071,644,3,3184.81
+2026-10-04,Direct,desktop,(not set),564,416,9,12618.64
+2026-10-04,Direct,tablet,(not set),32,20,0,0.00
+2026-10-04,Paid Search,mobile,BirouPro_Brand_Search,314,174,4,3747.59
+2026-10-04,Paid Search,desktop,BirouPro_Brand_Search,164,112,2,2396.56
+2026-10-04,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-04,Paid Search,mobile,Search_Scaune_Generic,674,371,2,2794.86
+2026-10-04,Paid Search,desktop,Search_Scaune_Generic,307,196,9,10373.62
+2026-10-04,Paid Search,tablet,Search_Scaune_Generic,20,12,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Scaune,611,291,1,1408.67
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Scaune,188,103,0,0.00
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Retargeting_Scaune,422,196,1,985.10
+2026-10-04,Paid Social,desktop,Meta_Retargeting_Scaune,141,73,3,2745.28
+2026-10-04,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,1,1968.40
+2026-10-04,Email,mobile,(not set),419,295,5,5017.90
+2026-10-04,Email,desktop,(not set),291,232,7,8782.01
+2026-10-04,Email,tablet,(not set),14,10,0,0.00
+2026-10-04,Referral,mobile,(not set),223,121,2,2537.08
+2026-10-04,Referral,desktop,(not set),155,101,2,2444.16
+2026-10-04,Referral,tablet,(not set),9,6,0,0.00
+2026-10-04,Organic Social,mobile,(not set),272,124,0,0.00
+2026-10-04,Organic Social,desktop,(not set),104,63,1,1162.02
+2026-10-04,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-04,AI Assistant,mobile,(not set),42,30,1,1117.29
+2026-10-04,AI Assistant,desktop,(not set),36,30,0,0.00
+2026-10-04,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1376,779,9,8747.26
+2026-10-05,Organic Search,desktop,(not set),733,501,11,13740.10
+2026-10-05,Organic Search,tablet,(not set),49,29,0,0.00
+2026-10-05,Direct,mobile,(not set),1020,622,10,10049.46
+2026-10-05,Direct,desktop,(not set),536,345,14,17849.84
+2026-10-05,Direct,tablet,(not set),33,20,1,858.72
+2026-10-05,Paid Search,mobile,BirouPro_Brand_Search,334,180,3,3040.01
+2026-10-05,Paid Search,desktop,BirouPro_Brand_Search,160,110,2,2813.64
+2026-10-05,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-05,Paid Search,mobile,Search_Scaune_Generic,535,294,5,5795.92
+2026-10-05,Paid Search,desktop,Search_Scaune_Generic,270,179,2,2109.90
+2026-10-05,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Scaune,501,230,0,0.00
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Scaune,169,91,0,0.00
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Scaune,12,5,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Retargeting_Scaune,378,170,4,4129.43
+2026-10-05,Paid Social,desktop,Meta_Retargeting_Scaune,122,67,0,0.00
+2026-10-05,Paid Social,tablet,Meta_Retargeting_Scaune,7,3,0,0.00
+2026-10-05,Email,mobile,(not set),367,239,4,5615.77
+2026-10-05,Email,desktop,(not set),220,187,4,5539.13
+2026-10-05,Email,tablet,(not set),12,9,0,0.00
+2026-10-05,Referral,mobile,(not set),225,129,0,0.00
+2026-10-05,Referral,desktop,(not set),136,95,2,3556.69
+2026-10-05,Referral,tablet,(not set),8,5,0,0.00
+2026-10-05,Organic Social,mobile,(not set),285,137,1,840.17
+2026-10-05,Organic Social,desktop,(not set),86,49,2,2294.26
+2026-10-05,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-05,AI Assistant,mobile,(not set),37,28,0,0.00
+2026-10-05,AI Assistant,desktop,(not set),31,26,0,0.00
+2026-10-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1634,976,9,9040.81
+2026-10-06,Organic Search,desktop,(not set),827,570,10,12541.43
+2026-10-06,Organic Search,tablet,(not set),46,27,0,0.00
+2026-10-06,Direct,mobile,(not set),936,575,7,6899.95
+2026-10-06,Direct,desktop,(not set),515,360,6,7170.50
+2026-10-06,Direct,tablet,(not set),30,19,0,0.00
+2026-10-06,Paid Search,mobile,BirouPro_Brand_Search,320,178,7,7472.82
+2026-10-06,Paid Search,desktop,BirouPro_Brand_Search,151,105,4,6242.01
+2026-10-06,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-06,Paid Search,mobile,Search_Scaune_Generic,574,319,8,8148.64
+2026-10-06,Paid Search,desktop,Search_Scaune_Generic,273,186,3,4326.11
+2026-10-06,Paid Search,tablet,Search_Scaune_Generic,16,9,1,2104.11
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Scaune,555,253,0,0.00
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Scaune,181,98,0,0.00
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Retargeting_Scaune,352,166,0,0.00
+2026-10-06,Paid Social,desktop,Meta_Retargeting_Scaune,118,71,0,0.00
+2026-10-06,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-06,Email,mobile,(not set),344,223,2,2125.71
+2026-10-06,Email,desktop,(not set),238,198,4,5202.83
+2026-10-06,Email,tablet,(not set),13,9,0,0.00
+2026-10-06,Referral,mobile,(not set),217,132,3,3404.60
+2026-10-06,Referral,desktop,(not set),129,86,1,1170.15
+2026-10-06,Referral,tablet,(not set),8,5,0,0.00
+2026-10-06,Organic Social,mobile,(not set),277,135,1,987.43
+2026-10-06,Organic Social,desktop,(not set),79,45,2,1854.70
+2026-10-06,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-06,AI Assistant,mobile,(not set),38,27,0,0.00
+2026-10-06,AI Assistant,desktop,(not set),29,24,0,0.00
+2026-10-06,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1516,918,12,14675.83
+2026-10-07,Organic Search,desktop,(not set),754,485,10,11739.42
+2026-10-07,Organic Search,tablet,(not set),51,30,0,0.00
+2026-10-07,Direct,mobile,(not set),925,552,11,10599.52
+2026-10-07,Direct,desktop,(not set),447,326,6,8785.80
+2026-10-07,Direct,tablet,(not set),31,20,1,861.43
+2026-10-07,Paid Search,mobile,BirouPro_Brand_Search,285,168,2,2340.51
+2026-10-07,Paid Search,desktop,BirouPro_Brand_Search,164,106,1,1304.94
+2026-10-07,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-07,Paid Search,mobile,Search_Scaune_Generic,573,305,4,6293.35
+2026-10-07,Paid Search,desktop,Search_Scaune_Generic,249,168,1,1391.89
+2026-10-07,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Scaune,497,228,1,1845.97
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Scaune,155,84,1,1733.39
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-07,Paid Social,mobile,Meta_Retargeting_Scaune,320,152,4,3581.43
+2026-10-07,Paid Social,desktop,Meta_Retargeting_Scaune,96,50,2,2496.67
+2026-10-07,Paid Social,tablet,Meta_Retargeting_Scaune,7,3,0,0.00
+2026-10-07,Email,mobile,(not set),324,230,3,3465.21
+2026-10-07,Email,desktop,(not set),237,195,5,6408.61
+2026-10-07,Email,tablet,(not set),15,11,0,0.00
+2026-10-07,Referral,mobile,(not set),209,121,2,1676.97
+2026-10-07,Referral,desktop,(not set),119,86,2,3155.02
+2026-10-07,Referral,tablet,(not set),7,4,0,0.00
+2026-10-07,Organic Social,mobile,(not set),235,118,0,0.00
+2026-10-07,Organic Social,desktop,(not set),81,46,4,4641.24
+2026-10-07,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-07,AI Assistant,mobile,(not set),38,26,1,955.33
+2026-10-07,AI Assistant,desktop,(not set),30,26,2,2033.28
+2026-10-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1595,887,8,10159.48
+2026-10-08,Organic Search,desktop,(not set),788,555,6,8877.66
+2026-10-08,Organic Search,tablet,(not set),53,32,0,0.00
+2026-10-08,Direct,mobile,(not set),1013,633,12,13341.07
+2026-10-08,Direct,desktop,(not set),554,407,7,8525.19
+2026-10-08,Direct,tablet,(not set),29,18,0,0.00
+2026-10-08,Paid Search,mobile,BirouPro_Brand_Search,294,170,4,4281.60
+2026-10-08,Paid Search,desktop,BirouPro_Brand_Search,150,103,5,6263.66
+2026-10-08,Paid Search,tablet,BirouPro_Brand_Search,9,5,1,1000.49
+2026-10-08,Paid Search,mobile,Search_Scaune_Generic,537,293,3,2514.22
+2026-10-08,Paid Search,desktop,Search_Scaune_Generic,294,204,3,3206.00
+2026-10-08,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Scaune,517,242,2,1488.61
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Scaune,159,84,1,925.61
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Retargeting_Scaune,387,186,1,825.88
+2026-10-08,Paid Social,desktop,Meta_Retargeting_Scaune,107,58,1,1114.62
+2026-10-08,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-08,Email,mobile,(not set),332,225,1,953.37
+2026-10-08,Email,desktop,(not set),227,183,4,4082.94
+2026-10-08,Email,tablet,(not set),12,8,0,0.00
+2026-10-08,Referral,mobile,(not set),217,122,2,1328.67
+2026-10-08,Referral,desktop,(not set),120,81,0,0.00
+2026-10-08,Referral,tablet,(not set),8,5,0,0.00
+2026-10-08,Organic Social,mobile,(not set),253,120,0,0.00
+2026-10-08,Organic Social,desktop,(not set),94,56,1,1312.18
+2026-10-08,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-08,AI Assistant,mobile,(not set),32,23,0,0.00
+2026-10-08,AI Assistant,desktop,(not set),27,23,1,914.66
+2026-10-08,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1407,788,8,8041.71
+2026-10-09,Organic Search,desktop,(not set),684,471,8,9266.94
+2026-10-09,Organic Search,tablet,(not set),50,30,1,1099.84
+2026-10-09,Direct,mobile,(not set),867,506,3,4168.30
+2026-10-09,Direct,desktop,(not set),477,355,9,10310.16
+2026-10-09,Direct,tablet,(not set),30,19,0,0.00
+2026-10-09,Paid Search,mobile,BirouPro_Brand_Search,267,149,4,4500.35
+2026-10-09,Paid Search,desktop,BirouPro_Brand_Search,141,92,2,2462.48
+2026-10-09,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-09,Paid Search,mobile,Search_Scaune_Generic,557,297,0,0.00
+2026-10-09,Paid Search,desktop,Search_Scaune_Generic,249,160,0,0.00
+2026-10-09,Paid Search,tablet,Search_Scaune_Generic,16,10,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Scaune,502,223,0,0.00
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Scaune,143,79,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Retargeting_Scaune,343,156,1,606.06
+2026-10-09,Paid Social,desktop,Meta_Retargeting_Scaune,114,64,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-09,Email,mobile,(not set),360,248,5,7150.54
+2026-10-09,Email,desktop,(not set),215,186,6,6682.47
+2026-10-09,Email,tablet,(not set),12,8,0,0.00
+2026-10-09,Referral,mobile,(not set),204,116,1,1270.03
+2026-10-09,Referral,desktop,(not set),124,84,0,0.00
+2026-10-09,Referral,tablet,(not set),7,4,0,0.00
+2026-10-09,Organic Social,mobile,(not set),244,122,0,0.00
+2026-10-09,Organic Social,desktop,(not set),86,49,0,0.00
+2026-10-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-09,AI Assistant,mobile,(not set),33,24,0,0.00
+2026-10-09,AI Assistant,desktop,(not set),27,24,1,1242.58
+2026-10-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1471,836,11,12041.89
+2026-10-10,Organic Search,desktop,(not set),703,477,15,19781.47
+2026-10-10,Organic Search,tablet,(not set),44,27,1,1099.40
+2026-10-10,Direct,mobile,(not set),889,527,9,9031.52
+2026-10-10,Direct,desktop,(not set),448,325,5,7985.90
+2026-10-10,Direct,tablet,(not set),31,20,1,1251.11
+2026-10-10,Paid Search,mobile,BirouPro_Brand_Search,283,153,2,1771.07
+2026-10-10,Paid Search,desktop,BirouPro_Brand_Search,143,90,4,4726.14
+2026-10-10,Paid Search,tablet,BirouPro_Brand_Search,9,6,1,836.56
+2026-10-10,Paid Search,mobile,Search_Scaune_Generic,515,304,1,1317.03
+2026-10-10,Paid Search,desktop,Search_Scaune_Generic,245,162,2,2317.04
+2026-10-10,Paid Search,tablet,Search_Scaune_Generic,16,10,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Scaune,476,217,2,1948.04
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Scaune,146,80,0,0.00
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Retargeting_Scaune,367,159,2,2243.47
+2026-10-10,Paid Social,desktop,Meta_Retargeting_Scaune,111,63,1,1786.33
+2026-10-10,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-10,Email,mobile,(not set),314,213,3,2968.13
+2026-10-10,Email,desktop,(not set),236,187,3,2769.00
+2026-10-10,Email,tablet,(not set),11,8,0,0.00
+2026-10-10,Referral,mobile,(not set),207,122,1,1039.29
+2026-10-10,Referral,desktop,(not set),119,86,0,0.00
+2026-10-10,Referral,tablet,(not set),8,5,0,0.00
+2026-10-10,Organic Social,mobile,(not set),216,105,0,0.00
+2026-10-10,Organic Social,desktop,(not set),72,41,0,0.00
+2026-10-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-10,AI Assistant,mobile,(not set),35,26,0,0.00
+2026-10-10,AI Assistant,desktop,(not set),24,21,0,0.00
+2026-10-10,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1966,1131,12,13527.77
+2026-10-11,Organic Search,desktop,(not set),862,602,11,15006.57
+2026-10-11,Organic Search,tablet,(not set),59,34,0,0.00
+2026-10-11,Direct,mobile,(not set),1159,705,7,9834.00
+2026-10-11,Direct,desktop,(not set),577,421,2,2531.35
+2026-10-11,Direct,tablet,(not set),31,19,1,1223.04
+2026-10-11,Paid Search,mobile,BirouPro_Brand_Search,334,193,6,5067.35
+2026-10-11,Paid Search,desktop,BirouPro_Brand_Search,165,105,5,8057.81
+2026-10-11,Paid Search,tablet,BirouPro_Brand_Search,11,6,0,0.00
+2026-10-11,Paid Search,mobile,Search_Scaune_Generic,674,367,4,5768.30
+2026-10-11,Paid Search,desktop,Search_Scaune_Generic,310,219,1,1356.76
+2026-10-11,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Scaune,554,255,2,1583.48
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Scaune,186,100,3,2709.06
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Retargeting_Scaune,396,178,2,2138.55
+2026-10-11,Paid Social,desktop,Meta_Retargeting_Scaune,139,83,2,2794.80
+2026-10-11,Paid Social,tablet,Meta_Retargeting_Scaune,12,6,0,0.00
+2026-10-11,Email,mobile,(not set),353,253,2,1824.20
+2026-10-11,Email,desktop,(not set),247,205,2,3735.66
+2026-10-11,Email,tablet,(not set),15,11,0,0.00
+2026-10-11,Referral,mobile,(not set),254,143,1,1140.25
+2026-10-11,Referral,desktop,(not set),127,91,0,0.00
+2026-10-11,Referral,tablet,(not set),7,4,0,0.00
+2026-10-11,Organic Social,mobile,(not set),299,150,0,0.00
+2026-10-11,Organic Social,desktop,(not set),94,54,1,1609.31
+2026-10-11,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-11,AI Assistant,mobile,(not set),39,27,0,0.00
+2026-10-11,AI Assistant,desktop,(not set),32,28,0,0.00
+2026-10-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1741,996,18,21637.76
+2026-10-12,Organic Search,desktop,(not set),851,566,11,15125.46
+2026-10-12,Organic Search,tablet,(not set),44,26,0,0.00
+2026-10-12,Direct,mobile,(not set),970,609,7,7487.75
+2026-10-12,Direct,desktop,(not set),527,385,7,10128.91
+2026-10-12,Direct,tablet,(not set),35,22,0,0.00
+2026-10-12,Paid Search,mobile,BirouPro_Brand_Search,303,174,3,3738.65
+2026-10-12,Paid Search,desktop,BirouPro_Brand_Search,149,99,6,8443.55
+2026-10-12,Paid Search,tablet,BirouPro_Brand_Search,11,6,1,1329.76
+2026-10-12,Paid Search,mobile,Search_Scaune_Generic,551,316,2,2010.27
+2026-10-12,Paid Search,desktop,Search_Scaune_Generic,298,203,3,3532.73
+2026-10-12,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Scaune,504,244,2,1857.11
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Scaune,186,100,1,799.14
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Retargeting_Scaune,333,158,0,0.00
+2026-10-12,Paid Social,desktop,Meta_Retargeting_Scaune,126,66,0,0.00
+2026-10-12,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-10-12,Email,mobile,(not set),386,269,7,8559.00
+2026-10-12,Email,desktop,(not set),253,203,8,12768.76
+2026-10-12,Email,tablet,(not set),13,10,0,0.00
+2026-10-12,Referral,mobile,(not set),226,132,2,2864.46
+2026-10-12,Referral,desktop,(not set),160,107,0,0.00
+2026-10-12,Referral,tablet,(not set),8,5,0,0.00
+2026-10-12,Organic Social,mobile,(not set),287,145,1,1037.02
+2026-10-12,Organic Social,desktop,(not set),89,49,1,1219.49
+2026-10-12,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-12,AI Assistant,mobile,(not set),34,23,0,0.00
+2026-10-12,AI Assistant,desktop,(not set),25,22,1,1025.74
+2026-10-12,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1454,808,9,10758.55
+2026-10-13,Organic Search,desktop,(not set),823,582,10,13031.75
+2026-10-13,Organic Search,tablet,(not set),46,27,0,0.00
+2026-10-13,Direct,mobile,(not set),1006,590,11,12670.59
+2026-10-13,Direct,desktop,(not set),504,364,6,7972.42
+2026-10-13,Direct,tablet,(not set),30,17,0,0.00
+2026-10-13,Paid Search,mobile,BirouPro_Brand_Search,324,184,2,2461.90
+2026-10-13,Paid Search,desktop,BirouPro_Brand_Search,156,106,6,7324.56
+2026-10-13,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-13,Paid Search,mobile,Search_Scaune_Generic,539,297,3,3607.18
+2026-10-13,Paid Search,desktop,Search_Scaune_Generic,282,195,2,2589.50
+2026-10-13,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Scaune,534,233,1,768.19
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Scaune,158,84,6,7059.56
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Retargeting_Scaune,370,170,2,2248.15
+2026-10-13,Paid Social,desktop,Meta_Retargeting_Scaune,113,57,1,1605.94
+2026-10-13,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-13,Email,mobile,(not set),408,269,3,3606.28
+2026-10-13,Email,desktop,(not set),240,204,3,4391.29
+2026-10-13,Email,tablet,(not set),12,9,0,0.00
+2026-10-13,Referral,mobile,(not set),214,119,2,2581.96
+2026-10-13,Referral,desktop,(not set),118,81,3,2736.35
+2026-10-13,Referral,tablet,(not set),7,4,0,0.00
+2026-10-13,Organic Social,mobile,(not set),278,129,0,0.00
+2026-10-13,Organic Social,desktop,(not set),90,50,1,716.06
+2026-10-13,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-13,AI Assistant,mobile,(not set),39,27,0,0.00
+2026-10-13,AI Assistant,desktop,(not set),29,24,0,0.00
+2026-10-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1576,849,12,13612.99
+2026-10-14,Organic Search,desktop,(not set),771,536,3,3267.40
+2026-10-14,Organic Search,tablet,(not set),45,28,1,637.10
+2026-10-14,Direct,mobile,(not set),966,635,4,5278.73
+2026-10-14,Direct,desktop,(not set),511,388,9,11294.82
+2026-10-14,Direct,tablet,(not set),29,19,0,0.00
+2026-10-14,Paid Search,mobile,BirouPro_Brand_Search,291,158,9,8694.05
+2026-10-14,Paid Search,desktop,BirouPro_Brand_Search,181,123,3,3087.92
+2026-10-14,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-14,Paid Search,mobile,Search_Scaune_Generic,505,298,2,2121.00
+2026-10-14,Paid Search,desktop,Search_Scaune_Generic,281,194,3,4435.76
+2026-10-14,Paid Search,tablet,Search_Scaune_Generic,16,10,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Scaune,564,271,5,6664.76
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Scaune,173,96,2,1623.24
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Retargeting_Scaune,355,155,1,1383.33
+2026-10-14,Paid Social,desktop,Meta_Retargeting_Scaune,117,64,0,0.00
+2026-10-14,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-14,Email,mobile,(not set),340,236,3,2940.96
+2026-10-14,Email,desktop,(not set),242,198,3,3758.27
+2026-10-14,Email,tablet,(not set),13,9,0,0.00
+2026-10-14,Referral,mobile,(not set),194,108,1,1136.18
+2026-10-14,Referral,desktop,(not set),132,88,1,1360.32
+2026-10-14,Referral,tablet,(not set),7,4,0,0.00
+2026-10-14,Organic Social,mobile,(not set),263,134,2,1755.02
+2026-10-14,Organic Social,desktop,(not set),80,47,0,0.00
+2026-10-14,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-14,AI Assistant,mobile,(not set),41,29,1,1806.63
+2026-10-14,AI Assistant,desktop,(not set),28,25,0,0.00
+2026-10-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1406,811,8,8145.18
+2026-10-15,Organic Search,desktop,(not set),824,574,13,16419.70
+2026-10-15,Organic Search,tablet,(not set),47,26,0,0.00
+2026-10-15,Direct,mobile,(not set),1021,637,6,7040.81
+2026-10-15,Direct,desktop,(not set),510,355,9,12317.34
+2026-10-15,Direct,tablet,(not set),28,18,0,0.00
+2026-10-15,Paid Search,mobile,BirouPro_Brand_Search,291,160,2,3338.76
+2026-10-15,Paid Search,desktop,BirouPro_Brand_Search,138,93,4,5832.64
+2026-10-15,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-15,Paid Search,mobile,Search_Scaune_Generic,596,333,8,9213.32
+2026-10-15,Paid Search,desktop,Search_Scaune_Generic,303,197,3,3598.47
+2026-10-15,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Scaune,471,226,2,2044.11
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Scaune,164,93,3,3208.68
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Retargeting_Scaune,328,152,2,1448.16
+2026-10-15,Paid Social,desktop,Meta_Retargeting_Scaune,113,58,0,0.00
+2026-10-15,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-15,Email,mobile,(not set),369,258,4,4839.65
+2026-10-15,Email,desktop,(not set),266,214,6,6772.55
+2026-10-15,Email,tablet,(not set),12,9,0,0.00
+2026-10-15,Referral,mobile,(not set),204,113,3,3948.90
+2026-10-15,Referral,desktop,(not set),136,94,3,3300.55
+2026-10-15,Referral,tablet,(not set),8,5,0,0.00
+2026-10-15,Organic Social,mobile,(not set),245,115,1,1079.65
+2026-10-15,Organic Social,desktop,(not set),90,50,0,0.00
+2026-10-15,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-15,AI Assistant,mobile,(not set),30,22,0,0.00
+2026-10-15,AI Assistant,desktop,(not set),28,25,2,2623.97
+2026-10-15,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1493,872,12,12276.95
+2026-10-16,Organic Search,desktop,(not set),880,603,8,9758.39
+2026-10-16,Organic Search,tablet,(not set),48,30,0,0.00
+2026-10-16,Direct,mobile,(not set),987,587,8,7626.70
+2026-10-16,Direct,desktop,(not set),502,351,9,10268.99
+2026-10-16,Direct,tablet,(not set),29,19,1,1294.55
+2026-10-16,Paid Search,mobile,BirouPro_Brand_Search,302,170,6,5295.05
+2026-10-16,Paid Search,desktop,BirouPro_Brand_Search,131,93,4,6290.76
+2026-10-16,Paid Search,tablet,BirouPro_Brand_Search,9,5,1,761.85
+2026-10-16,Paid Search,mobile,Search_Scaune_Generic,525,291,1,1117.52
+2026-10-16,Paid Search,desktop,Search_Scaune_Generic,302,208,3,4210.56
+2026-10-16,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Scaune,540,252,2,1793.15
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Scaune,165,92,1,995.42
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Retargeting_Scaune,279,131,1,792.02
+2026-10-16,Paid Social,desktop,Meta_Retargeting_Scaune,103,57,2,2513.96
+2026-10-16,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-16,Email,mobile,(not set),355,246,4,4170.10
+2026-10-16,Email,desktop,(not set),224,194,4,4258.14
+2026-10-16,Email,tablet,(not set),11,8,0,0.00
+2026-10-16,Referral,mobile,(not set),197,119,1,1058.78
+2026-10-16,Referral,desktop,(not set),120,81,2,2323.18
+2026-10-16,Referral,tablet,(not set),7,4,0,0.00
+2026-10-16,Organic Social,mobile,(not set),267,130,1,1008.41
+2026-10-16,Organic Social,desktop,(not set),86,49,0,0.00
+2026-10-16,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-16,AI Assistant,mobile,(not set),37,27,1,1051.24
+2026-10-16,AI Assistant,desktop,(not set),24,21,1,1208.23
+2026-10-16,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1508,886,7,7971.01
+2026-10-17,Organic Search,desktop,(not set),727,511,4,5229.45
+2026-10-17,Organic Search,tablet,(not set),49,29,0,0.00
+2026-10-17,Direct,mobile,(not set),926,565,7,8526.59
+2026-10-17,Direct,desktop,(not set),468,334,11,13306.31
+2026-10-17,Direct,tablet,(not set),29,18,0,0.00
+2026-10-17,Paid Search,mobile,BirouPro_Brand_Search,274,151,8,8621.37
+2026-10-17,Paid Search,desktop,BirouPro_Brand_Search,139,93,6,8730.74
+2026-10-17,Paid Search,tablet,BirouPro_Brand_Search,8,5,0,0.00
+2026-10-17,Paid Search,mobile,Search_Scaune_Generic,535,299,4,3082.17
+2026-10-17,Paid Search,desktop,Search_Scaune_Generic,255,173,2,2105.99
+2026-10-17,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Scaune,468,220,0,0.00
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Scaune,157,89,2,2103.96
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Scaune,12,5,1,703.81
+2026-10-17,Paid Social,mobile,Meta_Retargeting_Scaune,326,154,0,0.00
+2026-10-17,Paid Social,desktop,Meta_Retargeting_Scaune,116,61,2,1869.26
+2026-10-17,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-17,Email,mobile,(not set),368,249,3,3430.08
+2026-10-17,Email,desktop,(not set),229,178,2,3810.34
+2026-10-17,Email,tablet,(not set),11,8,0,0.00
+2026-10-17,Referral,mobile,(not set),170,96,0,0.00
+2026-10-17,Referral,desktop,(not set),111,74,3,4516.22
+2026-10-17,Referral,tablet,(not set),7,4,0,0.00
+2026-10-17,Organic Social,mobile,(not set),252,128,2,1787.63
+2026-10-17,Organic Social,desktop,(not set),92,56,1,1157.13
+2026-10-17,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-17,AI Assistant,mobile,(not set),35,26,1,1374.38
+2026-10-17,AI Assistant,desktop,(not set),26,23,0,0.00
+2026-10-17,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1942,1077,9,10193.30
+2026-10-18,Organic Search,desktop,(not set),946,655,7,9434.60
+2026-10-18,Organic Search,tablet,(not set),51,31,0,0.00
+2026-10-18,Direct,mobile,(not set),1108,681,8,8773.09
+2026-10-18,Direct,desktop,(not set),576,426,6,7431.68
+2026-10-18,Direct,tablet,(not set),37,23,1,1286.16
+2026-10-18,Paid Search,mobile,BirouPro_Brand_Search,317,174,4,4066.19
+2026-10-18,Paid Search,desktop,BirouPro_Brand_Search,168,110,4,4931.81
+2026-10-18,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-18,Paid Search,mobile,Search_Scaune_Generic,623,356,6,5940.71
+2026-10-18,Paid Search,desktop,Search_Scaune_Generic,305,209,1,1377.85
+2026-10-18,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Scaune,575,269,0,0.00
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Scaune,203,113,1,1106.69
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Retargeting_Scaune,399,181,3,3095.33
+2026-10-18,Paid Social,desktop,Meta_Retargeting_Scaune,128,70,1,1029.88
+2026-10-18,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-18,Email,mobile,(not set),382,266,4,4619.14
+2026-10-18,Email,desktop,(not set),239,202,6,6877.79
+2026-10-18,Email,tablet,(not set),14,10,0,0.00
+2026-10-18,Referral,mobile,(not set),223,133,2,2023.26
+2026-10-18,Referral,desktop,(not set),138,93,1,1334.01
+2026-10-18,Referral,tablet,(not set),8,5,0,0.00
+2026-10-18,Organic Social,mobile,(not set),295,141,2,2041.26
+2026-10-18,Organic Social,desktop,(not set),102,60,0,0.00
+2026-10-18,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-18,AI Assistant,mobile,(not set),44,30,0,0.00
+2026-10-18,AI Assistant,desktop,(not set),31,26,1,1580.11
+2026-10-18,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1567,879,10,11992.32
+2026-10-19,Organic Search,desktop,(not set),895,641,10,11181.44
+2026-10-19,Organic Search,tablet,(not set),49,31,1,868.87
+2026-10-19,Direct,mobile,(not set),929,563,8,8962.60
+2026-10-19,Direct,desktop,(not set),560,391,5,7432.97
+2026-10-19,Direct,tablet,(not set),30,19,0,0.00
+2026-10-19,Paid Search,mobile,BirouPro_Brand_Search,285,150,3,2787.98
+2026-10-19,Paid Search,desktop,BirouPro_Brand_Search,164,110,4,3981.14
+2026-10-19,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-19,Paid Search,mobile,Search_Scaune_Generic,664,372,0,0.00
+2026-10-19,Paid Search,desktop,Search_Scaune_Generic,316,222,6,7820.98
+2026-10-19,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Scaune,519,249,2,1601.04
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Scaune,190,105,0,0.00
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Retargeting_Scaune,343,154,5,4994.27
+2026-10-19,Paid Social,desktop,Meta_Retargeting_Scaune,123,65,2,2718.49
+2026-10-19,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-19,Email,mobile,(not set),338,233,3,3234.54
+2026-10-19,Email,desktop,(not set),224,188,3,3983.97
+2026-10-19,Email,tablet,(not set),14,10,0,0.00
+2026-10-19,Referral,mobile,(not set),209,114,3,3879.96
+2026-10-19,Referral,desktop,(not set),144,103,2,2417.75
+2026-10-19,Referral,tablet,(not set),8,5,0,0.00
+2026-10-19,Organic Social,mobile,(not set),256,124,0,0.00
+2026-10-19,Organic Social,desktop,(not set),90,53,1,1023.07
+2026-10-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-19,AI Assistant,mobile,(not set),33,23,0,0.00
+2026-10-19,AI Assistant,desktop,(not set),30,26,0,0.00
+2026-10-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1436,801,8,7220.15
+2026-10-20,Organic Search,desktop,(not set),695,462,11,14010.67
+2026-10-20,Organic Search,tablet,(not set),46,28,0,0.00
+2026-10-20,Direct,mobile,(not set),998,605,7,8491.50
+2026-10-20,Direct,desktop,(not set),504,370,11,13709.69
+2026-10-20,Direct,tablet,(not set),28,19,0,0.00
+2026-10-20,Paid Search,mobile,BirouPro_Brand_Search,290,172,1,1037.27
+2026-10-20,Paid Search,desktop,BirouPro_Brand_Search,151,101,0,0.00
+2026-10-20,Paid Search,tablet,BirouPro_Brand_Search,11,7,0,0.00
+2026-10-20,Paid Search,mobile,Search_Scaune_Generic,595,340,2,2236.49
+2026-10-20,Paid Search,desktop,Search_Scaune_Generic,283,183,1,1816.92
+2026-10-20,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Scaune,550,256,0,0.00
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Scaune,189,109,1,1126.51
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Retargeting_Scaune,333,156,5,5778.32
+2026-10-20,Paid Social,desktop,Meta_Retargeting_Scaune,115,68,1,1320.01
+2026-10-20,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-20,Email,mobile,(not set),360,248,1,917.70
+2026-10-20,Email,desktop,(not set),222,179,4,5495.95
+2026-10-20,Email,tablet,(not set),14,10,0,0.00
+2026-10-20,Referral,mobile,(not set),214,118,2,2529.72
+2026-10-20,Referral,desktop,(not set),143,97,2,2631.31
+2026-10-20,Referral,tablet,(not set),8,5,0,0.00
+2026-10-20,Organic Social,mobile,(not set),248,120,0,0.00
+2026-10-20,Organic Social,desktop,(not set),78,45,0,0.00
+2026-10-20,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-20,AI Assistant,mobile,(not set),39,27,1,774.36
+2026-10-20,AI Assistant,desktop,(not set),26,22,1,661.45
+2026-10-20,AI Assistant,tablet,(not set),1,1,1,1227.19
+2026-10-21,Organic Search,mobile,(not set),1492,840,8,9289.18
+2026-10-21,Organic Search,desktop,(not set),817,559,6,7922.06
+2026-10-21,Organic Search,tablet,(not set),48,31,1,891.70
+2026-10-21,Direct,mobile,(not set),999,604,9,7731.63
+2026-10-21,Direct,desktop,(not set),570,407,1,999.96
+2026-10-21,Direct,tablet,(not set),29,18,0,0.00
+2026-10-21,Paid Search,mobile,BirouPro_Brand_Search,309,173,2,1929.48
+2026-10-21,Paid Search,desktop,BirouPro_Brand_Search,143,91,2,1961.21
+2026-10-21,Paid Search,tablet,BirouPro_Brand_Search,8,5,0,0.00
+2026-10-21,Paid Search,mobile,Search_Scaune_Generic,605,337,2,2000.62
+2026-10-21,Paid Search,desktop,Search_Scaune_Generic,270,171,3,3630.08
+2026-10-21,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Scaune,523,235,1,1146.26
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Scaune,187,104,2,1882.20
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Retargeting_Scaune,310,146,3,2881.30
+2026-10-21,Paid Social,desktop,Meta_Retargeting_Scaune,115,65,0,0.00
+2026-10-21,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,1,824.05
+2026-10-21,Email,mobile,(not set),309,219,1,1060.54
+2026-10-21,Email,desktop,(not set),215,179,1,720.89
+2026-10-21,Email,tablet,(not set),12,9,0,0.00
+2026-10-21,Referral,mobile,(not set),212,121,2,2263.25
+2026-10-21,Referral,desktop,(not set),116,78,2,2469.69
+2026-10-21,Referral,tablet,(not set),8,5,0,0.00
+2026-10-21,Organic Social,mobile,(not set),238,120,0,0.00
+2026-10-21,Organic Social,desktop,(not set),76,43,1,1090.17
+2026-10-21,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-21,AI Assistant,mobile,(not set),34,26,0,0.00
+2026-10-21,AI Assistant,desktop,(not set),27,22,1,640.54
+2026-10-21,AI Assistant,tablet,(not set),1,1,1,765.27
+2026-10-22,Organic Search,mobile,(not set),1575,899,11,11607.36
+2026-10-22,Organic Search,desktop,(not set),785,535,10,12019.21
+2026-10-22,Organic Search,tablet,(not set),45,27,0,0.00
+2026-10-22,Direct,mobile,(not set),862,509,4,3642.99
+2026-10-22,Direct,desktop,(not set),500,350,8,10054.09
+2026-10-22,Direct,tablet,(not set),33,20,0,0.00
+2026-10-22,Paid Search,mobile,BirouPro_Brand_Search,323,188,7,8414.46
+2026-10-22,Paid Search,desktop,BirouPro_Brand_Search,148,97,1,734.15
+2026-10-22,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-22,Paid Search,mobile,Search_Scaune_Generic,527,315,1,1077.26
+2026-10-22,Paid Search,desktop,Search_Scaune_Generic,275,194,1,513.65
+2026-10-22,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Scaune,486,224,2,2718.51
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Scaune,163,89,3,4090.45
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Retargeting_Scaune,362,169,2,1694.06
+2026-10-22,Paid Social,desktop,Meta_Retargeting_Scaune,117,67,4,4586.94
+2026-10-22,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-22,Email,mobile,(not set),362,261,2,2377.21
+2026-10-22,Email,desktop,(not set),212,170,4,4318.35
+2026-10-22,Email,tablet,(not set),13,10,1,1063.64
+2026-10-22,Referral,mobile,(not set),207,118,1,737.15
+2026-10-22,Referral,desktop,(not set),119,83,2,2215.82
+2026-10-22,Referral,tablet,(not set),6,3,0,0.00
+2026-10-22,Organic Social,mobile,(not set),214,105,1,635.11
+2026-10-22,Organic Social,desktop,(not set),76,46,0,0.00
+2026-10-22,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-22,AI Assistant,mobile,(not set),36,26,0,0.00
+2026-10-22,AI Assistant,desktop,(not set),27,24,0,0.00
+2026-10-22,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1532,884,15,16647.54
+2026-10-23,Organic Search,desktop,(not set),733,508,6,6849.22
+2026-10-23,Organic Search,tablet,(not set),48,30,0,0.00
+2026-10-23,Direct,mobile,(not set),898,508,13,14659.53
+2026-10-23,Direct,desktop,(not set),491,349,10,12780.72
+2026-10-23,Direct,tablet,(not set),27,17,0,0.00
+2026-10-23,Paid Search,mobile,BirouPro_Brand_Search,284,155,4,3830.91
+2026-10-23,Paid Search,desktop,BirouPro_Brand_Search,139,90,4,5141.25
+2026-10-23,Paid Search,tablet,BirouPro_Brand_Search,8,5,0,0.00
+2026-10-23,Paid Search,mobile,Search_Scaune_Generic,485,277,3,3441.46
+2026-10-23,Paid Search,desktop,Search_Scaune_Generic,266,179,1,1361.56
+2026-10-23,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Scaune,512,229,3,2328.64
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Scaune,141,78,2,1795.65
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Retargeting_Scaune,321,148,1,844.43
+2026-10-23,Paid Social,desktop,Meta_Retargeting_Scaune,118,62,2,2320.94
+2026-10-23,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-23,Email,mobile,(not set),364,248,4,4741.82
+2026-10-23,Email,desktop,(not set),229,195,5,6197.37
+2026-10-23,Email,tablet,(not set),12,9,0,0.00
+2026-10-23,Referral,mobile,(not set),220,122,2,2317.11
+2026-10-23,Referral,desktop,(not set),132,92,1,1260.57
+2026-10-23,Referral,tablet,(not set),7,5,0,0.00
+2026-10-23,Organic Social,mobile,(not set),252,120,1,1080.80
+2026-10-23,Organic Social,desktop,(not set),81,46,0,0.00
+2026-10-23,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-23,AI Assistant,mobile,(not set),37,27,0,0.00
+2026-10-23,AI Assistant,desktop,(not set),27,24,0,0.00
+2026-10-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1377,774,10,13006.81
+2026-10-24,Organic Search,desktop,(not set),668,470,13,14984.20
+2026-10-24,Organic Search,tablet,(not set),43,25,0,0.00
+2026-10-24,Direct,mobile,(not set),863,538,9,10295.19
+2026-10-24,Direct,desktop,(not set),455,315,11,14838.02
+2026-10-24,Direct,tablet,(not set),26,17,1,1667.89
+2026-10-24,Paid Search,mobile,BirouPro_Brand_Search,287,162,3,3099.90
+2026-10-24,Paid Search,desktop,BirouPro_Brand_Search,128,83,5,8330.20
+2026-10-24,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-24,Paid Search,mobile,Search_Scaune_Generic,524,288,1,1016.93
+2026-10-24,Paid Search,desktop,Search_Scaune_Generic,255,158,5,7155.11
+2026-10-24,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Scaune,514,231,2,2151.31
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Scaune,150,80,0,0.00
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Retargeting_Scaune,306,141,0,0.00
+2026-10-24,Paid Social,desktop,Meta_Retargeting_Scaune,109,62,4,4564.90
+2026-10-24,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-24,Email,mobile,(not set),321,229,4,4390.66
+2026-10-24,Email,desktop,(not set),224,177,4,4043.13
+2026-10-24,Email,tablet,(not set),13,9,0,0.00
+2026-10-24,Referral,mobile,(not set),198,110,1,918.03
+2026-10-24,Referral,desktop,(not set),119,86,2,2342.12
+2026-10-24,Referral,tablet,(not set),7,4,0,0.00
+2026-10-24,Organic Social,mobile,(not set),220,106,0,0.00
+2026-10-24,Organic Social,desktop,(not set),74,42,0,0.00
+2026-10-24,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-24,AI Assistant,mobile,(not set),35,26,0,0.00
+2026-10-24,AI Assistant,desktop,(not set),28,24,0,0.00
+2026-10-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1654,1058,12,14861.67
+2026-10-25,Organic Search,desktop,(not set),799,557,3,3120.10
+2026-10-25,Organic Search,tablet,(not set),54,31,1,890.37
+2026-10-25,Direct,mobile,(not set),1086,655,8,7636.48
+2026-10-25,Direct,desktop,(not set),580,428,5,6017.72
+2026-10-25,Direct,tablet,(not set),35,21,2,2152.57
+2026-10-25,Paid Search,mobile,BirouPro_Brand_Search,296,170,1,761.89
+2026-10-25,Paid Search,desktop,BirouPro_Brand_Search,155,107,1,834.06
+2026-10-25,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-25,Paid Search,mobile,Search_Scaune_Generic,747,421,1,928.78
+2026-10-25,Paid Search,desktop,Search_Scaune_Generic,306,209,3,3570.87
+2026-10-25,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Scaune,559,256,0,0.00
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Scaune,197,104,2,1794.02
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Retargeting_Scaune,397,185,1,1129.44
+2026-10-25,Paid Social,desktop,Meta_Retargeting_Scaune,138,79,0,0.00
+2026-10-25,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-25,Email,mobile,(not set),381,275,0,0.00
+2026-10-25,Email,desktop,(not set),258,217,2,3282.20
+2026-10-25,Email,tablet,(not set),13,10,0,0.00
+2026-10-25,Referral,mobile,(not set),260,140,1,1058.48
+2026-10-25,Referral,desktop,(not set),164,113,1,1093.69
+2026-10-25,Referral,tablet,(not set),9,6,0,0.00
+2026-10-25,Organic Social,mobile,(not set),260,121,1,982.57
+2026-10-25,Organic Social,desktop,(not set),104,64,0,0.00
+2026-10-25,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-25,AI Assistant,mobile,(not set),35,26,0,0.00
+2026-10-25,AI Assistant,desktop,(not set),32,27,0,0.00
+2026-10-25,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1531,924,9,9620.27
+2026-10-26,Organic Search,desktop,(not set),768,532,8,10613.78
+2026-10-26,Organic Search,tablet,(not set),43,26,0,0.00
+2026-10-26,Direct,mobile,(not set),818,496,4,3946.65
+2026-10-26,Direct,desktop,(not set),571,410,5,6315.90
+2026-10-26,Direct,tablet,(not set),31,19,0,0.00
+2026-10-26,Paid Search,mobile,BirouPro_Brand_Search,289,160,2,2084.70
+2026-10-26,Paid Search,desktop,BirouPro_Brand_Search,139,92,3,4114.60
+2026-10-26,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-26,Paid Search,mobile,Search_Scaune_Generic,597,339,7,8297.94
+2026-10-26,Paid Search,desktop,Search_Scaune_Generic,290,194,0,0.00
+2026-10-26,Paid Search,tablet,Search_Scaune_Generic,13,8,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Scaune,496,241,3,3246.88
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Scaune,187,104,1,637.78
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-26,Paid Social,mobile,Meta_Retargeting_Scaune,311,152,3,2869.63
+2026-10-26,Paid Social,desktop,Meta_Retargeting_Scaune,118,67,0,0.00
+2026-10-26,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-10-26,Email,mobile,(not set),355,245,1,911.48
+2026-10-26,Email,desktop,(not set),236,191,5,6556.61
+2026-10-26,Email,tablet,(not set),13,9,0,0.00
+2026-10-26,Referral,mobile,(not set),192,113,3,2475.98
+2026-10-26,Referral,desktop,(not set),135,91,1,986.77
+2026-10-26,Referral,tablet,(not set),7,4,0,0.00
+2026-10-26,Organic Social,mobile,(not set),256,126,0,0.00
+2026-10-26,Organic Social,desktop,(not set),86,50,2,2217.52
+2026-10-26,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-26,AI Assistant,mobile,(not set),36,26,1,1045.18
+2026-10-26,AI Assistant,desktop,(not set),28,24,4,5558.91
+2026-10-26,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1773,1012,8,9221.20
+2026-10-27,Organic Search,desktop,(not set),764,538,8,9790.37
+2026-10-27,Organic Search,tablet,(not set),47,30,1,713.06
+2026-10-27,Direct,mobile,(not set),906,538,8,9167.94
+2026-10-27,Direct,desktop,(not set),491,359,14,20120.73
+2026-10-27,Direct,tablet,(not set),30,19,0,0.00
+2026-10-27,Paid Search,mobile,BirouPro_Brand_Search,286,169,2,2376.51
+2026-10-27,Paid Search,desktop,BirouPro_Brand_Search,150,100,5,6067.50
+2026-10-27,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-27,Paid Search,mobile,Search_Scaune_Generic,514,293,3,3483.53
+2026-10-27,Paid Search,desktop,Search_Scaune_Generic,332,227,5,5702.79
+2026-10-27,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Scaune,533,239,1,682.71
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Scaune,185,109,0,0.00
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Retargeting_Scaune,328,141,0,0.00
+2026-10-27,Paid Social,desktop,Meta_Retargeting_Scaune,119,69,2,2011.01
+2026-10-27,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-27,Email,mobile,(not set),360,252,4,4237.13
+2026-10-27,Email,desktop,(not set),261,217,5,8133.55
+2026-10-27,Email,tablet,(not set),12,9,0,0.00
+2026-10-27,Referral,mobile,(not set),196,113,2,2422.70
+2026-10-27,Referral,desktop,(not set),146,99,1,1015.44
+2026-10-27,Referral,tablet,(not set),7,4,0,0.00
+2026-10-27,Organic Social,mobile,(not set),280,141,1,984.09
+2026-10-27,Organic Social,desktop,(not set),91,52,0,0.00
+2026-10-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-27,AI Assistant,mobile,(not set),40,30,0,0.00
+2026-10-27,AI Assistant,desktop,(not set),30,26,1,1641.86
+2026-10-27,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1445,844,12,10794.41
+2026-10-28,Organic Search,desktop,(not set),744,498,13,17923.06
+2026-10-28,Organic Search,tablet,(not set),55,33,0,0.00
+2026-10-28,Direct,mobile,(not set),914,577,10,11239.27
+2026-10-28,Direct,desktop,(not set),520,384,6,7508.41
+2026-10-28,Direct,tablet,(not set),30,19,0,0.00
+2026-10-28,Paid Search,mobile,BirouPro_Brand_Search,319,176,3,3575.37
+2026-10-28,Paid Search,desktop,BirouPro_Brand_Search,136,90,1,1302.85
+2026-10-28,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-10-28,Paid Search,mobile,Search_Scaune_Generic,640,371,7,9869.99
+2026-10-28,Paid Search,desktop,Search_Scaune_Generic,274,179,2,2799.90
+2026-10-28,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Scaune,498,230,2,1648.34
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Scaune,162,88,1,1142.60
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Retargeting_Scaune,333,160,0,0.00
+2026-10-28,Paid Social,desktop,Meta_Retargeting_Scaune,115,64,1,867.95
+2026-10-28,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-28,Email,mobile,(not set),390,257,3,3441.93
+2026-10-28,Email,desktop,(not set),238,199,5,6938.94
+2026-10-28,Email,tablet,(not set),12,9,0,0.00
+2026-10-28,Referral,mobile,(not set),203,111,4,4584.32
+2026-10-28,Referral,desktop,(not set),134,89,0,0.00
+2026-10-28,Referral,tablet,(not set),8,5,0,0.00
+2026-10-28,Organic Social,mobile,(not set),262,131,2,2043.58
+2026-10-28,Organic Social,desktop,(not set),81,49,0,0.00
+2026-10-28,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-28,AI Assistant,mobile,(not set),38,27,0,0.00
+2026-10-28,AI Assistant,desktop,(not set),30,27,0,0.00
+2026-10-28,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1562,892,13,15656.35
+2026-10-29,Organic Search,desktop,(not set),680,468,12,16938.34
+2026-10-29,Organic Search,tablet,(not set),48,27,0,0.00
+2026-10-29,Direct,mobile,(not set),879,548,1,1086.83
+2026-10-29,Direct,desktop,(not set),540,395,7,11129.52
+2026-10-29,Direct,tablet,(not set),32,20,0,0.00
+2026-10-29,Paid Search,mobile,BirouPro_Brand_Search,316,173,2,2020.11
+2026-10-29,Paid Search,desktop,BirouPro_Brand_Search,142,95,7,7821.53
+2026-10-29,Paid Search,tablet,BirouPro_Brand_Search,11,6,1,1130.22
+2026-10-29,Paid Search,mobile,Search_Scaune_Generic,582,328,4,4403.94
+2026-10-29,Paid Search,desktop,Search_Scaune_Generic,275,189,3,4392.26
+2026-10-29,Paid Search,tablet,Search_Scaune_Generic,15,8,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Scaune,488,219,0,0.00
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Scaune,179,96,0,0.00
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Retargeting_Scaune,335,152,1,1088.31
+2026-10-29,Paid Social,desktop,Meta_Retargeting_Scaune,111,62,1,962.65
+2026-10-29,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-29,Email,mobile,(not set),340,233,3,2565.99
+2026-10-29,Email,desktop,(not set),238,195,3,3540.01
+2026-10-29,Email,tablet,(not set),12,9,0,0.00
+2026-10-29,Referral,mobile,(not set),196,113,1,1126.92
+2026-10-29,Referral,desktop,(not set),133,91,1,1558.74
+2026-10-29,Referral,tablet,(not set),7,4,0,0.00
+2026-10-29,Organic Social,mobile,(not set),227,108,0,0.00
+2026-10-29,Organic Social,desktop,(not set),68,38,1,1290.69
+2026-10-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-29,AI Assistant,mobile,(not set),37,27,0,0.00
+2026-10-29,AI Assistant,desktop,(not set),31,28,1,1950.60
+2026-10-29,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1492,819,10,11859.23
+2026-10-30,Organic Search,desktop,(not set),799,562,6,8066.85
+2026-10-30,Organic Search,tablet,(not set),48,29,0,0.00
+2026-10-30,Direct,mobile,(not set),836,511,3,3094.72
+2026-10-30,Direct,desktop,(not set),529,397,8,12421.05
+2026-10-30,Direct,tablet,(not set),29,18,0,0.00
+2026-10-30,Paid Search,mobile,BirouPro_Brand_Search,273,159,2,1856.22
+2026-10-30,Paid Search,desktop,BirouPro_Brand_Search,147,98,6,6537.26
+2026-10-30,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-10-30,Paid Search,mobile,Search_Scaune_Generic,532,308,1,1291.84
+2026-10-30,Paid Search,desktop,Search_Scaune_Generic,241,160,0,0.00
+2026-10-30,Paid Search,tablet,Search_Scaune_Generic,16,10,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Scaune,456,209,0,0.00
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Scaune,160,86,0,0.00
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Retargeting_Scaune,308,143,2,1898.87
+2026-10-30,Paid Social,desktop,Meta_Retargeting_Scaune,113,62,0,0.00
+2026-10-30,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-10-30,Email,mobile,(not set),368,249,2,1745.30
+2026-10-30,Email,desktop,(not set),239,199,4,5956.98
+2026-10-30,Email,tablet,(not set),13,10,1,1602.88
+2026-10-30,Referral,mobile,(not set),221,119,2,2477.58
+2026-10-30,Referral,desktop,(not set),124,82,1,1113.57
+2026-10-30,Referral,tablet,(not set),6,4,0,0.00
+2026-10-30,Organic Social,mobile,(not set),230,111,0,0.00
+2026-10-30,Organic Social,desktop,(not set),90,53,0,0.00
+2026-10-30,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-30,AI Assistant,mobile,(not set),32,23,1,805.73
+2026-10-30,AI Assistant,desktop,(not set),32,28,1,1062.99
+2026-10-30,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1608,968,14,14920.75
+2026-10-31,Organic Search,desktop,(not set),755,526,8,9311.61
+2026-10-31,Organic Search,tablet,(not set),40,24,0,0.00
+2026-10-31,Direct,mobile,(not set),865,512,2,2154.18
+2026-10-31,Direct,desktop,(not set),417,304,5,7551.49
+2026-10-31,Direct,tablet,(not set),30,19,0,0.00
+2026-10-31,Paid Search,mobile,BirouPro_Brand_Search,256,144,2,1816.89
+2026-10-31,Paid Search,desktop,BirouPro_Brand_Search,157,110,4,4638.01
+2026-10-31,Paid Search,tablet,BirouPro_Brand_Search,9,6,0,0.00
+2026-10-31,Paid Search,mobile,Search_Scaune_Generic,592,343,3,2497.48
+2026-10-31,Paid Search,desktop,Search_Scaune_Generic,258,176,3,3157.22
+2026-10-31,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Scaune,456,206,4,3561.55
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Scaune,171,96,2,2609.63
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Retargeting_Scaune,333,150,0,0.00
+2026-10-31,Paid Social,desktop,Meta_Retargeting_Scaune,102,59,1,702.26
+2026-10-31,Paid Social,tablet,Meta_Retargeting_Scaune,7,3,0,0.00
+2026-10-31,Email,mobile,(not set),308,210,5,5705.62
+2026-10-31,Email,desktop,(not set),244,200,5,7773.19
+2026-10-31,Email,tablet,(not set),10,7,1,1057.88
+2026-10-31,Referral,mobile,(not set),200,113,0,0.00
+2026-10-31,Referral,desktop,(not set),115,79,2,2104.36
+2026-10-31,Referral,tablet,(not set),6,4,0,0.00
+2026-10-31,Organic Social,mobile,(not set),231,112,1,1373.83
+2026-10-31,Organic Social,desktop,(not set),78,45,0,0.00
+2026-10-31,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-31,AI Assistant,mobile,(not set),33,22,1,1568.02
+2026-10-31,AI Assistant,desktop,(not set),26,23,0,0.00
+2026-10-31,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1896,1080,9,11016.28
+2026-11-01,Organic Search,desktop,(not set),821,555,5,5129.59
+2026-11-01,Organic Search,tablet,(not set),56,33,1,1156.25
+2026-11-01,Direct,mobile,(not set),1021,591,7,7621.09
+2026-11-01,Direct,desktop,(not set),535,365,7,8892.92
+2026-11-01,Direct,tablet,(not set),30,19,0,0.00
+2026-11-01,Paid Search,mobile,BirouPro_Brand_Search,357,208,3,3681.94
+2026-11-01,Paid Search,desktop,BirouPro_Brand_Search,185,117,6,7760.66
+2026-11-01,Paid Search,tablet,BirouPro_Brand_Search,11,7,0,0.00
+2026-11-01,Paid Search,mobile,Search_Scaune_Generic,603,323,3,3852.31
+2026-11-01,Paid Search,desktop,Search_Scaune_Generic,297,199,3,3541.55
+2026-11-01,Paid Search,tablet,Search_Scaune_Generic,23,13,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Scaune,640,306,2,2208.45
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Scaune,199,111,0,0.00
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Scaune,15,7,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Retargeting_Scaune,397,190,2,1217.86
+2026-11-01,Paid Social,desktop,Meta_Retargeting_Scaune,149,84,1,1208.17
+2026-11-01,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-01,Email,mobile,(not set),255,173,3,3612.64
+2026-11-01,Email,desktop,(not set),166,136,4,5655.07
+2026-11-01,Email,tablet,(not set),9,6,0,0.00
+2026-11-01,Referral,mobile,(not set),236,134,1,1348.37
+2026-11-01,Referral,desktop,(not set),150,103,4,5106.21
+2026-11-01,Referral,tablet,(not set),8,5,0,0.00
+2026-11-01,Organic Social,mobile,(not set),275,138,0,0.00
+2026-11-01,Organic Social,desktop,(not set),98,56,0,0.00
+2026-11-01,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-01,AI Assistant,mobile,(not set),44,32,0,0.00
+2026-11-01,AI Assistant,desktop,(not set),33,29,1,1341.57
+2026-11-01,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1440,897,13,12019.95
+2026-11-02,Organic Search,desktop,(not set),800,538,6,7717.09
+2026-11-02,Organic Search,tablet,(not set),47,29,0,0.00
+2026-11-02,Direct,mobile,(not set),1071,662,3,4385.75
+2026-11-02,Direct,desktop,(not set),538,382,15,20894.13
+2026-11-02,Direct,tablet,(not set),29,19,1,1394.23
+2026-11-02,Paid Search,mobile,BirouPro_Brand_Search,339,187,3,3479.63
+2026-11-02,Paid Search,desktop,BirouPro_Brand_Search,135,87,2,2370.50
+2026-11-02,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-02,Paid Search,mobile,Search_Scaune_Generic,574,335,1,1338.93
+2026-11-02,Paid Search,desktop,Search_Scaune_Generic,289,194,3,4566.51
+2026-11-02,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Scaune,539,246,0,0.00
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Scaune,195,108,2,2769.85
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Retargeting_Scaune,321,147,0,0.00
+2026-11-02,Paid Social,desktop,Meta_Retargeting_Scaune,126,64,1,854.51
+2026-11-02,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-02,Email,mobile,(not set),239,165,1,1541.85
+2026-11-02,Email,desktop,(not set),174,144,2,2075.20
+2026-11-02,Email,tablet,(not set),8,5,1,644.79
+2026-11-02,Referral,mobile,(not set),207,114,2,2444.29
+2026-11-02,Referral,desktop,(not set),130,90,3,4454.56
+2026-11-02,Referral,tablet,(not set),7,4,0,0.00
+2026-11-02,Organic Social,mobile,(not set),273,130,0,0.00
+2026-11-02,Organic Social,desktop,(not set),85,50,0,0.00
+2026-11-02,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-02,AI Assistant,mobile,(not set),42,30,0,0.00
+2026-11-02,AI Assistant,desktop,(not set),31,28,0,0.00
+2026-11-02,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1484,856,12,12378.78
+2026-11-03,Organic Search,desktop,(not set),723,504,4,4973.44
+2026-11-03,Organic Search,tablet,(not set),45,27,1,918.62
+2026-11-03,Direct,mobile,(not set),946,586,9,9724.57
+2026-11-03,Direct,desktop,(not set),489,366,15,17513.94
+2026-11-03,Direct,tablet,(not set),33,21,0,0.00
+2026-11-03,Paid Search,mobile,BirouPro_Brand_Search,293,159,1,894.12
+2026-11-03,Paid Search,desktop,BirouPro_Brand_Search,148,93,4,5088.80
+2026-11-03,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-03,Paid Search,mobile,Search_Scaune_Generic,576,309,5,4676.95
+2026-11-03,Paid Search,desktop,Search_Scaune_Generic,315,205,1,1295.54
+2026-11-03,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Scaune,494,230,1,455.07
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Scaune,184,102,6,7896.25
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Retargeting_Scaune,334,147,2,1810.74
+2026-11-03,Paid Social,desktop,Meta_Retargeting_Scaune,134,71,0,0.00
+2026-11-03,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-03,Email,mobile,(not set),249,177,1,1311.20
+2026-11-03,Email,desktop,(not set),154,130,1,1235.72
+2026-11-03,Email,tablet,(not set),8,6,0,0.00
+2026-11-03,Referral,mobile,(not set),189,103,1,1623.74
+2026-11-03,Referral,desktop,(not set),128,88,1,1455.02
+2026-11-03,Referral,tablet,(not set),7,4,0,0.00
+2026-11-03,Organic Social,mobile,(not set),266,133,1,882.64
+2026-11-03,Organic Social,desktop,(not set),94,57,0,0.00
+2026-11-03,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-03,AI Assistant,mobile,(not set),43,30,0,0.00
+2026-11-03,AI Assistant,desktop,(not set),33,27,0,0.00
+2026-11-03,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1571,876,11,13984.52
+2026-11-04,Organic Search,desktop,(not set),712,506,9,11094.16
+2026-11-04,Organic Search,tablet,(not set),49,31,1,1760.04
+2026-11-04,Direct,mobile,(not set),904,544,4,3953.30
+2026-11-04,Direct,desktop,(not set),481,331,5,7291.16
+2026-11-04,Direct,tablet,(not set),28,18,2,2730.69
+2026-11-04,Paid Search,mobile,BirouPro_Brand_Search,331,186,6,5805.11
+2026-11-04,Paid Search,desktop,BirouPro_Brand_Search,146,100,3,4258.10
+2026-11-04,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-04,Paid Search,mobile,Search_Scaune_Generic,615,335,3,3321.49
+2026-11-04,Paid Search,desktop,Search_Scaune_Generic,269,179,4,5900.02
+2026-11-04,Paid Search,tablet,Search_Scaune_Generic,16,10,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Scaune,437,198,1,1022.94
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Scaune,172,95,0,0.00
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Retargeting_Scaune,346,161,1,713.03
+2026-11-04,Paid Social,desktop,Meta_Retargeting_Scaune,126,67,6,6656.36
+2026-11-04,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-04,Email,mobile,(not set),238,168,0,0.00
+2026-11-04,Email,desktop,(not set),159,126,3,2962.99
+2026-11-04,Email,tablet,(not set),9,6,0,0.00
+2026-11-04,Referral,mobile,(not set),194,109,0,0.00
+2026-11-04,Referral,desktop,(not set),127,87,4,4988.33
+2026-11-04,Referral,tablet,(not set),8,5,0,0.00
+2026-11-04,Organic Social,mobile,(not set),272,132,0,0.00
+2026-11-04,Organic Social,desktop,(not set),89,52,0,0.00
+2026-11-04,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-04,AI Assistant,mobile,(not set),38,27,1,1092.58
+2026-11-04,AI Assistant,desktop,(not set),28,24,0,0.00
+2026-11-04,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1475,808,6,6261.31
+2026-11-05,Organic Search,desktop,(not set),815,587,10,11852.37
+2026-11-05,Organic Search,tablet,(not set),41,25,0,0.00
+2026-11-05,Direct,mobile,(not set),965,598,7,8596.46
+2026-11-05,Direct,desktop,(not set),510,373,7,8887.65
+2026-11-05,Direct,tablet,(not set),28,18,1,880.82
+2026-11-05,Paid Search,mobile,BirouPro_Brand_Search,347,189,3,3101.61
+2026-11-05,Paid Search,desktop,BirouPro_Brand_Search,151,108,4,4941.48
+2026-11-05,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-05,Paid Search,mobile,Search_Scaune_Generic,540,293,2,2140.00
+2026-11-05,Paid Search,desktop,Search_Scaune_Generic,281,202,5,6054.69
+2026-11-05,Paid Search,tablet,Search_Scaune_Generic,18,10,1,610.33
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Scaune,546,241,1,1082.84
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Scaune,191,103,2,2229.39
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Retargeting_Scaune,343,165,1,1238.91
+2026-11-05,Paid Social,desktop,Meta_Retargeting_Scaune,130,67,3,3103.46
+2026-11-05,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-05,Email,mobile,(not set),230,156,1,821.76
+2026-11-05,Email,desktop,(not set),147,120,8,10133.55
+2026-11-05,Email,tablet,(not set),8,6,0,0.00
+2026-11-05,Referral,mobile,(not set),205,119,1,859.36
+2026-11-05,Referral,desktop,(not set),127,88,2,2112.02
+2026-11-05,Referral,tablet,(not set),6,4,0,0.00
+2026-11-05,Organic Social,mobile,(not set),252,122,0,0.00
+2026-11-05,Organic Social,desktop,(not set),91,54,0,0.00
+2026-11-05,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-05,AI Assistant,mobile,(not set),43,31,0,0.00
+2026-11-05,AI Assistant,desktop,(not set),28,25,1,1327.83
+2026-11-05,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1299,733,10,10415.75
+2026-11-06,Organic Search,desktop,(not set),760,497,5,6756.66
+2026-11-06,Organic Search,tablet,(not set),43,26,0,0.00
+2026-11-06,Direct,mobile,(not set),828,501,6,5671.08
+2026-11-06,Direct,desktop,(not set),502,382,3,3313.84
+2026-11-06,Direct,tablet,(not set),29,18,1,1119.33
+2026-11-06,Paid Search,mobile,BirouPro_Brand_Search,315,181,4,5201.31
+2026-11-06,Paid Search,desktop,BirouPro_Brand_Search,151,101,3,2497.58
+2026-11-06,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-06,Paid Search,mobile,Search_Scaune_Generic,638,350,1,983.61
+2026-11-06,Paid Search,desktop,Search_Scaune_Generic,282,186,6,6859.42
+2026-11-06,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Scaune,472,209,2,2221.39
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Scaune,176,96,4,4085.21
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Scaune,12,5,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Retargeting_Scaune,284,126,1,881.10
+2026-11-06,Paid Social,desktop,Meta_Retargeting_Scaune,119,69,1,1211.43
+2026-11-06,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-06,Email,mobile,(not set),237,162,1,1043.07
+2026-11-06,Email,desktop,(not set),128,104,2,2586.70
+2026-11-06,Email,tablet,(not set),8,6,0,0.00
+2026-11-06,Referral,mobile,(not set),190,111,1,1175.35
+2026-11-06,Referral,desktop,(not set),130,90,3,4204.26
+2026-11-06,Referral,tablet,(not set),6,3,0,0.00
+2026-11-06,Organic Social,mobile,(not set),237,114,2,1857.51
+2026-11-06,Organic Social,desktop,(not set),88,52,0,0.00
+2026-11-06,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-06,AI Assistant,mobile,(not set),36,25,0,0.00
+2026-11-06,AI Assistant,desktop,(not set),33,29,2,2702.55
+2026-11-06,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1327,738,4,5830.68
+2026-11-07,Organic Search,desktop,(not set),673,461,4,5053.84
+2026-11-07,Organic Search,tablet,(not set),42,25,0,0.00
+2026-11-07,Direct,mobile,(not set),927,601,9,8611.14
+2026-11-07,Direct,desktop,(not set),497,334,11,16032.33
+2026-11-07,Direct,tablet,(not set),28,18,0,0.00
+2026-11-07,Paid Search,mobile,BirouPro_Brand_Search,274,154,2,2284.09
+2026-11-07,Paid Search,desktop,BirouPro_Brand_Search,144,96,2,1857.91
+2026-11-07,Paid Search,tablet,BirouPro_Brand_Search,8,5,0,0.00
+2026-11-07,Paid Search,mobile,Search_Scaune_Generic,506,288,1,764.41
+2026-11-07,Paid Search,desktop,Search_Scaune_Generic,267,185,3,3255.58
+2026-11-07,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Scaune,426,184,2,1727.97
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Scaune,157,88,2,1925.32
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Retargeting_Scaune,320,146,2,1747.76
+2026-11-07,Paid Social,desktop,Meta_Retargeting_Scaune,125,67,1,882.79
+2026-11-07,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-07,Email,mobile,(not set),217,151,1,1310.82
+2026-11-07,Email,desktop,(not set),163,137,5,7682.55
+2026-11-07,Email,tablet,(not set),7,5,0,0.00
+2026-11-07,Referral,mobile,(not set),194,110,0,0.00
+2026-11-07,Referral,desktop,(not set),112,80,0,0.00
+2026-11-07,Referral,tablet,(not set),6,4,0,0.00
+2026-11-07,Organic Social,mobile,(not set),228,114,1,1173.58
+2026-11-07,Organic Social,desktop,(not set),82,48,0,0.00
+2026-11-07,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-07,AI Assistant,mobile,(not set),39,28,0,0.00
+2026-11-07,AI Assistant,desktop,(not set),26,22,0,0.00
+2026-11-07,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1736,990,10,9365.58
+2026-11-08,Organic Search,desktop,(not set),914,656,10,11899.34
+2026-11-08,Organic Search,tablet,(not set),50,31,0,0.00
+2026-11-08,Direct,mobile,(not set),1161,632,11,11140.50
+2026-11-08,Direct,desktop,(not set),676,466,5,6956.85
+2026-11-08,Direct,tablet,(not set),33,22,0,0.00
+2026-11-08,Paid Search,mobile,BirouPro_Brand_Search,364,202,7,8048.44
+2026-11-08,Paid Search,desktop,BirouPro_Brand_Search,170,113,5,5642.57
+2026-11-08,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-08,Paid Search,mobile,Search_Scaune_Generic,744,421,4,4196.40
+2026-11-08,Paid Search,desktop,Search_Scaune_Generic,312,208,5,5175.89
+2026-11-08,Paid Search,tablet,Search_Scaune_Generic,23,14,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Scaune,589,279,0,0.00
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Scaune,220,120,0,0.00
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Retargeting_Scaune,354,172,3,3536.60
+2026-11-08,Paid Social,desktop,Meta_Retargeting_Scaune,138,77,2,1919.83
+2026-11-08,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-08,Email,mobile,(not set),270,181,0,0.00
+2026-11-08,Email,desktop,(not set),181,149,3,3040.13
+2026-11-08,Email,tablet,(not set),10,7,0,0.00
+2026-11-08,Referral,mobile,(not set),272,161,1,1517.96
+2026-11-08,Referral,desktop,(not set),149,101,2,2211.59
+2026-11-08,Referral,tablet,(not set),8,5,0,0.00
+2026-11-08,Organic Social,mobile,(not set),280,144,0,0.00
+2026-11-08,Organic Social,desktop,(not set),99,61,0,0.00
+2026-11-08,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-08,AI Assistant,mobile,(not set),51,36,0,0.00
+2026-11-08,AI Assistant,desktop,(not set),42,36,2,2313.15
+2026-11-08,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1400,737,6,5735.77
+2026-11-09,Organic Search,desktop,(not set),749,510,4,5010.34
+2026-11-09,Organic Search,tablet,(not set),42,25,0,0.00
+2026-11-09,Direct,mobile,(not set),952,545,4,4887.40
+2026-11-09,Direct,desktop,(not set),569,395,11,14250.72
+2026-11-09,Direct,tablet,(not set),30,18,1,1903.73
+2026-11-09,Paid Search,mobile,BirouPro_Brand_Search,315,181,4,3657.12
+2026-11-09,Paid Search,desktop,BirouPro_Brand_Search,145,104,5,6731.81
+2026-11-09,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-09,Paid Search,mobile,Search_Scaune_Generic,545,306,6,6215.28
+2026-11-09,Paid Search,desktop,Search_Scaune_Generic,324,219,2,2499.07
+2026-11-09,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Scaune,425,189,3,3516.66
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Scaune,174,91,2,1784.47
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,1,860.64
+2026-11-09,Paid Social,mobile,Meta_Retargeting_Scaune,356,165,2,2692.61
+2026-11-09,Paid Social,desktop,Meta_Retargeting_Scaune,119,66,1,979.82
+2026-11-09,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-09,Email,mobile,(not set),236,163,1,1905.36
+2026-11-09,Email,desktop,(not set),154,128,4,5869.57
+2026-11-09,Email,tablet,(not set),9,6,0,0.00
+2026-11-09,Referral,mobile,(not set),205,120,1,966.56
+2026-11-09,Referral,desktop,(not set),142,99,4,4134.63
+2026-11-09,Referral,tablet,(not set),7,4,0,0.00
+2026-11-09,Organic Social,mobile,(not set),278,128,2,1499.65
+2026-11-09,Organic Social,desktop,(not set),81,45,0,0.00
+2026-11-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-09,AI Assistant,mobile,(not set),39,28,1,607.94
+2026-11-09,AI Assistant,desktop,(not set),28,23,0,0.00
+2026-11-09,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1488,877,15,15121.17
+2026-11-10,Organic Search,desktop,(not set),764,511,10,15439.83
+2026-11-10,Organic Search,tablet,(not set),45,28,0,0.00
+2026-11-10,Direct,mobile,(not set),927,543,6,6180.97
+2026-11-10,Direct,desktop,(not set),551,385,5,5472.54
+2026-11-10,Direct,tablet,(not set),29,19,0,0.00
+2026-11-10,Paid Search,mobile,BirouPro_Brand_Search,327,188,3,4844.98
+2026-11-10,Paid Search,desktop,BirouPro_Brand_Search,156,107,2,2294.07
+2026-11-10,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-10,Paid Search,mobile,Search_Scaune_Generic,555,315,3,3141.80
+2026-11-10,Paid Search,desktop,Search_Scaune_Generic,301,198,7,7840.58
+2026-11-10,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Scaune,478,225,3,3303.69
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Scaune,190,109,1,1343.46
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Retargeting_Scaune,326,153,4,4697.80
+2026-11-10,Paid Social,desktop,Meta_Retargeting_Scaune,143,83,1,665.83
+2026-11-10,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-10,Email,mobile,(not set),235,165,1,1324.50
+2026-11-10,Email,desktop,(not set),167,138,3,3515.54
+2026-11-10,Email,tablet,(not set),8,6,0,0.00
+2026-11-10,Referral,mobile,(not set),205,119,0,0.00
+2026-11-10,Referral,desktop,(not set),125,89,2,2100.97
+2026-11-10,Referral,tablet,(not set),7,4,0,0.00
+2026-11-10,Organic Social,mobile,(not set),319,158,0,0.00
+2026-11-10,Organic Social,desktop,(not set),93,53,0,0.00
+2026-11-10,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-10,AI Assistant,mobile,(not set),38,27,0,0.00
+2026-11-10,AI Assistant,desktop,(not set),32,28,0,0.00
+2026-11-10,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1720,1009,7,8644.12
+2026-11-11,Organic Search,desktop,(not set),696,481,6,5140.26
+2026-11-11,Organic Search,tablet,(not set),42,25,0,0.00
+2026-11-11,Direct,mobile,(not set),993,615,9,10138.46
+2026-11-11,Direct,desktop,(not set),484,346,8,10616.03
+2026-11-11,Direct,tablet,(not set),32,21,0,0.00
+2026-11-11,Paid Search,mobile,BirouPro_Brand_Search,334,188,2,1685.02
+2026-11-11,Paid Search,desktop,BirouPro_Brand_Search,156,108,0,0.00
+2026-11-11,Paid Search,tablet,BirouPro_Brand_Search,9,5,1,1012.50
+2026-11-11,Paid Search,mobile,Search_Scaune_Generic,619,363,3,4665.18
+2026-11-11,Paid Search,desktop,Search_Scaune_Generic,293,197,4,4517.93
+2026-11-11,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Scaune,461,201,2,2293.18
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Scaune,186,103,5,5772.49
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Retargeting_Scaune,347,154,1,1492.88
+2026-11-11,Paid Social,desktop,Meta_Retargeting_Scaune,117,66,1,1698.12
+2026-11-11,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-11,Email,mobile,(not set),249,179,0,0.00
+2026-11-11,Email,desktop,(not set),158,131,4,5753.65
+2026-11-11,Email,tablet,(not set),8,6,0,0.00
+2026-11-11,Referral,mobile,(not set),214,122,1,767.59
+2026-11-11,Referral,desktop,(not set),127,84,0,0.00
+2026-11-11,Referral,tablet,(not set),7,4,0,0.00
+2026-11-11,Organic Social,mobile,(not set),247,122,0,0.00
+2026-11-11,Organic Social,desktop,(not set),95,57,0,0.00
+2026-11-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-11,AI Assistant,mobile,(not set),38,26,0,0.00
+2026-11-11,AI Assistant,desktop,(not set),33,28,0,0.00
+2026-11-11,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1229,750,9,10434.06
+2026-11-12,Organic Search,desktop,(not set),798,569,17,22386.95
+2026-11-12,Organic Search,tablet,(not set),40,23,0,0.00
+2026-11-12,Direct,mobile,(not set),935,563,5,5614.32
+2026-11-12,Direct,desktop,(not set),480,332,6,7778.36
+2026-11-12,Direct,tablet,(not set),33,22,0,0.00
+2026-11-12,Paid Search,mobile,BirouPro_Brand_Search,268,145,2,1564.58
+2026-11-12,Paid Search,desktop,BirouPro_Brand_Search,160,106,5,5887.02
+2026-11-12,Paid Search,tablet,BirouPro_Brand_Search,10,6,1,827.49
+2026-11-12,Paid Search,mobile,Search_Scaune_Generic,529,287,3,3661.00
+2026-11-12,Paid Search,desktop,Search_Scaune_Generic,267,178,2,3238.13
+2026-11-12,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Scaune,467,211,1,1427.41
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Scaune,160,94,1,854.11
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Retargeting_Scaune,351,159,1,936.73
+2026-11-12,Paid Social,desktop,Meta_Retargeting_Scaune,130,68,1,1163.20
+2026-11-12,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-12,Email,mobile,(not set),243,165,1,1371.09
+2026-11-12,Email,desktop,(not set),146,130,1,736.45
+2026-11-12,Email,tablet,(not set),9,7,0,0.00
+2026-11-12,Referral,mobile,(not set),228,129,2,2493.68
+2026-11-12,Referral,desktop,(not set),144,99,1,1501.76
+2026-11-12,Referral,tablet,(not set),7,4,0,0.00
+2026-11-12,Organic Social,mobile,(not set),267,126,1,932.96
+2026-11-12,Organic Social,desktop,(not set),81,47,0,0.00
+2026-11-12,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-12,AI Assistant,mobile,(not set),40,29,0,0.00
+2026-11-12,AI Assistant,desktop,(not set),33,29,0,0.00
+2026-11-12,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1590,908,13,14120.02
+2026-11-13,Organic Search,desktop,(not set),660,474,3,3417.10
+2026-11-13,Organic Search,tablet,(not set),49,30,0,0.00
+2026-11-13,Direct,mobile,(not set),941,544,6,6358.77
+2026-11-13,Direct,desktop,(not set),478,352,12,16432.39
+2026-11-13,Direct,tablet,(not set),33,22,0,0.00
+2026-11-13,Paid Search,mobile,BirouPro_Brand_Search,299,179,1,621.70
+2026-11-13,Paid Search,desktop,BirouPro_Brand_Search,155,101,6,7469.71
+2026-11-13,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-13,Paid Search,mobile,Search_Scaune_Generic,582,345,4,4351.46
+2026-11-13,Paid Search,desktop,Search_Scaune_Generic,300,194,3,3074.70
+2026-11-13,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Scaune,490,224,4,3504.98
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Scaune,183,101,1,1699.68
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Retargeting_Scaune,353,167,5,4861.39
+2026-11-13,Paid Social,desktop,Meta_Retargeting_Scaune,116,61,0,0.00
+2026-11-13,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-13,Email,mobile,(not set),223,156,0,0.00
+2026-11-13,Email,desktop,(not set),176,140,2,1834.80
+2026-11-13,Email,tablet,(not set),9,6,0,0.00
+2026-11-13,Referral,mobile,(not set),209,116,1,1072.31
+2026-11-13,Referral,desktop,(not set),136,94,1,1086.95
+2026-11-13,Referral,tablet,(not set),7,4,0,0.00
+2026-11-13,Organic Social,mobile,(not set),258,127,2,2425.64
+2026-11-13,Organic Social,desktop,(not set),90,52,1,1094.90
+2026-11-13,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-13,AI Assistant,mobile,(not set),40,31,0,0.00
+2026-11-13,AI Assistant,desktop,(not set),28,23,0,0.00
+2026-11-13,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1341,804,8,8152.02
+2026-11-14,Organic Search,desktop,(not set),628,432,7,10869.71
+2026-11-14,Organic Search,tablet,(not set),40,24,0,0.00
+2026-11-14,Direct,mobile,(not set),1100,651,10,12033.19
+2026-11-14,Direct,desktop,(not set),518,395,4,4444.08
+2026-11-14,Direct,tablet,(not set),27,17,0,0.00
+2026-11-14,Paid Search,mobile,BirouPro_Brand_Search,303,171,6,5699.18
+2026-11-14,Paid Search,desktop,BirouPro_Brand_Search,139,97,5,6646.31
+2026-11-14,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-14,Paid Search,mobile,Search_Scaune_Generic,526,305,4,4280.85
+2026-11-14,Paid Search,desktop,Search_Scaune_Generic,268,183,5,7663.05
+2026-11-14,Paid Search,tablet,Search_Scaune_Generic,15,9,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Scaune,451,202,3,4276.15
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Scaune,150,79,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Retargeting_Scaune,313,146,0,0.00
+2026-11-14,Paid Social,desktop,Meta_Retargeting_Scaune,100,55,1,1510.58
+2026-11-14,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-14,Email,mobile,(not set),208,142,2,1981.91
+2026-11-14,Email,desktop,(not set),140,112,1,2023.42
+2026-11-14,Email,tablet,(not set),7,5,0,0.00
+2026-11-14,Referral,mobile,(not set),184,105,0,0.00
+2026-11-14,Referral,desktop,(not set),107,75,1,1141.54
+2026-11-14,Referral,tablet,(not set),6,4,0,0.00
+2026-11-14,Organic Social,mobile,(not set),231,113,0,0.00
+2026-11-14,Organic Social,desktop,(not set),80,46,1,751.41
+2026-11-14,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-14,AI Assistant,mobile,(not set),35,26,0,0.00
+2026-11-14,AI Assistant,desktop,(not set),31,27,1,1544.56
+2026-11-14,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1619,906,7,7879.56
+2026-11-15,Organic Search,desktop,(not set),822,546,6,8240.19
+2026-11-15,Organic Search,tablet,(not set),57,35,0,0.00
+2026-11-15,Direct,mobile,(not set),1120,672,4,3992.11
+2026-11-15,Direct,desktop,(not set),577,393,5,5213.19
+2026-11-15,Direct,tablet,(not set),32,21,0,0.00
+2026-11-15,Paid Search,mobile,BirouPro_Brand_Search,342,185,2,2045.67
+2026-11-15,Paid Search,desktop,BirouPro_Brand_Search,165,101,3,3672.55
+2026-11-15,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-15,Paid Search,mobile,Search_Scaune_Generic,591,319,2,2890.86
+2026-11-15,Paid Search,desktop,Search_Scaune_Generic,338,231,1,516.62
+2026-11-15,Paid Search,tablet,Search_Scaune_Generic,20,12,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Scaune,583,269,0,0.00
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Scaune,198,114,2,3801.96
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Retargeting_Scaune,339,154,2,2008.05
+2026-11-15,Paid Social,desktop,Meta_Retargeting_Scaune,134,73,1,1706.49
+2026-11-15,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-15,Email,mobile,(not set),251,173,0,0.00
+2026-11-15,Email,desktop,(not set),177,145,1,1080.10
+2026-11-15,Email,tablet,(not set),9,7,1,1815.21
+2026-11-15,Referral,mobile,(not set),241,143,0,0.00
+2026-11-15,Referral,desktop,(not set),136,94,1,1912.73
+2026-11-15,Referral,tablet,(not set),9,5,0,0.00
+2026-11-15,Organic Social,mobile,(not set),304,152,0,0.00
+2026-11-15,Organic Social,desktop,(not set),108,66,0,0.00
+2026-11-15,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-15,AI Assistant,mobile,(not set),48,34,0,0.00
+2026-11-15,AI Assistant,desktop,(not set),36,32,0,0.00
+2026-11-15,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1548,880,8,8686.29
+2026-11-16,Organic Search,desktop,(not set),770,519,6,7329.27
+2026-11-16,Organic Search,tablet,(not set),50,31,0,0.00
+2026-11-16,Direct,mobile,(not set),954,578,2,2425.18
+2026-11-16,Direct,desktop,(not set),523,379,4,5264.14
+2026-11-16,Direct,tablet,(not set),27,17,1,731.64
+2026-11-16,Paid Search,mobile,BirouPro_Brand_Search,322,185,1,918.92
+2026-11-16,Paid Search,desktop,BirouPro_Brand_Search,160,106,1,1796.19
+2026-11-16,Paid Search,tablet,BirouPro_Brand_Search,9,5,1,1797.64
+2026-11-16,Paid Search,mobile,Search_Scaune_Generic,536,302,0,0.00
+2026-11-16,Paid Search,desktop,Search_Scaune_Generic,299,200,5,7082.94
+2026-11-16,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Scaune,490,209,1,1675.94
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Scaune,167,92,1,1080.15
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Retargeting_Scaune,324,148,0,0.00
+2026-11-16,Paid Social,desktop,Meta_Retargeting_Scaune,119,65,1,597.95
+2026-11-16,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-16,Email,mobile,(not set),246,166,0,0.00
+2026-11-16,Email,desktop,(not set),189,165,4,4394.48
+2026-11-16,Email,tablet,(not set),9,7,0,0.00
+2026-11-16,Referral,mobile,(not set),198,105,0,0.00
+2026-11-16,Referral,desktop,(not set),133,93,3,3525.87
+2026-11-16,Referral,tablet,(not set),7,4,0,0.00
+2026-11-16,Organic Social,mobile,(not set),272,132,0,0.00
+2026-11-16,Organic Social,desktop,(not set),82,48,1,1364.90
+2026-11-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-16,AI Assistant,mobile,(not set),42,30,0,0.00
+2026-11-16,AI Assistant,desktop,(not set),35,31,0,0.00
+2026-11-16,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1511,904,6,5886.01
+2026-11-17,Organic Search,desktop,(not set),747,495,10,12862.33
+2026-11-17,Organic Search,tablet,(not set),44,28,0,0.00
+2026-11-17,Direct,mobile,(not set),941,608,4,4469.09
+2026-11-17,Direct,desktop,(not set),526,376,6,6600.21
+2026-11-17,Direct,tablet,(not set),29,19,0,0.00
+2026-11-17,Paid Search,mobile,BirouPro_Brand_Search,345,198,2,1450.89
+2026-11-17,Paid Search,desktop,BirouPro_Brand_Search,141,89,3,3724.55
+2026-11-17,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-17,Paid Search,mobile,Search_Scaune_Generic,533,297,0,0.00
+2026-11-17,Paid Search,desktop,Search_Scaune_Generic,264,182,7,8237.04
+2026-11-17,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Scaune,549,256,3,3103.83
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Scaune,193,109,1,1423.45
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Retargeting_Scaune,376,164,1,816.12
+2026-11-17,Paid Social,desktop,Meta_Retargeting_Scaune,118,63,2,2186.90
+2026-11-17,Paid Social,tablet,Meta_Retargeting_Scaune,9,5,0,0.00
+2026-11-17,Email,mobile,(not set),265,172,1,979.38
+2026-11-17,Email,desktop,(not set),162,135,5,6679.41
+2026-11-17,Email,tablet,(not set),9,6,0,0.00
+2026-11-17,Referral,mobile,(not set),191,112,1,2015.56
+2026-11-17,Referral,desktop,(not set),157,102,1,1172.97
+2026-11-17,Referral,tablet,(not set),8,5,0,0.00
+2026-11-17,Organic Social,mobile,(not set),287,142,1,974.21
+2026-11-17,Organic Social,desktop,(not set),91,55,0,0.00
+2026-11-17,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-17,AI Assistant,mobile,(not set),37,26,0,0.00
+2026-11-17,AI Assistant,desktop,(not set),31,27,0,0.00
+2026-11-17,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1495,830,3,3157.88
+2026-11-18,Organic Search,desktop,(not set),713,484,10,12209.02
+2026-11-18,Organic Search,tablet,(not set),43,26,1,693.06
+2026-11-18,Direct,mobile,(not set),907,551,5,6577.28
+2026-11-18,Direct,desktop,(not set),488,344,6,7806.21
+2026-11-18,Direct,tablet,(not set),30,19,0,0.00
+2026-11-18,Paid Search,mobile,BirouPro_Brand_Search,295,168,2,2051.83
+2026-11-18,Paid Search,desktop,BirouPro_Brand_Search,163,109,2,2513.47
+2026-11-18,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-18,Paid Search,mobile,Search_Scaune_Generic,523,288,2,1983.30
+2026-11-18,Paid Search,desktop,Search_Scaune_Generic,273,190,5,7565.03
+2026-11-18,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Scaune,481,222,0,0.00
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Scaune,194,103,0,0.00
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Retargeting_Scaune,415,199,1,634.11
+2026-11-18,Paid Social,desktop,Meta_Retargeting_Scaune,128,70,1,1597.35
+2026-11-18,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-18,Email,mobile,(not set),245,168,2,2917.53
+2026-11-18,Email,desktop,(not set),148,125,0,0.00
+2026-11-18,Email,tablet,(not set),8,6,2,2588.96
+2026-11-18,Referral,mobile,(not set),193,110,0,0.00
+2026-11-18,Referral,desktop,(not set),118,76,1,1430.60
+2026-11-18,Referral,tablet,(not set),7,4,1,1089.98
+2026-11-18,Organic Social,mobile,(not set),306,145,0,0.00
+2026-11-18,Organic Social,desktop,(not set),86,48,1,1355.35
+2026-11-18,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-18,AI Assistant,mobile,(not set),36,25,0,0.00
+2026-11-18,AI Assistant,desktop,(not set),29,25,0,0.00
+2026-11-18,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1341,770,5,4415.02
+2026-11-19,Organic Search,desktop,(not set),722,515,17,18796.62
+2026-11-19,Organic Search,tablet,(not set),46,28,0,0.00
+2026-11-19,Direct,mobile,(not set),891,521,3,2490.91
+2026-11-19,Direct,desktop,(not set),478,342,3,3114.29
+2026-11-19,Direct,tablet,(not set),31,19,0,0.00
+2026-11-19,Paid Search,mobile,BirouPro_Brand_Search,338,178,0,0.00
+2026-11-19,Paid Search,desktop,BirouPro_Brand_Search,145,100,2,1933.20
+2026-11-19,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-19,Paid Search,mobile,Search_Scaune_Generic,531,287,0,0.00
+2026-11-19,Paid Search,desktop,Search_Scaune_Generic,279,193,2,2700.79
+2026-11-19,Paid Search,tablet,Search_Scaune_Generic,15,9,1,870.05
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Scaune,510,246,0,0.00
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Scaune,162,89,2,2271.39
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Retargeting_Scaune,308,139,0,0.00
+2026-11-19,Paid Social,desktop,Meta_Retargeting_Scaune,95,52,4,4159.24
+2026-11-19,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-19,Email,mobile,(not set),227,162,3,3213.26
+2026-11-19,Email,desktop,(not set),172,139,5,7399.70
+2026-11-19,Email,tablet,(not set),9,6,0,0.00
+2026-11-19,Referral,mobile,(not set),203,114,0,0.00
+2026-11-19,Referral,desktop,(not set),122,84,3,3668.05
+2026-11-19,Referral,tablet,(not set),7,4,0,0.00
+2026-11-19,Organic Social,mobile,(not set),260,126,0,0.00
+2026-11-19,Organic Social,desktop,(not set),84,52,1,1906.09
+2026-11-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-19,AI Assistant,mobile,(not set),39,28,0,0.00
+2026-11-19,AI Assistant,desktop,(not set),29,25,1,1607.44
+2026-11-19,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1563,904,5,5186.18
+2026-11-20,Organic Search,desktop,(not set),739,471,8,9014.71
+2026-11-20,Organic Search,tablet,(not set),45,26,0,0.00
+2026-11-20,Direct,mobile,(not set),994,633,5,5477.34
+2026-11-20,Direct,desktop,(not set),513,374,7,10731.81
+2026-11-20,Direct,tablet,(not set),27,18,0,0.00
+2026-11-20,Paid Search,mobile,BirouPro_Brand_Search,298,168,6,6427.28
+2026-11-20,Paid Search,desktop,BirouPro_Brand_Search,132,89,1,1057.07
+2026-11-20,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-20,Paid Search,mobile,Search_Scaune_Generic,505,280,3,4185.98
+2026-11-20,Paid Search,desktop,Search_Scaune_Generic,258,174,4,4416.41
+2026-11-20,Paid Search,tablet,Search_Scaune_Generic,18,10,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Scaune,444,207,0,0.00
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Scaune,178,101,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Scaune,14,6,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Retargeting_Scaune,350,168,1,1058.10
+2026-11-20,Paid Social,desktop,Meta_Retargeting_Scaune,115,65,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-20,Email,mobile,(not set),198,133,3,2984.22
+2026-11-20,Email,desktop,(not set),177,140,5,5766.48
+2026-11-20,Email,tablet,(not set),8,6,0,0.00
+2026-11-20,Referral,mobile,(not set),183,103,0,0.00
+2026-11-20,Referral,desktop,(not set),115,79,2,3410.56
+2026-11-20,Referral,tablet,(not set),7,4,0,0.00
+2026-11-20,Organic Social,mobile,(not set),250,125,0,0.00
+2026-11-20,Organic Social,desktop,(not set),81,48,2,2866.46
+2026-11-20,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-20,AI Assistant,mobile,(not set),41,28,0,0.00
+2026-11-20,AI Assistant,desktop,(not set),29,25,0,0.00
+2026-11-20,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1466,833,0,0.00
+2026-11-21,Organic Search,desktop,(not set),703,518,0,0.00
+2026-11-21,Organic Search,tablet,(not set),43,26,0,0.00
+2026-11-21,Direct,mobile,(not set),815,501,0,0.00
+2026-11-21,Direct,desktop,(not set),474,340,0,0.00
+2026-11-21,Direct,tablet,(not set),29,17,0,0.00
+2026-11-21,Paid Search,mobile,BirouPro_Brand_Search,308,181,0,0.00
+2026-11-21,Paid Search,desktop,BirouPro_Brand_Search,141,96,0,0.00
+2026-11-21,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-21,Paid Search,mobile,Search_Scaune_Generic,509,296,0,0.00
+2026-11-21,Paid Search,desktop,Search_Scaune_Generic,276,185,0,0.00
+2026-11-21,Paid Search,tablet,Search_Scaune_Generic,14,8,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Scaune,506,233,0,0.00
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Scaune,161,87,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Scaune,11,5,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Retargeting_Scaune,309,143,0,0.00
+2026-11-21,Paid Social,desktop,Meta_Retargeting_Scaune,113,61,0,0.00
+2026-11-21,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-21,Email,mobile,(not set),187,133,0,0.00
+2026-11-21,Email,desktop,(not set),150,127,0,0.00
+2026-11-21,Email,tablet,(not set),8,6,0,0.00
+2026-11-21,Referral,mobile,(not set),201,116,0,0.00
+2026-11-21,Referral,desktop,(not set),117,83,0,0.00
+2026-11-21,Referral,tablet,(not set),6,3,0,0.00
+2026-11-21,Organic Social,mobile,(not set),232,117,0,0.00
+2026-11-21,Organic Social,desktop,(not set),78,44,0,0.00
+2026-11-21,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-21,AI Assistant,mobile,(not set),32,22,0,0.00
+2026-11-21,AI Assistant,desktop,(not set),29,26,0,0.00
+2026-11-21,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1687,925,4,4824.34
+2026-11-22,Organic Search,desktop,(not set),842,597,5,6005.05
+2026-11-22,Organic Search,tablet,(not set),48,29,0,0.00
+2026-11-22,Direct,mobile,(not set),1138,656,9,10165.26
+2026-11-22,Direct,desktop,(not set),638,475,7,8483.69
+2026-11-22,Direct,tablet,(not set),36,22,0,0.00
+2026-11-22,Paid Search,mobile,BirouPro_Brand_Search,365,203,2,2190.16
+2026-11-22,Paid Search,desktop,BirouPro_Brand_Search,175,122,1,1443.66
+2026-11-22,Paid Search,tablet,BirouPro_Brand_Search,11,7,1,1356.66
+2026-11-22,Paid Search,mobile,Search_Scaune_Generic,714,410,2,1756.71
+2026-11-22,Paid Search,desktop,Search_Scaune_Generic,306,206,4,4259.75
+2026-11-22,Paid Search,tablet,Search_Scaune_Generic,20,12,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Scaune,618,287,3,2788.31
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Scaune,218,117,1,1244.27
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Retargeting_Scaune,364,169,2,1429.69
+2026-11-22,Paid Social,desktop,Meta_Retargeting_Scaune,125,68,1,1138.49
+2026-11-22,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-22,Email,mobile,(not set),260,177,1,1210.56
+2026-11-22,Email,desktop,(not set),193,157,4,4441.92
+2026-11-22,Email,tablet,(not set),11,8,0,0.00
+2026-11-22,Referral,mobile,(not set),275,151,1,776.06
+2026-11-22,Referral,desktop,(not set),141,97,3,3852.52
+2026-11-22,Referral,tablet,(not set),8,5,1,1064.80
+2026-11-22,Organic Social,mobile,(not set),286,140,1,833.60
+2026-11-22,Organic Social,desktop,(not set),101,59,1,1077.73
+2026-11-22,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-22,AI Assistant,mobile,(not set),41,30,1,1175.87
+2026-11-22,AI Assistant,desktop,(not set),35,30,3,3170.96
+2026-11-22,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1440,857,9,7440.20
+2026-11-23,Organic Search,desktop,(not set),712,493,13,17213.84
+2026-11-23,Organic Search,tablet,(not set),51,31,0,0.00
+2026-11-23,Direct,mobile,(not set),968,594,4,4672.23
+2026-11-23,Direct,desktop,(not set),593,449,15,20513.50
+2026-11-23,Direct,tablet,(not set),31,20,0,0.00
+2026-11-23,Paid Search,mobile,BirouPro_Brand_Search,332,185,4,3460.32
+2026-11-23,Paid Search,desktop,BirouPro_Brand_Search,150,96,4,4319.25
+2026-11-23,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-23,Paid Search,mobile,Search_Scaune_Generic,526,285,2,1979.55
+2026-11-23,Paid Search,desktop,Search_Scaune_Generic,254,166,3,3454.30
+2026-11-23,Paid Search,tablet,Search_Scaune_Generic,19,11,1,1807.01
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Scaune,504,229,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Scaune,183,103,0,0.00
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Retargeting_Scaune,299,136,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Retargeting_Scaune,123,69,1,1026.87
+2026-11-23,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-23,Email,mobile,(not set),238,162,0,0.00
+2026-11-23,Email,desktop,(not set),168,131,1,1481.10
+2026-11-23,Email,tablet,(not set),9,7,0,0.00
+2026-11-23,Referral,mobile,(not set),205,112,2,1977.18
+2026-11-23,Referral,desktop,(not set),125,87,2,2884.08
+2026-11-23,Referral,tablet,(not set),8,5,0,0.00
+2026-11-23,Organic Social,mobile,(not set),289,145,1,1155.74
+2026-11-23,Organic Social,desktop,(not set),82,48,0,0.00
+2026-11-23,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-23,AI Assistant,mobile,(not set),41,31,0,0.00
+2026-11-23,AI Assistant,desktop,(not set),29,25,0,0.00
+2026-11-23,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1571,916,7,9581.39
+2026-11-24,Organic Search,desktop,(not set),745,497,5,6739.14
+2026-11-24,Organic Search,tablet,(not set),42,26,0,0.00
+2026-11-24,Direct,mobile,(not set),933,546,5,5896.33
+2026-11-24,Direct,desktop,(not set),506,340,7,9582.99
+2026-11-24,Direct,tablet,(not set),33,21,1,775.41
+2026-11-24,Paid Search,mobile,BirouPro_Brand_Search,324,185,4,3655.01
+2026-11-24,Paid Search,desktop,BirouPro_Brand_Search,145,94,3,2299.16
+2026-11-24,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-24,Paid Search,mobile,Search_Scaune_Generic,532,310,2,2845.17
+2026-11-24,Paid Search,desktop,Search_Scaune_Generic,271,182,3,3339.44
+2026-11-24,Paid Search,tablet,Search_Scaune_Generic,18,11,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Scaune,517,235,1,591.72
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Scaune,185,104,0,0.00
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Retargeting_Scaune,340,150,0,0.00
+2026-11-24,Paid Social,desktop,Meta_Retargeting_Scaune,115,61,3,3853.11
+2026-11-24,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-24,Email,mobile,(not set),258,167,0,0.00
+2026-11-24,Email,desktop,(not set),163,135,0,0.00
+2026-11-24,Email,tablet,(not set),9,7,0,0.00
+2026-11-24,Referral,mobile,(not set),211,122,0,0.00
+2026-11-24,Referral,desktop,(not set),126,86,3,3641.17
+2026-11-24,Referral,tablet,(not set),8,5,0,0.00
+2026-11-24,Organic Social,mobile,(not set),238,114,1,1355.93
+2026-11-24,Organic Social,desktop,(not set),82,47,1,1141.26
+2026-11-24,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-24,AI Assistant,mobile,(not set),36,27,0,0.00
+2026-11-24,AI Assistant,desktop,(not set),32,28,1,819.60
+2026-11-24,AI Assistant,tablet,(not set),1,1,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1476,859,2,2315.60
+2026-11-25,Organic Search,desktop,(not set),722,465,9,10795.73
+2026-11-25,Organic Search,tablet,(not set),47,28,0,0.00
+2026-11-25,Direct,mobile,(not set),995,577,3,2608.35
+2026-11-25,Direct,desktop,(not set),482,352,11,13713.40
+2026-11-25,Direct,tablet,(not set),35,22,0,0.00
+2026-11-25,Paid Search,mobile,BirouPro_Brand_Search,314,166,4,3268.15
+2026-11-25,Paid Search,desktop,BirouPro_Brand_Search,156,110,8,9370.54
+2026-11-25,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-25,Paid Search,mobile,Search_Scaune_Generic,580,325,2,1539.98
+2026-11-25,Paid Search,desktop,Search_Scaune_Generic,261,173,5,4855.42
+2026-11-25,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Scaune,451,205,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Scaune,189,108,2,1447.91
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Retargeting_Scaune,357,171,0,0.00
+2026-11-25,Paid Social,desktop,Meta_Retargeting_Scaune,120,63,1,1207.69
+2026-11-25,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-25,Email,mobile,(not set),244,167,2,2546.28
+2026-11-25,Email,desktop,(not set),149,116,3,3539.51
+2026-11-25,Email,tablet,(not set),9,7,0,0.00
+2026-11-25,Referral,mobile,(not set),221,132,0,0.00
+2026-11-25,Referral,desktop,(not set),126,86,3,3918.11
+2026-11-25,Referral,tablet,(not set),6,4,0,0.00
+2026-11-25,Organic Social,mobile,(not set),271,132,0,0.00
+2026-11-25,Organic Social,desktop,(not set),89,52,2,2336.72
+2026-11-25,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,AI Assistant,mobile,(not set),37,25,0,0.00
+2026-11-25,AI Assistant,desktop,(not set),32,27,2,2020.74
+2026-11-25,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1644,941,5,5558.02
+2026-11-26,Organic Search,desktop,(not set),686,455,11,14496.07
+2026-11-26,Organic Search,tablet,(not set),48,29,0,0.00
+2026-11-26,Direct,mobile,(not set),905,545,6,6431.20
+2026-11-26,Direct,desktop,(not set),521,388,6,7439.42
+2026-11-26,Direct,tablet,(not set),29,18,0,0.00
+2026-11-26,Paid Search,mobile,BirouPro_Brand_Search,271,152,1,1063.90
+2026-11-26,Paid Search,desktop,BirouPro_Brand_Search,154,99,3,2736.23
+2026-11-26,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-26,Paid Search,mobile,Search_Scaune_Generic,498,284,5,4865.29
+2026-11-26,Paid Search,desktop,Search_Scaune_Generic,284,185,4,5009.99
+2026-11-26,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Scaune,514,227,1,956.14
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Scaune,181,101,1,1184.75
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Scaune,14,7,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Retargeting_Scaune,299,134,3,3696.32
+2026-11-26,Paid Social,desktop,Meta_Retargeting_Scaune,110,58,3,3184.80
+2026-11-26,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-26,Email,mobile,(not set),217,149,1,656.24
+2026-11-26,Email,desktop,(not set),149,118,6,7748.00
+2026-11-26,Email,tablet,(not set),8,6,0,0.00
+2026-11-26,Referral,mobile,(not set),201,112,2,2532.05
+2026-11-26,Referral,desktop,(not set),120,88,3,3213.49
+2026-11-26,Referral,tablet,(not set),6,4,0,0.00
+2026-11-26,Organic Social,mobile,(not set),282,141,1,807.48
+2026-11-26,Organic Social,desktop,(not set),85,50,2,2627.61
+2026-11-26,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-26,AI Assistant,mobile,(not set),37,27,0,0.00
+2026-11-26,AI Assistant,desktop,(not set),30,26,1,758.15
+2026-11-26,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-27,Organic Search,mobile,(not set),1345,771,6,6177.59
+2026-11-27,Organic Search,desktop,(not set),768,515,10,14126.28
+2026-11-27,Organic Search,tablet,(not set),41,24,0,0.00
+2026-11-27,Direct,mobile,(not set),869,543,2,1585.53
+2026-11-27,Direct,desktop,(not set),496,364,5,5756.16
+2026-11-27,Direct,tablet,(not set),26,17,0,0.00
+2026-11-27,Paid Search,mobile,BirouPro_Brand_Search,299,175,2,1975.81
+2026-11-27,Paid Search,desktop,BirouPro_Brand_Search,144,96,2,2215.36
+2026-11-27,Paid Search,tablet,BirouPro_Brand_Search,10,6,0,0.00
+2026-11-27,Paid Search,mobile,Search_Scaune_Generic,543,308,1,1326.14
+2026-11-27,Paid Search,desktop,Search_Scaune_Generic,251,173,1,1922.47
+2026-11-27,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Scaune,502,222,3,2462.63
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Scaune,169,100,0,0.00
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Retargeting_Scaune,296,132,1,708.77
+2026-11-27,Paid Social,desktop,Meta_Retargeting_Scaune,116,62,1,712.24
+2026-11-27,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-27,Email,mobile,(not set),218,147,0,0.00
+2026-11-27,Email,desktop,(not set),167,147,2,2211.58
+2026-11-27,Email,tablet,(not set),8,6,0,0.00
+2026-11-27,Referral,mobile,(not set),169,99,0,0.00
+2026-11-27,Referral,desktop,(not set),124,86,2,2198.06
+2026-11-27,Referral,tablet,(not set),7,4,0,0.00
+2026-11-27,Organic Social,mobile,(not set),273,131,0,0.00
+2026-11-27,Organic Social,desktop,(not set),75,43,0,0.00
+2026-11-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-27,AI Assistant,mobile,(not set),41,32,0,0.00
+2026-11-27,AI Assistant,desktop,(not set),29,25,0,0.00
+2026-11-27,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-28,Organic Search,mobile,(not set),1466,824,6,6681.18
+2026-11-28,Organic Search,desktop,(not set),674,467,5,5222.07
+2026-11-28,Organic Search,tablet,(not set),40,24,0,0.00
+2026-11-28,Direct,mobile,(not set),908,539,6,6956.80
+2026-11-28,Direct,desktop,(not set),519,376,8,11618.59
+2026-11-28,Direct,tablet,(not set),30,18,0,0.00
+2026-11-28,Paid Search,mobile,BirouPro_Brand_Search,285,168,4,5113.16
+2026-11-28,Paid Search,desktop,BirouPro_Brand_Search,130,89,0,0.00
+2026-11-28,Paid Search,tablet,BirouPro_Brand_Search,9,5,1,1218.15
+2026-11-28,Paid Search,mobile,Search_Scaune_Generic,504,296,3,2957.43
+2026-11-28,Paid Search,desktop,Search_Scaune_Generic,251,164,2,2068.80
+2026-11-28,Paid Search,tablet,Search_Scaune_Generic,16,9,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Scaune,465,213,0,0.00
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Scaune,153,83,1,647.80
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Scaune,12,6,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Retargeting_Scaune,325,157,2,1974.38
+2026-11-28,Paid Social,desktop,Meta_Retargeting_Scaune,103,53,3,2055.88
+2026-11-28,Paid Social,tablet,Meta_Retargeting_Scaune,9,4,0,0.00
+2026-11-28,Email,mobile,(not set),231,162,1,472.16
+2026-11-28,Email,desktop,(not set),131,103,3,3335.35
+2026-11-28,Email,tablet,(not set),8,6,0,0.00
+2026-11-28,Referral,mobile,(not set),214,125,0,0.00
+2026-11-28,Referral,desktop,(not set),124,81,2,2754.34
+2026-11-28,Referral,tablet,(not set),7,4,0,0.00
+2026-11-28,Organic Social,mobile,(not set),224,114,1,1429.93
+2026-11-28,Organic Social,desktop,(not set),83,48,0,0.00
+2026-11-28,Organic Social,tablet,(not set),6,3,0,0.00
+2026-11-28,AI Assistant,mobile,(not set),35,26,0,0.00
+2026-11-28,AI Assistant,desktop,(not set),30,26,3,3333.30
+2026-11-28,AI Assistant,tablet,(not set),2,1,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1810,1014,6,6377.19
+2026-11-29,Organic Search,desktop,(not set),807,545,9,9361.81
+2026-11-29,Organic Search,tablet,(not set),45,27,0,0.00
+2026-11-29,Direct,mobile,(not set),981,609,5,5920.41
+2026-11-29,Direct,desktop,(not set),548,415,12,14081.20
+2026-11-29,Direct,tablet,(not set),30,19,1,2621.33
+2026-11-29,Paid Search,mobile,BirouPro_Brand_Search,378,212,7,5550.52
+2026-11-29,Paid Search,desktop,BirouPro_Brand_Search,159,107,5,7716.59
+2026-11-29,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-29,Paid Search,mobile,Search_Scaune_Generic,712,399,2,1649.62
+2026-11-29,Paid Search,desktop,Search_Scaune_Generic,345,241,5,6144.92
+2026-11-29,Paid Search,tablet,Search_Scaune_Generic,19,11,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Scaune,576,262,0,0.00
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Scaune,175,98,1,1143.06
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Scaune,16,8,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Retargeting_Scaune,410,194,4,4158.84
+2026-11-29,Paid Social,desktop,Meta_Retargeting_Scaune,149,83,0,0.00
+2026-11-29,Paid Social,tablet,Meta_Retargeting_Scaune,10,5,0,0.00
+2026-11-29,Email,mobile,(not set),271,194,1,895.95
+2026-11-29,Email,desktop,(not set),177,144,2,1789.08
+2026-11-29,Email,tablet,(not set),9,7,0,0.00
+2026-11-29,Referral,mobile,(not set),200,118,0,0.00
+2026-11-29,Referral,desktop,(not set),143,100,2,2359.34
+2026-11-29,Referral,tablet,(not set),7,4,0,0.00
+2026-11-29,Organic Social,mobile,(not set),322,166,0,0.00
+2026-11-29,Organic Social,desktop,(not set),92,55,1,1476.61
+2026-11-29,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-29,AI Assistant,mobile,(not set),47,32,1,786.68
+2026-11-29,AI Assistant,desktop,(not set),36,31,1,808.63
+2026-11-29,AI Assistant,tablet,(not set),2,2,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1669,967,4,4137.58
+2026-11-30,Organic Search,desktop,(not set),822,562,7,8829.54
+2026-11-30,Organic Search,tablet,(not set),47,28,0,0.00
+2026-11-30,Direct,mobile,(not set),1000,615,3,3001.51
+2026-11-30,Direct,desktop,(not set),544,386,15,20275.62
+2026-11-30,Direct,tablet,(not set),30,19,0,0.00
+2026-11-30,Paid Search,mobile,BirouPro_Brand_Search,271,152,0,0.00
+2026-11-30,Paid Search,desktop,BirouPro_Brand_Search,142,89,5,5875.07
+2026-11-30,Paid Search,tablet,BirouPro_Brand_Search,9,5,0,0.00
+2026-11-30,Paid Search,mobile,Search_Scaune_Generic,576,334,1,725.76
+2026-11-30,Paid Search,desktop,Search_Scaune_Generic,299,210,4,5549.62
+2026-11-30,Paid Search,tablet,Search_Scaune_Generic,17,10,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Scaune,519,241,4,4609.39
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Scaune,180,101,2,2651.85
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Scaune,13,6,1,922.44
+2026-11-30,Paid Social,mobile,Meta_Retargeting_Scaune,352,160,3,2623.07
+2026-11-30,Paid Social,desktop,Meta_Retargeting_Scaune,102,59,1,1577.87
+2026-11-30,Paid Social,tablet,Meta_Retargeting_Scaune,8,4,0,0.00
+2026-11-30,Email,mobile,(not set),213,147,1,1441.86
+2026-11-30,Email,desktop,(not set),164,131,1,1233.70
+2026-11-30,Email,tablet,(not set),8,6,0,0.00
+2026-11-30,Referral,mobile,(not set),199,117,1,1884.26
+2026-11-30,Referral,desktop,(not set),128,86,1,1484.15
+2026-11-30,Referral,tablet,(not set),8,5,0,0.00
+2026-11-30,Organic Social,mobile,(not set),286,142,0,0.00
+2026-11-30,Organic Social,desktop,(not set),96,57,0,0.00
+2026-11-30,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-30,AI Assistant,mobile,(not set),39,27,0,0.00
+2026-11-30,AI Assistant,desktop,(not set),34,29,1,2018.22
+2026-11-30,AI Assistant,tablet,(not set),2,1,0,0.00

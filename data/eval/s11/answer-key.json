@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P1",
+    "kind": "spend_up_no_revenue",
+    "label": "Cost în creștere, fără venit în plus: Meta_Prospecting_Piese",
+    "factIds": [
+      "campaign.m1.ad-cost.delta",
+      "campaign.m1.roas.delta"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "aov_shift",
+    "label": "Valoarea medie a comenzii crește din noiembrie",
+    "factIds": [
+      "kpi.aov.delta",
+      "decomp.aov-effect"
+    ]
+  }
+]

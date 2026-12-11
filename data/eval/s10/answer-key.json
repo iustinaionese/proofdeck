@@ -1,0 +1,34 @@
+[
+  {
+    "id": "P1",
+    "kind": "device_cr_drop",
+    "label": "Rata de conversie pe desktop scade din 14 noiembrie",
+    "factIds": [
+      "anomaly.desktop-cr-drop",
+      "anomaly.desktop-cr-drop.revenue-at-risk",
+      "anomaly.desktop-cr-drop.before",
+      "anomaly.desktop-cr-drop.after",
+      "anomaly.desktop-cr-drop.pp",
+      "device.desktop.cr.delta",
+      "device.desktop.cr.delta-rel"
+    ]
+  },
+  {
+    "id": "P2",
+    "kind": "tracking_gap",
+    "label": "Măsurarea se oprește: zile fără evenimente cheie (23 noiembrie)",
+    "factIds": [
+      "anomaly.zero-key-events",
+      "anomaly.zero-key-events.sessions"
+    ]
+  },
+  {
+    "id": "P3",
+    "kind": "channel_traffic_drop",
+    "label": "Sesiunile din canalul Direct scad față de octombrie",
+    "factIds": [
+      "channel.direct.sessions.delta",
+      "channel.direct.revenue.delta"
+    ]
+  }
+]

@@ -1,0 +1,1897 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1414,776,26,3544.47
+2026-10-01,Organic Search,desktop,(not set),955,618,37,5351.03
+2026-10-01,Organic Search,tablet,(not set),47,27,0,0.00
+2026-10-01,Direct,mobile,(not set),953,570,28,3883.29
+2026-10-01,Direct,desktop,(not set),614,426,37,6297.84
+2026-10-01,Direct,tablet,(not set),34,22,1,183.38
+2026-10-01,Paid Search,mobile,FarmaLumen_Brand_Search,213,114,5,775.73
+2026-10-01,Paid Search,desktop,FarmaLumen_Brand_Search,118,74,10,1626.42
+2026-10-01,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,78.59
+2026-10-01,Paid Search,mobile,Search_Vitamine_Generic,419,240,8,1042.06
+2026-10-01,Paid Search,desktop,Search_Vitamine_Generic,226,143,8,1463.81
+2026-10-01,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,158.11
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Vitamine,449,206,3,326.19
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Vitamine,175,96,4,543.53
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-01,Paid Social,mobile,FarmaLumen_Retargeting,331,152,3,311.00
+2026-10-01,Paid Social,desktop,FarmaLumen_Retargeting,123,65,5,655.73
+2026-10-01,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-10-01,Email,mobile,(not set),260,177,8,1251.37
+2026-10-01,Email,desktop,(not set),202,161,15,2855.73
+2026-10-01,Email,tablet,(not set),11,7,0,0.00
+2026-10-01,Referral,mobile,(not set),275,161,2,357.05
+2026-10-01,Referral,desktop,(not set),190,126,7,1116.93
+2026-10-01,Referral,tablet,(not set),10,6,2,238.04
+2026-10-01,Cross-network,mobile,PMax_Vitamine,558,279,15,2072.23
+2026-10-01,Cross-network,desktop,PMax_Vitamine,251,158,11,2105.31
+2026-10-01,Cross-network,tablet,PMax_Vitamine,17,9,1,86.63
+2026-10-01,Organic Social,mobile,(not set),275,137,2,245.48
+2026-10-01,Organic Social,desktop,(not set),101,58,1,190.59
+2026-10-01,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1597,893,42,5979.09
+2026-10-02,Organic Search,desktop,(not set),898,588,44,6833.20
+2026-10-02,Organic Search,tablet,(not set),56,33,1,136.32
+2026-10-02,Direct,mobile,(not set),950,532,24,3452.28
+2026-10-02,Direct,desktop,(not set),605,433,28,4189.85
+2026-10-02,Direct,tablet,(not set),31,19,2,311.06
+2026-10-02,Paid Search,mobile,FarmaLumen_Brand_Search,217,118,9,1001.79
+2026-10-02,Paid Search,desktop,FarmaLumen_Brand_Search,118,77,15,2298.15
+2026-10-02,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-02,Paid Search,mobile,Search_Vitamine_Generic,451,246,4,488.50
+2026-10-02,Paid Search,desktop,Search_Vitamine_Generic,228,147,14,2336.43
+2026-10-02,Paid Search,tablet,Search_Vitamine_Generic,13,7,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Vitamine,490,222,3,320.47
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Vitamine,154,86,1,184.11
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Vitamine,11,6,0,0.00
+2026-10-02,Paid Social,mobile,FarmaLumen_Retargeting,314,144,9,1024.08
+2026-10-02,Paid Social,desktop,FarmaLumen_Retargeting,118,64,8,1292.11
+2026-10-02,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,170.23
+2026-10-02,Email,mobile,(not set),284,190,9,1393.65
+2026-10-02,Email,desktop,(not set),240,185,19,3001.82
+2026-10-02,Email,tablet,(not set),11,8,1,114.91
+2026-10-02,Referral,mobile,(not set),249,146,3,316.29
+2026-10-02,Referral,desktop,(not set),186,124,4,808.47
+2026-10-02,Referral,tablet,(not set),11,7,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Vitamine,578,301,10,1408.94
+2026-10-02,Cross-network,desktop,PMax_Vitamine,304,184,9,1315.51
+2026-10-02,Cross-network,tablet,PMax_Vitamine,17,10,2,241.18
+2026-10-02,Organic Social,mobile,(not set),280,138,2,311.34
+2026-10-02,Organic Social,desktop,(not set),113,63,2,399.77
+2026-10-02,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-03,Organic Search,mobile,(not set),1401,772,36,5306.04
+2026-10-03,Organic Search,desktop,(not set),803,551,31,5012.99
+2026-10-03,Organic Search,tablet,(not set),48,28,0,0.00
+2026-10-03,Direct,mobile,(not set),906,544,21,2867.58
+2026-10-03,Direct,desktop,(not set),532,360,26,3916.69
+2026-10-03,Direct,tablet,(not set),31,20,1,92.74
+2026-10-03,Paid Search,mobile,FarmaLumen_Brand_Search,225,128,10,1313.95
+2026-10-03,Paid Search,desktop,FarmaLumen_Brand_Search,126,81,11,1770.87
+2026-10-03,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,104.78
+2026-10-03,Paid Search,mobile,Search_Vitamine_Generic,400,222,9,1319.57
+2026-10-03,Paid Search,desktop,Search_Vitamine_Generic,224,139,9,1448.73
+2026-10-03,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Vitamine,391,186,3,318.55
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Vitamine,157,82,5,771.55
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,2,227.12
+2026-10-03,Paid Social,mobile,FarmaLumen_Retargeting,320,148,5,763.82
+2026-10-03,Paid Social,desktop,FarmaLumen_Retargeting,101,55,3,436.96
+2026-10-03,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-03,Email,mobile,(not set),267,186,10,1684.51
+2026-10-03,Email,desktop,(not set),215,173,14,2641.17
+2026-10-03,Email,tablet,(not set),10,7,0,0.00
+2026-10-03,Referral,mobile,(not set),252,147,6,874.55
+2026-10-03,Referral,desktop,(not set),159,104,9,1365.66
+2026-10-03,Referral,tablet,(not set),9,6,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Vitamine,570,296,7,762.54
+2026-10-03,Cross-network,desktop,PMax_Vitamine,221,129,7,1103.76
+2026-10-03,Cross-network,tablet,PMax_Vitamine,16,9,1,144.35
+2026-10-03,Organic Social,mobile,(not set),248,127,4,410.20
+2026-10-03,Organic Social,desktop,(not set),92,52,2,225.65
+2026-10-03,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1754,945,34,4807.04
+2026-10-04,Organic Search,desktop,(not set),875,611,55,8453.75
+2026-10-04,Organic Search,tablet,(not set),56,32,5,695.83
+2026-10-04,Direct,mobile,(not set),1101,697,29,4507.49
+2026-10-04,Direct,desktop,(not set),665,465,29,4341.62
+2026-10-04,Direct,tablet,(not set),39,25,0,0.00
+2026-10-04,Paid Search,mobile,FarmaLumen_Brand_Search,241,132,8,1260.19
+2026-10-04,Paid Search,desktop,FarmaLumen_Brand_Search,132,87,14,2317.59
+2026-10-04,Paid Search,tablet,FarmaLumen_Brand_Search,10,6,0,0.00
+2026-10-04,Paid Search,mobile,Search_Vitamine_Generic,536,282,17,2159.31
+2026-10-04,Paid Search,desktop,Search_Vitamine_Generic,297,192,11,2032.14
+2026-10-04,Paid Search,tablet,Search_Vitamine_Generic,15,9,1,148.36
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Vitamine,474,216,7,747.29
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Vitamine,181,96,5,862.42
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-10-04,Paid Social,mobile,FarmaLumen_Retargeting,367,166,6,687.24
+2026-10-04,Paid Social,desktop,FarmaLumen_Retargeting,127,68,7,965.20
+2026-10-04,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-04,Email,mobile,(not set),331,219,13,1828.96
+2026-10-04,Email,desktop,(not set),271,212,15,2497.34
+2026-10-04,Email,tablet,(not set),12,9,0,0.00
+2026-10-04,Referral,mobile,(not set),355,201,5,627.14
+2026-10-04,Referral,desktop,(not set),220,152,12,1863.68
+2026-10-04,Referral,tablet,(not set),12,7,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Vitamine,602,319,8,1108.13
+2026-10-04,Cross-network,desktop,PMax_Vitamine,262,159,10,1738.03
+2026-10-04,Cross-network,tablet,PMax_Vitamine,19,11,0,0.00
+2026-10-04,Organic Social,mobile,(not set),327,163,1,130.83
+2026-10-04,Organic Social,desktop,(not set),104,59,3,454.88
+2026-10-04,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-05,Organic Search,mobile,(not set),1524,884,42,5386.02
+2026-10-05,Organic Search,desktop,(not set),1060,697,39,5942.26
+2026-10-05,Organic Search,tablet,(not set),54,33,2,216.92
+2026-10-05,Direct,mobile,(not set),1089,603,21,2819.13
+2026-10-05,Direct,desktop,(not set),652,472,40,6650.32
+2026-10-05,Direct,tablet,(not set),35,23,2,290.05
+2026-10-05,Paid Search,mobile,FarmaLumen_Brand_Search,253,144,16,1847.38
+2026-10-05,Paid Search,desktop,FarmaLumen_Brand_Search,131,83,13,2413.41
+2026-10-05,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,3,463.55
+2026-10-05,Paid Search,mobile,Search_Vitamine_Generic,462,251,6,814.60
+2026-10-05,Paid Search,desktop,Search_Vitamine_Generic,274,174,11,1849.71
+2026-10-05,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,212.91
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Vitamine,474,222,6,749.98
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Vitamine,179,91,3,412.38
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-05,Paid Social,mobile,FarmaLumen_Retargeting,321,152,7,972.68
+2026-10-05,Paid Social,desktop,FarmaLumen_Retargeting,124,68,4,511.02
+2026-10-05,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-05,Email,mobile,(not set),305,202,4,655.42
+2026-10-05,Email,desktop,(not set),216,173,19,2978.44
+2026-10-05,Email,tablet,(not set),11,8,1,176.06
+2026-10-05,Referral,mobile,(not set),303,172,6,797.96
+2026-10-05,Referral,desktop,(not set),210,146,8,1109.56
+2026-10-05,Referral,tablet,(not set),11,6,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Vitamine,523,276,1,250.68
+2026-10-05,Cross-network,desktop,PMax_Vitamine,288,176,10,1540.29
+2026-10-05,Cross-network,tablet,PMax_Vitamine,18,10,0,0.00
+2026-10-05,Organic Social,mobile,(not set),267,129,3,269.80
+2026-10-05,Organic Social,desktop,(not set),107,61,1,174.20
+2026-10-05,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1492,824,24,3111.26
+2026-10-06,Organic Search,desktop,(not set),862,557,35,5535.24
+2026-10-06,Organic Search,tablet,(not set),53,31,4,621.03
+2026-10-06,Direct,mobile,(not set),1066,636,20,2962.65
+2026-10-06,Direct,desktop,(not set),601,429,38,5950.25
+2026-10-06,Direct,tablet,(not set),36,24,3,585.11
+2026-10-06,Paid Search,mobile,FarmaLumen_Brand_Search,226,129,10,1332.07
+2026-10-06,Paid Search,desktop,FarmaLumen_Brand_Search,114,73,10,1424.88
+2026-10-06,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,129.58
+2026-10-06,Paid Search,mobile,Search_Vitamine_Generic,429,238,6,829.21
+2026-10-06,Paid Search,desktop,Search_Vitamine_Generic,255,163,21,2947.06
+2026-10-06,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Vitamine,429,195,4,547.24
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Vitamine,186,102,6,767.67
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-06,Paid Social,mobile,FarmaLumen_Retargeting,311,143,4,440.87
+2026-10-06,Paid Social,desktop,FarmaLumen_Retargeting,132,70,8,1127.58
+2026-10-06,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-06,Email,mobile,(not set),286,193,3,440.39
+2026-10-06,Email,desktop,(not set),195,152,13,2142.49
+2026-10-06,Email,tablet,(not set),13,9,0,0.00
+2026-10-06,Referral,mobile,(not set),275,162,8,1014.38
+2026-10-06,Referral,desktop,(not set),200,126,8,1446.57
+2026-10-06,Referral,tablet,(not set),9,6,1,139.11
+2026-10-06,Cross-network,mobile,PMax_Vitamine,618,336,5,598.91
+2026-10-06,Cross-network,desktop,PMax_Vitamine,257,162,14,2077.17
+2026-10-06,Cross-network,tablet,PMax_Vitamine,14,8,1,190.89
+2026-10-06,Organic Social,mobile,(not set),312,147,2,221.50
+2026-10-06,Organic Social,desktop,(not set),108,60,0,0.00
+2026-10-06,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1536,902,44,6120.19
+2026-10-07,Organic Search,desktop,(not set),951,646,44,6868.45
+2026-10-07,Organic Search,tablet,(not set),50,31,2,191.18
+2026-10-07,Direct,mobile,(not set),1008,592,34,4929.58
+2026-10-07,Direct,desktop,(not set),594,400,28,4551.21
+2026-10-07,Direct,tablet,(not set),35,22,4,624.52
+2026-10-07,Paid Search,mobile,FarmaLumen_Brand_Search,250,135,10,1285.49
+2026-10-07,Paid Search,desktop,FarmaLumen_Brand_Search,127,82,15,2319.32
+2026-10-07,Paid Search,tablet,FarmaLumen_Brand_Search,8,4,1,177.69
+2026-10-07,Paid Search,mobile,Search_Vitamine_Generic,412,228,11,1502.43
+2026-10-07,Paid Search,desktop,Search_Vitamine_Generic,249,164,11,1719.74
+2026-10-07,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,108.45
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Vitamine,443,207,3,323.46
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Vitamine,191,106,5,648.78
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-07,Paid Social,mobile,FarmaLumen_Retargeting,318,138,8,1090.92
+2026-10-07,Paid Social,desktop,FarmaLumen_Retargeting,115,60,2,244.52
+2026-10-07,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-07,Email,mobile,(not set),264,175,5,731.70
+2026-10-07,Email,desktop,(not set),219,171,18,3590.29
+2026-10-07,Email,tablet,(not set),11,8,0,0.00
+2026-10-07,Referral,mobile,(not set),284,151,7,843.95
+2026-10-07,Referral,desktop,(not set),178,121,7,1063.48
+2026-10-07,Referral,tablet,(not set),10,6,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Vitamine,485,249,7,1107.58
+2026-10-07,Cross-network,desktop,PMax_Vitamine,271,163,5,861.14
+2026-10-07,Cross-network,tablet,PMax_Vitamine,16,9,3,369.33
+2026-10-07,Organic Social,mobile,(not set),250,125,2,160.20
+2026-10-07,Organic Social,desktop,(not set),96,56,2,286.08
+2026-10-07,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-08,Organic Search,mobile,(not set),1602,899,42,5577.92
+2026-10-08,Organic Search,desktop,(not set),808,539,30,5186.65
+2026-10-08,Organic Search,tablet,(not set),47,29,1,153.19
+2026-10-08,Direct,mobile,(not set),1036,592,29,4341.80
+2026-10-08,Direct,desktop,(not set),689,487,47,7392.94
+2026-10-08,Direct,tablet,(not set),34,22,1,441.75
+2026-10-08,Paid Search,mobile,FarmaLumen_Brand_Search,265,148,8,1140.17
+2026-10-08,Paid Search,desktop,FarmaLumen_Brand_Search,135,89,10,1434.98
+2026-10-08,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-08,Paid Search,mobile,Search_Vitamine_Generic,438,248,4,649.82
+2026-10-08,Paid Search,desktop,Search_Vitamine_Generic,249,162,10,1417.59
+2026-10-08,Paid Search,tablet,Search_Vitamine_Generic,15,8,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Vitamine,505,238,2,397.30
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Vitamine,181,101,1,159.82
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-08,Paid Social,mobile,FarmaLumen_Retargeting,275,121,6,573.94
+2026-10-08,Paid Social,desktop,FarmaLumen_Retargeting,124,64,7,1075.92
+2026-10-08,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-08,Email,mobile,(not set),266,179,10,1418.99
+2026-10-08,Email,desktop,(not set),196,161,13,2221.90
+2026-10-08,Email,tablet,(not set),9,7,0,0.00
+2026-10-08,Referral,mobile,(not set),290,162,6,933.35
+2026-10-08,Referral,desktop,(not set),188,126,10,1443.24
+2026-10-08,Referral,tablet,(not set),11,6,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Vitamine,585,319,15,2311.05
+2026-10-08,Cross-network,desktop,PMax_Vitamine,260,151,13,1896.54
+2026-10-08,Cross-network,tablet,PMax_Vitamine,19,10,2,265.96
+2026-10-08,Organic Social,mobile,(not set),291,142,0,0.00
+2026-10-08,Organic Social,desktop,(not set),103,60,5,802.77
+2026-10-08,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1607,955,33,4529.83
+2026-10-09,Organic Search,desktop,(not set),820,574,37,5949.72
+2026-10-09,Organic Search,tablet,(not set),49,29,4,772.49
+2026-10-09,Direct,mobile,(not set),1178,702,23,3304.60
+2026-10-09,Direct,desktop,(not set),644,462,25,4408.64
+2026-10-09,Direct,tablet,(not set),31,20,0,0.00
+2026-10-09,Paid Search,mobile,FarmaLumen_Brand_Search,218,116,8,1059.80
+2026-10-09,Paid Search,desktop,FarmaLumen_Brand_Search,126,80,13,2096.36
+2026-10-09,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,198.49
+2026-10-09,Paid Search,mobile,Search_Vitamine_Generic,430,234,10,1556.55
+2026-10-09,Paid Search,desktop,Search_Vitamine_Generic,232,153,8,1292.89
+2026-10-09,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Vitamine,433,208,1,87.67
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Vitamine,171,92,0,0.00
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-09,Paid Social,mobile,FarmaLumen_Retargeting,276,128,5,518.40
+2026-10-09,Paid Social,desktop,FarmaLumen_Retargeting,110,59,2,244.80
+2026-10-09,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-10-09,Email,mobile,(not set),272,184,6,1144.86
+2026-10-09,Email,desktop,(not set),199,162,12,1902.07
+2026-10-09,Email,tablet,(not set),10,7,1,162.24
+2026-10-09,Referral,mobile,(not set),265,151,8,1087.90
+2026-10-09,Referral,desktop,(not set),207,135,6,917.39
+2026-10-09,Referral,tablet,(not set),9,5,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Vitamine,528,270,10,1489.79
+2026-10-09,Cross-network,desktop,PMax_Vitamine,248,155,12,1918.17
+2026-10-09,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-10-09,Organic Social,mobile,(not set),275,135,1,170.22
+2026-10-09,Organic Social,desktop,(not set),96,56,2,230.10
+2026-10-09,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1398,820,30,4367.48
+2026-10-10,Organic Search,desktop,(not set),804,534,26,4606.57
+2026-10-10,Organic Search,tablet,(not set),43,26,1,193.70
+2026-10-10,Direct,mobile,(not set),1072,600,18,2484.88
+2026-10-10,Direct,desktop,(not set),533,375,18,2959.12
+2026-10-10,Direct,tablet,(not set),31,20,1,131.47
+2026-10-10,Paid Search,mobile,FarmaLumen_Brand_Search,197,107,4,607.65
+2026-10-10,Paid Search,desktop,FarmaLumen_Brand_Search,126,78,12,1810.51
+2026-10-10,Paid Search,tablet,FarmaLumen_Brand_Search,6,3,0,0.00
+2026-10-10,Paid Search,mobile,Search_Vitamine_Generic,409,240,5,659.22
+2026-10-10,Paid Search,desktop,Search_Vitamine_Generic,208,141,11,1714.64
+2026-10-10,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Vitamine,396,174,1,117.97
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Vitamine,164,84,3,397.38
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Vitamine,10,5,0,0.00
+2026-10-10,Paid Social,mobile,FarmaLumen_Retargeting,266,119,6,728.21
+2026-10-10,Paid Social,desktop,FarmaLumen_Retargeting,109,57,5,629.35
+2026-10-10,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-10-10,Email,mobile,(not set),290,203,14,2714.32
+2026-10-10,Email,desktop,(not set),210,167,9,1487.80
+2026-10-10,Email,tablet,(not set),10,7,0,0.00
+2026-10-10,Referral,mobile,(not set),253,139,5,557.45
+2026-10-10,Referral,desktop,(not set),181,121,9,1268.81
+2026-10-10,Referral,tablet,(not set),10,6,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Vitamine,543,274,6,944.23
+2026-10-10,Cross-network,desktop,PMax_Vitamine,258,157,5,879.75
+2026-10-10,Cross-network,tablet,PMax_Vitamine,15,8,0,0.00
+2026-10-10,Organic Social,mobile,(not set),266,136,0,0.00
+2026-10-10,Organic Social,desktop,(not set),103,62,4,639.54
+2026-10-10,Organic Social,tablet,(not set),6,3,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1993,1136,54,7777.26
+2026-10-11,Organic Search,desktop,(not set),973,634,46,6976.18
+2026-10-11,Organic Search,tablet,(not set),54,33,3,463.43
+2026-10-11,Direct,mobile,(not set),1194,707,25,3760.79
+2026-10-11,Direct,desktop,(not set),692,459,46,7496.04
+2026-10-11,Direct,tablet,(not set),42,26,0,0.00
+2026-10-11,Paid Search,mobile,FarmaLumen_Brand_Search,262,134,11,1641.70
+2026-10-11,Paid Search,desktop,FarmaLumen_Brand_Search,148,100,13,2225.89
+2026-10-11,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-10-11,Paid Search,mobile,Search_Vitamine_Generic,522,298,14,2002.35
+2026-10-11,Paid Search,desktop,Search_Vitamine_Generic,286,183,9,1427.55
+2026-10-11,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Vitamine,505,235,2,223.87
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Vitamine,198,107,3,498.38
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-11,Paid Social,mobile,FarmaLumen_Retargeting,340,156,6,672.61
+2026-10-11,Paid Social,desktop,FarmaLumen_Retargeting,113,60,2,274.62
+2026-10-11,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-11,Email,mobile,(not set),311,209,9,1236.95
+2026-10-11,Email,desktop,(not set),252,206,14,2190.37
+2026-10-11,Email,tablet,(not set),12,8,0,0.00
+2026-10-11,Referral,mobile,(not set),345,200,11,1495.52
+2026-10-11,Referral,desktop,(not set),225,142,10,1354.86
+2026-10-11,Referral,tablet,(not set),10,6,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Vitamine,572,297,13,1888.31
+2026-10-11,Cross-network,desktop,PMax_Vitamine,283,173,15,2720.66
+2026-10-11,Cross-network,tablet,PMax_Vitamine,17,10,0,0.00
+2026-10-11,Organic Social,mobile,(not set),317,158,3,443.26
+2026-10-11,Organic Social,desktop,(not set),119,70,6,807.86
+2026-10-11,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1828,1102,44,6242.85
+2026-10-12,Organic Search,desktop,(not set),903,636,49,8014.16
+2026-10-12,Organic Search,tablet,(not set),48,29,3,318.55
+2026-10-12,Direct,mobile,(not set),1126,704,40,5412.73
+2026-10-12,Direct,desktop,(not set),596,409,32,5260.39
+2026-10-12,Direct,tablet,(not set),39,26,1,217.05
+2026-10-12,Paid Search,mobile,FarmaLumen_Brand_Search,247,139,11,1566.44
+2026-10-12,Paid Search,desktop,FarmaLumen_Brand_Search,135,86,15,2308.24
+2026-10-12,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-10-12,Paid Search,mobile,Search_Vitamine_Generic,462,267,6,1001.03
+2026-10-12,Paid Search,desktop,Search_Vitamine_Generic,262,173,17,2773.88
+2026-10-12,Paid Search,tablet,Search_Vitamine_Generic,13,7,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Vitamine,522,245,2,279.71
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Vitamine,187,105,1,160.33
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-12,Paid Social,mobile,FarmaLumen_Retargeting,337,150,8,960.59
+2026-10-12,Paid Social,desktop,FarmaLumen_Retargeting,111,62,6,776.13
+2026-10-12,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,113.66
+2026-10-12,Email,mobile,(not set),309,207,5,771.23
+2026-10-12,Email,desktop,(not set),251,195,22,3731.69
+2026-10-12,Email,tablet,(not set),13,10,1,73.15
+2026-10-12,Referral,mobile,(not set),323,183,5,825.01
+2026-10-12,Referral,desktop,(not set),193,124,7,1069.51
+2026-10-12,Referral,tablet,(not set),11,7,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Vitamine,533,286,7,888.94
+2026-10-12,Cross-network,desktop,PMax_Vitamine,273,165,13,2171.76
+2026-10-12,Cross-network,tablet,PMax_Vitamine,19,11,1,145.89
+2026-10-12,Organic Social,mobile,(not set),278,138,5,593.84
+2026-10-12,Organic Social,desktop,(not set),114,65,1,124.93
+2026-10-12,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-13,Organic Search,mobile,(not set),1638,931,38,5119.38
+2026-10-13,Organic Search,desktop,(not set),779,538,29,4914.99
+2026-10-13,Organic Search,tablet,(not set),49,31,2,222.03
+2026-10-13,Direct,mobile,(not set),1012,582,34,4904.80
+2026-10-13,Direct,desktop,(not set),596,419,23,3257.70
+2026-10-13,Direct,tablet,(not set),33,20,3,422.34
+2026-10-13,Paid Search,mobile,FarmaLumen_Brand_Search,243,131,12,1670.10
+2026-10-13,Paid Search,desktop,FarmaLumen_Brand_Search,118,80,8,1202.42
+2026-10-13,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,136.73
+2026-10-13,Paid Search,mobile,Search_Vitamine_Generic,448,244,6,1153.64
+2026-10-13,Paid Search,desktop,Search_Vitamine_Generic,253,173,9,1584.50
+2026-10-13,Paid Search,tablet,Search_Vitamine_Generic,15,9,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Vitamine,453,197,3,361.95
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Vitamine,192,100,1,139.23
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-10-13,Paid Social,mobile,FarmaLumen_Retargeting,295,137,7,955.80
+2026-10-13,Paid Social,desktop,FarmaLumen_Retargeting,132,73,4,605.38
+2026-10-13,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-13,Email,mobile,(not set),276,192,6,985.80
+2026-10-13,Email,desktop,(not set),220,180,14,2182.04
+2026-10-13,Email,tablet,(not set),11,8,1,142.68
+2026-10-13,Referral,mobile,(not set),335,197,12,1642.13
+2026-10-13,Referral,desktop,(not set),188,123,17,2788.14
+2026-10-13,Referral,tablet,(not set),10,6,2,210.39
+2026-10-13,Cross-network,mobile,PMax_Vitamine,532,287,9,1135.85
+2026-10-13,Cross-network,desktop,PMax_Vitamine,269,165,10,1354.11
+2026-10-13,Cross-network,tablet,PMax_Vitamine,17,9,0,0.00
+2026-10-13,Organic Social,mobile,(not set),307,152,3,411.08
+2026-10-13,Organic Social,desktop,(not set),99,54,3,278.09
+2026-10-13,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1581,900,34,4811.43
+2026-10-14,Organic Search,desktop,(not set),880,572,43,7110.09
+2026-10-14,Organic Search,tablet,(not set),51,32,2,390.39
+2026-10-14,Direct,mobile,(not set),1002,594,24,3535.68
+2026-10-14,Direct,desktop,(not set),601,412,27,5067.78
+2026-10-14,Direct,tablet,(not set),36,24,1,203.87
+2026-10-14,Paid Search,mobile,FarmaLumen_Brand_Search,230,133,9,1326.88
+2026-10-14,Paid Search,desktop,FarmaLumen_Brand_Search,134,85,10,1450.92
+2026-10-14,Paid Search,tablet,FarmaLumen_Brand_Search,6,3,0,0.00
+2026-10-14,Paid Search,mobile,Search_Vitamine_Generic,487,260,15,2039.76
+2026-10-14,Paid Search,desktop,Search_Vitamine_Generic,221,144,11,1615.11
+2026-10-14,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,185.19
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Vitamine,465,218,3,313.72
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Vitamine,166,88,6,697.13
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-14,Paid Social,mobile,FarmaLumen_Retargeting,297,142,9,1358.79
+2026-10-14,Paid Social,desktop,FarmaLumen_Retargeting,100,53,4,478.49
+2026-10-14,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-14,Email,mobile,(not set),277,192,5,684.99
+2026-10-14,Email,desktop,(not set),189,157,15,2402.20
+2026-10-14,Email,tablet,(not set),10,7,1,189.55
+2026-10-14,Referral,mobile,(not set),309,183,8,1014.18
+2026-10-14,Referral,desktop,(not set),185,118,8,1376.51
+2026-10-14,Referral,tablet,(not set),10,6,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Vitamine,543,282,10,1428.49
+2026-10-14,Cross-network,desktop,PMax_Vitamine,266,165,9,1383.46
+2026-10-14,Cross-network,tablet,PMax_Vitamine,15,8,0,0.00
+2026-10-14,Organic Social,mobile,(not set),256,127,1,122.71
+2026-10-14,Organic Social,desktop,(not set),104,59,3,374.09
+2026-10-14,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1624,913,34,4842.84
+2026-10-15,Organic Search,desktop,(not set),749,486,38,5826.25
+2026-10-15,Organic Search,tablet,(not set),49,28,0,0.00
+2026-10-15,Direct,mobile,(not set),953,579,30,4190.95
+2026-10-15,Direct,desktop,(not set),596,423,42,7221.43
+2026-10-15,Direct,tablet,(not set),31,20,1,189.33
+2026-10-15,Paid Search,mobile,FarmaLumen_Brand_Search,252,140,8,1253.25
+2026-10-15,Paid Search,desktop,FarmaLumen_Brand_Search,139,97,12,1716.50
+2026-10-15,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-15,Paid Search,mobile,Search_Vitamine_Generic,474,254,13,1445.75
+2026-10-15,Paid Search,desktop,Search_Vitamine_Generic,226,143,8,1185.95
+2026-10-15,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,105.36
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Vitamine,472,226,8,1001.52
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Vitamine,170,89,5,648.38
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-15,Paid Social,mobile,FarmaLumen_Retargeting,359,162,6,760.02
+2026-10-15,Paid Social,desktop,FarmaLumen_Retargeting,113,62,7,1049.87
+2026-10-15,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-15,Email,mobile,(not set),311,209,10,1239.98
+2026-10-15,Email,desktop,(not set),210,167,18,2899.04
+2026-10-15,Email,tablet,(not set),12,9,1,242.39
+2026-10-15,Referral,mobile,(not set),286,170,11,1497.29
+2026-10-15,Referral,desktop,(not set),176,113,10,1564.85
+2026-10-15,Referral,tablet,(not set),10,6,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Vitamine,597,317,16,2143.76
+2026-10-15,Cross-network,desktop,PMax_Vitamine,298,184,13,1851.15
+2026-10-15,Cross-network,tablet,PMax_Vitamine,15,9,0,0.00
+2026-10-15,Organic Social,mobile,(not set),297,141,7,849.46
+2026-10-15,Organic Social,desktop,(not set),95,55,3,430.27
+2026-10-15,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1591,890,32,4950.69
+2026-10-16,Organic Search,desktop,(not set),848,569,30,4635.47
+2026-10-16,Organic Search,tablet,(not set),48,28,0,0.00
+2026-10-16,Direct,mobile,(not set),977,598,32,4769.07
+2026-10-16,Direct,desktop,(not set),642,462,17,2452.34
+2026-10-16,Direct,tablet,(not set),32,18,1,264.10
+2026-10-16,Paid Search,mobile,FarmaLumen_Brand_Search,231,131,5,535.21
+2026-10-16,Paid Search,desktop,FarmaLumen_Brand_Search,134,86,11,1714.88
+2026-10-16,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-16,Paid Search,mobile,Search_Vitamine_Generic,436,249,8,911.99
+2026-10-16,Paid Search,desktop,Search_Vitamine_Generic,228,147,10,1738.81
+2026-10-16,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Vitamine,462,220,4,575.78
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Vitamine,160,87,1,113.85
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Vitamine,10,5,0,0.00
+2026-10-16,Paid Social,mobile,FarmaLumen_Retargeting,246,114,6,900.83
+2026-10-16,Paid Social,desktop,FarmaLumen_Retargeting,115,63,2,346.93
+2026-10-16,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-10-16,Email,mobile,(not set),277,196,6,962.32
+2026-10-16,Email,desktop,(not set),250,208,21,3335.57
+2026-10-16,Email,tablet,(not set),10,7,0,0.00
+2026-10-16,Referral,mobile,(not set),270,151,4,722.14
+2026-10-16,Referral,desktop,(not set),189,123,10,1608.59
+2026-10-16,Referral,tablet,(not set),10,6,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Vitamine,535,290,12,1693.32
+2026-10-16,Cross-network,desktop,PMax_Vitamine,305,189,4,621.00
+2026-10-16,Cross-network,tablet,PMax_Vitamine,18,10,0,0.00
+2026-10-16,Organic Social,mobile,(not set),296,143,2,244.38
+2026-10-16,Organic Social,desktop,(not set),92,53,2,353.30
+2026-10-16,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-17,Organic Search,mobile,(not set),1653,964,44,5940.06
+2026-10-17,Organic Search,desktop,(not set),783,490,28,4381.52
+2026-10-17,Organic Search,tablet,(not set),45,27,1,159.15
+2026-10-17,Direct,mobile,(not set),965,595,24,3485.85
+2026-10-17,Direct,desktop,(not set),563,380,19,2915.40
+2026-10-17,Direct,tablet,(not set),28,18,1,193.29
+2026-10-17,Paid Search,mobile,FarmaLumen_Brand_Search,230,132,12,1425.15
+2026-10-17,Paid Search,desktop,FarmaLumen_Brand_Search,112,76,10,1952.12
+2026-10-17,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-17,Paid Search,mobile,Search_Vitamine_Generic,375,207,6,949.09
+2026-10-17,Paid Search,desktop,Search_Vitamine_Generic,227,147,8,1157.20
+2026-10-17,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Vitamine,435,209,4,577.06
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Vitamine,173,92,3,325.66
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-17,Paid Social,mobile,FarmaLumen_Retargeting,270,130,5,506.37
+2026-10-17,Paid Social,desktop,FarmaLumen_Retargeting,120,64,4,818.23
+2026-10-17,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,129.29
+2026-10-17,Email,mobile,(not set),297,203,14,2045.21
+2026-10-17,Email,desktop,(not set),194,149,12,2104.97
+2026-10-17,Email,tablet,(not set),11,8,0,0.00
+2026-10-17,Referral,mobile,(not set),264,153,6,824.99
+2026-10-17,Referral,desktop,(not set),169,112,8,1011.38
+2026-10-17,Referral,tablet,(not set),9,6,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Vitamine,520,273,10,1506.25
+2026-10-17,Cross-network,desktop,PMax_Vitamine,246,158,11,1616.17
+2026-10-17,Cross-network,tablet,PMax_Vitamine,15,8,0,0.00
+2026-10-17,Organic Social,mobile,(not set),277,141,3,309.51
+2026-10-17,Organic Social,desktop,(not set),102,59,1,105.83
+2026-10-17,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1632,1020,59,7923.87
+2026-10-18,Organic Search,desktop,(not set),1035,679,44,7190.83
+2026-10-18,Organic Search,tablet,(not set),53,33,2,230.55
+2026-10-18,Direct,mobile,(not set),1255,754,30,4025.99
+2026-10-18,Direct,desktop,(not set),673,459,39,7041.42
+2026-10-18,Direct,tablet,(not set),37,24,0,0.00
+2026-10-18,Paid Search,mobile,FarmaLumen_Brand_Search,274,146,16,2290.06
+2026-10-18,Paid Search,desktop,FarmaLumen_Brand_Search,149,93,13,1941.57
+2026-10-18,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-18,Paid Search,mobile,Search_Vitamine_Generic,473,262,11,1444.81
+2026-10-18,Paid Search,desktop,Search_Vitamine_Generic,267,177,12,1754.75
+2026-10-18,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Vitamine,499,226,6,820.35
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Vitamine,203,108,4,657.22
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Vitamine,14,7,0,0.00
+2026-10-18,Paid Social,mobile,FarmaLumen_Retargeting,334,157,4,538.52
+2026-10-18,Paid Social,desktop,FarmaLumen_Retargeting,146,78,10,1356.02
+2026-10-18,Paid Social,tablet,FarmaLumen_Retargeting,9,4,1,69.27
+2026-10-18,Email,mobile,(not set),328,227,5,774.65
+2026-10-18,Email,desktop,(not set),242,201,8,1147.13
+2026-10-18,Email,tablet,(not set),12,9,0,0.00
+2026-10-18,Referral,mobile,(not set),308,178,6,594.75
+2026-10-18,Referral,desktop,(not set),215,143,16,2613.87
+2026-10-18,Referral,tablet,(not set),12,7,1,248.76
+2026-10-18,Cross-network,mobile,PMax_Vitamine,537,284,12,1614.94
+2026-10-18,Cross-network,desktop,PMax_Vitamine,303,189,10,1880.17
+2026-10-18,Cross-network,tablet,PMax_Vitamine,19,10,0,0.00
+2026-10-18,Organic Social,mobile,(not set),313,157,3,363.90
+2026-10-18,Organic Social,desktop,(not set),119,71,2,224.49
+2026-10-18,Organic Social,tablet,(not set),8,4,1,126.85
+2026-10-19,Organic Search,mobile,(not set),1664,977,46,6018.03
+2026-10-19,Organic Search,desktop,(not set),970,670,62,10025.87
+2026-10-19,Organic Search,tablet,(not set),49,29,4,571.11
+2026-10-19,Direct,mobile,(not set),1150,708,36,5421.70
+2026-10-19,Direct,desktop,(not set),688,481,34,5989.20
+2026-10-19,Direct,tablet,(not set),37,22,2,258.11
+2026-10-19,Paid Search,mobile,FarmaLumen_Brand_Search,243,126,13,1941.89
+2026-10-19,Paid Search,desktop,FarmaLumen_Brand_Search,152,104,14,2148.77
+2026-10-19,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-10-19,Paid Search,mobile,Search_Vitamine_Generic,498,282,9,1067.59
+2026-10-19,Paid Search,desktop,Search_Vitamine_Generic,233,153,10,1683.21
+2026-10-19,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Vitamine,480,217,2,241.77
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Vitamine,185,98,5,810.18
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,2,279.26
+2026-10-19,Paid Social,mobile,FarmaLumen_Retargeting,305,140,4,561.17
+2026-10-19,Paid Social,desktop,FarmaLumen_Retargeting,115,63,7,1065.85
+2026-10-19,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-19,Email,mobile,(not set),291,203,12,1888.54
+2026-10-19,Email,desktop,(not set),200,155,12,1889.31
+2026-10-19,Email,tablet,(not set),13,9,0,0.00
+2026-10-19,Referral,mobile,(not set),262,154,7,1046.60
+2026-10-19,Referral,desktop,(not set),191,131,9,1527.20
+2026-10-19,Referral,tablet,(not set),10,6,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Vitamine,585,308,11,1438.61
+2026-10-19,Cross-network,desktop,PMax_Vitamine,253,158,11,1743.71
+2026-10-19,Cross-network,tablet,PMax_Vitamine,16,9,1,139.26
+2026-10-19,Organic Social,mobile,(not set),264,125,1,174.83
+2026-10-19,Organic Social,desktop,(not set),112,64,1,189.34
+2026-10-19,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1730,1004,49,6630.01
+2026-10-20,Organic Search,desktop,(not set),846,571,40,6434.15
+2026-10-20,Organic Search,tablet,(not set),48,28,2,279.62
+2026-10-20,Direct,mobile,(not set),1057,644,42,6090.37
+2026-10-20,Direct,desktop,(not set),571,396,21,3553.97
+2026-10-20,Direct,tablet,(not set),34,22,1,145.03
+2026-10-20,Paid Search,mobile,FarmaLumen_Brand_Search,237,131,13,2001.06
+2026-10-20,Paid Search,desktop,FarmaLumen_Brand_Search,116,76,15,2524.30
+2026-10-20,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,198.50
+2026-10-20,Paid Search,mobile,Search_Vitamine_Generic,477,273,10,1398.46
+2026-10-20,Paid Search,desktop,Search_Vitamine_Generic,210,137,7,1225.35
+2026-10-20,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Vitamine,439,190,4,592.10
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Vitamine,164,86,3,406.40
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-20,Paid Social,mobile,FarmaLumen_Retargeting,310,142,4,571.13
+2026-10-20,Paid Social,desktop,FarmaLumen_Retargeting,117,65,5,583.51
+2026-10-20,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-20,Email,mobile,(not set),287,191,10,1499.66
+2026-10-20,Email,desktop,(not set),215,163,16,2585.91
+2026-10-20,Email,tablet,(not set),10,8,0,0.00
+2026-10-20,Referral,mobile,(not set),291,165,4,620.81
+2026-10-20,Referral,desktop,(not set),195,125,7,1279.86
+2026-10-20,Referral,tablet,(not set),10,6,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Vitamine,590,299,15,1870.77
+2026-10-20,Cross-network,desktop,PMax_Vitamine,236,150,3,617.49
+2026-10-20,Cross-network,tablet,PMax_Vitamine,17,9,1,161.27
+2026-10-20,Organic Social,mobile,(not set),319,157,1,96.09
+2026-10-20,Organic Social,desktop,(not set),102,58,3,378.07
+2026-10-20,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-21,Organic Search,mobile,(not set),1649,923,41,5489.42
+2026-10-21,Organic Search,desktop,(not set),804,518,39,6129.98
+2026-10-21,Organic Search,tablet,(not set),48,30,0,0.00
+2026-10-21,Direct,mobile,(not set),938,559,31,4228.92
+2026-10-21,Direct,desktop,(not set),645,439,44,7813.58
+2026-10-21,Direct,tablet,(not set),34,22,1,192.81
+2026-10-21,Paid Search,mobile,FarmaLumen_Brand_Search,243,133,12,1480.36
+2026-10-21,Paid Search,desktop,FarmaLumen_Brand_Search,126,80,12,2057.84
+2026-10-21,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-21,Paid Search,mobile,Search_Vitamine_Generic,416,219,10,1402.92
+2026-10-21,Paid Search,desktop,Search_Vitamine_Generic,250,163,6,963.69
+2026-10-21,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,106.75
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Vitamine,443,208,3,309.63
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Vitamine,175,89,6,1003.75
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Vitamine,10,5,0,0.00
+2026-10-21,Paid Social,mobile,FarmaLumen_Retargeting,281,127,5,591.30
+2026-10-21,Paid Social,desktop,FarmaLumen_Retargeting,104,56,7,1035.38
+2026-10-21,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,123.62
+2026-10-21,Email,mobile,(not set),230,153,9,1367.62
+2026-10-21,Email,desktop,(not set),230,189,14,2127.10
+2026-10-21,Email,tablet,(not set),10,7,0,0.00
+2026-10-21,Referral,mobile,(not set),270,154,9,958.34
+2026-10-21,Referral,desktop,(not set),199,140,7,981.56
+2026-10-21,Referral,tablet,(not set),9,5,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Vitamine,514,263,11,1502.54
+2026-10-21,Cross-network,desktop,PMax_Vitamine,252,158,13,2192.15
+2026-10-21,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-10-21,Organic Social,mobile,(not set),257,126,2,174.93
+2026-10-21,Organic Social,desktop,(not set),115,62,0,0.00
+2026-10-21,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1546,918,33,4378.27
+2026-10-22,Organic Search,desktop,(not set),888,584,23,3351.02
+2026-10-22,Organic Search,tablet,(not set),51,30,3,603.43
+2026-10-22,Direct,mobile,(not set),1031,612,28,3643.67
+2026-10-22,Direct,desktop,(not set),591,425,41,6266.71
+2026-10-22,Direct,tablet,(not set),34,21,0,0.00
+2026-10-22,Paid Search,mobile,FarmaLumen_Brand_Search,222,120,7,901.48
+2026-10-22,Paid Search,desktop,FarmaLumen_Brand_Search,128,80,12,1954.49
+2026-10-22,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-22,Paid Search,mobile,Search_Vitamine_Generic,373,206,5,680.41
+2026-10-22,Paid Search,desktop,Search_Vitamine_Generic,241,158,11,1400.20
+2026-10-22,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Vitamine,445,197,4,614.36
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Vitamine,160,87,2,279.63
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Vitamine,11,6,0,0.00
+2026-10-22,Paid Social,mobile,FarmaLumen_Retargeting,294,132,5,586.72
+2026-10-22,Paid Social,desktop,FarmaLumen_Retargeting,110,61,5,712.93
+2026-10-22,Paid Social,tablet,FarmaLumen_Retargeting,7,3,1,81.76
+2026-10-22,Email,mobile,(not set),327,216,7,889.48
+2026-10-22,Email,desktop,(not set),234,184,10,1773.44
+2026-10-22,Email,tablet,(not set),10,7,1,141.84
+2026-10-22,Referral,mobile,(not set),273,154,6,906.03
+2026-10-22,Referral,desktop,(not set),193,129,11,1722.11
+2026-10-22,Referral,tablet,(not set),11,6,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Vitamine,577,300,10,1470.81
+2026-10-22,Cross-network,desktop,PMax_Vitamine,255,163,9,1437.48
+2026-10-22,Cross-network,tablet,PMax_Vitamine,18,10,0,0.00
+2026-10-22,Organic Social,mobile,(not set),298,140,1,118.70
+2026-10-22,Organic Social,desktop,(not set),122,70,4,855.06
+2026-10-22,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1420,791,25,3639.95
+2026-10-23,Organic Search,desktop,(not set),745,477,44,6941.72
+2026-10-23,Organic Search,tablet,(not set),50,31,1,136.47
+2026-10-23,Direct,mobile,(not set),940,565,26,3524.53
+2026-10-23,Direct,desktop,(not set),620,448,27,4817.22
+2026-10-23,Direct,tablet,(not set),31,20,1,146.83
+2026-10-23,Paid Search,mobile,FarmaLumen_Brand_Search,237,133,9,1282.02
+2026-10-23,Paid Search,desktop,FarmaLumen_Brand_Search,118,76,13,2169.92
+2026-10-23,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-23,Paid Search,mobile,Search_Vitamine_Generic,393,211,13,1962.19
+2026-10-23,Paid Search,desktop,Search_Vitamine_Generic,242,157,13,2082.68
+2026-10-23,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Vitamine,443,206,7,764.80
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Vitamine,161,87,2,292.11
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-23,Paid Social,mobile,FarmaLumen_Retargeting,270,124,4,625.08
+2026-10-23,Paid Social,desktop,FarmaLumen_Retargeting,100,54,6,778.15
+2026-10-23,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,91.32
+2026-10-23,Email,mobile,(not set),301,208,15,1898.05
+2026-10-23,Email,desktop,(not set),210,166,16,2366.01
+2026-10-23,Email,tablet,(not set),11,8,2,330.70
+2026-10-23,Referral,mobile,(not set),259,151,2,253.02
+2026-10-23,Referral,desktop,(not set),178,120,8,1228.80
+2026-10-23,Referral,tablet,(not set),10,6,1,98.62
+2026-10-23,Cross-network,mobile,PMax_Vitamine,536,292,11,1496.76
+2026-10-23,Cross-network,desktop,PMax_Vitamine,216,133,5,927.71
+2026-10-23,Cross-network,tablet,PMax_Vitamine,17,9,2,181.93
+2026-10-23,Organic Social,mobile,(not set),237,119,3,358.81
+2026-10-23,Organic Social,desktop,(not set),112,64,2,247.08
+2026-10-23,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-24,Organic Search,mobile,(not set),1739,1019,42,6138.49
+2026-10-24,Organic Search,desktop,(not set),912,584,39,6071.86
+2026-10-24,Organic Search,tablet,(not set),45,27,0,0.00
+2026-10-24,Direct,mobile,(not set),976,581,30,4318.03
+2026-10-24,Direct,desktop,(not set),577,427,37,5804.35
+2026-10-24,Direct,tablet,(not set),33,20,1,170.81
+2026-10-24,Paid Search,mobile,FarmaLumen_Brand_Search,212,118,5,694.40
+2026-10-24,Paid Search,desktop,FarmaLumen_Brand_Search,126,82,10,1809.49
+2026-10-24,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,187.56
+2026-10-24,Paid Search,mobile,Search_Vitamine_Generic,404,242,9,1134.52
+2026-10-24,Paid Search,desktop,Search_Vitamine_Generic,194,121,3,516.50
+2026-10-24,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Vitamine,412,181,7,754.20
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Vitamine,161,91,6,692.88
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-24,Paid Social,mobile,FarmaLumen_Retargeting,274,117,2,223.24
+2026-10-24,Paid Social,desktop,FarmaLumen_Retargeting,116,64,5,639.90
+2026-10-24,Paid Social,tablet,FarmaLumen_Retargeting,7,3,1,119.37
+2026-10-24,Email,mobile,(not set),250,169,9,1261.12
+2026-10-24,Email,desktop,(not set),188,157,22,3777.81
+2026-10-24,Email,tablet,(not set),10,7,0,0.00
+2026-10-24,Referral,mobile,(not set),251,138,7,731.55
+2026-10-24,Referral,desktop,(not set),178,121,6,950.40
+2026-10-24,Referral,tablet,(not set),9,6,1,125.43
+2026-10-24,Cross-network,mobile,PMax_Vitamine,542,282,7,863.74
+2026-10-24,Cross-network,desktop,PMax_Vitamine,257,154,10,1731.70
+2026-10-24,Cross-network,tablet,PMax_Vitamine,15,8,0,0.00
+2026-10-24,Organic Social,mobile,(not set),245,114,4,541.49
+2026-10-24,Organic Social,desktop,(not set),100,55,1,127.23
+2026-10-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1818,1049,39,5100.67
+2026-10-25,Organic Search,desktop,(not set),910,611,52,8327.56
+2026-10-25,Organic Search,tablet,(not set),65,40,1,109.50
+2026-10-25,Direct,mobile,(not set),1091,656,20,2779.33
+2026-10-25,Direct,desktop,(not set),743,509,39,6652.24
+2026-10-25,Direct,tablet,(not set),39,24,2,179.99
+2026-10-25,Paid Search,mobile,FarmaLumen_Brand_Search,285,152,11,1603.70
+2026-10-25,Paid Search,desktop,FarmaLumen_Brand_Search,136,90,17,2929.28
+2026-10-25,Paid Search,tablet,FarmaLumen_Brand_Search,9,5,0,0.00
+2026-10-25,Paid Search,mobile,Search_Vitamine_Generic,478,256,10,1230.57
+2026-10-25,Paid Search,desktop,Search_Vitamine_Generic,249,159,9,1353.50
+2026-10-25,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,155.21
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Vitamine,484,217,4,532.80
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Vitamine,184,97,7,1147.68
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-10-25,Paid Social,mobile,FarmaLumen_Retargeting,317,148,4,486.14
+2026-10-25,Paid Social,desktop,FarmaLumen_Retargeting,123,66,7,1038.32
+2026-10-25,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-10-25,Email,mobile,(not set),347,235,13,1948.66
+2026-10-25,Email,desktop,(not set),237,187,13,2052.13
+2026-10-25,Email,tablet,(not set),12,9,0,0.00
+2026-10-25,Referral,mobile,(not set),307,174,5,653.68
+2026-10-25,Referral,desktop,(not set),212,139,9,1532.43
+2026-10-25,Referral,tablet,(not set),12,7,1,101.49
+2026-10-25,Cross-network,mobile,PMax_Vitamine,580,299,2,263.75
+2026-10-25,Cross-network,desktop,PMax_Vitamine,275,166,9,1348.26
+2026-10-25,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-10-25,Organic Social,mobile,(not set),289,134,0,0.00
+2026-10-25,Organic Social,desktop,(not set),104,60,2,321.15
+2026-10-25,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1653,960,31,4635.77
+2026-10-26,Organic Search,desktop,(not set),910,638,35,5058.48
+2026-10-26,Organic Search,tablet,(not set),46,27,1,142.93
+2026-10-26,Direct,mobile,(not set),1142,670,30,4105.19
+2026-10-26,Direct,desktop,(not set),661,447,37,6268.29
+2026-10-26,Direct,tablet,(not set),34,23,1,95.55
+2026-10-26,Paid Search,mobile,FarmaLumen_Brand_Search,262,143,8,1224.79
+2026-10-26,Paid Search,desktop,FarmaLumen_Brand_Search,132,84,8,1470.28
+2026-10-26,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-26,Paid Search,mobile,Search_Vitamine_Generic,441,246,9,1234.85
+2026-10-26,Paid Search,desktop,Search_Vitamine_Generic,246,161,15,2519.77
+2026-10-26,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,153.09
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Vitamine,472,213,10,1322.64
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Vitamine,183,100,3,441.39
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-10-26,Paid Social,mobile,FarmaLumen_Retargeting,356,157,6,825.47
+2026-10-26,Paid Social,desktop,FarmaLumen_Retargeting,132,78,2,320.94
+2026-10-26,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-26,Email,mobile,(not set),312,218,12,1883.92
+2026-10-26,Email,desktop,(not set),233,182,11,1742.14
+2026-10-26,Email,tablet,(not set),11,8,0,0.00
+2026-10-26,Referral,mobile,(not set),349,204,6,1182.24
+2026-10-26,Referral,desktop,(not set),196,125,3,345.64
+2026-10-26,Referral,tablet,(not set),10,6,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Vitamine,516,270,6,826.40
+2026-10-26,Cross-network,desktop,PMax_Vitamine,277,171,5,799.89
+2026-10-26,Cross-network,tablet,PMax_Vitamine,19,10,0,0.00
+2026-10-26,Organic Social,mobile,(not set),307,154,2,190.13
+2026-10-26,Organic Social,desktop,(not set),109,64,2,325.93
+2026-10-26,Organic Social,tablet,(not set),8,4,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1621,931,52,7432.44
+2026-10-27,Organic Search,desktop,(not set),756,496,43,7370.59
+2026-10-27,Organic Search,tablet,(not set),47,28,1,129.57
+2026-10-27,Direct,mobile,(not set),1098,644,36,5535.58
+2026-10-27,Direct,desktop,(not set),584,406,26,3826.35
+2026-10-27,Direct,tablet,(not set),36,23,2,263.31
+2026-10-27,Paid Search,mobile,FarmaLumen_Brand_Search,271,150,15,1996.21
+2026-10-27,Paid Search,desktop,FarmaLumen_Brand_Search,122,79,6,888.61
+2026-10-27,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-27,Paid Search,mobile,Search_Vitamine_Generic,452,263,2,301.50
+2026-10-27,Paid Search,desktop,Search_Vitamine_Generic,244,161,6,775.18
+2026-10-27,Paid Search,tablet,Search_Vitamine_Generic,14,9,0,0.00
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Vitamine,468,210,9,1199.88
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Vitamine,188,101,3,381.00
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Vitamine,12,5,0,0.00
+2026-10-27,Paid Social,mobile,FarmaLumen_Retargeting,281,127,6,640.42
+2026-10-27,Paid Social,desktop,FarmaLumen_Retargeting,118,61,4,633.75
+2026-10-27,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-10-27,Email,mobile,(not set),345,247,10,1432.49
+2026-10-27,Email,desktop,(not set),211,168,14,2053.54
+2026-10-27,Email,tablet,(not set),9,6,1,92.18
+2026-10-27,Referral,mobile,(not set),262,154,4,547.27
+2026-10-27,Referral,desktop,(not set),189,126,9,1402.58
+2026-10-27,Referral,tablet,(not set),10,6,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Vitamine,521,284,8,1173.31
+2026-10-27,Cross-network,desktop,PMax_Vitamine,266,158,17,2441.44
+2026-10-27,Cross-network,tablet,PMax_Vitamine,17,10,0,0.00
+2026-10-27,Organic Social,mobile,(not set),295,138,1,83.21
+2026-10-27,Organic Social,desktop,(not set),99,57,3,496.77
+2026-10-27,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-28,Organic Search,mobile,(not set),1342,750,34,4698.32
+2026-10-28,Organic Search,desktop,(not set),871,580,43,6751.53
+2026-10-28,Organic Search,tablet,(not set),49,30,1,181.07
+2026-10-28,Direct,mobile,(not set),1027,616,31,4631.63
+2026-10-28,Direct,desktop,(not set),598,423,34,5590.03
+2026-10-28,Direct,tablet,(not set),34,22,0,0.00
+2026-10-28,Paid Search,mobile,FarmaLumen_Brand_Search,244,139,11,1410.88
+2026-10-28,Paid Search,desktop,FarmaLumen_Brand_Search,124,82,10,1423.65
+2026-10-28,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,125.69
+2026-10-28,Paid Search,mobile,Search_Vitamine_Generic,401,221,7,939.60
+2026-10-28,Paid Search,desktop,Search_Vitamine_Generic,238,154,18,2971.27
+2026-10-28,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Vitamine,464,213,9,1157.32
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Vitamine,195,104,7,821.90
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,2,332.78
+2026-10-28,Paid Social,mobile,FarmaLumen_Retargeting,266,116,8,1192.81
+2026-10-28,Paid Social,desktop,FarmaLumen_Retargeting,115,64,5,784.48
+2026-10-28,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,74.06
+2026-10-28,Email,mobile,(not set),283,185,7,877.67
+2026-10-28,Email,desktop,(not set),229,182,22,3858.23
+2026-10-28,Email,tablet,(not set),10,7,2,302.12
+2026-10-28,Referral,mobile,(not set),278,167,2,251.63
+2026-10-28,Referral,desktop,(not set),193,138,9,1540.91
+2026-10-28,Referral,tablet,(not set),10,5,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Vitamine,567,310,12,1636.48
+2026-10-28,Cross-network,desktop,PMax_Vitamine,258,170,5,832.19
+2026-10-28,Cross-network,tablet,PMax_Vitamine,16,9,1,213.57
+2026-10-28,Organic Social,mobile,(not set),256,120,3,378.52
+2026-10-28,Organic Social,desktop,(not set),107,62,2,362.34
+2026-10-28,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1457,816,40,5411.90
+2026-10-29,Organic Search,desktop,(not set),859,567,40,6509.07
+2026-10-29,Organic Search,tablet,(not set),48,29,1,147.62
+2026-10-29,Direct,mobile,(not set),1015,615,25,3637.61
+2026-10-29,Direct,desktop,(not set),637,428,30,4850.77
+2026-10-29,Direct,tablet,(not set),30,19,3,339.86
+2026-10-29,Paid Search,mobile,FarmaLumen_Brand_Search,237,131,10,1507.51
+2026-10-29,Paid Search,desktop,FarmaLumen_Brand_Search,129,82,7,857.11
+2026-10-29,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-29,Paid Search,mobile,Search_Vitamine_Generic,439,246,5,707.34
+2026-10-29,Paid Search,desktop,Search_Vitamine_Generic,246,163,12,1914.75
+2026-10-29,Paid Search,tablet,Search_Vitamine_Generic,15,9,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Vitamine,462,214,7,868.63
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Vitamine,182,97,3,462.68
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-10-29,Paid Social,mobile,FarmaLumen_Retargeting,284,126,4,388.09
+2026-10-29,Paid Social,desktop,FarmaLumen_Retargeting,117,62,5,762.70
+2026-10-29,Paid Social,tablet,FarmaLumen_Retargeting,8,4,1,86.62
+2026-10-29,Email,mobile,(not set),329,228,7,1095.05
+2026-10-29,Email,desktop,(not set),214,170,9,1378.00
+2026-10-29,Email,tablet,(not set),10,7,0,0.00
+2026-10-29,Referral,mobile,(not set),286,166,1,173.83
+2026-10-29,Referral,desktop,(not set),198,136,7,1037.94
+2026-10-29,Referral,tablet,(not set),10,6,0,0.00
+2026-10-29,Cross-network,mobile,PMax_Vitamine,519,279,6,874.13
+2026-10-29,Cross-network,desktop,PMax_Vitamine,264,164,12,1928.45
+2026-10-29,Cross-network,tablet,PMax_Vitamine,15,8,2,225.39
+2026-10-29,Organic Social,mobile,(not set),277,137,2,217.09
+2026-10-29,Organic Social,desktop,(not set),96,52,1,122.44
+2026-10-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-10-30,Organic Search,mobile,(not set),1562,912,35,4985.30
+2026-10-30,Organic Search,desktop,(not set),829,586,39,6252.40
+2026-10-30,Organic Search,tablet,(not set),47,29,2,322.46
+2026-10-30,Direct,mobile,(not set),979,555,27,4348.52
+2026-10-30,Direct,desktop,(not set),605,428,38,6944.92
+2026-10-30,Direct,tablet,(not set),34,21,2,272.47
+2026-10-30,Paid Search,mobile,FarmaLumen_Brand_Search,224,130,13,1841.61
+2026-10-30,Paid Search,desktop,FarmaLumen_Brand_Search,133,85,6,831.47
+2026-10-30,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-10-30,Paid Search,mobile,Search_Vitamine_Generic,410,236,6,694.73
+2026-10-30,Paid Search,desktop,Search_Vitamine_Generic,231,143,10,1699.03
+2026-10-30,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Vitamine,462,206,5,631.61
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Vitamine,167,89,2,267.85
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-30,Paid Social,mobile,FarmaLumen_Retargeting,294,136,5,631.67
+2026-10-30,Paid Social,desktop,FarmaLumen_Retargeting,115,64,4,454.23
+2026-10-30,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-30,Email,mobile,(not set),279,193,8,1137.45
+2026-10-30,Email,desktop,(not set),212,167,16,2456.46
+2026-10-30,Email,tablet,(not set),11,7,0,0.00
+2026-10-30,Referral,mobile,(not set),276,152,5,609.93
+2026-10-30,Referral,desktop,(not set),201,136,8,1328.66
+2026-10-30,Referral,tablet,(not set),9,6,0,0.00
+2026-10-30,Cross-network,mobile,PMax_Vitamine,523,270,8,887.54
+2026-10-30,Cross-network,desktop,PMax_Vitamine,263,161,13,1912.00
+2026-10-30,Cross-network,tablet,PMax_Vitamine,13,7,0,0.00
+2026-10-30,Organic Social,mobile,(not set),234,119,3,404.19
+2026-10-30,Organic Social,desktop,(not set),103,57,4,561.32
+2026-10-30,Organic Social,tablet,(not set),7,3,0,0.00
+2026-10-31,Organic Search,mobile,(not set),1339,766,33,4895.70
+2026-10-31,Organic Search,desktop,(not set),741,513,38,5617.96
+2026-10-31,Organic Search,tablet,(not set),47,29,1,623.94
+2026-10-31,Direct,mobile,(not set),1052,639,23,3207.01
+2026-10-31,Direct,desktop,(not set),551,386,29,4963.72
+2026-10-31,Direct,tablet,(not set),31,20,0,0.00
+2026-10-31,Paid Search,mobile,FarmaLumen_Brand_Search,226,130,10,1436.69
+2026-10-31,Paid Search,desktop,FarmaLumen_Brand_Search,129,84,7,1134.44
+2026-10-31,Paid Search,tablet,FarmaLumen_Brand_Search,6,4,0,0.00
+2026-10-31,Paid Search,mobile,Search_Vitamine_Generic,429,239,10,1299.19
+2026-10-31,Paid Search,desktop,Search_Vitamine_Generic,213,148,10,1409.41
+2026-10-31,Paid Search,tablet,Search_Vitamine_Generic,11,7,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Vitamine,439,209,3,255.31
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Vitamine,171,92,2,249.87
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-10-31,Paid Social,mobile,FarmaLumen_Retargeting,300,140,4,593.36
+2026-10-31,Paid Social,desktop,FarmaLumen_Retargeting,118,63,3,504.65
+2026-10-31,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-10-31,Email,mobile,(not set),298,191,9,1548.69
+2026-10-31,Email,desktop,(not set),179,148,10,1848.03
+2026-10-31,Email,tablet,(not set),10,7,0,0.00
+2026-10-31,Referral,mobile,(not set),268,152,5,736.35
+2026-10-31,Referral,desktop,(not set),174,117,9,1688.98
+2026-10-31,Referral,tablet,(not set),9,6,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Vitamine,527,283,6,796.55
+2026-10-31,Cross-network,desktop,PMax_Vitamine,287,181,10,1399.94
+2026-10-31,Cross-network,tablet,PMax_Vitamine,14,8,0,0.00
+2026-10-31,Organic Social,mobile,(not set),257,128,2,262.21
+2026-10-31,Organic Social,desktop,(not set),101,55,4,800.27
+2026-10-31,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1669,937,35,6354.80
+2026-11-01,Organic Search,desktop,(not set),1065,706,56,10688.39
+2026-11-01,Organic Search,tablet,(not set),55,34,4,707.06
+2026-11-01,Direct,mobile,(not set),1089,659,18,3233.40
+2026-11-01,Direct,desktop,(not set),799,548,39,7535.75
+2026-11-01,Direct,tablet,(not set),35,22,1,137.46
+2026-11-01,Paid Search,mobile,FarmaLumen_Brand_Search,242,137,9,1649.54
+2026-11-01,Paid Search,desktop,FarmaLumen_Brand_Search,139,89,12,2079.69
+2026-11-01,Paid Search,tablet,FarmaLumen_Brand_Search,9,5,1,179.32
+2026-11-01,Paid Search,mobile,Search_Vitamine_Generic,487,259,5,779.65
+2026-11-01,Paid Search,desktop,Search_Vitamine_Generic,248,164,11,2283.73
+2026-11-01,Paid Search,tablet,Search_Vitamine_Generic,15,9,1,167.64
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Vitamine,490,245,4,599.78
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Vitamine,194,102,4,649.72
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Vitamine,14,7,0,0.00
+2026-11-01,Paid Social,mobile,FarmaLumen_Retargeting,367,174,12,1816.50
+2026-11-01,Paid Social,desktop,FarmaLumen_Retargeting,139,74,3,467.18
+2026-11-01,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-01,Email,mobile,(not set),367,261,14,2510.97
+2026-11-01,Email,desktop,(not set),314,250,18,3574.31
+2026-11-01,Email,tablet,(not set),13,9,0,0.00
+2026-11-01,Referral,mobile,(not set),298,171,8,1455.98
+2026-11-01,Referral,desktop,(not set),213,140,5,956.22
+2026-11-01,Referral,tablet,(not set),11,7,1,253.18
+2026-11-01,Cross-network,mobile,PMax_Vitamine,703,371,17,2791.10
+2026-11-01,Cross-network,desktop,PMax_Vitamine,310,191,10,2149.66
+2026-11-01,Cross-network,tablet,PMax_Vitamine,16,9,3,559.18
+2026-11-01,Organic Social,mobile,(not set),302,148,2,290.93
+2026-11-01,Organic Social,desktop,(not set),134,72,4,641.26
+2026-11-01,Organic Social,tablet,(not set),10,5,1,155.68
+2026-11-02,Organic Search,mobile,(not set),1683,1017,27,4860.81
+2026-11-02,Organic Search,desktop,(not set),973,669,46,9560.31
+2026-11-02,Organic Search,tablet,(not set),57,36,2,247.06
+2026-11-02,Direct,mobile,(not set),1235,724,34,6404.38
+2026-11-02,Direct,desktop,(not set),612,450,32,6143.14
+2026-11-02,Direct,tablet,(not set),37,25,2,424.09
+2026-11-02,Paid Search,mobile,FarmaLumen_Brand_Search,240,134,9,1256.60
+2026-11-02,Paid Search,desktop,FarmaLumen_Brand_Search,154,100,24,3965.20
+2026-11-02,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-02,Paid Search,mobile,Search_Vitamine_Generic,429,238,8,1342.66
+2026-11-02,Paid Search,desktop,Search_Vitamine_Generic,250,163,10,1921.02
+2026-11-02,Paid Search,tablet,Search_Vitamine_Generic,15,9,1,247.93
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Vitamine,510,239,3,379.52
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Vitamine,198,107,2,369.74
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Vitamine,13,7,0,0.00
+2026-11-02,Paid Social,mobile,FarmaLumen_Retargeting,333,149,10,1623.16
+2026-11-02,Paid Social,desktop,FarmaLumen_Retargeting,126,65,6,1197.64
+2026-11-02,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-02,Email,mobile,(not set),334,232,11,1913.07
+2026-11-02,Email,desktop,(not set),249,200,22,4795.45
+2026-11-02,Email,tablet,(not set),11,8,0,0.00
+2026-11-02,Referral,mobile,(not set),282,163,7,966.45
+2026-11-02,Referral,desktop,(not set),211,137,8,1230.04
+2026-11-02,Referral,tablet,(not set),12,7,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Vitamine,690,376,16,2334.92
+2026-11-02,Cross-network,desktop,PMax_Vitamine,297,193,14,2653.94
+2026-11-02,Cross-network,tablet,PMax_Vitamine,15,8,2,276.70
+2026-11-02,Organic Social,mobile,(not set),298,142,5,701.17
+2026-11-02,Organic Social,desktop,(not set),118,67,3,463.91
+2026-11-02,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-03,Organic Search,mobile,(not set),1607,871,39,7069.89
+2026-11-03,Organic Search,desktop,(not set),872,574,36,6576.29
+2026-11-03,Organic Search,tablet,(not set),56,32,1,154.48
+2026-11-03,Direct,mobile,(not set),996,597,33,5401.61
+2026-11-03,Direct,desktop,(not set),525,364,27,5203.34
+2026-11-03,Direct,tablet,(not set),36,23,2,294.58
+2026-11-03,Paid Search,mobile,FarmaLumen_Brand_Search,221,121,10,1462.97
+2026-11-03,Paid Search,desktop,FarmaLumen_Brand_Search,120,76,13,2269.82
+2026-11-03,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,250.08
+2026-11-03,Paid Search,mobile,Search_Vitamine_Generic,396,218,6,853.77
+2026-11-03,Paid Search,desktop,Search_Vitamine_Generic,246,162,7,1387.15
+2026-11-03,Paid Search,tablet,Search_Vitamine_Generic,13,7,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Vitamine,398,183,3,440.10
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Vitamine,198,101,5,985.08
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,1,179.35
+2026-11-03,Paid Social,mobile,FarmaLumen_Retargeting,321,152,5,827.60
+2026-11-03,Paid Social,desktop,FarmaLumen_Retargeting,111,60,2,335.56
+2026-11-03,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-11-03,Email,mobile,(not set),360,253,9,1770.10
+2026-11-03,Email,desktop,(not set),228,182,10,1779.82
+2026-11-03,Email,tablet,(not set),10,7,0,0.00
+2026-11-03,Referral,mobile,(not set),280,160,4,581.37
+2026-11-03,Referral,desktop,(not set),192,128,9,1706.56
+2026-11-03,Referral,tablet,(not set),10,6,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Vitamine,556,280,13,2075.67
+2026-11-03,Cross-network,desktop,PMax_Vitamine,260,167,9,1591.20
+2026-11-03,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-11-03,Organic Social,mobile,(not set),251,132,1,148.17
+2026-11-03,Organic Social,desktop,(not set),115,68,5,1041.32
+2026-11-03,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1529,886,42,7013.07
+2026-11-04,Organic Search,desktop,(not set),908,606,34,6649.74
+2026-11-04,Organic Search,tablet,(not set),54,32,3,550.82
+2026-11-04,Direct,mobile,(not set),1066,625,30,5158.64
+2026-11-04,Direct,desktop,(not set),656,440,31,6307.62
+2026-11-04,Direct,tablet,(not set),33,21,0,0.00
+2026-11-04,Paid Search,mobile,FarmaLumen_Brand_Search,254,136,9,1469.95
+2026-11-04,Paid Search,desktop,FarmaLumen_Brand_Search,131,89,14,2493.31
+2026-11-04,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,148.22
+2026-11-04,Paid Search,mobile,Search_Vitamine_Generic,427,243,10,1736.71
+2026-11-04,Paid Search,desktop,Search_Vitamine_Generic,212,139,9,1672.01
+2026-11-04,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,183.56
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Vitamine,444,202,7,1143.86
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Vitamine,170,91,5,831.53
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-04,Paid Social,mobile,FarmaLumen_Retargeting,310,146,7,955.00
+2026-11-04,Paid Social,desktop,FarmaLumen_Retargeting,109,58,4,653.77
+2026-11-04,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-04,Email,mobile,(not set),309,210,8,1449.05
+2026-11-04,Email,desktop,(not set),215,177,17,3569.88
+2026-11-04,Email,tablet,(not set),10,7,0,0.00
+2026-11-04,Referral,mobile,(not set),287,170,8,1148.26
+2026-11-04,Referral,desktop,(not set),207,133,12,2320.23
+2026-11-04,Referral,tablet,(not set),10,6,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Vitamine,551,286,15,2360.62
+2026-11-04,Cross-network,desktop,PMax_Vitamine,314,190,13,2117.22
+2026-11-04,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-11-04,Organic Social,mobile,(not set),312,156,6,880.94
+2026-11-04,Organic Social,desktop,(not set),111,63,2,474.08
+2026-11-04,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1569,926,36,5858.43
+2026-11-05,Organic Search,desktop,(not set),879,586,38,7744.31
+2026-11-05,Organic Search,tablet,(not set),49,30,1,390.87
+2026-11-05,Direct,mobile,(not set),957,575,20,3288.18
+2026-11-05,Direct,desktop,(not set),621,442,33,6204.01
+2026-11-05,Direct,tablet,(not set),36,23,0,0.00
+2026-11-05,Paid Search,mobile,FarmaLumen_Brand_Search,256,144,10,1740.23
+2026-11-05,Paid Search,desktop,FarmaLumen_Brand_Search,131,88,15,2834.96
+2026-11-05,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,155.04
+2026-11-05,Paid Search,mobile,Search_Vitamine_Generic,464,265,12,2133.94
+2026-11-05,Paid Search,desktop,Search_Vitamine_Generic,224,145,9,1783.36
+2026-11-05,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,199.50
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Vitamine,404,189,5,944.00
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Vitamine,177,95,1,287.51
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,1,135.15
+2026-11-05,Paid Social,mobile,FarmaLumen_Retargeting,315,149,10,1438.17
+2026-11-05,Paid Social,desktop,FarmaLumen_Retargeting,96,50,8,1263.80
+2026-11-05,Paid Social,tablet,FarmaLumen_Retargeting,7,3,1,158.51
+2026-11-05,Email,mobile,(not set),311,213,8,1312.59
+2026-11-05,Email,desktop,(not set),225,178,11,2550.73
+2026-11-05,Email,tablet,(not set),10,7,0,0.00
+2026-11-05,Referral,mobile,(not set),254,145,4,609.59
+2026-11-05,Referral,desktop,(not set),200,128,10,1727.60
+2026-11-05,Referral,tablet,(not set),11,6,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Vitamine,583,300,16,2322.55
+2026-11-05,Cross-network,desktop,PMax_Vitamine,242,149,11,1763.90
+2026-11-05,Cross-network,tablet,PMax_Vitamine,16,9,1,146.16
+2026-11-05,Organic Social,mobile,(not set),272,128,1,214.77
+2026-11-05,Organic Social,desktop,(not set),110,63,2,303.51
+2026-11-05,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1470,815,34,5454.52
+2026-11-06,Organic Search,desktop,(not set),839,552,45,8161.78
+2026-11-06,Organic Search,tablet,(not set),45,28,0,0.00
+2026-11-06,Direct,mobile,(not set),1154,703,28,4702.23
+2026-11-06,Direct,desktop,(not set),550,386,33,6226.12
+2026-11-06,Direct,tablet,(not set),31,19,1,219.52
+2026-11-06,Paid Search,mobile,FarmaLumen_Brand_Search,220,121,15,2337.04
+2026-11-06,Paid Search,desktop,FarmaLumen_Brand_Search,135,87,10,1684.80
+2026-11-06,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-06,Paid Search,mobile,Search_Vitamine_Generic,454,254,11,1731.03
+2026-11-06,Paid Search,desktop,Search_Vitamine_Generic,221,144,10,1877.48
+2026-11-06,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Vitamine,408,190,4,683.69
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Vitamine,171,91,5,858.19
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Vitamine,14,7,0,0.00
+2026-11-06,Paid Social,mobile,FarmaLumen_Retargeting,342,153,10,1429.78
+2026-11-06,Paid Social,desktop,FarmaLumen_Retargeting,133,69,6,1028.16
+2026-11-06,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-06,Email,mobile,(not set),322,222,12,1755.02
+2026-11-06,Email,desktop,(not set),255,205,12,2302.60
+2026-11-06,Email,tablet,(not set),11,8,0,0.00
+2026-11-06,Referral,mobile,(not set),279,163,8,1469.21
+2026-11-06,Referral,desktop,(not set),220,145,6,1016.60
+2026-11-06,Referral,tablet,(not set),9,5,1,166.39
+2026-11-06,Cross-network,mobile,PMax_Vitamine,525,275,10,1551.09
+2026-11-06,Cross-network,desktop,PMax_Vitamine,256,157,16,3020.98
+2026-11-06,Cross-network,tablet,PMax_Vitamine,15,9,0,0.00
+2026-11-06,Organic Social,mobile,(not set),289,134,7,1340.37
+2026-11-06,Organic Social,desktop,(not set),112,64,2,368.96
+2026-11-06,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-07,Organic Search,mobile,(not set),1552,882,29,4815.77
+2026-11-07,Organic Search,desktop,(not set),767,499,39,6790.36
+2026-11-07,Organic Search,tablet,(not set),43,25,2,369.25
+2026-11-07,Direct,mobile,(not set),1041,629,29,5166.83
+2026-11-07,Direct,desktop,(not set),601,399,26,4871.34
+2026-11-07,Direct,tablet,(not set),33,21,0,0.00
+2026-11-07,Paid Search,mobile,FarmaLumen_Brand_Search,221,123,13,2170.37
+2026-11-07,Paid Search,desktop,FarmaLumen_Brand_Search,110,76,12,2092.10
+2026-11-07,Paid Search,tablet,FarmaLumen_Brand_Search,6,3,2,363.54
+2026-11-07,Paid Search,mobile,Search_Vitamine_Generic,385,218,4,751.36
+2026-11-07,Paid Search,desktop,Search_Vitamine_Generic,240,155,6,1335.20
+2026-11-07,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Vitamine,416,191,4,608.98
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Vitamine,177,94,2,474.62
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,2,292.84
+2026-11-07,Paid Social,mobile,FarmaLumen_Retargeting,296,138,5,808.27
+2026-11-07,Paid Social,desktop,FarmaLumen_Retargeting,107,57,4,656.85
+2026-11-07,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-07,Email,mobile,(not set),304,204,3,599.84
+2026-11-07,Email,desktop,(not set),227,180,12,2081.92
+2026-11-07,Email,tablet,(not set),10,7,0,0.00
+2026-11-07,Referral,mobile,(not set),282,161,15,2501.03
+2026-11-07,Referral,desktop,(not set),191,129,9,1693.32
+2026-11-07,Referral,tablet,(not set),10,6,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Vitamine,598,312,15,2348.40
+2026-11-07,Cross-network,desktop,PMax_Vitamine,243,150,7,1131.46
+2026-11-07,Cross-network,tablet,PMax_Vitamine,17,9,0,0.00
+2026-11-07,Organic Social,mobile,(not set),302,152,3,389.56
+2026-11-07,Organic Social,desktop,(not set),111,64,2,369.86
+2026-11-07,Organic Social,tablet,(not set),7,3,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1771,991,35,5646.35
+2026-11-08,Organic Search,desktop,(not set),1052,697,44,8466.82
+2026-11-08,Organic Search,tablet,(not set),64,37,2,330.15
+2026-11-08,Direct,mobile,(not set),1340,788,43,7021.36
+2026-11-08,Direct,desktop,(not set),657,459,27,5887.31
+2026-11-08,Direct,tablet,(not set),36,22,0,0.00
+2026-11-08,Paid Search,mobile,FarmaLumen_Brand_Search,278,154,17,2998.71
+2026-11-08,Paid Search,desktop,FarmaLumen_Brand_Search,135,85,15,2737.06
+2026-11-08,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,158.29
+2026-11-08,Paid Search,mobile,Search_Vitamine_Generic,473,272,4,567.16
+2026-11-08,Paid Search,desktop,Search_Vitamine_Generic,239,168,7,1737.07
+2026-11-08,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,150.64
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Vitamine,524,236,9,1393.93
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Vitamine,191,102,5,895.49
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-08,Paid Social,mobile,FarmaLumen_Retargeting,363,156,13,1881.62
+2026-11-08,Paid Social,desktop,FarmaLumen_Retargeting,136,72,0,0.00
+2026-11-08,Paid Social,tablet,FarmaLumen_Retargeting,9,4,1,162.35
+2026-11-08,Email,mobile,(not set),320,231,14,2298.20
+2026-11-08,Email,desktop,(not set),250,197,15,2771.77
+2026-11-08,Email,tablet,(not set),12,9,1,202.76
+2026-11-08,Referral,mobile,(not set),317,183,5,955.95
+2026-11-08,Referral,desktop,(not set),213,141,8,1361.07
+2026-11-08,Referral,tablet,(not set),12,7,2,348.63
+2026-11-08,Cross-network,mobile,PMax_Vitamine,730,390,12,1757.72
+2026-11-08,Cross-network,desktop,PMax_Vitamine,312,196,9,1587.92
+2026-11-08,Cross-network,tablet,PMax_Vitamine,20,11,0,0.00
+2026-11-08,Organic Social,mobile,(not set),355,167,1,159.76
+2026-11-08,Organic Social,desktop,(not set),121,66,0,0.00
+2026-11-08,Organic Social,tablet,(not set),9,4,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1662,939,30,4899.97
+2026-11-09,Organic Search,desktop,(not set),967,618,48,9236.92
+2026-11-09,Organic Search,tablet,(not set),51,30,1,156.66
+2026-11-09,Direct,mobile,(not set),1140,705,37,6519.62
+2026-11-09,Direct,desktop,(not set),716,485,40,7939.93
+2026-11-09,Direct,tablet,(not set),40,26,3,603.64
+2026-11-09,Paid Search,mobile,FarmaLumen_Brand_Search,241,129,9,1337.51
+2026-11-09,Paid Search,desktop,FarmaLumen_Brand_Search,134,88,10,1773.59
+2026-11-09,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,130.91
+2026-11-09,Paid Search,mobile,Search_Vitamine_Generic,490,282,9,1291.19
+2026-11-09,Paid Search,desktop,Search_Vitamine_Generic,280,183,8,1485.13
+2026-11-09,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,233.10
+2026-11-09,Paid Search,mobile,Search_Lansare_Vitamine,210,117,3,520.16
+2026-11-09,Paid Search,desktop,Search_Lansare_Vitamine,110,72,3,704.11
+2026-11-09,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Vitamine,490,224,2,281.70
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Vitamine,186,97,3,497.35
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,1,163.00
+2026-11-09,Paid Social,mobile,FarmaLumen_Retargeting,327,146,4,559.67
+2026-11-09,Paid Social,desktop,FarmaLumen_Retargeting,126,66,2,414.74
+2026-11-09,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-09,Email,mobile,(not set),321,217,11,2063.28
+2026-11-09,Email,desktop,(not set),224,183,12,2458.30
+2026-11-09,Email,tablet,(not set),12,9,0,0.00
+2026-11-09,Referral,mobile,(not set),316,181,3,578.76
+2026-11-09,Referral,desktop,(not set),200,140,8,1792.18
+2026-11-09,Referral,tablet,(not set),12,7,2,481.62
+2026-11-09,Cross-network,mobile,PMax_Vitamine,596,307,4,550.46
+2026-11-09,Cross-network,desktop,PMax_Vitamine,303,187,13,2234.17
+2026-11-09,Cross-network,tablet,PMax_Vitamine,20,11,0,0.00
+2026-11-09,Organic Social,mobile,(not set),312,150,5,726.44
+2026-11-09,Organic Social,desktop,(not set),119,69,2,271.05
+2026-11-09,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1521,896,35,5927.53
+2026-11-10,Organic Search,desktop,(not set),867,571,45,8422.89
+2026-11-10,Organic Search,tablet,(not set),54,31,2,302.41
+2026-11-10,Direct,mobile,(not set),1179,694,36,6397.05
+2026-11-10,Direct,desktop,(not set),643,440,37,6866.54
+2026-11-10,Direct,tablet,(not set),36,22,3,584.10
+2026-11-10,Paid Search,mobile,FarmaLumen_Brand_Search,229,131,10,1749.58
+2026-11-10,Paid Search,desktop,FarmaLumen_Brand_Search,135,86,9,1702.56
+2026-11-10,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,127.84
+2026-11-10,Paid Search,mobile,Search_Vitamine_Generic,424,238,7,983.74
+2026-11-10,Paid Search,desktop,Search_Vitamine_Generic,231,146,13,2520.72
+2026-11-10,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-11-10,Paid Search,mobile,Search_Lansare_Vitamine,195,111,4,798.82
+2026-11-10,Paid Search,desktop,Search_Lansare_Vitamine,110,69,7,1416.04
+2026-11-10,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Vitamine,496,221,3,432.33
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Vitamine,192,100,7,1228.12
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-10,Paid Social,mobile,FarmaLumen_Retargeting,323,149,9,1183.42
+2026-11-10,Paid Social,desktop,FarmaLumen_Retargeting,134,71,9,1623.16
+2026-11-10,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-10,Email,mobile,(not set),308,214,14,2622.14
+2026-11-10,Email,desktop,(not set),231,181,11,2435.22
+2026-11-10,Email,tablet,(not set),11,8,0,0.00
+2026-11-10,Referral,mobile,(not set),299,173,7,1427.87
+2026-11-10,Referral,desktop,(not set),189,124,9,1684.70
+2026-11-10,Referral,tablet,(not set),10,6,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Vitamine,585,301,12,1795.89
+2026-11-10,Cross-network,desktop,PMax_Vitamine,272,169,9,1813.02
+2026-11-10,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-11-10,Organic Social,mobile,(not set),315,160,3,468.70
+2026-11-10,Organic Social,desktop,(not set),119,67,1,93.87
+2026-11-10,Organic Social,tablet,(not set),7,4,1,100.91
+2026-11-11,Organic Search,mobile,(not set),1790,957,27,4719.43
+2026-11-11,Organic Search,desktop,(not set),733,492,31,5568.51
+2026-11-11,Organic Search,tablet,(not set),52,32,4,811.63
+2026-11-11,Direct,mobile,(not set),982,583,26,4553.45
+2026-11-11,Direct,desktop,(not set),601,418,29,6226.57
+2026-11-11,Direct,tablet,(not set),34,22,1,179.07
+2026-11-11,Paid Search,mobile,FarmaLumen_Brand_Search,263,148,16,2790.43
+2026-11-11,Paid Search,desktop,FarmaLumen_Brand_Search,124,82,10,1464.35
+2026-11-11,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-11,Paid Search,mobile,Search_Vitamine_Generic,410,231,5,760.11
+2026-11-11,Paid Search,desktop,Search_Vitamine_Generic,235,150,13,2433.68
+2026-11-11,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-11-11,Paid Search,mobile,Search_Lansare_Vitamine,190,105,4,689.12
+2026-11-11,Paid Search,desktop,Search_Lansare_Vitamine,111,76,3,508.65
+2026-11-11,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Vitamine,527,240,5,616.31
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Vitamine,174,91,2,351.04
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-11-11,Paid Social,mobile,FarmaLumen_Retargeting,306,137,10,1535.25
+2026-11-11,Paid Social,desktop,FarmaLumen_Retargeting,120,64,5,982.14
+2026-11-11,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-11,Email,mobile,(not set),270,187,6,1154.22
+2026-11-11,Email,desktop,(not set),254,198,16,2982.16
+2026-11-11,Email,tablet,(not set),11,8,1,150.82
+2026-11-11,Referral,mobile,(not set),299,171,5,845.77
+2026-11-11,Referral,desktop,(not set),229,155,10,2234.34
+2026-11-11,Referral,tablet,(not set),11,7,1,286.55
+2026-11-11,Cross-network,mobile,PMax_Vitamine,597,306,11,1729.19
+2026-11-11,Cross-network,desktop,PMax_Vitamine,244,153,10,1968.73
+2026-11-11,Cross-network,tablet,PMax_Vitamine,16,9,1,139.49
+2026-11-11,Organic Social,mobile,(not set),301,147,6,930.92
+2026-11-11,Organic Social,desktop,(not set),104,61,4,779.20
+2026-11-11,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1490,842,29,5193.29
+2026-11-12,Organic Search,desktop,(not set),855,554,40,7692.58
+2026-11-12,Organic Search,tablet,(not set),51,31,4,823.17
+2026-11-12,Direct,mobile,(not set),1088,644,20,4083.04
+2026-11-12,Direct,desktop,(not set),702,466,35,6968.37
+2026-11-12,Direct,tablet,(not set),40,24,3,515.38
+2026-11-12,Paid Search,mobile,FarmaLumen_Brand_Search,221,125,10,1924.06
+2026-11-12,Paid Search,desktop,FarmaLumen_Brand_Search,128,82,8,1498.55
+2026-11-12,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-12,Paid Search,mobile,Search_Vitamine_Generic,397,211,12,2028.37
+2026-11-12,Paid Search,desktop,Search_Vitamine_Generic,229,155,12,2278.14
+2026-11-12,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,110.26
+2026-11-12,Paid Search,mobile,Search_Lansare_Vitamine,211,117,6,1268.88
+2026-11-12,Paid Search,desktop,Search_Lansare_Vitamine,110,73,5,1051.26
+2026-11-12,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Vitamine,537,247,4,525.52
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Vitamine,188,101,2,351.12
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-11-12,Paid Social,mobile,FarmaLumen_Retargeting,303,144,5,858.34
+2026-11-12,Paid Social,desktop,FarmaLumen_Retargeting,123,65,3,582.75
+2026-11-12,Paid Social,tablet,FarmaLumen_Retargeting,8,4,2,322.34
+2026-11-12,Email,mobile,(not set),308,215,10,1982.42
+2026-11-12,Email,desktop,(not set),271,211,13,2274.63
+2026-11-12,Email,tablet,(not set),11,8,0,0.00
+2026-11-12,Referral,mobile,(not set),330,193,7,1036.69
+2026-11-12,Referral,desktop,(not set),210,149,9,1797.77
+2026-11-12,Referral,tablet,(not set),10,6,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Vitamine,528,279,11,1730.75
+2026-11-12,Cross-network,desktop,PMax_Vitamine,237,148,10,2007.69
+2026-11-12,Cross-network,tablet,PMax_Vitamine,17,10,0,0.00
+2026-11-12,Organic Social,mobile,(not set),256,125,3,528.00
+2026-11-12,Organic Social,desktop,(not set),117,67,2,327.17
+2026-11-12,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-13,Organic Search,mobile,(not set),1534,846,50,8477.56
+2026-11-13,Organic Search,desktop,(not set),861,569,40,8079.80
+2026-11-13,Organic Search,tablet,(not set),56,35,2,298.29
+2026-11-13,Direct,mobile,(not set),1003,635,25,3649.08
+2026-11-13,Direct,desktop,(not set),713,488,39,7561.93
+2026-11-13,Direct,tablet,(not set),38,23,2,387.85
+2026-11-13,Paid Search,mobile,FarmaLumen_Brand_Search,248,142,15,2409.14
+2026-11-13,Paid Search,desktop,FarmaLumen_Brand_Search,118,77,9,1685.07
+2026-11-13,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-13,Paid Search,mobile,Search_Vitamine_Generic,412,236,10,1479.54
+2026-11-13,Paid Search,desktop,Search_Vitamine_Generic,243,158,6,928.50
+2026-11-13,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,206.20
+2026-11-13,Paid Search,mobile,Search_Lansare_Vitamine,191,106,9,1675.76
+2026-11-13,Paid Search,desktop,Search_Lansare_Vitamine,107,71,2,267.60
+2026-11-13,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Vitamine,497,222,4,553.41
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Vitamine,165,87,5,885.80
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-13,Paid Social,mobile,FarmaLumen_Retargeting,279,122,8,1069.91
+2026-11-13,Paid Social,desktop,FarmaLumen_Retargeting,110,58,8,1627.46
+2026-11-13,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-13,Email,mobile,(not set),298,208,11,1906.53
+2026-11-13,Email,desktop,(not set),217,182,19,3529.10
+2026-11-13,Email,tablet,(not set),12,9,0,0.00
+2026-11-13,Referral,mobile,(not set),293,172,0,0.00
+2026-11-13,Referral,desktop,(not set),186,131,15,2745.62
+2026-11-13,Referral,tablet,(not set),10,6,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Vitamine,585,328,13,2305.05
+2026-11-13,Cross-network,desktop,PMax_Vitamine,253,143,7,1641.30
+2026-11-13,Cross-network,tablet,PMax_Vitamine,17,9,2,531.58
+2026-11-13,Organic Social,mobile,(not set),279,138,2,180.05
+2026-11-13,Organic Social,desktop,(not set),108,62,2,290.00
+2026-11-13,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-14,Organic Search,mobile,(not set),1466,869,38,6319.61
+2026-11-14,Organic Search,desktop,(not set),928,655,41,8130.65
+2026-11-14,Organic Search,tablet,(not set),50,29,3,507.80
+2026-11-14,Direct,mobile,(not set),1127,668,28,4547.32
+2026-11-14,Direct,desktop,(not set),568,400,22,3960.90
+2026-11-14,Direct,tablet,(not set),29,18,1,105.09
+2026-11-14,Paid Search,mobile,FarmaLumen_Brand_Search,206,119,9,1541.04
+2026-11-14,Paid Search,desktop,FarmaLumen_Brand_Search,113,74,12,2036.83
+2026-11-14,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-14,Paid Search,mobile,Search_Vitamine_Generic,380,214,12,2259.15
+2026-11-14,Paid Search,desktop,Search_Vitamine_Generic,238,162,7,1112.50
+2026-11-14,Paid Search,tablet,Search_Vitamine_Generic,11,7,0,0.00
+2026-11-14,Paid Search,mobile,Search_Lansare_Vitamine,168,99,5,787.00
+2026-11-14,Paid Search,desktop,Search_Lansare_Vitamine,103,69,2,350.16
+2026-11-14,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Vitamine,409,183,3,563.93
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Vitamine,185,99,2,351.32
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-14,Paid Social,mobile,FarmaLumen_Retargeting,329,147,3,506.22
+2026-11-14,Paid Social,desktop,FarmaLumen_Retargeting,114,63,6,1141.26
+2026-11-14,Paid Social,tablet,FarmaLumen_Retargeting,7,3,1,217.76
+2026-11-14,Email,mobile,(not set),269,184,8,1091.36
+2026-11-14,Email,desktop,(not set),219,185,10,2097.58
+2026-11-14,Email,tablet,(not set),10,7,1,251.72
+2026-11-14,Referral,mobile,(not set),275,152,1,144.08
+2026-11-14,Referral,desktop,(not set),187,118,6,979.58
+2026-11-14,Referral,tablet,(not set),11,6,0,0.00
+2026-11-14,Cross-network,mobile,PMax_Vitamine,559,273,11,1726.65
+2026-11-14,Cross-network,desktop,PMax_Vitamine,260,161,9,1615.55
+2026-11-14,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-11-14,Organic Social,mobile,(not set),283,138,1,116.66
+2026-11-14,Organic Social,desktop,(not set),102,56,2,330.27
+2026-11-14,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1656,928,43,7340.07
+2026-11-15,Organic Search,desktop,(not set),802,522,52,9912.14
+2026-11-15,Organic Search,tablet,(not set),56,34,1,177.57
+2026-11-15,Direct,mobile,(not set),1159,689,33,5943.64
+2026-11-15,Direct,desktop,(not set),682,480,28,5358.07
+2026-11-15,Direct,tablet,(not set),46,31,1,235.66
+2026-11-15,Paid Search,mobile,FarmaLumen_Brand_Search,280,149,16,2349.53
+2026-11-15,Paid Search,desktop,FarmaLumen_Brand_Search,159,104,11,2308.47
+2026-11-15,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-15,Paid Search,mobile,Search_Vitamine_Generic,462,265,10,1596.74
+2026-11-15,Paid Search,desktop,Search_Vitamine_Generic,275,180,9,1606.56
+2026-11-15,Paid Search,tablet,Search_Vitamine_Generic,13,7,0,0.00
+2026-11-15,Paid Search,mobile,Search_Lansare_Vitamine,218,119,5,685.99
+2026-11-15,Paid Search,desktop,Search_Lansare_Vitamine,121,80,3,548.65
+2026-11-15,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Vitamine,571,276,9,1376.23
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Vitamine,203,108,4,982.64
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Vitamine,15,7,0,0.00
+2026-11-15,Paid Social,mobile,FarmaLumen_Retargeting,301,138,6,972.67
+2026-11-15,Paid Social,desktop,FarmaLumen_Retargeting,131,70,4,659.44
+2026-11-15,Paid Social,tablet,FarmaLumen_Retargeting,9,4,2,358.58
+2026-11-15,Email,mobile,(not set),316,230,13,2235.28
+2026-11-15,Email,desktop,(not set),257,201,14,2798.74
+2026-11-15,Email,tablet,(not set),11,8,1,242.71
+2026-11-15,Referral,mobile,(not set),331,192,8,1434.77
+2026-11-15,Referral,desktop,(not set),234,159,6,1333.33
+2026-11-15,Referral,tablet,(not set),11,7,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Vitamine,655,348,10,1568.77
+2026-11-15,Cross-network,desktop,PMax_Vitamine,285,175,18,3485.86
+2026-11-15,Cross-network,tablet,PMax_Vitamine,18,10,1,171.35
+2026-11-15,Organic Social,mobile,(not set),326,156,5,660.66
+2026-11-15,Organic Social,desktop,(not set),141,86,0,0.00
+2026-11-15,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1634,858,30,5127.44
+2026-11-16,Organic Search,desktop,(not set),846,578,46,9832.69
+2026-11-16,Organic Search,tablet,(not set),51,31,0,0.00
+2026-11-16,Direct,mobile,(not set),1024,607,27,4563.69
+2026-11-16,Direct,desktop,(not set),618,433,25,5228.82
+2026-11-16,Direct,tablet,(not set),35,21,1,296.55
+2026-11-16,Paid Search,mobile,FarmaLumen_Brand_Search,227,124,13,2046.35
+2026-11-16,Paid Search,desktop,FarmaLumen_Brand_Search,130,84,7,1233.43
+2026-11-16,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-16,Paid Search,mobile,Search_Vitamine_Generic,417,233,8,1321.52
+2026-11-16,Paid Search,desktop,Search_Vitamine_Generic,252,174,9,1329.41
+2026-11-16,Paid Search,tablet,Search_Vitamine_Generic,15,9,0,0.00
+2026-11-16,Paid Search,mobile,Search_Lansare_Vitamine,175,101,5,948.26
+2026-11-16,Paid Search,desktop,Search_Lansare_Vitamine,125,83,4,788.91
+2026-11-16,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Vitamine,541,262,2,239.68
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Vitamine,204,108,4,735.71
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-11-16,Paid Social,mobile,FarmaLumen_Retargeting,355,154,10,1566.57
+2026-11-16,Paid Social,desktop,FarmaLumen_Retargeting,119,66,3,461.78
+2026-11-16,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-16,Email,mobile,(not set),298,199,10,1849.13
+2026-11-16,Email,desktop,(not set),265,206,13,2824.14
+2026-11-16,Email,tablet,(not set),13,10,0,0.00
+2026-11-16,Referral,mobile,(not set),264,143,3,412.81
+2026-11-16,Referral,desktop,(not set),210,144,7,1509.30
+2026-11-16,Referral,tablet,(not set),11,6,1,293.06
+2026-11-16,Cross-network,mobile,PMax_Vitamine,553,284,13,2082.53
+2026-11-16,Cross-network,desktop,PMax_Vitamine,287,176,11,1722.27
+2026-11-16,Cross-network,tablet,PMax_Vitamine,15,8,0,0.00
+2026-11-16,Organic Social,mobile,(not set),310,141,6,983.05
+2026-11-16,Organic Social,desktop,(not set),111,61,4,999.80
+2026-11-16,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-17,Organic Search,mobile,(not set),1554,879,38,5868.66
+2026-11-17,Organic Search,desktop,(not set),857,577,50,9391.83
+2026-11-17,Organic Search,tablet,(not set),48,29,1,253.95
+2026-11-17,Direct,mobile,(not set),1039,595,20,3408.88
+2026-11-17,Direct,desktop,(not set),692,493,31,6343.63
+2026-11-17,Direct,tablet,(not set),33,21,2,434.79
+2026-11-17,Paid Search,mobile,FarmaLumen_Brand_Search,262,144,22,4008.27
+2026-11-17,Paid Search,desktop,FarmaLumen_Brand_Search,124,78,11,2177.37
+2026-11-17,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,1,64.58
+2026-11-17,Paid Search,mobile,Search_Vitamine_Generic,429,230,10,1732.72
+2026-11-17,Paid Search,desktop,Search_Vitamine_Generic,209,142,8,1182.47
+2026-11-17,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,117.03
+2026-11-17,Paid Search,mobile,Search_Lansare_Vitamine,191,110,4,647.96
+2026-11-17,Paid Search,desktop,Search_Lansare_Vitamine,100,66,5,923.67
+2026-11-17,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Vitamine,515,231,4,641.37
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Vitamine,177,97,4,674.44
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-17,Paid Social,mobile,FarmaLumen_Retargeting,310,142,4,620.53
+2026-11-17,Paid Social,desktop,FarmaLumen_Retargeting,130,70,3,420.28
+2026-11-17,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-17,Email,mobile,(not set),292,195,7,1192.96
+2026-11-17,Email,desktop,(not set),237,184,13,2444.37
+2026-11-17,Email,tablet,(not set),12,9,0,0.00
+2026-11-17,Referral,mobile,(not set),326,183,7,1062.90
+2026-11-17,Referral,desktop,(not set),181,125,5,799.28
+2026-11-17,Referral,tablet,(not set),11,7,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Vitamine,584,315,5,777.09
+2026-11-17,Cross-network,desktop,PMax_Vitamine,254,145,14,2470.37
+2026-11-17,Cross-network,tablet,PMax_Vitamine,18,9,0,0.00
+2026-11-17,Organic Social,mobile,(not set),284,136,4,750.00
+2026-11-17,Organic Social,desktop,(not set),126,69,5,924.32
+2026-11-17,Organic Social,tablet,(not set),8,4,2,322.06
+2026-11-18,Organic Search,mobile,(not set),1759,989,45,7049.77
+2026-11-18,Organic Search,desktop,(not set),898,589,41,7867.25
+2026-11-18,Organic Search,tablet,(not set),52,31,1,232.53
+2026-11-18,Direct,mobile,(not set),1065,650,26,4857.45
+2026-11-18,Direct,desktop,(not set),631,434,33,6385.78
+2026-11-18,Direct,tablet,(not set),36,23,3,549.19
+2026-11-18,Paid Search,mobile,FarmaLumen_Brand_Search,210,120,7,1079.11
+2026-11-18,Paid Search,desktop,FarmaLumen_Brand_Search,129,86,11,2071.23
+2026-11-18,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-18,Paid Search,mobile,Search_Vitamine_Generic,393,217,9,1377.78
+2026-11-18,Paid Search,desktop,Search_Vitamine_Generic,213,143,6,1052.55
+2026-11-18,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-11-18,Paid Search,mobile,Search_Lansare_Vitamine,183,107,5,896.66
+2026-11-18,Paid Search,desktop,Search_Lansare_Vitamine,113,78,3,586.27
+2026-11-18,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Vitamine,477,218,6,959.75
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Vitamine,161,87,3,466.41
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-18,Paid Social,mobile,FarmaLumen_Retargeting,353,170,6,826.88
+2026-11-18,Paid Social,desktop,FarmaLumen_Retargeting,105,57,5,907.74
+2026-11-18,Paid Social,tablet,FarmaLumen_Retargeting,7,3,1,215.05
+2026-11-18,Email,mobile,(not set),285,195,9,1468.07
+2026-11-18,Email,desktop,(not set),219,175,19,3976.21
+2026-11-18,Email,tablet,(not set),12,8,1,224.54
+2026-11-18,Referral,mobile,(not set),255,146,3,437.85
+2026-11-18,Referral,desktop,(not set),186,119,5,1042.48
+2026-11-18,Referral,tablet,(not set),10,6,0,0.00
+2026-11-18,Cross-network,mobile,PMax_Vitamine,537,280,18,3032.95
+2026-11-18,Cross-network,desktop,PMax_Vitamine,261,159,9,1516.91
+2026-11-18,Cross-network,tablet,PMax_Vitamine,18,10,1,226.05
+2026-11-18,Organic Social,mobile,(not set),305,138,9,1498.29
+2026-11-18,Organic Social,desktop,(not set),105,58,4,462.37
+2026-11-18,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1633,969,40,6404.87
+2026-11-19,Organic Search,desktop,(not set),934,611,44,8379.28
+2026-11-19,Organic Search,tablet,(not set),46,26,0,0.00
+2026-11-19,Direct,mobile,(not set),1118,668,45,7624.03
+2026-11-19,Direct,desktop,(not set),621,454,31,6912.03
+2026-11-19,Direct,tablet,(not set),34,22,0,0.00
+2026-11-19,Paid Search,mobile,FarmaLumen_Brand_Search,232,131,14,2333.98
+2026-11-19,Paid Search,desktop,FarmaLumen_Brand_Search,128,85,14,2455.82
+2026-11-19,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-19,Paid Search,mobile,Search_Vitamine_Generic,427,251,10,1618.76
+2026-11-19,Paid Search,desktop,Search_Vitamine_Generic,226,145,8,1542.10
+2026-11-19,Paid Search,tablet,Search_Vitamine_Generic,14,8,1,263.62
+2026-11-19,Paid Search,mobile,Search_Lansare_Vitamine,180,100,0,0.00
+2026-11-19,Paid Search,desktop,Search_Lansare_Vitamine,109,71,9,2025.26
+2026-11-19,Paid Search,tablet,Search_Lansare_Vitamine,6,4,1,262.05
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Vitamine,523,239,3,587.89
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Vitamine,185,100,4,725.91
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Vitamine,14,7,0,0.00
+2026-11-19,Paid Social,mobile,FarmaLumen_Retargeting,318,146,6,999.78
+2026-11-19,Paid Social,desktop,FarmaLumen_Retargeting,118,63,7,1168.27
+2026-11-19,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-19,Email,mobile,(not set),300,211,12,2033.57
+2026-11-19,Email,desktop,(not set),233,183,12,2437.77
+2026-11-19,Email,tablet,(not set),12,9,0,0.00
+2026-11-19,Referral,mobile,(not set),297,175,4,860.77
+2026-11-19,Referral,desktop,(not set),194,127,8,1296.16
+2026-11-19,Referral,tablet,(not set),11,7,0,0.00
+2026-11-19,Cross-network,mobile,PMax_Vitamine,539,287,8,1336.81
+2026-11-19,Cross-network,desktop,PMax_Vitamine,280,174,14,2780.09
+2026-11-19,Cross-network,tablet,PMax_Vitamine,16,9,0,0.00
+2026-11-19,Organic Social,mobile,(not set),274,139,2,367.28
+2026-11-19,Organic Social,desktop,(not set),107,61,1,243.33
+2026-11-19,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1772,1006,46,7326.88
+2026-11-20,Organic Search,desktop,(not set),892,630,39,7449.32
+2026-11-20,Organic Search,tablet,(not set),47,27,3,463.11
+2026-11-20,Direct,mobile,(not set),969,573,20,3859.19
+2026-11-20,Direct,desktop,(not set),602,423,31,6144.43
+2026-11-20,Direct,tablet,(not set),33,21,2,407.03
+2026-11-20,Paid Search,mobile,FarmaLumen_Brand_Search,236,135,14,1970.07
+2026-11-20,Paid Search,desktop,FarmaLumen_Brand_Search,121,78,9,1967.85
+2026-11-20,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,2,275.30
+2026-11-20,Paid Search,mobile,Search_Vitamine_Generic,396,221,11,1659.97
+2026-11-20,Paid Search,desktop,Search_Vitamine_Generic,233,151,8,1402.95
+2026-11-20,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-11-20,Paid Search,mobile,Search_Lansare_Vitamine,188,104,7,942.96
+2026-11-20,Paid Search,desktop,Search_Lansare_Vitamine,98,63,3,483.17
+2026-11-20,Paid Search,tablet,Search_Lansare_Vitamine,5,3,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Vitamine,462,215,7,1253.51
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Vitamine,168,87,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-20,Paid Social,mobile,FarmaLumen_Retargeting,277,130,4,600.57
+2026-11-20,Paid Social,desktop,FarmaLumen_Retargeting,113,58,5,805.48
+2026-11-20,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-20,Email,mobile,(not set),267,186,8,1546.57
+2026-11-20,Email,desktop,(not set),211,168,12,2206.72
+2026-11-20,Email,tablet,(not set),13,9,1,245.51
+2026-11-20,Referral,mobile,(not set),307,164,5,681.60
+2026-11-20,Referral,desktop,(not set),206,139,8,1250.56
+2026-11-20,Referral,tablet,(not set),10,6,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Vitamine,559,285,12,1844.32
+2026-11-20,Cross-network,desktop,PMax_Vitamine,258,163,9,1731.61
+2026-11-20,Cross-network,tablet,PMax_Vitamine,18,10,0,0.00
+2026-11-20,Organic Social,mobile,(not set),325,164,4,767.63
+2026-11-20,Organic Social,desktop,(not set),113,63,4,580.82
+2026-11-20,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-21,Organic Search,mobile,(not set),1445,852,36,6095.66
+2026-11-21,Organic Search,desktop,(not set),802,552,36,6774.08
+2026-11-21,Organic Search,tablet,(not set),43,26,1,156.62
+2026-11-21,Direct,mobile,(not set),1015,586,25,3964.39
+2026-11-21,Direct,desktop,(not set),595,394,33,6715.55
+2026-11-21,Direct,tablet,(not set),36,22,2,341.81
+2026-11-21,Paid Search,mobile,FarmaLumen_Brand_Search,199,108,12,2000.02
+2026-11-21,Paid Search,desktop,FarmaLumen_Brand_Search,110,73,12,2362.23
+2026-11-21,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-21,Paid Search,mobile,Search_Vitamine_Generic,397,222,15,2426.44
+2026-11-21,Paid Search,desktop,Search_Vitamine_Generic,243,151,8,1518.77
+2026-11-21,Paid Search,tablet,Search_Vitamine_Generic,12,7,0,0.00
+2026-11-21,Paid Search,mobile,Search_Lansare_Vitamine,202,115,3,421.01
+2026-11-21,Paid Search,desktop,Search_Lansare_Vitamine,106,67,7,1404.85
+2026-11-21,Paid Search,tablet,Search_Lansare_Vitamine,5,3,0,0.00
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Vitamine,439,199,2,280.82
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Vitamine,166,87,1,134.52
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-21,Paid Social,mobile,FarmaLumen_Retargeting,330,146,4,580.87
+2026-11-21,Paid Social,desktop,FarmaLumen_Retargeting,110,61,5,936.49
+2026-11-21,Paid Social,tablet,FarmaLumen_Retargeting,7,3,0,0.00
+2026-11-21,Email,mobile,(not set),273,169,6,1104.03
+2026-11-21,Email,desktop,(not set),223,179,13,2495.00
+2026-11-21,Email,tablet,(not set),11,8,0,0.00
+2026-11-21,Referral,mobile,(not set),312,188,5,761.55
+2026-11-21,Referral,desktop,(not set),165,109,10,1992.77
+2026-11-21,Referral,tablet,(not set),8,5,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Vitamine,537,276,13,1927.37
+2026-11-21,Cross-network,desktop,PMax_Vitamine,263,154,8,1389.49
+2026-11-21,Cross-network,tablet,PMax_Vitamine,14,7,0,0.00
+2026-11-21,Organic Social,mobile,(not set),260,130,3,530.21
+2026-11-21,Organic Social,desktop,(not set),114,62,0,0.00
+2026-11-21,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-22,Organic Search,mobile,(not set),1746,945,45,7291.42
+2026-11-22,Organic Search,desktop,(not set),989,661,48,9604.86
+2026-11-22,Organic Search,tablet,(not set),63,39,2,453.25
+2026-11-22,Direct,mobile,(not set),1097,626,27,4324.99
+2026-11-22,Direct,desktop,(not set),658,458,27,5038.84
+2026-11-22,Direct,tablet,(not set),36,23,3,618.30
+2026-11-22,Paid Search,mobile,FarmaLumen_Brand_Search,262,146,20,3423.61
+2026-11-22,Paid Search,desktop,FarmaLumen_Brand_Search,140,91,13,2395.69
+2026-11-22,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-22,Paid Search,mobile,Search_Vitamine_Generic,503,305,16,2692.52
+2026-11-22,Paid Search,desktop,Search_Vitamine_Generic,253,166,9,2008.37
+2026-11-22,Paid Search,tablet,Search_Vitamine_Generic,16,9,0,0.00
+2026-11-22,Paid Search,mobile,Search_Lansare_Vitamine,236,127,10,1538.55
+2026-11-22,Paid Search,desktop,Search_Lansare_Vitamine,120,77,8,1404.55
+2026-11-22,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Vitamine,457,200,5,633.60
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Vitamine,200,106,0,0.00
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,1,230.57
+2026-11-22,Paid Social,mobile,FarmaLumen_Retargeting,341,162,6,945.00
+2026-11-22,Paid Social,desktop,FarmaLumen_Retargeting,139,76,5,1103.48
+2026-11-22,Paid Social,tablet,FarmaLumen_Retargeting,10,5,0,0.00
+2026-11-22,Email,mobile,(not set),358,240,14,3094.73
+2026-11-22,Email,desktop,(not set),268,222,11,1879.03
+2026-11-22,Email,tablet,(not set),11,8,0,0.00
+2026-11-22,Referral,mobile,(not set),325,180,8,1315.57
+2026-11-22,Referral,desktop,(not set),244,159,12,2281.36
+2026-11-22,Referral,tablet,(not set),12,7,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Vitamine,627,347,8,1270.36
+2026-11-22,Cross-network,desktop,PMax_Vitamine,298,195,15,2987.71
+2026-11-22,Cross-network,tablet,PMax_Vitamine,17,9,1,107.62
+2026-11-22,Organic Social,mobile,(not set),351,168,7,869.54
+2026-11-22,Organic Social,desktop,(not set),130,74,2,396.62
+2026-11-22,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1774,993,37,6203.39
+2026-11-23,Organic Search,desktop,(not set),787,514,34,6856.38
+2026-11-23,Organic Search,tablet,(not set),48,28,1,167.09
+2026-11-23,Direct,mobile,(not set),1098,643,27,4356.38
+2026-11-23,Direct,desktop,(not set),653,459,29,6043.86
+2026-11-23,Direct,tablet,(not set),37,24,0,0.00
+2026-11-23,Paid Search,mobile,FarmaLumen_Brand_Search,251,138,13,2211.93
+2026-11-23,Paid Search,desktop,FarmaLumen_Brand_Search,105,73,5,1052.70
+2026-11-23,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-23,Paid Search,mobile,Search_Vitamine_Generic,435,240,9,1499.93
+2026-11-23,Paid Search,desktop,Search_Vitamine_Generic,259,159,12,2622.38
+2026-11-23,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,144.53
+2026-11-23,Paid Search,mobile,Search_Lansare_Vitamine,199,109,2,280.05
+2026-11-23,Paid Search,desktop,Search_Lansare_Vitamine,100,66,5,1018.69
+2026-11-23,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Vitamine,491,220,7,1186.73
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Vitamine,197,105,2,515.42
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Vitamine,11,5,0,0.00
+2026-11-23,Paid Social,mobile,FarmaLumen_Retargeting,326,154,8,1276.03
+2026-11-23,Paid Social,desktop,FarmaLumen_Retargeting,134,73,3,456.43
+2026-11-23,Paid Social,tablet,FarmaLumen_Retargeting,9,5,0,0.00
+2026-11-23,Email,mobile,(not set),350,243,13,2051.41
+2026-11-23,Email,desktop,(not set),257,204,11,2139.28
+2026-11-23,Email,tablet,(not set),12,9,0,0.00
+2026-11-23,Referral,mobile,(not set),317,186,7,1129.14
+2026-11-23,Referral,desktop,(not set),179,124,8,1230.71
+2026-11-23,Referral,tablet,(not set),10,6,3,500.33
+2026-11-23,Cross-network,mobile,PMax_Vitamine,668,344,25,3950.36
+2026-11-23,Cross-network,desktop,PMax_Vitamine,307,181,18,3359.80
+2026-11-23,Cross-network,tablet,PMax_Vitamine,17,9,1,79.04
+2026-11-23,Organic Social,mobile,(not set),328,154,1,127.60
+2026-11-23,Organic Social,desktop,(not set),122,68,4,743.27
+2026-11-23,Organic Social,tablet,(not set),9,5,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1654,921,41,7328.38
+2026-11-24,Organic Search,desktop,(not set),927,610,40,7791.20
+2026-11-24,Organic Search,tablet,(not set),47,27,3,646.18
+2026-11-24,Direct,mobile,(not set),1064,646,32,5809.52
+2026-11-24,Direct,desktop,(not set),623,460,33,7314.33
+2026-11-24,Direct,tablet,(not set),35,22,0,0.00
+2026-11-24,Paid Search,mobile,FarmaLumen_Brand_Search,227,123,10,1641.55
+2026-11-24,Paid Search,desktop,FarmaLumen_Brand_Search,129,85,4,741.75
+2026-11-24,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,1,207.64
+2026-11-24,Paid Search,mobile,Search_Vitamine_Generic,404,221,10,1571.56
+2026-11-24,Paid Search,desktop,Search_Vitamine_Generic,233,152,6,1234.26
+2026-11-24,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,214.41
+2026-11-24,Paid Search,mobile,Search_Lansare_Vitamine,205,111,3,455.23
+2026-11-24,Paid Search,desktop,Search_Lansare_Vitamine,102,65,4,849.41
+2026-11-24,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Vitamine,494,210,5,589.32
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Vitamine,172,93,5,1135.93
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,1,196.32
+2026-11-24,Paid Social,mobile,FarmaLumen_Retargeting,362,164,14,2049.86
+2026-11-24,Paid Social,desktop,FarmaLumen_Retargeting,124,65,7,1267.95
+2026-11-24,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-24,Email,mobile,(not set),282,186,10,1963.95
+2026-11-24,Email,desktop,(not set),241,186,15,2569.19
+2026-11-24,Email,tablet,(not set),13,10,1,143.07
+2026-11-24,Referral,mobile,(not set),310,176,5,870.32
+2026-11-24,Referral,desktop,(not set),198,131,8,1435.09
+2026-11-24,Referral,tablet,(not set),10,6,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Vitamine,553,280,7,1214.06
+2026-11-24,Cross-network,desktop,PMax_Vitamine,280,168,10,1757.72
+2026-11-24,Cross-network,tablet,PMax_Vitamine,17,10,0,0.00
+2026-11-24,Organic Social,mobile,(not set),304,144,4,682.17
+2026-11-24,Organic Social,desktop,(not set),112,63,0,0.00
+2026-11-24,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1745,959,39,6674.23
+2026-11-25,Organic Search,desktop,(not set),921,623,50,9537.53
+2026-11-25,Organic Search,tablet,(not set),51,30,1,198.81
+2026-11-25,Direct,mobile,(not set),947,564,23,3729.56
+2026-11-25,Direct,desktop,(not set),658,474,36,7744.77
+2026-11-25,Direct,tablet,(not set),37,23,0,0.00
+2026-11-25,Paid Search,mobile,FarmaLumen_Brand_Search,207,122,7,1519.18
+2026-11-25,Paid Search,desktop,FarmaLumen_Brand_Search,121,79,9,1572.30
+2026-11-25,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,0,0.00
+2026-11-25,Paid Search,mobile,Search_Vitamine_Generic,406,230,7,1404.64
+2026-11-25,Paid Search,desktop,Search_Vitamine_Generic,242,160,4,706.58
+2026-11-25,Paid Search,tablet,Search_Vitamine_Generic,11,7,0,0.00
+2026-11-25,Paid Search,mobile,Search_Lansare_Vitamine,216,121,6,963.00
+2026-11-25,Paid Search,desktop,Search_Lansare_Vitamine,99,63,2,350.06
+2026-11-25,Paid Search,tablet,Search_Lansare_Vitamine,6,4,1,92.37
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Vitamine,496,226,6,786.27
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Vitamine,178,93,2,242.40
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-25,Paid Social,mobile,FarmaLumen_Retargeting,291,131,7,950.03
+2026-11-25,Paid Social,desktop,FarmaLumen_Retargeting,125,68,4,735.32
+2026-11-25,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-25,Email,mobile,(not set),287,182,8,1256.57
+2026-11-25,Email,desktop,(not set),236,186,15,2943.23
+2026-11-25,Email,tablet,(not set),11,8,2,332.50
+2026-11-25,Referral,mobile,(not set),285,156,5,727.65
+2026-11-25,Referral,desktop,(not set),216,149,11,1955.09
+2026-11-25,Referral,tablet,(not set),9,5,0,0.00
+2026-11-25,Cross-network,mobile,PMax_Vitamine,557,300,6,836.37
+2026-11-25,Cross-network,desktop,PMax_Vitamine,255,149,7,1507.76
+2026-11-25,Cross-network,tablet,PMax_Vitamine,15,8,1,190.77
+2026-11-25,Organic Social,mobile,(not set),320,152,4,570.36
+2026-11-25,Organic Social,desktop,(not set),113,64,0,0.00
+2026-11-25,Organic Social,tablet,(not set),8,4,0,0.00
+2026-11-26,Organic Search,mobile,(not set),1653,919,35,5867.31
+2026-11-26,Organic Search,desktop,(not set),939,619,55,10774.57
+2026-11-26,Organic Search,tablet,(not set),54,34,1,204.47
+2026-11-26,Direct,mobile,(not set),969,568,30,5295.60
+2026-11-26,Direct,desktop,(not set),623,439,29,5981.33
+2026-11-26,Direct,tablet,(not set),40,26,1,188.03
+2026-11-26,Paid Search,mobile,FarmaLumen_Brand_Search,247,142,15,2501.40
+2026-11-26,Paid Search,desktop,FarmaLumen_Brand_Search,144,94,14,2676.92
+2026-11-26,Paid Search,tablet,FarmaLumen_Brand_Search,7,4,2,337.84
+2026-11-26,Paid Search,mobile,Search_Vitamine_Generic,395,209,9,1446.06
+2026-11-26,Paid Search,desktop,Search_Vitamine_Generic,237,157,9,1473.93
+2026-11-26,Paid Search,tablet,Search_Vitamine_Generic,13,8,0,0.00
+2026-11-26,Paid Search,mobile,Search_Lansare_Vitamine,183,100,3,464.13
+2026-11-26,Paid Search,desktop,Search_Lansare_Vitamine,103,65,4,927.39
+2026-11-26,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Vitamine,492,227,7,950.40
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Vitamine,183,99,3,551.81
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Vitamine,14,7,0,0.00
+2026-11-26,Paid Social,mobile,FarmaLumen_Retargeting,336,151,13,2209.99
+2026-11-26,Paid Social,desktop,FarmaLumen_Retargeting,118,62,5,786.12
+2026-11-26,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-26,Email,mobile,(not set),318,222,11,1735.67
+2026-11-26,Email,desktop,(not set),234,184,15,3092.22
+2026-11-26,Email,tablet,(not set),11,8,0,0.00
+2026-11-26,Referral,mobile,(not set),249,138,3,530.80
+2026-11-26,Referral,desktop,(not set),196,133,10,2062.84
+2026-11-26,Referral,tablet,(not set),10,6,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Vitamine,538,287,13,1867.04
+2026-11-26,Cross-network,desktop,PMax_Vitamine,259,160,9,1372.10
+2026-11-26,Cross-network,tablet,PMax_Vitamine,16,9,1,210.75
+2026-11-26,Organic Social,mobile,(not set),267,129,3,360.92
+2026-11-26,Organic Social,desktop,(not set),101,56,3,584.36
+2026-11-26,Organic Social,tablet,(not set),8,4,2,351.30
+2026-11-27,Organic Search,mobile,(not set),1507,903,30,4963.89
+2026-11-27,Organic Search,desktop,(not set),792,533,33,6191.66
+2026-11-27,Organic Search,tablet,(not set),47,28,0,0.00
+2026-11-27,Direct,mobile,(not set),890,537,19,3335.22
+2026-11-27,Direct,desktop,(not set),633,440,27,5596.83
+2026-11-27,Direct,tablet,(not set),33,21,2,327.02
+2026-11-27,Paid Search,mobile,FarmaLumen_Brand_Search,229,132,13,2429.17
+2026-11-27,Paid Search,desktop,FarmaLumen_Brand_Search,132,86,14,2571.23
+2026-11-27,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-27,Paid Search,mobile,Search_Vitamine_Generic,436,243,7,954.45
+2026-11-27,Paid Search,desktop,Search_Vitamine_Generic,241,159,9,1739.32
+2026-11-27,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,195.04
+2026-11-27,Paid Search,mobile,Search_Lansare_Vitamine,174,96,3,756.65
+2026-11-27,Paid Search,desktop,Search_Lansare_Vitamine,103,68,1,199.57
+2026-11-27,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Vitamine,501,227,6,939.12
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Vitamine,185,97,4,769.70
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Vitamine,12,6,0,0.00
+2026-11-27,Paid Social,mobile,FarmaLumen_Retargeting,293,132,2,290.50
+2026-11-27,Paid Social,desktop,FarmaLumen_Retargeting,125,69,4,868.42
+2026-11-27,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-27,Email,mobile,(not set),282,184,9,1235.29
+2026-11-27,Email,desktop,(not set),237,186,11,1912.41
+2026-11-27,Email,tablet,(not set),12,9,2,316.98
+2026-11-27,Referral,mobile,(not set),323,184,5,790.78
+2026-11-27,Referral,desktop,(not set),203,141,7,1312.29
+2026-11-27,Referral,tablet,(not set),10,6,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Vitamine,627,332,10,1396.26
+2026-11-27,Cross-network,desktop,PMax_Vitamine,248,148,5,983.79
+2026-11-27,Cross-network,tablet,PMax_Vitamine,17,9,0,0.00
+2026-11-27,Organic Social,mobile,(not set),285,137,5,780.63
+2026-11-27,Organic Social,desktop,(not set),104,58,2,324.64
+2026-11-27,Organic Social,tablet,(not set),8,4,1,156.28
+2026-11-28,Organic Search,mobile,(not set),1478,872,34,5506.25
+2026-11-28,Organic Search,desktop,(not set),763,509,46,9056.68
+2026-11-28,Organic Search,tablet,(not set),53,31,2,243.08
+2026-11-28,Direct,mobile,(not set),934,571,22,3964.25
+2026-11-28,Direct,desktop,(not set),595,425,24,4189.84
+2026-11-28,Direct,tablet,(not set),36,23,1,206.86
+2026-11-28,Paid Search,mobile,FarmaLumen_Brand_Search,222,126,12,1906.49
+2026-11-28,Paid Search,desktop,FarmaLumen_Brand_Search,117,75,10,1940.63
+2026-11-28,Paid Search,tablet,FarmaLumen_Brand_Search,6,3,0,0.00
+2026-11-28,Paid Search,mobile,Search_Vitamine_Generic,436,249,10,1702.57
+2026-11-28,Paid Search,desktop,Search_Vitamine_Generic,234,156,7,1570.89
+2026-11-28,Paid Search,tablet,Search_Vitamine_Generic,13,8,1,109.09
+2026-11-28,Paid Search,mobile,Search_Lansare_Vitamine,184,103,5,859.12
+2026-11-28,Paid Search,desktop,Search_Lansare_Vitamine,105,66,4,882.67
+2026-11-28,Paid Search,tablet,Search_Lansare_Vitamine,6,4,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Vitamine,439,202,3,435.96
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Vitamine,164,85,3,473.92
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-28,Paid Social,mobile,FarmaLumen_Retargeting,308,142,11,1596.28
+2026-11-28,Paid Social,desktop,FarmaLumen_Retargeting,110,57,5,972.12
+2026-11-28,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-28,Email,mobile,(not set),310,220,9,1550.56
+2026-11-28,Email,desktop,(not set),233,191,12,2290.02
+2026-11-28,Email,tablet,(not set),10,7,0,0.00
+2026-11-28,Referral,mobile,(not set),283,160,5,754.40
+2026-11-28,Referral,desktop,(not set),196,130,8,1566.29
+2026-11-28,Referral,tablet,(not set),10,6,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Vitamine,471,249,11,1727.93
+2026-11-28,Cross-network,desktop,PMax_Vitamine,258,159,10,1725.69
+2026-11-28,Cross-network,tablet,PMax_Vitamine,16,9,1,99.60
+2026-11-28,Organic Social,mobile,(not set),261,128,3,625.11
+2026-11-28,Organic Social,desktop,(not set),103,55,0,0.00
+2026-11-28,Organic Social,tablet,(not set),7,4,1,134.23
+2026-11-29,Organic Search,mobile,(not set),1669,885,28,4878.55
+2026-11-29,Organic Search,desktop,(not set),918,624,54,9516.60
+2026-11-29,Organic Search,tablet,(not set),53,32,1,216.27
+2026-11-29,Direct,mobile,(not set),1190,699,34,6533.93
+2026-11-29,Direct,desktop,(not set),850,591,52,9989.73
+2026-11-29,Direct,tablet,(not set),35,23,0,0.00
+2026-11-29,Paid Search,mobile,FarmaLumen_Brand_Search,262,146,17,2680.48
+2026-11-29,Paid Search,desktop,FarmaLumen_Brand_Search,137,89,21,3860.81
+2026-11-29,Paid Search,tablet,FarmaLumen_Brand_Search,8,5,0,0.00
+2026-11-29,Paid Search,mobile,Search_Vitamine_Generic,513,269,10,1585.73
+2026-11-29,Paid Search,desktop,Search_Vitamine_Generic,275,183,14,2590.71
+2026-11-29,Paid Search,tablet,Search_Vitamine_Generic,14,8,0,0.00
+2026-11-29,Paid Search,mobile,Search_Lansare_Vitamine,211,117,5,727.90
+2026-11-29,Paid Search,desktop,Search_Lansare_Vitamine,102,70,6,1560.43
+2026-11-29,Paid Search,tablet,Search_Lansare_Vitamine,7,4,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Vitamine,542,244,4,644.93
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Vitamine,187,105,0,0.00
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-29,Paid Social,mobile,FarmaLumen_Retargeting,347,158,5,843.40
+2026-11-29,Paid Social,desktop,FarmaLumen_Retargeting,136,69,3,463.01
+2026-11-29,Paid Social,tablet,FarmaLumen_Retargeting,9,4,0,0.00
+2026-11-29,Email,mobile,(not set),353,250,20,3578.15
+2026-11-29,Email,desktop,(not set),274,217,18,3356.94
+2026-11-29,Email,tablet,(not set),14,10,1,212.49
+2026-11-29,Referral,mobile,(not set),358,221,7,976.16
+2026-11-29,Referral,desktop,(not set),222,142,8,1516.42
+2026-11-29,Referral,tablet,(not set),10,6,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Vitamine,692,366,15,2548.44
+2026-11-29,Cross-network,desktop,PMax_Vitamine,279,166,11,2447.39
+2026-11-29,Cross-network,tablet,PMax_Vitamine,20,11,1,342.61
+2026-11-29,Organic Social,mobile,(not set),337,168,2,358.23
+2026-11-29,Organic Social,desktop,(not set),122,70,4,671.34
+2026-11-29,Organic Social,tablet,(not set),7,4,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1720,971,47,7908.74
+2026-11-30,Organic Search,desktop,(not set),958,598,58,10726.12
+2026-11-30,Organic Search,tablet,(not set),56,34,0,0.00
+2026-11-30,Direct,mobile,(not set),1160,657,36,5874.67
+2026-11-30,Direct,desktop,(not set),621,415,35,6853.61
+2026-11-30,Direct,tablet,(not set),30,20,1,138.14
+2026-11-30,Paid Search,mobile,FarmaLumen_Brand_Search,289,162,11,1816.71
+2026-11-30,Paid Search,desktop,FarmaLumen_Brand_Search,124,80,10,2068.65
+2026-11-30,Paid Search,tablet,FarmaLumen_Brand_Search,8,4,1,178.26
+2026-11-30,Paid Search,mobile,Search_Vitamine_Generic,479,264,8,1223.35
+2026-11-30,Paid Search,desktop,Search_Vitamine_Generic,237,161,11,2250.34
+2026-11-30,Paid Search,tablet,Search_Vitamine_Generic,16,10,0,0.00
+2026-11-30,Paid Search,mobile,Search_Lansare_Vitamine,193,109,7,1046.23
+2026-11-30,Paid Search,desktop,Search_Lansare_Vitamine,125,82,3,500.49
+2026-11-30,Paid Search,tablet,Search_Lansare_Vitamine,6,3,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Vitamine,529,251,6,881.52
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Vitamine,181,101,3,445.55
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Vitamine,13,6,0,0.00
+2026-11-30,Paid Social,mobile,FarmaLumen_Retargeting,348,157,6,854.25
+2026-11-30,Paid Social,desktop,FarmaLumen_Retargeting,126,65,7,1188.05
+2026-11-30,Paid Social,tablet,FarmaLumen_Retargeting,8,4,0,0.00
+2026-11-30,Email,mobile,(not set),337,233,7,1416.92
+2026-11-30,Email,desktop,(not set),220,177,17,3820.93
+2026-11-30,Email,tablet,(not set),11,8,1,206.47
+2026-11-30,Referral,mobile,(not set),306,169,6,1173.00
+2026-11-30,Referral,desktop,(not set),226,143,10,1897.13
+2026-11-30,Referral,tablet,(not set),11,7,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Vitamine,551,271,15,2589.10
+2026-11-30,Cross-network,desktop,PMax_Vitamine,286,179,18,3043.74
+2026-11-30,Cross-network,tablet,PMax_Vitamine,19,10,0,0.00
+2026-11-30,Organic Social,mobile,(not set),338,162,5,883.55
+2026-11-30,Organic Social,desktop,(not set),96,54,2,281.79
+2026-11-30,Organic Social,tablet,(not set),9,5,0,0.00

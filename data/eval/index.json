@@ -1,0 +1,197 @@
+[
+  {
+    "id": "s01",
+    "pseudonym": "Clientul B",
+    "industry": "Magazin online de modă pentru femei",
+    "planted": [
+      "tracking_gap",
+      "channel_traffic_drop",
+      "spend_up_no_revenue"
+    ]
+  },
+  {
+    "id": "s02",
+    "pseudonym": "Clientul C",
+    "industry": "Magazin online de electronice și electrocasnice",
+    "planted": [
+      "aov_shift",
+      "new_campaign",
+      "channel_traffic_rise"
+    ]
+  },
+  {
+    "id": "s03",
+    "pseudonym": "Clientul D",
+    "industry": "Magazin online de cosmetice",
+    "planted": [
+      "campaign_roas_up",
+      "campaign_roas_down",
+      "device_cr_drop"
+    ]
+  },
+  {
+    "id": "s04",
+    "pseudonym": "Clientul E",
+    "industry": "Magazin online pentru animale de companie",
+    "planted": [
+      "tracking_gap",
+      "channel_traffic_drop",
+      "spend_up_no_revenue"
+    ]
+  },
+  {
+    "id": "s05",
+    "pseudonym": "Clientul F",
+    "industry": "Magazin online de articole sportive",
+    "planted": [
+      "aov_shift",
+      "new_campaign",
+      "channel_traffic_rise"
+    ]
+  },
+  {
+    "id": "s06",
+    "pseudonym": "Clientul G",
+    "industry": "Librărie online",
+    "planted": [
+      "campaign_roas_up",
+      "campaign_roas_down",
+      "device_cr_drop"
+    ]
+  },
+  {
+    "id": "s07",
+    "pseudonym": "Clientul H",
+    "industry": "Magazin online de grădină și bricolaj",
+    "planted": [
+      "tracking_gap",
+      "channel_traffic_drop",
+      "spend_up_no_revenue"
+    ]
+  },
+  {
+    "id": "s08",
+    "pseudonym": "Clientul I",
+    "industry": "Magazin online pentru copii și bebeluși",
+    "planted": [
+      "aov_shift",
+      "new_campaign"
+    ]
+  },
+  {
+    "id": "s09",
+    "pseudonym": "Clientul J",
+    "industry": "Magazin online de ceasuri și bijuterii",
+    "planted": [
+      "channel_traffic_rise",
+      "campaign_roas_up",
+      "campaign_roas_down"
+    ]
+  },
+  {
+    "id": "s10",
+    "pseudonym": "Clientul K",
+    "industry": "Magazin online de produse alimentare bio",
+    "planted": [
+      "device_cr_drop",
+      "tracking_gap",
+      "channel_traffic_drop"
+    ]
+  },
+  {
+    "id": "s11",
+    "pseudonym": "Clientul L",
+    "industry": "Magazin online de piese auto",
+    "planted": [
+      "spend_up_no_revenue",
+      "aov_shift"
+    ]
+  },
+  {
+    "id": "s12",
+    "pseudonym": "Clientul M",
+    "industry": "Magazin online de ochelari și lentile",
+    "planted": [
+      "new_campaign",
+      "channel_traffic_rise"
+    ]
+  },
+  {
+    "id": "s13",
+    "pseudonym": "Clientul N",
+    "industry": "Magazin online de jucării",
+    "planted": [
+      "campaign_roas_up",
+      "campaign_roas_down",
+      "device_cr_drop"
+    ]
+  },
+  {
+    "id": "s14",
+    "pseudonym": "Clientul O",
+    "industry": "Magazin online de vinuri",
+    "planted": [
+      "tracking_gap",
+      "channel_traffic_drop",
+      "spend_up_no_revenue"
+    ]
+  },
+  {
+    "id": "s15",
+    "pseudonym": "Clientul P",
+    "industry": "Farmacie online cu produse fără rețetă",
+    "planted": [
+      "aov_shift",
+      "new_campaign"
+    ]
+  },
+  {
+    "id": "s16",
+    "pseudonym": "Clientul Q",
+    "industry": "Magazin online de încălțăminte",
+    "planted": [
+      "channel_traffic_rise",
+      "campaign_roas_up",
+      "campaign_roas_down"
+    ]
+  },
+  {
+    "id": "s17",
+    "pseudonym": "Clientul R",
+    "industry": "Magazin online de mobilier de birou",
+    "planted": [
+      "device_cr_drop",
+      "tracking_gap",
+      "channel_traffic_drop"
+    ]
+  },
+  {
+    "id": "s18",
+    "pseudonym": "Clientul S",
+    "industry": "Magazin online de biciclete și accesorii",
+    "planted": [
+      "spend_up_no_revenue",
+      "aov_shift",
+      "new_campaign"
+    ]
+  },
+  {
+    "id": "s19",
+    "pseudonym": "Clientul T",
+    "industry": "Magazin online de cafea și espressoare",
+    "planted": [
+      "channel_traffic_rise",
+      "campaign_roas_up",
+      "campaign_roas_down"
+    ]
+  },
+  {
+    "id": "s20",
+    "pseudonym": "Clientul U",
+    "industry": "Magazin online de accesorii pentru telefoane",
+    "planted": [
+      "device_cr_drop",
+      "tracking_gap"
+    ]
+  }
+]

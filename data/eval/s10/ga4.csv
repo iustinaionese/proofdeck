@@ -1,0 +1,1831 @@
+date,sessionDefaultChannelGroup,deviceCategory,sessionCampaignName,sessions,engagedSessions,keyEvents,totalRevenue
+2026-10-01,Organic Search,mobile,(not set),1053,634,27,4314.75
+2026-10-01,Organic Search,desktop,(not set),485,347,16,2658.57
+2026-10-01,Organic Search,tablet,(not set),35,22,0,0.00
+2026-10-01,Direct,mobile,(not set),602,365,14,2539.03
+2026-10-01,Direct,desktop,(not set),348,254,13,2912.64
+2026-10-01,Direct,tablet,(not set),21,13,1,159.68
+2026-10-01,Paid Search,mobile,BioGusturi_Brand_Search,160,97,3,374.02
+2026-10-01,Paid Search,desktop,BioGusturi_Brand_Search,89,58,13,2763.37
+2026-10-01,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-10-01,Paid Search,mobile,Search_Bio_Generic,334,193,5,822.38
+2026-10-01,Paid Search,desktop,Search_Bio_Generic,151,103,4,799.17
+2026-10-01,Paid Search,tablet,Search_Bio_Generic,10,6,1,202.91
+2026-10-01,Paid Social,mobile,Meta_Prospecting_Bio,318,150,2,318.92
+2026-10-01,Paid Social,desktop,Meta_Prospecting_Bio,107,60,1,138.34
+2026-10-01,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-01,Paid Social,mobile,BioGusturi_Retargeting,199,99,7,1101.13
+2026-10-01,Paid Social,desktop,BioGusturi_Retargeting,72,39,2,293.52
+2026-10-01,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-01,Email,mobile,(not set),187,128,6,883.99
+2026-10-01,Email,desktop,(not set),119,98,9,2302.32
+2026-10-01,Email,tablet,(not set),6,4,1,230.21
+2026-10-01,Referral,mobile,(not set),163,96,2,406.57
+2026-10-01,Referral,desktop,(not set),118,80,6,1276.76
+2026-10-01,Referral,tablet,(not set),6,4,0,0.00
+2026-10-01,Cross-network,mobile,PMax_Bio,302,171,7,1331.28
+2026-10-01,Cross-network,desktop,PMax_Bio,137,85,3,548.94
+2026-10-01,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-10-01,Organic Social,mobile,(not set),173,83,1,123.43
+2026-10-01,Organic Social,desktop,(not set),65,38,1,231.08
+2026-10-01,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-02,Organic Search,mobile,(not set),1107,664,27,4089.09
+2026-10-02,Organic Search,desktop,(not set),485,341,23,4706.94
+2026-10-02,Organic Search,tablet,(not set),29,18,1,179.77
+2026-10-02,Direct,mobile,(not set),559,357,6,1159.02
+2026-10-02,Direct,desktop,(not set),364,255,21,4201.15
+2026-10-02,Direct,tablet,(not set),18,12,0,0.00
+2026-10-02,Paid Search,mobile,BioGusturi_Brand_Search,176,101,12,2063.85
+2026-10-02,Paid Search,desktop,BioGusturi_Brand_Search,73,47,8,1726.43
+2026-10-02,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-10-02,Paid Search,mobile,Search_Bio_Generic,317,196,6,1051.78
+2026-10-02,Paid Search,desktop,Search_Bio_Generic,152,107,7,1241.92
+2026-10-02,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-10-02,Paid Social,mobile,Meta_Prospecting_Bio,302,149,6,1067.57
+2026-10-02,Paid Social,desktop,Meta_Prospecting_Bio,110,63,0,0.00
+2026-10-02,Paid Social,tablet,Meta_Prospecting_Bio,7,3,1,144.42
+2026-10-02,Paid Social,mobile,BioGusturi_Retargeting,190,94,1,175.93
+2026-10-02,Paid Social,desktop,BioGusturi_Retargeting,69,38,0,0.00
+2026-10-02,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-02,Email,mobile,(not set),187,134,4,808.67
+2026-10-02,Email,desktop,(not set),105,89,9,2227.63
+2026-10-02,Email,tablet,(not set),6,4,1,206.22
+2026-10-02,Referral,mobile,(not set),184,109,1,200.84
+2026-10-02,Referral,desktop,(not set),101,67,5,874.14
+2026-10-02,Referral,tablet,(not set),5,3,0,0.00
+2026-10-02,Cross-network,mobile,PMax_Bio,272,151,6,1002.70
+2026-10-02,Cross-network,desktop,PMax_Bio,118,70,3,702.60
+2026-10-02,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-10-02,Organic Social,mobile,(not set),181,93,1,195.58
+2026-10-02,Organic Social,desktop,(not set),63,38,2,357.45
+2026-10-02,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-03,Organic Search,mobile,(not set),988,559,27,4794.77
+2026-10-03,Organic Search,desktop,(not set),471,310,17,3736.10
+2026-10-03,Organic Search,tablet,(not set),27,16,0,0.00
+2026-10-03,Direct,mobile,(not set),558,335,13,2702.12
+2026-10-03,Direct,desktop,(not set),320,230,15,2816.10
+2026-10-03,Direct,tablet,(not set),17,11,0,0.00
+2026-10-03,Paid Search,mobile,BioGusturi_Brand_Search,162,96,6,1342.99
+2026-10-03,Paid Search,desktop,BioGusturi_Brand_Search,79,53,8,1537.40
+2026-10-03,Paid Search,tablet,BioGusturi_Brand_Search,4,2,1,271.22
+2026-10-03,Paid Search,mobile,Search_Bio_Generic,298,174,3,457.18
+2026-10-03,Paid Search,desktop,Search_Bio_Generic,147,99,3,589.20
+2026-10-03,Paid Search,tablet,Search_Bio_Generic,9,5,1,231.08
+2026-10-03,Paid Social,mobile,Meta_Prospecting_Bio,292,136,3,412.41
+2026-10-03,Paid Social,desktop,Meta_Prospecting_Bio,97,51,4,614.76
+2026-10-03,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-03,Paid Social,mobile,BioGusturi_Retargeting,187,90,6,1018.47
+2026-10-03,Paid Social,desktop,BioGusturi_Retargeting,61,32,1,183.53
+2026-10-03,Paid Social,tablet,BioGusturi_Retargeting,5,3,0,0.00
+2026-10-03,Email,mobile,(not set),166,119,4,667.20
+2026-10-03,Email,desktop,(not set),111,88,5,877.99
+2026-10-03,Email,tablet,(not set),5,4,0,0.00
+2026-10-03,Referral,mobile,(not set),135,77,2,300.95
+2026-10-03,Referral,desktop,(not set),95,67,5,1019.74
+2026-10-03,Referral,tablet,(not set),6,4,0,0.00
+2026-10-03,Cross-network,mobile,PMax_Bio,257,142,1,219.51
+2026-10-03,Cross-network,desktop,PMax_Bio,111,69,7,1418.19
+2026-10-03,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-10-03,Organic Social,mobile,(not set),153,78,3,564.01
+2026-10-03,Organic Social,desktop,(not set),56,33,2,264.26
+2026-10-03,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-04,Organic Search,mobile,(not set),1289,762,38,6603.86
+2026-10-04,Organic Search,desktop,(not set),547,378,30,5941.14
+2026-10-04,Organic Search,tablet,(not set),38,23,0,0.00
+2026-10-04,Direct,mobile,(not set),745,455,25,4063.13
+2026-10-04,Direct,desktop,(not set),369,260,20,4052.04
+2026-10-04,Direct,tablet,(not set),25,16,1,134.82
+2026-10-04,Paid Search,mobile,BioGusturi_Brand_Search,194,117,9,1416.56
+2026-10-04,Paid Search,desktop,BioGusturi_Brand_Search,93,65,9,1812.23
+2026-10-04,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,180.03
+2026-10-04,Paid Search,mobile,Search_Bio_Generic,361,216,4,561.17
+2026-10-04,Paid Search,desktop,Search_Bio_Generic,200,130,9,1869.53
+2026-10-04,Paid Search,tablet,Search_Bio_Generic,13,8,0,0.00
+2026-10-04,Paid Social,mobile,Meta_Prospecting_Bio,288,134,2,333.69
+2026-10-04,Paid Social,desktop,Meta_Prospecting_Bio,129,71,1,174.48
+2026-10-04,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-04,Paid Social,mobile,BioGusturi_Retargeting,223,103,4,631.13
+2026-10-04,Paid Social,desktop,BioGusturi_Retargeting,70,38,0,0.00
+2026-10-04,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-04,Email,mobile,(not set),174,123,5,838.43
+2026-10-04,Email,desktop,(not set),131,110,7,1397.81
+2026-10-04,Email,tablet,(not set),6,4,0,0.00
+2026-10-04,Referral,mobile,(not set),192,108,7,1204.58
+2026-10-04,Referral,desktop,(not set),116,81,4,674.56
+2026-10-04,Referral,tablet,(not set),8,4,0,0.00
+2026-10-04,Cross-network,mobile,PMax_Bio,281,152,3,561.05
+2026-10-04,Cross-network,desktop,PMax_Bio,138,90,3,453.25
+2026-10-04,Cross-network,tablet,PMax_Bio,8,4,1,144.79
+2026-10-04,Organic Social,mobile,(not set),225,110,2,429.06
+2026-10-04,Organic Social,desktop,(not set),74,44,0,0.00
+2026-10-04,Organic Social,tablet,(not set),5,3,1,160.08
+2026-10-05,Organic Search,mobile,(not set),1105,636,29,4818.50
+2026-10-05,Organic Search,desktop,(not set),588,400,16,3157.56
+2026-10-05,Organic Search,tablet,(not set),37,23,0,0.00
+2026-10-05,Direct,mobile,(not set),617,386,16,2733.32
+2026-10-05,Direct,desktop,(not set),379,282,14,2460.43
+2026-10-05,Direct,tablet,(not set),21,14,0,0.00
+2026-10-05,Paid Search,mobile,BioGusturi_Brand_Search,199,111,17,2842.81
+2026-10-05,Paid Search,desktop,BioGusturi_Brand_Search,97,64,7,1380.24
+2026-10-05,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-05,Paid Search,mobile,Search_Bio_Generic,345,206,7,1309.38
+2026-10-05,Paid Search,desktop,Search_Bio_Generic,167,122,6,1108.01
+2026-10-05,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-10-05,Paid Social,mobile,Meta_Prospecting_Bio,334,156,2,466.71
+2026-10-05,Paid Social,desktop,Meta_Prospecting_Bio,105,57,0,0.00
+2026-10-05,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-05,Paid Social,mobile,BioGusturi_Retargeting,200,95,5,637.90
+2026-10-05,Paid Social,desktop,BioGusturi_Retargeting,80,44,2,558.39
+2026-10-05,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-05,Email,mobile,(not set),192,128,4,715.33
+2026-10-05,Email,desktop,(not set),140,118,10,2131.91
+2026-10-05,Email,tablet,(not set),6,4,1,213.56
+2026-10-05,Referral,mobile,(not set),182,104,3,841.69
+2026-10-05,Referral,desktop,(not set),105,72,3,574.40
+2026-10-05,Referral,tablet,(not set),6,3,0,0.00
+2026-10-05,Cross-network,mobile,PMax_Bio,318,176,2,422.36
+2026-10-05,Cross-network,desktop,PMax_Bio,127,81,4,723.27
+2026-10-05,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-05,Organic Social,mobile,(not set),191,94,1,182.30
+2026-10-05,Organic Social,desktop,(not set),65,35,1,192.76
+2026-10-05,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-06,Organic Search,mobile,(not set),1292,781,26,4414.15
+2026-10-06,Organic Search,desktop,(not set),478,334,26,4801.30
+2026-10-06,Organic Search,tablet,(not set),34,20,2,350.52
+2026-10-06,Direct,mobile,(not set),599,374,19,3308.77
+2026-10-06,Direct,desktop,(not set),322,228,19,3769.66
+2026-10-06,Direct,tablet,(not set),20,13,0,0.00
+2026-10-06,Paid Search,mobile,BioGusturi_Brand_Search,165,93,4,612.20
+2026-10-06,Paid Search,desktop,BioGusturi_Brand_Search,80,52,7,1508.12
+2026-10-06,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,196.83
+2026-10-06,Paid Search,mobile,Search_Bio_Generic,354,203,6,897.06
+2026-10-06,Paid Search,desktop,Search_Bio_Generic,165,112,12,2309.12
+2026-10-06,Paid Search,tablet,Search_Bio_Generic,10,6,1,75.18
+2026-10-06,Paid Social,mobile,Meta_Prospecting_Bio,320,154,1,92.05
+2026-10-06,Paid Social,desktop,Meta_Prospecting_Bio,121,66,1,234.00
+2026-10-06,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-06,Paid Social,mobile,BioGusturi_Retargeting,203,96,4,588.68
+2026-10-06,Paid Social,desktop,BioGusturi_Retargeting,80,45,1,125.29
+2026-10-06,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-06,Email,mobile,(not set),192,135,7,1335.80
+2026-10-06,Email,desktop,(not set),116,99,8,1762.04
+2026-10-06,Email,tablet,(not set),7,5,0,0.00
+2026-10-06,Referral,mobile,(not set),181,105,4,714.35
+2026-10-06,Referral,desktop,(not set),102,70,1,190.31
+2026-10-06,Referral,tablet,(not set),6,4,0,0.00
+2026-10-06,Cross-network,mobile,PMax_Bio,288,161,3,558.01
+2026-10-06,Cross-network,desktop,PMax_Bio,120,79,7,1493.53
+2026-10-06,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-06,Organic Social,mobile,(not set),220,108,1,349.37
+2026-10-06,Organic Social,desktop,(not set),62,36,0,0.00
+2026-10-06,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-07,Organic Search,mobile,(not set),1139,691,23,3686.31
+2026-10-07,Organic Search,desktop,(not set),543,377,22,4547.41
+2026-10-07,Organic Search,tablet,(not set),28,17,2,319.82
+2026-10-07,Direct,mobile,(not set),688,427,14,2514.21
+2026-10-07,Direct,desktop,(not set),336,237,11,1942.13
+2026-10-07,Direct,tablet,(not set),22,14,0,0.00
+2026-10-07,Paid Search,mobile,BioGusturi_Brand_Search,173,103,6,1200.82
+2026-10-07,Paid Search,desktop,BioGusturi_Brand_Search,84,57,8,1535.27
+2026-10-07,Paid Search,tablet,BioGusturi_Brand_Search,6,3,2,297.89
+2026-10-07,Paid Search,mobile,Search_Bio_Generic,309,171,6,1024.01
+2026-10-07,Paid Search,desktop,Search_Bio_Generic,154,103,4,752.03
+2026-10-07,Paid Search,tablet,Search_Bio_Generic,9,5,1,302.30
+2026-10-07,Paid Social,mobile,Meta_Prospecting_Bio,308,136,1,115.34
+2026-10-07,Paid Social,desktop,Meta_Prospecting_Bio,101,57,3,431.13
+2026-10-07,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-07,Paid Social,mobile,BioGusturi_Retargeting,199,93,6,924.84
+2026-10-07,Paid Social,desktop,BioGusturi_Retargeting,68,38,3,463.75
+2026-10-07,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-07,Email,mobile,(not set),160,113,4,602.91
+2026-10-07,Email,desktop,(not set),112,94,17,3295.58
+2026-10-07,Email,tablet,(not set),6,4,0,0.00
+2026-10-07,Referral,mobile,(not set),176,100,5,988.78
+2026-10-07,Referral,desktop,(not set),100,68,6,1416.70
+2026-10-07,Referral,tablet,(not set),5,3,0,0.00
+2026-10-07,Cross-network,mobile,PMax_Bio,259,141,1,135.84
+2026-10-07,Cross-network,desktop,PMax_Bio,119,76,4,723.69
+2026-10-07,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-10-07,Organic Social,mobile,(not set),169,85,0,0.00
+2026-10-07,Organic Social,desktop,(not set),61,36,0,0.00
+2026-10-07,Organic Social,tablet,(not set),4,2,1,281.28
+2026-10-08,Organic Search,mobile,(not set),1124,648,31,5169.57
+2026-10-08,Organic Search,desktop,(not set),578,404,28,5682.14
+2026-10-08,Organic Search,tablet,(not set),31,18,1,203.84
+2026-10-08,Direct,mobile,(not set),618,400,17,2972.71
+2026-10-08,Direct,desktop,(not set),357,252,13,2547.85
+2026-10-08,Direct,tablet,(not set),18,12,1,102.79
+2026-10-08,Paid Search,mobile,BioGusturi_Brand_Search,165,93,7,1137.11
+2026-10-08,Paid Search,desktop,BioGusturi_Brand_Search,79,54,9,1880.61
+2026-10-08,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-10-08,Paid Search,mobile,Search_Bio_Generic,345,190,7,1164.90
+2026-10-08,Paid Search,desktop,Search_Bio_Generic,175,119,7,1444.07
+2026-10-08,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-08,Paid Social,mobile,Meta_Prospecting_Bio,337,158,1,158.15
+2026-10-08,Paid Social,desktop,Meta_Prospecting_Bio,121,68,1,209.20
+2026-10-08,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-08,Paid Social,mobile,BioGusturi_Retargeting,201,97,1,131.34
+2026-10-08,Paid Social,desktop,BioGusturi_Retargeting,76,45,1,113.45
+2026-10-08,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-08,Email,mobile,(not set),191,139,8,1538.99
+2026-10-08,Email,desktop,(not set),113,92,10,2240.08
+2026-10-08,Email,tablet,(not set),7,5,0,0.00
+2026-10-08,Referral,mobile,(not set),187,109,6,998.95
+2026-10-08,Referral,desktop,(not set),111,80,5,1216.35
+2026-10-08,Referral,tablet,(not set),7,4,0,0.00
+2026-10-08,Cross-network,mobile,PMax_Bio,310,163,6,865.41
+2026-10-08,Cross-network,desktop,PMax_Bio,128,79,1,164.62
+2026-10-08,Cross-network,tablet,PMax_Bio,7,4,1,185.99
+2026-10-08,Organic Social,mobile,(not set),182,91,2,301.66
+2026-10-08,Organic Social,desktop,(not set),60,36,2,337.86
+2026-10-08,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-09,Organic Search,mobile,(not set),1235,720,27,4092.82
+2026-10-09,Organic Search,desktop,(not set),500,334,34,6256.49
+2026-10-09,Organic Search,tablet,(not set),30,17,1,147.85
+2026-10-09,Direct,mobile,(not set),633,414,23,4013.43
+2026-10-09,Direct,desktop,(not set),332,240,17,3475.33
+2026-10-09,Direct,tablet,(not set),19,11,0,0.00
+2026-10-09,Paid Search,mobile,BioGusturi_Brand_Search,162,89,5,914.14
+2026-10-09,Paid Search,desktop,BioGusturi_Brand_Search,74,48,8,1511.17
+2026-10-09,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-09,Paid Search,mobile,Search_Bio_Generic,326,190,5,576.18
+2026-10-09,Paid Search,desktop,Search_Bio_Generic,151,102,5,1119.89
+2026-10-09,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-09,Paid Social,mobile,Meta_Prospecting_Bio,315,152,1,232.77
+2026-10-09,Paid Social,desktop,Meta_Prospecting_Bio,94,51,1,200.98
+2026-10-09,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-09,Paid Social,mobile,BioGusturi_Retargeting,194,94,1,66.15
+2026-10-09,Paid Social,desktop,BioGusturi_Retargeting,66,36,1,159.54
+2026-10-09,Paid Social,tablet,BioGusturi_Retargeting,4,2,0,0.00
+2026-10-09,Email,mobile,(not set),163,118,3,369.40
+2026-10-09,Email,desktop,(not set),120,99,6,1236.59
+2026-10-09,Email,tablet,(not set),6,5,1,241.46
+2026-10-09,Referral,mobile,(not set),147,87,4,896.06
+2026-10-09,Referral,desktop,(not set),103,73,1,256.68
+2026-10-09,Referral,tablet,(not set),6,4,0,0.00
+2026-10-09,Cross-network,mobile,PMax_Bio,265,138,1,286.76
+2026-10-09,Cross-network,desktop,PMax_Bio,112,68,4,735.61
+2026-10-09,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-09,Organic Social,mobile,(not set),174,90,1,183.10
+2026-10-09,Organic Social,desktop,(not set),56,34,1,190.90
+2026-10-09,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-10,Organic Search,mobile,(not set),1087,598,23,3865.83
+2026-10-10,Organic Search,desktop,(not set),477,322,20,3590.03
+2026-10-10,Organic Search,tablet,(not set),29,17,2,300.40
+2026-10-10,Direct,mobile,(not set),481,281,14,2499.62
+2026-10-10,Direct,desktop,(not set),322,232,15,2792.30
+2026-10-10,Direct,tablet,(not set),16,10,0,0.00
+2026-10-10,Paid Search,mobile,BioGusturi_Brand_Search,162,95,5,764.45
+2026-10-10,Paid Search,desktop,BioGusturi_Brand_Search,86,56,3,380.53
+2026-10-10,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-10,Paid Search,mobile,Search_Bio_Generic,275,167,5,851.45
+2026-10-10,Paid Search,desktop,Search_Bio_Generic,148,97,6,1119.40
+2026-10-10,Paid Search,tablet,Search_Bio_Generic,9,5,1,193.82
+2026-10-10,Paid Social,mobile,Meta_Prospecting_Bio,264,130,2,282.99
+2026-10-10,Paid Social,desktop,Meta_Prospecting_Bio,96,49,2,571.31
+2026-10-10,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-10,Paid Social,mobile,BioGusturi_Retargeting,187,87,2,281.88
+2026-10-10,Paid Social,desktop,BioGusturi_Retargeting,58,31,3,385.48
+2026-10-10,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-10,Email,mobile,(not set),157,107,3,469.87
+2026-10-10,Email,desktop,(not set),107,87,1,163.98
+2026-10-10,Email,tablet,(not set),6,4,0,0.00
+2026-10-10,Referral,mobile,(not set),165,98,6,691.80
+2026-10-10,Referral,desktop,(not set),88,61,1,152.38
+2026-10-10,Referral,tablet,(not set),5,3,0,0.00
+2026-10-10,Cross-network,mobile,PMax_Bio,242,137,4,604.12
+2026-10-10,Cross-network,desktop,PMax_Bio,97,64,6,1175.49
+2026-10-10,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-10,Organic Social,mobile,(not set),188,95,0,0.00
+2026-10-10,Organic Social,desktop,(not set),58,32,2,338.88
+2026-10-10,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-11,Organic Search,mobile,(not set),1210,723,31,5356.30
+2026-10-11,Organic Search,desktop,(not set),495,337,20,4136.47
+2026-10-11,Organic Search,tablet,(not set),40,24,0,0.00
+2026-10-11,Direct,mobile,(not set),712,434,13,2240.97
+2026-10-11,Direct,desktop,(not set),378,263,19,4256.42
+2026-10-11,Direct,tablet,(not set),20,12,2,335.23
+2026-10-11,Paid Search,mobile,BioGusturi_Brand_Search,183,105,7,1194.26
+2026-10-11,Paid Search,desktop,BioGusturi_Brand_Search,106,71,8,1448.40
+2026-10-11,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-10-11,Paid Search,mobile,Search_Bio_Generic,336,184,3,468.77
+2026-10-11,Paid Search,desktop,Search_Bio_Generic,169,115,5,1052.28
+2026-10-11,Paid Search,tablet,Search_Bio_Generic,12,7,0,0.00
+2026-10-11,Paid Social,mobile,Meta_Prospecting_Bio,352,166,3,367.47
+2026-10-11,Paid Social,desktop,Meta_Prospecting_Bio,120,67,4,701.98
+2026-10-11,Paid Social,tablet,Meta_Prospecting_Bio,8,4,1,158.79
+2026-10-11,Paid Social,mobile,BioGusturi_Retargeting,228,104,5,899.12
+2026-10-11,Paid Social,desktop,BioGusturi_Retargeting,79,44,2,329.72
+2026-10-11,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-11,Email,mobile,(not set),192,133,5,1028.60
+2026-10-11,Email,desktop,(not set),148,122,8,1355.97
+2026-10-11,Email,tablet,(not set),7,5,0,0.00
+2026-10-11,Referral,mobile,(not set),210,126,8,1549.23
+2026-10-11,Referral,desktop,(not set),122,84,3,601.04
+2026-10-11,Referral,tablet,(not set),6,3,0,0.00
+2026-10-11,Cross-network,mobile,PMax_Bio,288,147,3,270.44
+2026-10-11,Cross-network,desktop,PMax_Bio,138,91,2,348.59
+2026-10-11,Cross-network,tablet,PMax_Bio,8,5,1,154.41
+2026-10-11,Organic Social,mobile,(not set),209,97,1,119.86
+2026-10-11,Organic Social,desktop,(not set),67,39,2,388.39
+2026-10-11,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-12,Organic Search,mobile,(not set),1014,585,17,2705.79
+2026-10-12,Organic Search,desktop,(not set),521,347,21,3935.13
+2026-10-12,Organic Search,tablet,(not set),36,22,1,183.85
+2026-10-12,Direct,mobile,(not set),681,410,19,3450.07
+2026-10-12,Direct,desktop,(not set),387,289,18,3512.95
+2026-10-12,Direct,tablet,(not set),20,13,0,0.00
+2026-10-12,Paid Search,mobile,BioGusturi_Brand_Search,180,104,14,2056.39
+2026-10-12,Paid Search,desktop,BioGusturi_Brand_Search,90,57,9,1753.70
+2026-10-12,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-12,Paid Search,mobile,Search_Bio_Generic,348,192,8,1331.49
+2026-10-12,Paid Search,desktop,Search_Bio_Generic,156,100,6,728.15
+2026-10-12,Paid Search,tablet,Search_Bio_Generic,11,7,0,0.00
+2026-10-12,Paid Social,mobile,Meta_Prospecting_Bio,293,141,3,427.44
+2026-10-12,Paid Social,desktop,Meta_Prospecting_Bio,122,69,2,373.93
+2026-10-12,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-12,Paid Social,mobile,BioGusturi_Retargeting,228,107,3,456.63
+2026-10-12,Paid Social,desktop,BioGusturi_Retargeting,62,35,3,537.55
+2026-10-12,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-12,Email,mobile,(not set),195,131,12,2230.25
+2026-10-12,Email,desktop,(not set),113,95,5,895.61
+2026-10-12,Email,tablet,(not set),7,5,0,0.00
+2026-10-12,Referral,mobile,(not set),162,99,1,175.21
+2026-10-12,Referral,desktop,(not set),117,82,1,137.87
+2026-10-12,Referral,tablet,(not set),6,3,0,0.00
+2026-10-12,Cross-network,mobile,PMax_Bio,271,140,3,497.46
+2026-10-12,Cross-network,desktop,PMax_Bio,138,93,4,757.04
+2026-10-12,Cross-network,tablet,PMax_Bio,9,5,1,136.02
+2026-10-12,Organic Social,mobile,(not set),207,102,5,813.01
+2026-10-12,Organic Social,desktop,(not set),65,39,0,0.00
+2026-10-12,Organic Social,tablet,(not set),5,3,1,203.15
+2026-10-13,Organic Search,mobile,(not set),1027,610,19,2946.90
+2026-10-13,Organic Search,desktop,(not set),643,446,34,6045.95
+2026-10-13,Organic Search,tablet,(not set),34,20,3,428.45
+2026-10-13,Direct,mobile,(not set),623,406,20,3190.88
+2026-10-13,Direct,desktop,(not set),316,234,10,1966.69
+2026-10-13,Direct,tablet,(not set),21,14,1,137.36
+2026-10-13,Paid Search,mobile,BioGusturi_Brand_Search,172,98,5,642.96
+2026-10-13,Paid Search,desktop,BioGusturi_Brand_Search,90,58,7,1132.99
+2026-10-13,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-13,Paid Search,mobile,Search_Bio_Generic,320,192,3,365.39
+2026-10-13,Paid Search,desktop,Search_Bio_Generic,160,109,6,1079.53
+2026-10-13,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-10-13,Paid Social,mobile,Meta_Prospecting_Bio,301,143,3,447.74
+2026-10-13,Paid Social,desktop,Meta_Prospecting_Bio,109,61,3,466.04
+2026-10-13,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-13,Paid Social,mobile,BioGusturi_Retargeting,225,109,3,601.81
+2026-10-13,Paid Social,desktop,BioGusturi_Retargeting,74,40,1,190.60
+2026-10-13,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-13,Email,mobile,(not set),187,131,7,1448.47
+2026-10-13,Email,desktop,(not set),130,113,10,2056.15
+2026-10-13,Email,tablet,(not set),6,4,0,0.00
+2026-10-13,Referral,mobile,(not set),176,102,4,720.70
+2026-10-13,Referral,desktop,(not set),95,62,4,734.57
+2026-10-13,Referral,tablet,(not set),6,4,0,0.00
+2026-10-13,Cross-network,mobile,PMax_Bio,328,171,7,1098.54
+2026-10-13,Cross-network,desktop,PMax_Bio,125,81,8,1355.48
+2026-10-13,Cross-network,tablet,PMax_Bio,8,4,1,175.57
+2026-10-13,Organic Social,mobile,(not set),194,94,0,0.00
+2026-10-13,Organic Social,desktop,(not set),72,42,2,293.57
+2026-10-13,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-14,Organic Search,mobile,(not set),1009,584,19,3126.79
+2026-10-14,Organic Search,desktop,(not set),526,363,20,3940.17
+2026-10-14,Organic Search,tablet,(not set),31,19,2,253.24
+2026-10-14,Direct,mobile,(not set),677,416,19,3324.99
+2026-10-14,Direct,desktop,(not set),333,239,16,3139.00
+2026-10-14,Direct,tablet,(not set),19,13,0,0.00
+2026-10-14,Paid Search,mobile,BioGusturi_Brand_Search,188,106,9,1496.60
+2026-10-14,Paid Search,desktop,BioGusturi_Brand_Search,82,51,5,878.40
+2026-10-14,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-14,Paid Search,mobile,Search_Bio_Generic,318,185,8,1346.72
+2026-10-14,Paid Search,desktop,Search_Bio_Generic,155,103,9,1962.85
+2026-10-14,Paid Search,tablet,Search_Bio_Generic,12,7,0,0.00
+2026-10-14,Paid Social,mobile,Meta_Prospecting_Bio,290,136,5,924.08
+2026-10-14,Paid Social,desktop,Meta_Prospecting_Bio,111,61,1,223.93
+2026-10-14,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-14,Paid Social,mobile,BioGusturi_Retargeting,193,85,3,711.65
+2026-10-14,Paid Social,desktop,BioGusturi_Retargeting,67,37,1,228.49
+2026-10-14,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-14,Email,mobile,(not set),153,113,2,330.09
+2026-10-14,Email,desktop,(not set),120,106,7,1454.03
+2026-10-14,Email,tablet,(not set),6,4,0,0.00
+2026-10-14,Referral,mobile,(not set),170,93,3,406.80
+2026-10-14,Referral,desktop,(not set),94,63,1,216.51
+2026-10-14,Referral,tablet,(not set),5,3,0,0.00
+2026-10-14,Cross-network,mobile,PMax_Bio,268,146,4,895.79
+2026-10-14,Cross-network,desktop,PMax_Bio,114,73,2,390.14
+2026-10-14,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-10-14,Organic Social,mobile,(not set),185,88,1,161.22
+2026-10-14,Organic Social,desktop,(not set),58,33,1,163.37
+2026-10-14,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-15,Organic Search,mobile,(not set),1010,599,30,5116.10
+2026-10-15,Organic Search,desktop,(not set),530,352,23,3924.13
+2026-10-15,Organic Search,tablet,(not set),33,20,1,233.61
+2026-10-15,Direct,mobile,(not set),525,330,16,3054.57
+2026-10-15,Direct,desktop,(not set),342,249,16,2809.48
+2026-10-15,Direct,tablet,(not set),19,12,0,0.00
+2026-10-15,Paid Search,mobile,BioGusturi_Brand_Search,198,114,8,1411.34
+2026-10-15,Paid Search,desktop,BioGusturi_Brand_Search,96,64,6,1309.44
+2026-10-15,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,148.77
+2026-10-15,Paid Search,mobile,Search_Bio_Generic,335,195,6,993.47
+2026-10-15,Paid Search,desktop,Search_Bio_Generic,175,123,7,1283.40
+2026-10-15,Paid Search,tablet,Search_Bio_Generic,11,7,0,0.00
+2026-10-15,Paid Social,mobile,Meta_Prospecting_Bio,345,167,7,916.07
+2026-10-15,Paid Social,desktop,Meta_Prospecting_Bio,94,54,1,177.16
+2026-10-15,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-15,Paid Social,mobile,BioGusturi_Retargeting,222,102,3,456.94
+2026-10-15,Paid Social,desktop,BioGusturi_Retargeting,75,40,4,822.40
+2026-10-15,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,157.73
+2026-10-15,Email,mobile,(not set),175,126,3,498.25
+2026-10-15,Email,desktop,(not set),139,115,5,1050.62
+2026-10-15,Email,tablet,(not set),6,4,0,0.00
+2026-10-15,Referral,mobile,(not set),172,100,4,617.63
+2026-10-15,Referral,desktop,(not set),93,66,5,909.13
+2026-10-15,Referral,tablet,(not set),6,4,0,0.00
+2026-10-15,Cross-network,mobile,PMax_Bio,303,167,7,1003.82
+2026-10-15,Cross-network,desktop,PMax_Bio,120,76,4,760.07
+2026-10-15,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-15,Organic Social,mobile,(not set),191,91,3,536.26
+2026-10-15,Organic Social,desktop,(not set),61,34,0,0.00
+2026-10-15,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-16,Organic Search,mobile,(not set),1189,714,24,4291.26
+2026-10-16,Organic Search,desktop,(not set),502,349,13,2323.81
+2026-10-16,Organic Search,tablet,(not set),33,20,0,0.00
+2026-10-16,Direct,mobile,(not set),555,339,14,2622.12
+2026-10-16,Direct,desktop,(not set),342,257,19,3887.08
+2026-10-16,Direct,tablet,(not set),20,13,0,0.00
+2026-10-16,Paid Search,mobile,BioGusturi_Brand_Search,164,93,4,659.67
+2026-10-16,Paid Search,desktop,BioGusturi_Brand_Search,86,57,8,1224.83
+2026-10-16,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-16,Paid Search,mobile,Search_Bio_Generic,299,169,5,779.15
+2026-10-16,Paid Search,desktop,Search_Bio_Generic,154,105,5,1041.76
+2026-10-16,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-16,Paid Social,mobile,Meta_Prospecting_Bio,300,148,3,342.28
+2026-10-16,Paid Social,desktop,Meta_Prospecting_Bio,102,55,2,330.72
+2026-10-16,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-16,Paid Social,mobile,BioGusturi_Retargeting,196,96,10,1738.33
+2026-10-16,Paid Social,desktop,BioGusturi_Retargeting,67,35,4,543.52
+2026-10-16,Paid Social,tablet,BioGusturi_Retargeting,4,2,0,0.00
+2026-10-16,Email,mobile,(not set),160,112,5,922.17
+2026-10-16,Email,desktop,(not set),116,97,8,1366.84
+2026-10-16,Email,tablet,(not set),6,4,0,0.00
+2026-10-16,Referral,mobile,(not set),169,104,2,347.22
+2026-10-16,Referral,desktop,(not set),105,69,4,734.52
+2026-10-16,Referral,tablet,(not set),5,3,0,0.00
+2026-10-16,Cross-network,mobile,PMax_Bio,286,145,3,449.95
+2026-10-16,Cross-network,desktop,PMax_Bio,127,81,3,622.35
+2026-10-16,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-16,Organic Social,mobile,(not set),184,93,1,162.21
+2026-10-16,Organic Social,desktop,(not set),57,33,1,236.37
+2026-10-16,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-17,Organic Search,mobile,(not set),928,526,16,2722.18
+2026-10-17,Organic Search,desktop,(not set),434,287,24,4739.35
+2026-10-17,Organic Search,tablet,(not set),25,15,2,388.25
+2026-10-17,Direct,mobile,(not set),597,379,19,3895.30
+2026-10-17,Direct,desktop,(not set),297,217,16,2881.71
+2026-10-17,Direct,tablet,(not set),20,13,0,0.00
+2026-10-17,Paid Search,mobile,BioGusturi_Brand_Search,158,93,3,567.44
+2026-10-17,Paid Search,desktop,BioGusturi_Brand_Search,86,59,11,2056.81
+2026-10-17,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-17,Paid Search,mobile,Search_Bio_Generic,304,180,5,594.92
+2026-10-17,Paid Search,desktop,Search_Bio_Generic,145,101,3,467.35
+2026-10-17,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-10-17,Paid Social,mobile,Meta_Prospecting_Bio,288,138,3,421.76
+2026-10-17,Paid Social,desktop,Meta_Prospecting_Bio,94,52,1,230.59
+2026-10-17,Paid Social,tablet,Meta_Prospecting_Bio,6,3,0,0.00
+2026-10-17,Paid Social,mobile,BioGusturi_Retargeting,164,76,5,842.87
+2026-10-17,Paid Social,desktop,BioGusturi_Retargeting,62,35,0,0.00
+2026-10-17,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-17,Email,mobile,(not set),151,106,6,1064.35
+2026-10-17,Email,desktop,(not set),103,84,6,1279.21
+2026-10-17,Email,tablet,(not set),5,4,0,0.00
+2026-10-17,Referral,mobile,(not set),150,87,2,323.46
+2026-10-17,Referral,desktop,(not set),95,66,1,159.77
+2026-10-17,Referral,tablet,(not set),5,3,0,0.00
+2026-10-17,Cross-network,mobile,PMax_Bio,236,129,4,676.76
+2026-10-17,Cross-network,desktop,PMax_Bio,111,72,1,221.22
+2026-10-17,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-10-17,Organic Social,mobile,(not set),152,72,3,515.59
+2026-10-17,Organic Social,desktop,(not set),50,29,3,389.61
+2026-10-17,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-18,Organic Search,mobile,(not set),1177,672,27,4107.72
+2026-10-18,Organic Search,desktop,(not set),563,390,18,3510.66
+2026-10-18,Organic Search,tablet,(not set),41,24,2,230.26
+2026-10-18,Direct,mobile,(not set),705,446,17,3168.06
+2026-10-18,Direct,desktop,(not set),384,286,13,2594.15
+2026-10-18,Direct,tablet,(not set),21,14,1,173.36
+2026-10-18,Paid Search,mobile,BioGusturi_Brand_Search,182,101,8,1189.55
+2026-10-18,Paid Search,desktop,BioGusturi_Brand_Search,92,65,4,941.14
+2026-10-18,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-18,Paid Search,mobile,Search_Bio_Generic,361,196,9,1589.29
+2026-10-18,Paid Search,desktop,Search_Bio_Generic,188,129,7,1359.95
+2026-10-18,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-18,Paid Social,mobile,Meta_Prospecting_Bio,355,169,5,668.54
+2026-10-18,Paid Social,desktop,Meta_Prospecting_Bio,111,61,2,485.54
+2026-10-18,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-18,Paid Social,mobile,BioGusturi_Retargeting,228,104,5,901.18
+2026-10-18,Paid Social,desktop,BioGusturi_Retargeting,83,47,6,1014.46
+2026-10-18,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-18,Email,mobile,(not set),193,138,8,1473.68
+2026-10-18,Email,desktop,(not set),135,108,12,2418.62
+2026-10-18,Email,tablet,(not set),7,5,1,119.87
+2026-10-18,Referral,mobile,(not set),180,112,4,592.67
+2026-10-18,Referral,desktop,(not set),122,81,2,485.33
+2026-10-18,Referral,tablet,(not set),7,4,0,0.00
+2026-10-18,Cross-network,mobile,PMax_Bio,333,181,7,1147.54
+2026-10-18,Cross-network,desktop,PMax_Bio,139,87,4,1007.12
+2026-10-18,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-10-18,Organic Social,mobile,(not set),217,104,4,719.81
+2026-10-18,Organic Social,desktop,(not set),68,37,3,486.68
+2026-10-18,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-19,Organic Search,mobile,(not set),1080,625,16,2567.10
+2026-10-19,Organic Search,desktop,(not set),523,351,19,3674.28
+2026-10-19,Organic Search,tablet,(not set),34,21,1,110.50
+2026-10-19,Direct,mobile,(not set),741,449,18,3204.35
+2026-10-19,Direct,desktop,(not set),408,305,17,3576.23
+2026-10-19,Direct,tablet,(not set),22,13,0,0.00
+2026-10-19,Paid Search,mobile,BioGusturi_Brand_Search,181,106,7,1265.28
+2026-10-19,Paid Search,desktop,BioGusturi_Brand_Search,94,68,11,2125.81
+2026-10-19,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-10-19,Paid Search,mobile,Search_Bio_Generic,367,195,6,896.27
+2026-10-19,Paid Search,desktop,Search_Bio_Generic,194,131,5,1128.09
+2026-10-19,Paid Search,tablet,Search_Bio_Generic,10,6,1,244.86
+2026-10-19,Paid Social,mobile,Meta_Prospecting_Bio,340,161,4,628.02
+2026-10-19,Paid Social,desktop,Meta_Prospecting_Bio,105,56,1,241.18
+2026-10-19,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-19,Paid Social,mobile,BioGusturi_Retargeting,220,109,4,639.52
+2026-10-19,Paid Social,desktop,BioGusturi_Retargeting,76,44,3,545.13
+2026-10-19,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-19,Email,mobile,(not set),175,125,9,1768.31
+2026-10-19,Email,desktop,(not set),134,111,10,1864.68
+2026-10-19,Email,tablet,(not set),7,5,0,0.00
+2026-10-19,Referral,mobile,(not set),166,103,4,745.63
+2026-10-19,Referral,desktop,(not set),109,71,6,1051.25
+2026-10-19,Referral,tablet,(not set),6,4,0,0.00
+2026-10-19,Cross-network,mobile,PMax_Bio,321,166,4,777.71
+2026-10-19,Cross-network,desktop,PMax_Bio,122,78,4,746.55
+2026-10-19,Cross-network,tablet,PMax_Bio,10,5,1,288.79
+2026-10-19,Organic Social,mobile,(not set),197,101,1,190.53
+2026-10-19,Organic Social,desktop,(not set),66,38,1,185.29
+2026-10-19,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-20,Organic Search,mobile,(not set),1283,743,29,5053.28
+2026-10-20,Organic Search,desktop,(not set),520,361,12,2173.34
+2026-10-20,Organic Search,tablet,(not set),33,20,0,0.00
+2026-10-20,Direct,mobile,(not set),660,407,18,3168.82
+2026-10-20,Direct,desktop,(not set),319,228,4,619.96
+2026-10-20,Direct,tablet,(not set),22,14,1,194.95
+2026-10-20,Paid Search,mobile,BioGusturi_Brand_Search,178,104,9,1312.26
+2026-10-20,Paid Search,desktop,BioGusturi_Brand_Search,93,64,8,1409.17
+2026-10-20,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-20,Paid Search,mobile,Search_Bio_Generic,329,198,6,931.72
+2026-10-20,Paid Search,desktop,Search_Bio_Generic,151,105,5,968.93
+2026-10-20,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-20,Paid Social,mobile,Meta_Prospecting_Bio,351,163,4,615.05
+2026-10-20,Paid Social,desktop,Meta_Prospecting_Bio,106,62,2,348.29
+2026-10-20,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-20,Paid Social,mobile,BioGusturi_Retargeting,219,103,7,1015.71
+2026-10-20,Paid Social,desktop,BioGusturi_Retargeting,77,42,5,966.18
+2026-10-20,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-20,Email,mobile,(not set),163,114,5,797.19
+2026-10-20,Email,desktop,(not set),130,102,9,2164.36
+2026-10-20,Email,tablet,(not set),6,4,2,292.75
+2026-10-20,Referral,mobile,(not set),173,97,2,266.22
+2026-10-20,Referral,desktop,(not set),109,72,4,836.34
+2026-10-20,Referral,tablet,(not set),6,4,0,0.00
+2026-10-20,Cross-network,mobile,PMax_Bio,277,147,7,1225.59
+2026-10-20,Cross-network,desktop,PMax_Bio,114,67,4,568.59
+2026-10-20,Cross-network,tablet,PMax_Bio,9,5,1,215.72
+2026-10-20,Organic Social,mobile,(not set),200,103,5,695.60
+2026-10-20,Organic Social,desktop,(not set),70,39,0,0.00
+2026-10-20,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-21,Organic Search,mobile,(not set),1043,636,22,3811.58
+2026-10-21,Organic Search,desktop,(not set),491,337,18,3857.91
+2026-10-21,Organic Search,tablet,(not set),34,21,2,271.67
+2026-10-21,Direct,mobile,(not set),554,323,12,2366.88
+2026-10-21,Direct,desktop,(not set),325,230,11,1982.03
+2026-10-21,Direct,tablet,(not set),18,11,0,0.00
+2026-10-21,Paid Search,mobile,BioGusturi_Brand_Search,171,101,9,1331.15
+2026-10-21,Paid Search,desktop,BioGusturi_Brand_Search,75,48,5,951.83
+2026-10-21,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-21,Paid Search,mobile,Search_Bio_Generic,316,179,11,2065.88
+2026-10-21,Paid Search,desktop,Search_Bio_Generic,167,107,7,1587.82
+2026-10-21,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-21,Paid Social,mobile,Meta_Prospecting_Bio,272,128,2,306.63
+2026-10-21,Paid Social,desktop,Meta_Prospecting_Bio,102,57,3,583.71
+2026-10-21,Paid Social,tablet,Meta_Prospecting_Bio,6,3,0,0.00
+2026-10-21,Paid Social,mobile,BioGusturi_Retargeting,188,92,5,795.63
+2026-10-21,Paid Social,desktop,BioGusturi_Retargeting,67,36,3,536.28
+2026-10-21,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-21,Email,mobile,(not set),158,109,5,843.25
+2026-10-21,Email,desktop,(not set),130,109,13,2690.65
+2026-10-21,Email,tablet,(not set),6,4,0,0.00
+2026-10-21,Referral,mobile,(not set),172,108,5,592.08
+2026-10-21,Referral,desktop,(not set),95,66,2,365.00
+2026-10-21,Referral,tablet,(not set),6,4,0,0.00
+2026-10-21,Cross-network,mobile,PMax_Bio,292,163,10,1848.89
+2026-10-21,Cross-network,desktop,PMax_Bio,113,72,4,759.52
+2026-10-21,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-21,Organic Social,mobile,(not set),169,81,3,457.99
+2026-10-21,Organic Social,desktop,(not set),52,31,2,306.78
+2026-10-21,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-22,Organic Search,mobile,(not set),1227,723,21,3543.31
+2026-10-22,Organic Search,desktop,(not set),521,352,21,4253.71
+2026-10-22,Organic Search,tablet,(not set),32,19,0,0.00
+2026-10-22,Direct,mobile,(not set),590,359,9,1302.25
+2026-10-22,Direct,desktop,(not set),355,239,17,3263.98
+2026-10-22,Direct,tablet,(not set),19,12,2,445.99
+2026-10-22,Paid Search,mobile,BioGusturi_Brand_Search,186,105,7,952.90
+2026-10-22,Paid Search,desktop,BioGusturi_Brand_Search,83,58,12,1950.46
+2026-10-22,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-22,Paid Search,mobile,Search_Bio_Generic,312,179,5,855.31
+2026-10-22,Paid Search,desktop,Search_Bio_Generic,176,115,7,1122.10
+2026-10-22,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-22,Paid Social,mobile,Meta_Prospecting_Bio,305,146,2,365.45
+2026-10-22,Paid Social,desktop,Meta_Prospecting_Bio,113,66,2,431.35
+2026-10-22,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-22,Paid Social,mobile,BioGusturi_Retargeting,226,105,5,636.39
+2026-10-22,Paid Social,desktop,BioGusturi_Retargeting,71,40,3,475.69
+2026-10-22,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-22,Email,mobile,(not set),184,136,4,817.97
+2026-10-22,Email,desktop,(not set),119,102,11,2081.71
+2026-10-22,Email,tablet,(not set),7,5,0,0.00
+2026-10-22,Referral,mobile,(not set),192,115,4,757.33
+2026-10-22,Referral,desktop,(not set),119,88,5,947.60
+2026-10-22,Referral,tablet,(not set),7,4,0,0.00
+2026-10-22,Cross-network,mobile,PMax_Bio,300,161,2,223.08
+2026-10-22,Cross-network,desktop,PMax_Bio,127,77,10,2035.75
+2026-10-22,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-22,Organic Social,mobile,(not set),164,79,0,0.00
+2026-10-22,Organic Social,desktop,(not set),62,36,1,127.59
+2026-10-22,Organic Social,tablet,(not set),5,2,0,0.00
+2026-10-23,Organic Search,mobile,(not set),1039,646,20,3359.28
+2026-10-23,Organic Search,desktop,(not set),480,328,20,3634.66
+2026-10-23,Organic Search,tablet,(not set),32,18,2,364.91
+2026-10-23,Direct,mobile,(not set),610,387,15,2430.51
+2026-10-23,Direct,desktop,(not set),383,290,21,4075.38
+2026-10-23,Direct,tablet,(not set),20,13,1,215.34
+2026-10-23,Paid Search,mobile,BioGusturi_Brand_Search,178,98,9,1318.82
+2026-10-23,Paid Search,desktop,BioGusturi_Brand_Search,90,61,12,2183.33
+2026-10-23,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-23,Paid Search,mobile,Search_Bio_Generic,317,185,5,764.53
+2026-10-23,Paid Search,desktop,Search_Bio_Generic,151,109,5,1121.44
+2026-10-23,Paid Search,tablet,Search_Bio_Generic,9,5,1,232.56
+2026-10-23,Paid Social,mobile,Meta_Prospecting_Bio,269,131,4,513.91
+2026-10-23,Paid Social,desktop,Meta_Prospecting_Bio,107,58,2,347.80
+2026-10-23,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-23,Paid Social,mobile,BioGusturi_Retargeting,205,98,5,768.90
+2026-10-23,Paid Social,desktop,BioGusturi_Retargeting,79,44,4,578.84
+2026-10-23,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-23,Email,mobile,(not set),183,134,6,857.38
+2026-10-23,Email,desktop,(not set),118,98,11,2360.72
+2026-10-23,Email,tablet,(not set),6,4,0,0.00
+2026-10-23,Referral,mobile,(not set),159,95,9,1664.94
+2026-10-23,Referral,desktop,(not set),109,73,6,961.76
+2026-10-23,Referral,tablet,(not set),6,4,0,0.00
+2026-10-23,Cross-network,mobile,PMax_Bio,306,168,5,741.95
+2026-10-23,Cross-network,desktop,PMax_Bio,122,77,3,528.72
+2026-10-23,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-23,Organic Social,mobile,(not set),179,87,2,336.75
+2026-10-23,Organic Social,desktop,(not set),66,38,4,740.59
+2026-10-23,Organic Social,tablet,(not set),5,3,1,228.61
+2026-10-24,Organic Search,mobile,(not set),1057,642,25,3946.22
+2026-10-24,Organic Search,desktop,(not set),402,256,26,5075.26
+2026-10-24,Organic Search,tablet,(not set),31,19,0,0.00
+2026-10-24,Direct,mobile,(not set),503,311,14,2307.33
+2026-10-24,Direct,desktop,(not set),312,218,8,1507.06
+2026-10-24,Direct,tablet,(not set),17,10,2,378.21
+2026-10-24,Paid Search,mobile,BioGusturi_Brand_Search,172,97,12,1711.44
+2026-10-24,Paid Search,desktop,BioGusturi_Brand_Search,81,56,5,1025.29
+2026-10-24,Paid Search,tablet,BioGusturi_Brand_Search,4,2,0,0.00
+2026-10-24,Paid Search,mobile,Search_Bio_Generic,322,189,5,752.48
+2026-10-24,Paid Search,desktop,Search_Bio_Generic,138,94,9,1861.82
+2026-10-24,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-10-24,Paid Social,mobile,Meta_Prospecting_Bio,243,112,3,408.06
+2026-10-24,Paid Social,desktop,Meta_Prospecting_Bio,96,52,2,301.59
+2026-10-24,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-24,Paid Social,mobile,BioGusturi_Retargeting,188,86,2,208.39
+2026-10-24,Paid Social,desktop,BioGusturi_Retargeting,62,34,2,300.20
+2026-10-24,Paid Social,tablet,BioGusturi_Retargeting,4,2,1,215.16
+2026-10-24,Email,mobile,(not set),142,106,8,1511.13
+2026-10-24,Email,desktop,(not set),106,88,7,1149.24
+2026-10-24,Email,tablet,(not set),6,4,0,0.00
+2026-10-24,Referral,mobile,(not set),174,101,2,281.94
+2026-10-24,Referral,desktop,(not set),89,62,2,433.71
+2026-10-24,Referral,tablet,(not set),6,4,0,0.00
+2026-10-24,Cross-network,mobile,PMax_Bio,251,133,7,1216.64
+2026-10-24,Cross-network,desktop,PMax_Bio,113,70,5,1175.03
+2026-10-24,Cross-network,tablet,PMax_Bio,6,3,1,199.45
+2026-10-24,Organic Social,mobile,(not set),170,83,1,118.41
+2026-10-24,Organic Social,desktop,(not set),57,31,2,350.97
+2026-10-24,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-25,Organic Search,mobile,(not set),1028,607,28,4377.58
+2026-10-25,Organic Search,desktop,(not set),587,403,21,4058.39
+2026-10-25,Organic Search,tablet,(not set),35,20,1,162.12
+2026-10-25,Direct,mobile,(not set),709,434,20,3429.93
+2026-10-25,Direct,desktop,(not set),400,290,19,3858.65
+2026-10-25,Direct,tablet,(not set),24,16,1,174.72
+2026-10-25,Paid Search,mobile,BioGusturi_Brand_Search,200,111,8,1384.53
+2026-10-25,Paid Search,desktop,BioGusturi_Brand_Search,97,66,15,2897.91
+2026-10-25,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-10-25,Paid Search,mobile,Search_Bio_Generic,358,193,8,1639.68
+2026-10-25,Paid Search,desktop,Search_Bio_Generic,179,121,5,875.97
+2026-10-25,Paid Search,tablet,Search_Bio_Generic,12,7,0,0.00
+2026-10-25,Paid Social,mobile,Meta_Prospecting_Bio,361,173,2,264.86
+2026-10-25,Paid Social,desktop,Meta_Prospecting_Bio,113,59,3,631.56
+2026-10-25,Paid Social,tablet,Meta_Prospecting_Bio,9,5,1,142.53
+2026-10-25,Paid Social,mobile,BioGusturi_Retargeting,213,103,6,818.97
+2026-10-25,Paid Social,desktop,BioGusturi_Retargeting,81,45,3,584.50
+2026-10-25,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-10-25,Email,mobile,(not set),190,135,6,1155.82
+2026-10-25,Email,desktop,(not set),133,108,4,713.24
+2026-10-25,Email,tablet,(not set),7,5,0,0.00
+2026-10-25,Referral,mobile,(not set),186,111,5,783.14
+2026-10-25,Referral,desktop,(not set),127,82,4,1069.35
+2026-10-25,Referral,tablet,(not set),6,3,0,0.00
+2026-10-25,Cross-network,mobile,PMax_Bio,307,180,3,524.42
+2026-10-25,Cross-network,desktop,PMax_Bio,127,82,4,843.73
+2026-10-25,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-10-25,Organic Social,mobile,(not set),197,103,4,707.24
+2026-10-25,Organic Social,desktop,(not set),76,44,3,640.62
+2026-10-25,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-26,Organic Search,mobile,(not set),1096,638,17,2973.29
+2026-10-26,Organic Search,desktop,(not set),537,382,25,4955.59
+2026-10-26,Organic Search,tablet,(not set),34,20,1,220.12
+2026-10-26,Direct,mobile,(not set),566,363,15,2113.03
+2026-10-26,Direct,desktop,(not set),369,264,22,4049.71
+2026-10-26,Direct,tablet,(not set),22,13,1,144.82
+2026-10-26,Paid Search,mobile,BioGusturi_Brand_Search,176,108,5,954.16
+2026-10-26,Paid Search,desktop,BioGusturi_Brand_Search,99,65,9,1589.79
+2026-10-26,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-26,Paid Search,mobile,Search_Bio_Generic,351,192,6,980.14
+2026-10-26,Paid Search,desktop,Search_Bio_Generic,163,113,6,1277.62
+2026-10-26,Paid Search,tablet,Search_Bio_Generic,10,6,2,277.03
+2026-10-26,Paid Social,mobile,Meta_Prospecting_Bio,320,152,6,838.45
+2026-10-26,Paid Social,desktop,Meta_Prospecting_Bio,113,61,1,176.79
+2026-10-26,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-26,Paid Social,mobile,BioGusturi_Retargeting,206,99,2,269.08
+2026-10-26,Paid Social,desktop,BioGusturi_Retargeting,70,38,4,522.51
+2026-10-26,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-26,Email,mobile,(not set),170,118,3,399.58
+2026-10-26,Email,desktop,(not set),131,110,7,1237.98
+2026-10-26,Email,tablet,(not set),6,4,1,175.16
+2026-10-26,Referral,mobile,(not set),173,97,3,489.73
+2026-10-26,Referral,desktop,(not set),126,91,8,1421.41
+2026-10-26,Referral,tablet,(not set),5,3,0,0.00
+2026-10-26,Cross-network,mobile,PMax_Bio,303,166,4,904.92
+2026-10-26,Cross-network,desktop,PMax_Bio,128,81,2,467.01
+2026-10-26,Cross-network,tablet,PMax_Bio,8,4,1,134.10
+2026-10-26,Organic Social,mobile,(not set),194,96,2,267.29
+2026-10-26,Organic Social,desktop,(not set),64,38,0,0.00
+2026-10-26,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-27,Organic Search,mobile,(not set),1046,618,20,3092.17
+2026-10-27,Organic Search,desktop,(not set),635,418,21,4186.51
+2026-10-27,Organic Search,tablet,(not set),34,20,3,710.48
+2026-10-27,Direct,mobile,(not set),631,376,10,1493.05
+2026-10-27,Direct,desktop,(not set),365,275,12,2675.21
+2026-10-27,Direct,tablet,(not set),22,14,0,0.00
+2026-10-27,Paid Search,mobile,BioGusturi_Brand_Search,171,99,5,860.16
+2026-10-27,Paid Search,desktop,BioGusturi_Brand_Search,91,62,9,1710.53
+2026-10-27,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-10-27,Paid Search,mobile,Search_Bio_Generic,401,227,5,986.30
+2026-10-27,Paid Search,desktop,Search_Bio_Generic,164,110,2,437.26
+2026-10-27,Paid Search,tablet,Search_Bio_Generic,10,6,2,448.81
+2026-10-27,Paid Social,mobile,Meta_Prospecting_Bio,342,163,4,578.69
+2026-10-27,Paid Social,desktop,Meta_Prospecting_Bio,112,63,1,218.32
+2026-10-27,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-27,Paid Social,mobile,BioGusturi_Retargeting,234,112,0,0.00
+2026-10-27,Paid Social,desktop,BioGusturi_Retargeting,76,42,4,649.95
+2026-10-27,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-27,Email,mobile,(not set),195,136,8,1363.16
+2026-10-27,Email,desktop,(not set),128,104,6,1177.92
+2026-10-27,Email,tablet,(not set),7,5,0,0.00
+2026-10-27,Referral,mobile,(not set),157,96,5,650.67
+2026-10-27,Referral,desktop,(not set),90,63,2,346.75
+2026-10-27,Referral,tablet,(not set),6,4,0,0.00
+2026-10-27,Cross-network,mobile,PMax_Bio,337,185,4,570.19
+2026-10-27,Cross-network,desktop,PMax_Bio,122,77,4,923.92
+2026-10-27,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-27,Organic Social,mobile,(not set),171,85,0,0.00
+2026-10-27,Organic Social,desktop,(not set),69,41,7,1581.01
+2026-10-27,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-28,Organic Search,mobile,(not set),946,545,16,2781.97
+2026-10-28,Organic Search,desktop,(not set),492,342,22,4135.16
+2026-10-28,Organic Search,tablet,(not set),33,20,0,0.00
+2026-10-28,Direct,mobile,(not set),657,394,21,3447.75
+2026-10-28,Direct,desktop,(not set),336,249,18,3584.12
+2026-10-28,Direct,tablet,(not set),19,13,0,0.00
+2026-10-28,Paid Search,mobile,BioGusturi_Brand_Search,178,103,6,983.19
+2026-10-28,Paid Search,desktop,BioGusturi_Brand_Search,75,49,6,1249.81
+2026-10-28,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-28,Paid Search,mobile,Search_Bio_Generic,328,188,10,1553.87
+2026-10-28,Paid Search,desktop,Search_Bio_Generic,151,102,3,696.90
+2026-10-28,Paid Search,tablet,Search_Bio_Generic,10,6,1,184.89
+2026-10-28,Paid Social,mobile,Meta_Prospecting_Bio,328,160,5,907.26
+2026-10-28,Paid Social,desktop,Meta_Prospecting_Bio,95,55,1,130.06
+2026-10-28,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-28,Paid Social,mobile,BioGusturi_Retargeting,186,90,3,560.78
+2026-10-28,Paid Social,desktop,BioGusturi_Retargeting,68,37,4,795.09
+2026-10-28,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,95.25
+2026-10-28,Email,mobile,(not set),164,119,7,1182.29
+2026-10-28,Email,desktop,(not set),127,103,8,1459.00
+2026-10-28,Email,tablet,(not set),6,4,0,0.00
+2026-10-28,Referral,mobile,(not set),162,90,5,830.87
+2026-10-28,Referral,desktop,(not set),100,68,3,461.43
+2026-10-28,Referral,tablet,(not set),6,4,0,0.00
+2026-10-28,Cross-network,mobile,PMax_Bio,257,141,3,299.44
+2026-10-28,Cross-network,desktop,PMax_Bio,102,67,2,316.33
+2026-10-28,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-10-28,Organic Social,mobile,(not set),171,87,2,379.18
+2026-10-28,Organic Social,desktop,(not set),66,39,0,0.00
+2026-10-28,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-29,Organic Search,mobile,(not set),1157,661,21,3492.06
+2026-10-29,Organic Search,desktop,(not set),477,342,20,4333.93
+2026-10-29,Organic Search,tablet,(not set),31,18,2,333.18
+2026-10-29,Direct,mobile,(not set),512,296,16,2290.05
+2026-10-29,Direct,desktop,(not set),352,251,13,2414.59
+2026-10-29,Direct,tablet,(not set),17,11,0,0.00
+2026-10-29,Paid Search,mobile,BioGusturi_Brand_Search,175,97,8,1359.54
+2026-10-29,Paid Search,desktop,BioGusturi_Brand_Search,95,66,11,2433.55
+2026-10-29,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-10-29,Paid Search,mobile,Search_Bio_Generic,368,213,8,1277.96
+2026-10-29,Paid Search,desktop,Search_Bio_Generic,172,113,7,1393.53
+2026-10-29,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-29,Paid Social,mobile,Meta_Prospecting_Bio,350,171,3,484.92
+2026-10-29,Paid Social,desktop,Meta_Prospecting_Bio,107,60,1,176.81
+2026-10-29,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-10-29,Paid Social,mobile,BioGusturi_Retargeting,208,96,3,359.58
+2026-10-29,Paid Social,desktop,BioGusturi_Retargeting,78,46,6,1026.91
+2026-10-29,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-10-29,Email,mobile,(not set),169,123,5,752.42
+2026-10-29,Email,desktop,(not set),128,109,5,1250.26
+2026-10-29,Email,tablet,(not set),6,4,0,0.00
+2026-10-29,Referral,mobile,(not set),182,105,2,241.21
+2026-10-29,Referral,desktop,(not set),107,76,5,891.72
+2026-10-29,Referral,tablet,(not set),6,3,1,205.66
+2026-10-29,Cross-network,mobile,PMax_Bio,301,167,8,1264.42
+2026-10-29,Cross-network,desktop,PMax_Bio,120,73,3,477.43
+2026-10-29,Cross-network,tablet,PMax_Bio,7,4,1,195.50
+2026-10-29,Organic Social,mobile,(not set),155,77,1,153.89
+2026-10-29,Organic Social,desktop,(not set),60,36,1,195.15
+2026-10-29,Organic Social,tablet,(not set),4,2,0,0.00
+2026-10-30,Organic Search,mobile,(not set),992,583,25,3969.54
+2026-10-30,Organic Search,desktop,(not set),496,352,18,3562.21
+2026-10-30,Organic Search,tablet,(not set),35,21,0,0.00
+2026-10-30,Direct,mobile,(not set),592,378,12,1855.04
+2026-10-30,Direct,desktop,(not set),336,254,22,4673.08
+2026-10-30,Direct,tablet,(not set),22,14,0,0.00
+2026-10-30,Paid Search,mobile,BioGusturi_Brand_Search,179,102,9,1433.35
+2026-10-30,Paid Search,desktop,BioGusturi_Brand_Search,82,58,7,1532.93
+2026-10-30,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-10-30,Paid Search,mobile,Search_Bio_Generic,310,180,6,1114.55
+2026-10-30,Paid Search,desktop,Search_Bio_Generic,163,111,3,571.25
+2026-10-30,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-10-30,Paid Social,mobile,Meta_Prospecting_Bio,286,133,0,0.00
+2026-10-30,Paid Social,desktop,Meta_Prospecting_Bio,104,59,0,0.00
+2026-10-30,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-30,Paid Social,mobile,BioGusturi_Retargeting,203,88,3,540.07
+2026-10-30,Paid Social,desktop,BioGusturi_Retargeting,63,35,3,575.27
+2026-10-30,Paid Social,tablet,BioGusturi_Retargeting,4,2,0,0.00
+2026-10-30,Email,mobile,(not set),163,110,6,1068.57
+2026-10-30,Email,desktop,(not set),105,88,2,460.29
+2026-10-30,Email,tablet,(not set),6,4,0,0.00
+2026-10-30,Referral,mobile,(not set),159,94,3,484.69
+2026-10-30,Referral,desktop,(not set),105,69,3,507.77
+2026-10-30,Referral,tablet,(not set),5,3,1,258.13
+2026-10-30,Cross-network,mobile,PMax_Bio,326,169,7,1162.91
+2026-10-30,Cross-network,desktop,PMax_Bio,115,73,4,685.94
+2026-10-30,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-10-30,Organic Social,mobile,(not set),194,99,6,940.04
+2026-10-30,Organic Social,desktop,(not set),57,33,0,0.00
+2026-10-30,Organic Social,tablet,(not set),5,3,0,0.00
+2026-10-31,Organic Search,mobile,(not set),945,558,21,3575.21
+2026-10-31,Organic Search,desktop,(not set),489,344,16,2859.30
+2026-10-31,Organic Search,tablet,(not set),28,16,0,0.00
+2026-10-31,Direct,mobile,(not set),584,360,19,3128.25
+2026-10-31,Direct,desktop,(not set),325,239,13,2693.54
+2026-10-31,Direct,tablet,(not set),20,13,2,378.78
+2026-10-31,Paid Search,mobile,BioGusturi_Brand_Search,151,88,7,1225.76
+2026-10-31,Paid Search,desktop,BioGusturi_Brand_Search,80,54,7,1202.26
+2026-10-31,Paid Search,tablet,BioGusturi_Brand_Search,4,2,1,193.55
+2026-10-31,Paid Search,mobile,Search_Bio_Generic,263,155,5,840.95
+2026-10-31,Paid Search,desktop,Search_Bio_Generic,145,97,2,384.75
+2026-10-31,Paid Search,tablet,Search_Bio_Generic,8,5,0,0.00
+2026-10-31,Paid Social,mobile,Meta_Prospecting_Bio,290,142,1,96.11
+2026-10-31,Paid Social,desktop,Meta_Prospecting_Bio,104,58,1,219.79
+2026-10-31,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-10-31,Paid Social,mobile,BioGusturi_Retargeting,174,80,1,116.70
+2026-10-31,Paid Social,desktop,BioGusturi_Retargeting,60,32,6,961.96
+2026-10-31,Paid Social,tablet,BioGusturi_Retargeting,4,2,0,0.00
+2026-10-31,Email,mobile,(not set),166,115,5,924.85
+2026-10-31,Email,desktop,(not set),107,91,5,1007.47
+2026-10-31,Email,tablet,(not set),5,4,0,0.00
+2026-10-31,Referral,mobile,(not set),143,83,2,248.74
+2026-10-31,Referral,desktop,(not set),104,72,2,274.24
+2026-10-31,Referral,tablet,(not set),5,3,0,0.00
+2026-10-31,Cross-network,mobile,PMax_Bio,277,148,3,429.69
+2026-10-31,Cross-network,desktop,PMax_Bio,106,68,5,997.84
+2026-10-31,Cross-network,tablet,PMax_Bio,8,4,1,102.25
+2026-10-31,Organic Social,mobile,(not set),149,74,2,269.84
+2026-10-31,Organic Social,desktop,(not set),50,30,1,167.37
+2026-10-31,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-01,Organic Search,mobile,(not set),1225,722,30,5323.01
+2026-11-01,Organic Search,desktop,(not set),594,398,24,3963.71
+2026-11-01,Organic Search,tablet,(not set),35,21,1,199.30
+2026-11-01,Direct,mobile,(not set),401,246,10,1703.58
+2026-11-01,Direct,desktop,(not set),239,164,9,1708.98
+2026-11-01,Direct,tablet,(not set),15,9,0,0.00
+2026-11-01,Paid Search,mobile,BioGusturi_Brand_Search,187,107,9,1558.39
+2026-11-01,Paid Search,desktop,BioGusturi_Brand_Search,99,66,6,1093.89
+2026-11-01,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-11-01,Paid Search,mobile,Search_Bio_Generic,374,229,7,1056.39
+2026-11-01,Paid Search,desktop,Search_Bio_Generic,182,123,6,954.80
+2026-11-01,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-01,Paid Social,mobile,Meta_Prospecting_Bio,342,157,1,187.96
+2026-11-01,Paid Social,desktop,Meta_Prospecting_Bio,116,66,3,510.03
+2026-11-01,Paid Social,tablet,Meta_Prospecting_Bio,9,4,0,0.00
+2026-11-01,Paid Social,mobile,BioGusturi_Retargeting,210,98,6,763.14
+2026-11-01,Paid Social,desktop,BioGusturi_Retargeting,70,37,3,534.77
+2026-11-01,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-01,Email,mobile,(not set),209,149,8,1429.99
+2026-11-01,Email,desktop,(not set),116,94,10,2086.27
+2026-11-01,Email,tablet,(not set),7,5,0,0.00
+2026-11-01,Referral,mobile,(not set),187,111,1,158.38
+2026-11-01,Referral,desktop,(not set),113,80,3,577.42
+2026-11-01,Referral,tablet,(not set),7,4,0,0.00
+2026-11-01,Cross-network,mobile,PMax_Bio,331,176,5,675.26
+2026-11-01,Cross-network,desktop,PMax_Bio,165,113,10,1959.66
+2026-11-01,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-01,Organic Social,mobile,(not set),196,97,2,365.39
+2026-11-01,Organic Social,desktop,(not set),71,41,0,0.00
+2026-11-01,Organic Social,tablet,(not set),5,2,0,0.00
+2026-11-02,Organic Search,mobile,(not set),1076,626,21,3526.48
+2026-11-02,Organic Search,desktop,(not set),556,387,26,4837.82
+2026-11-02,Organic Search,tablet,(not set),35,21,1,103.94
+2026-11-02,Direct,mobile,(not set),413,264,7,1369.43
+2026-11-02,Direct,desktop,(not set),234,169,15,3074.81
+2026-11-02,Direct,tablet,(not set),14,9,0,0.00
+2026-11-02,Paid Search,mobile,BioGusturi_Brand_Search,184,100,7,1244.70
+2026-11-02,Paid Search,desktop,BioGusturi_Brand_Search,91,58,8,1469.29
+2026-11-02,Paid Search,tablet,BioGusturi_Brand_Search,6,4,2,302.05
+2026-11-02,Paid Search,mobile,Search_Bio_Generic,313,185,9,1510.59
+2026-11-02,Paid Search,desktop,Search_Bio_Generic,168,121,2,339.76
+2026-11-02,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-02,Paid Social,mobile,Meta_Prospecting_Bio,305,152,3,462.95
+2026-11-02,Paid Social,desktop,Meta_Prospecting_Bio,124,67,0,0.00
+2026-11-02,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-02,Paid Social,mobile,BioGusturi_Retargeting,197,100,1,73.83
+2026-11-02,Paid Social,desktop,BioGusturi_Retargeting,71,40,5,1020.57
+2026-11-02,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-02,Email,mobile,(not set),202,137,6,926.02
+2026-11-02,Email,desktop,(not set),134,115,7,1404.35
+2026-11-02,Email,tablet,(not set),7,5,0,0.00
+2026-11-02,Referral,mobile,(not set),147,88,0,0.00
+2026-11-02,Referral,desktop,(not set),106,76,3,643.74
+2026-11-02,Referral,tablet,(not set),6,4,0,0.00
+2026-11-02,Cross-network,mobile,PMax_Bio,308,164,2,346.97
+2026-11-02,Cross-network,desktop,PMax_Bio,132,84,4,561.21
+2026-11-02,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-11-02,Organic Social,mobile,(not set),179,91,1,153.53
+2026-11-02,Organic Social,desktop,(not set),62,37,1,129.18
+2026-11-02,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-03,Organic Search,mobile,(not set),966,557,17,2989.67
+2026-11-03,Organic Search,desktop,(not set),577,390,34,6077.92
+2026-11-03,Organic Search,tablet,(not set),30,17,1,174.54
+2026-11-03,Direct,mobile,(not set),372,220,4,533.68
+2026-11-03,Direct,desktop,(not set),217,162,12,2043.87
+2026-11-03,Direct,tablet,(not set),13,8,1,149.71
+2026-11-03,Paid Search,mobile,BioGusturi_Brand_Search,176,99,10,1909.06
+2026-11-03,Paid Search,desktop,BioGusturi_Brand_Search,105,71,5,1076.07
+2026-11-03,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-11-03,Paid Search,mobile,Search_Bio_Generic,312,179,6,1265.12
+2026-11-03,Paid Search,desktop,Search_Bio_Generic,172,113,7,1198.82
+2026-11-03,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-03,Paid Social,mobile,Meta_Prospecting_Bio,311,156,4,625.07
+2026-11-03,Paid Social,desktop,Meta_Prospecting_Bio,108,59,1,229.45
+2026-11-03,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-03,Paid Social,mobile,BioGusturi_Retargeting,209,92,4,577.32
+2026-11-03,Paid Social,desktop,BioGusturi_Retargeting,77,42,4,700.89
+2026-11-03,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-03,Email,mobile,(not set),172,123,10,2054.79
+2026-11-03,Email,desktop,(not set),135,114,4,720.49
+2026-11-03,Email,tablet,(not set),6,4,0,0.00
+2026-11-03,Referral,mobile,(not set),150,90,4,697.87
+2026-11-03,Referral,desktop,(not set),113,77,6,1083.66
+2026-11-03,Referral,tablet,(not set),6,4,0,0.00
+2026-11-03,Cross-network,mobile,PMax_Bio,285,156,8,973.07
+2026-11-03,Cross-network,desktop,PMax_Bio,143,87,2,386.61
+2026-11-03,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-11-03,Organic Social,mobile,(not set),193,96,3,515.28
+2026-11-03,Organic Social,desktop,(not set),58,35,1,149.25
+2026-11-03,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-04,Organic Search,mobile,(not set),1061,615,17,2820.56
+2026-11-04,Organic Search,desktop,(not set),521,369,27,5263.29
+2026-11-04,Organic Search,tablet,(not set),35,21,0,0.00
+2026-11-04,Direct,mobile,(not set),389,231,10,1578.58
+2026-11-04,Direct,desktop,(not set),222,158,10,2108.26
+2026-11-04,Direct,tablet,(not set),14,9,0,0.00
+2026-11-04,Paid Search,mobile,BioGusturi_Brand_Search,193,114,12,2366.70
+2026-11-04,Paid Search,desktop,BioGusturi_Brand_Search,77,50,6,1208.45
+2026-11-04,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-04,Paid Search,mobile,Search_Bio_Generic,313,180,6,965.04
+2026-11-04,Paid Search,desktop,Search_Bio_Generic,174,121,5,1111.64
+2026-11-04,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-04,Paid Social,mobile,Meta_Prospecting_Bio,312,149,3,494.14
+2026-11-04,Paid Social,desktop,Meta_Prospecting_Bio,104,56,1,112.99
+2026-11-04,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-04,Paid Social,mobile,BioGusturi_Retargeting,224,102,3,371.33
+2026-11-04,Paid Social,desktop,BioGusturi_Retargeting,70,37,2,335.21
+2026-11-04,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-04,Email,mobile,(not set),190,134,7,1270.14
+2026-11-04,Email,desktop,(not set),129,105,3,585.69
+2026-11-04,Email,tablet,(not set),5,4,0,0.00
+2026-11-04,Referral,mobile,(not set),179,105,2,447.94
+2026-11-04,Referral,desktop,(not set),97,65,6,1119.13
+2026-11-04,Referral,tablet,(not set),5,3,0,0.00
+2026-11-04,Cross-network,mobile,PMax_Bio,316,169,2,272.96
+2026-11-04,Cross-network,desktop,PMax_Bio,124,75,4,759.28
+2026-11-04,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-11-04,Organic Social,mobile,(not set),181,93,3,363.16
+2026-11-04,Organic Social,desktop,(not set),55,33,2,302.61
+2026-11-04,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-05,Organic Search,mobile,(not set),1116,673,21,3518.29
+2026-11-05,Organic Search,desktop,(not set),596,410,34,6773.71
+2026-11-05,Organic Search,tablet,(not set),33,19,1,195.07
+2026-11-05,Direct,mobile,(not set),432,248,13,1921.35
+2026-11-05,Direct,desktop,(not set),219,152,5,1013.48
+2026-11-05,Direct,tablet,(not set),15,10,0,0.00
+2026-11-05,Paid Search,mobile,BioGusturi_Brand_Search,163,95,3,657.42
+2026-11-05,Paid Search,desktop,BioGusturi_Brand_Search,83,58,8,1458.98
+2026-11-05,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-05,Paid Search,mobile,Search_Bio_Generic,319,188,6,903.37
+2026-11-05,Paid Search,desktop,Search_Bio_Generic,161,104,8,1409.36
+2026-11-05,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-05,Paid Social,mobile,Meta_Prospecting_Bio,302,143,4,636.35
+2026-11-05,Paid Social,desktop,Meta_Prospecting_Bio,102,58,1,206.20
+2026-11-05,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-05,Paid Social,mobile,BioGusturi_Retargeting,189,89,2,231.23
+2026-11-05,Paid Social,desktop,BioGusturi_Retargeting,71,38,3,493.01
+2026-11-05,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-05,Email,mobile,(not set),194,136,4,608.24
+2026-11-05,Email,desktop,(not set),130,107,8,1503.71
+2026-11-05,Email,tablet,(not set),6,4,0,0.00
+2026-11-05,Referral,mobile,(not set),162,100,4,708.90
+2026-11-05,Referral,desktop,(not set),105,70,7,1134.36
+2026-11-05,Referral,tablet,(not set),6,4,0,0.00
+2026-11-05,Cross-network,mobile,PMax_Bio,293,153,5,780.65
+2026-11-05,Cross-network,desktop,PMax_Bio,120,74,1,157.10
+2026-11-05,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-05,Organic Social,mobile,(not set),148,76,2,376.71
+2026-11-05,Organic Social,desktop,(not set),60,34,2,328.96
+2026-11-05,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-06,Organic Search,mobile,(not set),1095,651,27,4647.99
+2026-11-06,Organic Search,desktop,(not set),544,380,21,3919.92
+2026-11-06,Organic Search,tablet,(not set),31,18,1,165.52
+2026-11-06,Direct,mobile,(not set),383,239,5,945.39
+2026-11-06,Direct,desktop,(not set),227,168,10,2025.40
+2026-11-06,Direct,tablet,(not set),12,8,0,0.00
+2026-11-06,Paid Search,mobile,BioGusturi_Brand_Search,165,92,6,1043.48
+2026-11-06,Paid Search,desktop,BioGusturi_Brand_Search,68,45,9,2015.70
+2026-11-06,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-06,Paid Search,mobile,Search_Bio_Generic,301,175,8,1401.29
+2026-11-06,Paid Search,desktop,Search_Bio_Generic,146,97,7,1311.14
+2026-11-06,Paid Search,tablet,Search_Bio_Generic,9,5,1,184.96
+2026-11-06,Paid Social,mobile,Meta_Prospecting_Bio,298,140,2,230.65
+2026-11-06,Paid Social,desktop,Meta_Prospecting_Bio,90,50,3,468.62
+2026-11-06,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-06,Paid Social,mobile,BioGusturi_Retargeting,192,89,1,98.02
+2026-11-06,Paid Social,desktop,BioGusturi_Retargeting,72,41,4,588.37
+2026-11-06,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-06,Email,mobile,(not set),172,117,8,1493.07
+2026-11-06,Email,desktop,(not set),116,97,5,921.68
+2026-11-06,Email,tablet,(not set),6,5,0,0.00
+2026-11-06,Referral,mobile,(not set),153,92,3,417.19
+2026-11-06,Referral,desktop,(not set),92,60,2,393.66
+2026-11-06,Referral,tablet,(not set),5,3,0,0.00
+2026-11-06,Cross-network,mobile,PMax_Bio,310,172,1,201.70
+2026-11-06,Cross-network,desktop,PMax_Bio,124,86,5,956.21
+2026-11-06,Cross-network,tablet,PMax_Bio,7,4,1,266.97
+2026-11-06,Organic Social,mobile,(not set),161,80,1,88.68
+2026-11-06,Organic Social,desktop,(not set),55,32,0,0.00
+2026-11-06,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-07,Organic Search,mobile,(not set),957,580,18,3195.54
+2026-11-07,Organic Search,desktop,(not set),454,310,14,2745.16
+2026-11-07,Organic Search,tablet,(not set),29,18,0,0.00
+2026-11-07,Direct,mobile,(not set),392,229,7,1219.44
+2026-11-07,Direct,desktop,(not set),209,154,16,3029.95
+2026-11-07,Direct,tablet,(not set),10,6,0,0.00
+2026-11-07,Paid Search,mobile,BioGusturi_Brand_Search,156,89,10,1696.87
+2026-11-07,Paid Search,desktop,BioGusturi_Brand_Search,75,50,9,1860.05
+2026-11-07,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-07,Paid Search,mobile,Search_Bio_Generic,242,136,1,91.54
+2026-11-07,Paid Search,desktop,Search_Bio_Generic,139,91,4,715.14
+2026-11-07,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-07,Paid Social,mobile,Meta_Prospecting_Bio,293,141,1,189.38
+2026-11-07,Paid Social,desktop,Meta_Prospecting_Bio,101,56,3,471.40
+2026-11-07,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-07,Paid Social,mobile,BioGusturi_Retargeting,176,80,2,229.01
+2026-11-07,Paid Social,desktop,BioGusturi_Retargeting,72,39,2,393.94
+2026-11-07,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,149.01
+2026-11-07,Email,mobile,(not set),181,123,6,832.96
+2026-11-07,Email,desktop,(not set),113,98,9,1906.27
+2026-11-07,Email,tablet,(not set),6,4,1,126.23
+2026-11-07,Referral,mobile,(not set),186,111,3,380.04
+2026-11-07,Referral,desktop,(not set),97,66,4,733.07
+2026-11-07,Referral,tablet,(not set),5,3,0,0.00
+2026-11-07,Cross-network,mobile,PMax_Bio,283,151,2,406.36
+2026-11-07,Cross-network,desktop,PMax_Bio,108,70,4,747.74
+2026-11-07,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-11-07,Organic Social,mobile,(not set),133,67,0,0.00
+2026-11-07,Organic Social,desktop,(not set),53,30,1,230.76
+2026-11-07,Organic Social,tablet,(not set),5,2,0,0.00
+2026-11-08,Organic Search,mobile,(not set),1203,717,29,4734.10
+2026-11-08,Organic Search,desktop,(not set),550,368,28,5780.72
+2026-11-08,Organic Search,tablet,(not set),38,23,4,620.83
+2026-11-08,Direct,mobile,(not set),411,247,11,1925.81
+2026-11-08,Direct,desktop,(not set),227,158,11,2057.90
+2026-11-08,Direct,tablet,(not set),14,9,2,488.26
+2026-11-08,Paid Search,mobile,BioGusturi_Brand_Search,188,114,7,1132.32
+2026-11-08,Paid Search,desktop,BioGusturi_Brand_Search,97,67,4,695.34
+2026-11-08,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-11-08,Paid Search,mobile,Search_Bio_Generic,351,195,6,912.01
+2026-11-08,Paid Search,desktop,Search_Bio_Generic,182,117,8,1457.19
+2026-11-08,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-11-08,Paid Social,mobile,Meta_Prospecting_Bio,366,167,5,1015.55
+2026-11-08,Paid Social,desktop,Meta_Prospecting_Bio,127,71,5,993.58
+2026-11-08,Paid Social,tablet,Meta_Prospecting_Bio,9,4,0,0.00
+2026-11-08,Paid Social,mobile,BioGusturi_Retargeting,222,111,3,413.29
+2026-11-08,Paid Social,desktop,BioGusturi_Retargeting,73,40,2,348.92
+2026-11-08,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-08,Email,mobile,(not set),208,146,9,1713.96
+2026-11-08,Email,desktop,(not set),146,118,9,1708.21
+2026-11-08,Email,tablet,(not set),7,5,0,0.00
+2026-11-08,Referral,mobile,(not set),166,97,1,108.35
+2026-11-08,Referral,desktop,(not set),113,76,3,465.06
+2026-11-08,Referral,tablet,(not set),6,4,0,0.00
+2026-11-08,Cross-network,mobile,PMax_Bio,385,203,7,1121.65
+2026-11-08,Cross-network,desktop,PMax_Bio,159,101,5,1182.71
+2026-11-08,Cross-network,tablet,PMax_Bio,9,5,1,158.44
+2026-11-08,Organic Social,mobile,(not set),176,89,0,0.00
+2026-11-08,Organic Social,desktop,(not set),67,39,0,0.00
+2026-11-08,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-09,Organic Search,mobile,(not set),1162,667,16,2576.09
+2026-11-09,Organic Search,desktop,(not set),546,374,27,5057.98
+2026-11-09,Organic Search,tablet,(not set),33,21,0,0.00
+2026-11-09,Direct,mobile,(not set),434,271,9,1580.47
+2026-11-09,Direct,desktop,(not set),255,191,17,3937.86
+2026-11-09,Direct,tablet,(not set),13,8,2,276.40
+2026-11-09,Paid Search,mobile,BioGusturi_Brand_Search,198,113,6,835.81
+2026-11-09,Paid Search,desktop,BioGusturi_Brand_Search,76,53,5,839.54
+2026-11-09,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-11-09,Paid Search,mobile,Search_Bio_Generic,325,188,9,1549.21
+2026-11-09,Paid Search,desktop,Search_Bio_Generic,166,110,9,1741.05
+2026-11-09,Paid Search,tablet,Search_Bio_Generic,11,7,0,0.00
+2026-11-09,Paid Social,mobile,Meta_Prospecting_Bio,356,176,3,544.60
+2026-11-09,Paid Social,desktop,Meta_Prospecting_Bio,106,60,2,456.20
+2026-11-09,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-09,Paid Social,mobile,BioGusturi_Retargeting,210,99,5,832.64
+2026-11-09,Paid Social,desktop,BioGusturi_Retargeting,74,41,2,337.32
+2026-11-09,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-09,Email,mobile,(not set),175,123,6,896.96
+2026-11-09,Email,desktop,(not set),117,95,2,295.57
+2026-11-09,Email,tablet,(not set),7,5,1,199.13
+2026-11-09,Referral,mobile,(not set),192,115,3,477.56
+2026-11-09,Referral,desktop,(not set),116,79,6,1235.50
+2026-11-09,Referral,tablet,(not set),5,3,0,0.00
+2026-11-09,Cross-network,mobile,PMax_Bio,290,149,4,523.69
+2026-11-09,Cross-network,desktop,PMax_Bio,134,87,1,149.49
+2026-11-09,Cross-network,tablet,PMax_Bio,9,5,1,226.64
+2026-11-09,Organic Social,mobile,(not set),181,97,2,339.38
+2026-11-09,Organic Social,desktop,(not set),65,39,2,351.14
+2026-11-09,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-10,Organic Search,mobile,(not set),1049,586,24,3622.35
+2026-11-10,Organic Search,desktop,(not set),569,388,18,3325.84
+2026-11-10,Organic Search,tablet,(not set),35,21,3,435.08
+2026-11-10,Direct,mobile,(not set),420,259,10,1661.51
+2026-11-10,Direct,desktop,(not set),261,190,15,2950.62
+2026-11-10,Direct,tablet,(not set),16,10,0,0.00
+2026-11-10,Paid Search,mobile,BioGusturi_Brand_Search,177,102,2,253.88
+2026-11-10,Paid Search,desktop,BioGusturi_Brand_Search,92,63,15,2865.88
+2026-11-10,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-10,Paid Search,mobile,Search_Bio_Generic,324,193,10,1487.55
+2026-11-10,Paid Search,desktop,Search_Bio_Generic,173,113,6,1019.48
+2026-11-10,Paid Search,tablet,Search_Bio_Generic,9,6,2,230.44
+2026-11-10,Paid Social,mobile,Meta_Prospecting_Bio,328,158,4,560.67
+2026-11-10,Paid Social,desktop,Meta_Prospecting_Bio,111,63,3,613.46
+2026-11-10,Paid Social,tablet,Meta_Prospecting_Bio,9,4,0,0.00
+2026-11-10,Paid Social,mobile,BioGusturi_Retargeting,201,100,5,759.79
+2026-11-10,Paid Social,desktop,BioGusturi_Retargeting,79,43,3,559.87
+2026-11-10,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-10,Email,mobile,(not set),164,122,3,569.86
+2026-11-10,Email,desktop,(not set),138,116,15,2617.13
+2026-11-10,Email,tablet,(not set),7,5,2,324.48
+2026-11-10,Referral,mobile,(not set),165,96,4,483.59
+2026-11-10,Referral,desktop,(not set),110,77,3,661.24
+2026-11-10,Referral,tablet,(not set),6,4,0,0.00
+2026-11-10,Cross-network,mobile,PMax_Bio,330,181,7,1096.09
+2026-11-10,Cross-network,desktop,PMax_Bio,129,85,6,1094.69
+2026-11-10,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-11-10,Organic Social,mobile,(not set),174,89,3,614.55
+2026-11-10,Organic Social,desktop,(not set),58,34,0,0.00
+2026-11-10,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-11,Organic Search,mobile,(not set),1091,606,22,3426.45
+2026-11-11,Organic Search,desktop,(not set),466,325,23,4242.15
+2026-11-11,Organic Search,tablet,(not set),32,19,1,108.71
+2026-11-11,Direct,mobile,(not set),437,267,9,1647.81
+2026-11-11,Direct,desktop,(not set),218,154,16,2920.73
+2026-11-11,Direct,tablet,(not set),13,8,0,0.00
+2026-11-11,Paid Search,mobile,BioGusturi_Brand_Search,166,91,5,800.73
+2026-11-11,Paid Search,desktop,BioGusturi_Brand_Search,75,50,4,722.03
+2026-11-11,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-11-11,Paid Search,mobile,Search_Bio_Generic,285,172,6,955.45
+2026-11-11,Paid Search,desktop,Search_Bio_Generic,151,99,3,566.09
+2026-11-11,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-11,Paid Social,mobile,Meta_Prospecting_Bio,305,145,2,324.36
+2026-11-11,Paid Social,desktop,Meta_Prospecting_Bio,107,61,2,335.58
+2026-11-11,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-11,Paid Social,mobile,BioGusturi_Retargeting,179,84,5,921.60
+2026-11-11,Paid Social,desktop,BioGusturi_Retargeting,75,41,2,341.76
+2026-11-11,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-11,Email,mobile,(not set),194,138,5,897.06
+2026-11-11,Email,desktop,(not set),116,95,8,1643.46
+2026-11-11,Email,tablet,(not set),6,4,0,0.00
+2026-11-11,Referral,mobile,(not set),194,114,1,196.21
+2026-11-11,Referral,desktop,(not set),104,73,3,690.22
+2026-11-11,Referral,tablet,(not set),6,4,0,0.00
+2026-11-11,Cross-network,mobile,PMax_Bio,280,148,6,1013.14
+2026-11-11,Cross-network,desktop,PMax_Bio,133,86,4,654.75
+2026-11-11,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-11-11,Organic Social,mobile,(not set),165,85,3,689.35
+2026-11-11,Organic Social,desktop,(not set),61,35,0,0.00
+2026-11-11,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-12,Organic Search,mobile,(not set),1221,740,27,5079.14
+2026-11-12,Organic Search,desktop,(not set),530,364,26,4561.35
+2026-11-12,Organic Search,tablet,(not set),30,19,2,367.41
+2026-11-12,Direct,mobile,(not set),388,248,7,1200.05
+2026-11-12,Direct,desktop,(not set),229,168,7,1425.04
+2026-11-12,Direct,tablet,(not set),13,8,0,0.00
+2026-11-12,Paid Search,mobile,BioGusturi_Brand_Search,174,103,7,1240.20
+2026-11-12,Paid Search,desktop,BioGusturi_Brand_Search,96,65,13,2913.84
+2026-11-12,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-12,Paid Search,mobile,Search_Bio_Generic,395,223,11,1899.94
+2026-11-12,Paid Search,desktop,Search_Bio_Generic,151,105,4,980.07
+2026-11-12,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-12,Paid Social,mobile,Meta_Prospecting_Bio,314,142,0,0.00
+2026-11-12,Paid Social,desktop,Meta_Prospecting_Bio,114,64,0,0.00
+2026-11-12,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-12,Paid Social,mobile,BioGusturi_Retargeting,199,97,2,328.92
+2026-11-12,Paid Social,desktop,BioGusturi_Retargeting,63,35,4,534.27
+2026-11-12,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-12,Email,mobile,(not set),178,127,6,1375.94
+2026-11-12,Email,desktop,(not set),127,107,5,1060.23
+2026-11-12,Email,tablet,(not set),7,5,0,0.00
+2026-11-12,Referral,mobile,(not set),167,98,2,387.98
+2026-11-12,Referral,desktop,(not set),89,59,2,371.03
+2026-11-12,Referral,tablet,(not set),6,4,0,0.00
+2026-11-12,Cross-network,mobile,PMax_Bio,308,173,1,199.78
+2026-11-12,Cross-network,desktop,PMax_Bio,126,77,6,1317.08
+2026-11-12,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-11-12,Organic Social,mobile,(not set),162,82,3,481.15
+2026-11-12,Organic Social,desktop,(not set),55,33,0,0.00
+2026-11-12,Organic Social,tablet,(not set),4,2,1,180.20
+2026-11-13,Organic Search,mobile,(not set),996,580,31,5141.56
+2026-11-13,Organic Search,desktop,(not set),470,326,25,4860.34
+2026-11-13,Organic Search,tablet,(not set),31,18,1,259.45
+2026-11-13,Direct,mobile,(not set),435,263,17,2874.04
+2026-11-13,Direct,desktop,(not set),215,156,17,3492.41
+2026-11-13,Direct,tablet,(not set),12,8,1,147.92
+2026-11-13,Paid Search,mobile,BioGusturi_Brand_Search,154,87,8,1317.20
+2026-11-13,Paid Search,desktop,BioGusturi_Brand_Search,90,62,12,2128.36
+2026-11-13,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-13,Paid Search,mobile,Search_Bio_Generic,299,179,3,548.40
+2026-11-13,Paid Search,desktop,Search_Bio_Generic,170,117,12,2096.31
+2026-11-13,Paid Search,tablet,Search_Bio_Generic,10,6,2,404.63
+2026-11-13,Paid Social,mobile,Meta_Prospecting_Bio,296,142,3,504.96
+2026-11-13,Paid Social,desktop,Meta_Prospecting_Bio,104,56,2,497.24
+2026-11-13,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-13,Paid Social,mobile,BioGusturi_Retargeting,209,98,0,0.00
+2026-11-13,Paid Social,desktop,BioGusturi_Retargeting,62,33,6,1201.82
+2026-11-13,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-13,Email,mobile,(not set),165,112,7,1185.12
+2026-11-13,Email,desktop,(not set),133,105,10,2019.28
+2026-11-13,Email,tablet,(not set),6,4,0,0.00
+2026-11-13,Referral,mobile,(not set),154,91,1,192.08
+2026-11-13,Referral,desktop,(not set),88,59,3,624.89
+2026-11-13,Referral,tablet,(not set),5,3,0,0.00
+2026-11-13,Cross-network,mobile,PMax_Bio,290,148,7,1169.51
+2026-11-13,Cross-network,desktop,PMax_Bio,116,73,5,980.23
+2026-11-13,Cross-network,tablet,PMax_Bio,8,5,1,97.17
+2026-11-13,Organic Social,mobile,(not set),182,91,1,155.89
+2026-11-13,Organic Social,desktop,(not set),62,36,3,588.24
+2026-11-13,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-14,Organic Search,mobile,(not set),989,571,22,4041.90
+2026-11-14,Organic Search,desktop,(not set),471,323,12,2524.72
+2026-11-14,Organic Search,tablet,(not set),28,16,0,0.00
+2026-11-14,Direct,mobile,(not set),387,244,16,2993.41
+2026-11-14,Direct,desktop,(not set),184,130,3,578.95
+2026-11-14,Direct,tablet,(not set),10,6,0,0.00
+2026-11-14,Paid Search,mobile,BioGusturi_Brand_Search,138,79,5,1055.50
+2026-11-14,Paid Search,desktop,BioGusturi_Brand_Search,77,54,5,966.66
+2026-11-14,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,252.49
+2026-11-14,Paid Search,mobile,Search_Bio_Generic,257,154,9,1629.17
+2026-11-14,Paid Search,desktop,Search_Bio_Generic,154,106,3,440.92
+2026-11-14,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-14,Paid Social,mobile,Meta_Prospecting_Bio,247,121,1,163.26
+2026-11-14,Paid Social,desktop,Meta_Prospecting_Bio,87,48,0,0.00
+2026-11-14,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-14,Paid Social,mobile,BioGusturi_Retargeting,172,78,8,1078.05
+2026-11-14,Paid Social,desktop,BioGusturi_Retargeting,67,37,0,0.00
+2026-11-14,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-14,Email,mobile,(not set),150,104,4,652.76
+2026-11-14,Email,desktop,(not set),105,84,3,492.82
+2026-11-14,Email,tablet,(not set),6,4,1,256.63
+2026-11-14,Referral,mobile,(not set),159,91,5,819.39
+2026-11-14,Referral,desktop,(not set),79,56,1,203.18
+2026-11-14,Referral,tablet,(not set),5,3,1,145.12
+2026-11-14,Cross-network,mobile,PMax_Bio,226,118,3,528.90
+2026-11-14,Cross-network,desktop,PMax_Bio,109,67,2,240.30
+2026-11-14,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-11-14,Organic Social,mobile,(not set),168,88,2,367.29
+2026-11-14,Organic Social,desktop,(not set),54,31,0,0.00
+2026-11-14,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-15,Organic Search,mobile,(not set),1088,635,20,3515.18
+2026-11-15,Organic Search,desktop,(not set),647,453,14,2544.54
+2026-11-15,Organic Search,tablet,(not set),37,23,1,142.73
+2026-11-15,Direct,mobile,(not set),430,274,11,1706.40
+2026-11-15,Direct,desktop,(not set),233,170,4,716.90
+2026-11-15,Direct,tablet,(not set),16,10,0,0.00
+2026-11-15,Paid Search,mobile,BioGusturi_Brand_Search,182,108,7,1214.04
+2026-11-15,Paid Search,desktop,BioGusturi_Brand_Search,94,63,1,133.54
+2026-11-15,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-11-15,Paid Search,mobile,Search_Bio_Generic,328,198,9,1779.58
+2026-11-15,Paid Search,desktop,Search_Bio_Generic,181,118,3,482.88
+2026-11-15,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-11-15,Paid Social,mobile,Meta_Prospecting_Bio,333,153,5,644.34
+2026-11-15,Paid Social,desktop,Meta_Prospecting_Bio,134,76,1,255.53
+2026-11-15,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-15,Paid Social,mobile,BioGusturi_Retargeting,252,120,9,1339.81
+2026-11-15,Paid Social,desktop,BioGusturi_Retargeting,78,46,1,212.47
+2026-11-15,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-15,Email,mobile,(not set),189,129,4,739.26
+2026-11-15,Email,desktop,(not set),144,121,7,1413.26
+2026-11-15,Email,tablet,(not set),7,5,0,0.00
+2026-11-15,Referral,mobile,(not set),193,111,2,289.92
+2026-11-15,Referral,desktop,(not set),136,95,1,170.29
+2026-11-15,Referral,tablet,(not set),6,4,0,0.00
+2026-11-15,Cross-network,mobile,PMax_Bio,309,159,1,184.66
+2026-11-15,Cross-network,desktop,PMax_Bio,141,90,4,830.79
+2026-11-15,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-15,Organic Social,mobile,(not set),196,99,3,518.06
+2026-11-15,Organic Social,desktop,(not set),68,39,1,200.93
+2026-11-15,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-16,Organic Search,mobile,(not set),1027,611,30,4926.52
+2026-11-16,Organic Search,desktop,(not set),485,348,9,1384.06
+2026-11-16,Organic Search,tablet,(not set),34,20,0,0.00
+2026-11-16,Direct,mobile,(not set),410,258,15,2419.06
+2026-11-16,Direct,desktop,(not set),206,149,2,413.88
+2026-11-16,Direct,tablet,(not set),13,8,0,0.00
+2026-11-16,Paid Search,mobile,BioGusturi_Brand_Search,177,103,9,1521.24
+2026-11-16,Paid Search,desktop,BioGusturi_Brand_Search,86,58,5,1120.27
+2026-11-16,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-16,Paid Search,mobile,Search_Bio_Generic,290,169,3,598.58
+2026-11-16,Paid Search,desktop,Search_Bio_Generic,167,117,5,1131.58
+2026-11-16,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-16,Paid Social,mobile,Meta_Prospecting_Bio,288,139,3,541.46
+2026-11-16,Paid Social,desktop,Meta_Prospecting_Bio,105,54,1,205.43
+2026-11-16,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-16,Paid Social,mobile,BioGusturi_Retargeting,241,117,6,1141.12
+2026-11-16,Paid Social,desktop,BioGusturi_Retargeting,84,48,4,785.05
+2026-11-16,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-16,Email,mobile,(not set),193,141,5,847.90
+2026-11-16,Email,desktop,(not set),130,104,2,354.34
+2026-11-16,Email,tablet,(not set),7,5,0,0.00
+2026-11-16,Referral,mobile,(not set),183,103,3,544.82
+2026-11-16,Referral,desktop,(not set),103,71,3,495.29
+2026-11-16,Referral,tablet,(not set),6,4,0,0.00
+2026-11-16,Cross-network,mobile,PMax_Bio,298,163,9,1525.67
+2026-11-16,Cross-network,desktop,PMax_Bio,125,79,3,596.75
+2026-11-16,Cross-network,tablet,PMax_Bio,9,5,1,171.68
+2026-11-16,Organic Social,mobile,(not set),180,85,0,0.00
+2026-11-16,Organic Social,desktop,(not set),59,34,0,0.00
+2026-11-16,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-17,Organic Search,mobile,(not set),949,557,11,1650.30
+2026-11-17,Organic Search,desktop,(not set),539,366,13,2265.01
+2026-11-17,Organic Search,tablet,(not set),32,19,0,0.00
+2026-11-17,Direct,mobile,(not set),427,265,13,2248.90
+2026-11-17,Direct,desktop,(not set),257,203,6,1435.19
+2026-11-17,Direct,tablet,(not set),13,8,0,0.00
+2026-11-17,Paid Search,mobile,BioGusturi_Brand_Search,162,94,5,809.44
+2026-11-17,Paid Search,desktop,BioGusturi_Brand_Search,86,57,4,938.46
+2026-11-17,Paid Search,tablet,BioGusturi_Brand_Search,6,4,0,0.00
+2026-11-17,Paid Search,mobile,Search_Bio_Generic,360,208,6,1056.61
+2026-11-17,Paid Search,desktop,Search_Bio_Generic,152,105,4,630.84
+2026-11-17,Paid Search,tablet,Search_Bio_Generic,11,6,1,179.86
+2026-11-17,Paid Social,mobile,Meta_Prospecting_Bio,334,164,3,526.18
+2026-11-17,Paid Social,desktop,Meta_Prospecting_Bio,113,65,0,0.00
+2026-11-17,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-17,Paid Social,mobile,BioGusturi_Retargeting,206,95,3,436.25
+2026-11-17,Paid Social,desktop,BioGusturi_Retargeting,68,37,1,173.27
+2026-11-17,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-17,Email,mobile,(not set),182,128,9,1624.62
+2026-11-17,Email,desktop,(not set),140,116,5,1177.54
+2026-11-17,Email,tablet,(not set),6,4,2,264.27
+2026-11-17,Referral,mobile,(not set),180,104,3,405.20
+2026-11-17,Referral,desktop,(not set),111,76,5,941.46
+2026-11-17,Referral,tablet,(not set),6,4,0,0.00
+2026-11-17,Cross-network,mobile,PMax_Bio,315,174,9,1558.13
+2026-11-17,Cross-network,desktop,PMax_Bio,127,81,2,242.15
+2026-11-17,Cross-network,tablet,PMax_Bio,9,5,1,160.81
+2026-11-17,Organic Social,mobile,(not set),164,85,1,206.31
+2026-11-17,Organic Social,desktop,(not set),55,32,0,0.00
+2026-11-17,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-18,Organic Search,mobile,(not set),1039,604,15,2273.29
+2026-11-18,Organic Search,desktop,(not set),538,371,5,1026.30
+2026-11-18,Organic Search,tablet,(not set),31,19,0,0.00
+2026-11-18,Direct,mobile,(not set),346,214,11,1919.26
+2026-11-18,Direct,desktop,(not set),239,168,8,1396.78
+2026-11-18,Direct,tablet,(not set),11,7,0,0.00
+2026-11-18,Paid Search,mobile,BioGusturi_Brand_Search,155,90,7,1172.60
+2026-11-18,Paid Search,desktop,BioGusturi_Brand_Search,74,53,2,369.46
+2026-11-18,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-18,Paid Search,mobile,Search_Bio_Generic,323,193,10,1527.42
+2026-11-18,Paid Search,desktop,Search_Bio_Generic,159,107,2,435.57
+2026-11-18,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-18,Paid Social,mobile,Meta_Prospecting_Bio,285,133,2,245.73
+2026-11-18,Paid Social,desktop,Meta_Prospecting_Bio,92,50,2,350.50
+2026-11-18,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-18,Paid Social,mobile,BioGusturi_Retargeting,179,83,3,634.11
+2026-11-18,Paid Social,desktop,BioGusturi_Retargeting,81,44,4,710.59
+2026-11-18,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-18,Email,mobile,(not set),161,118,5,719.79
+2026-11-18,Email,desktop,(not set),127,103,5,1095.92
+2026-11-18,Email,tablet,(not set),7,5,1,257.74
+2026-11-18,Referral,mobile,(not set),174,102,2,268.58
+2026-11-18,Referral,desktop,(not set),104,71,3,627.64
+2026-11-18,Referral,tablet,(not set),6,3,1,179.59
+2026-11-18,Cross-network,mobile,PMax_Bio,311,176,2,351.18
+2026-11-18,Cross-network,desktop,PMax_Bio,119,75,2,391.91
+2026-11-18,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-18,Organic Social,mobile,(not set),148,74,1,255.37
+2026-11-18,Organic Social,desktop,(not set),51,30,0,0.00
+2026-11-18,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-19,Organic Search,mobile,(not set),1072,612,20,3382.63
+2026-11-19,Organic Search,desktop,(not set),539,349,16,3158.36
+2026-11-19,Organic Search,tablet,(not set),37,22,0,0.00
+2026-11-19,Direct,mobile,(not set),415,264,11,2199.94
+2026-11-19,Direct,desktop,(not set),213,152,6,1426.65
+2026-11-19,Direct,tablet,(not set),13,8,0,0.00
+2026-11-19,Paid Search,mobile,BioGusturi_Brand_Search,186,110,7,1290.80
+2026-11-19,Paid Search,desktop,BioGusturi_Brand_Search,85,54,0,0.00
+2026-11-19,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,109.14
+2026-11-19,Paid Search,mobile,Search_Bio_Generic,326,181,4,691.53
+2026-11-19,Paid Search,desktop,Search_Bio_Generic,140,104,4,608.96
+2026-11-19,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-19,Paid Social,mobile,Meta_Prospecting_Bio,331,159,4,538.29
+2026-11-19,Paid Social,desktop,Meta_Prospecting_Bio,117,63,0,0.00
+2026-11-19,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-19,Paid Social,mobile,BioGusturi_Retargeting,194,89,5,764.38
+2026-11-19,Paid Social,desktop,BioGusturi_Retargeting,67,38,1,100.55
+2026-11-19,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-19,Email,mobile,(not set),174,126,3,436.95
+2026-11-19,Email,desktop,(not set),133,109,4,900.10
+2026-11-19,Email,tablet,(not set),7,5,0,0.00
+2026-11-19,Referral,mobile,(not set),171,103,3,466.03
+2026-11-19,Referral,desktop,(not set),102,72,1,119.38
+2026-11-19,Referral,tablet,(not set),5,3,1,184.84
+2026-11-19,Cross-network,mobile,PMax_Bio,306,166,6,904.73
+2026-11-19,Cross-network,desktop,PMax_Bio,139,89,2,446.48
+2026-11-19,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-19,Organic Social,mobile,(not set),189,89,4,648.14
+2026-11-19,Organic Social,desktop,(not set),61,36,0,0.00
+2026-11-19,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-20,Organic Search,mobile,(not set),1056,610,15,2388.90
+2026-11-20,Organic Search,desktop,(not set),531,363,8,1421.73
+2026-11-20,Organic Search,tablet,(not set),29,17,1,220.91
+2026-11-20,Direct,mobile,(not set),384,235,6,1053.52
+2026-11-20,Direct,desktop,(not set),221,158,5,984.19
+2026-11-20,Direct,tablet,(not set),12,8,0,0.00
+2026-11-20,Paid Search,mobile,BioGusturi_Brand_Search,172,105,12,1916.55
+2026-11-20,Paid Search,desktop,BioGusturi_Brand_Search,87,57,2,281.26
+2026-11-20,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-20,Paid Search,mobile,Search_Bio_Generic,300,163,7,1273.99
+2026-11-20,Paid Search,desktop,Search_Bio_Generic,172,116,2,350.05
+2026-11-20,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-20,Paid Social,mobile,Meta_Prospecting_Bio,276,130,1,196.66
+2026-11-20,Paid Social,desktop,Meta_Prospecting_Bio,103,59,0,0.00
+2026-11-20,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-20,Paid Social,mobile,BioGusturi_Retargeting,178,83,2,293.85
+2026-11-20,Paid Social,desktop,BioGusturi_Retargeting,74,42,2,388.90
+2026-11-20,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-20,Email,mobile,(not set),194,141,11,1878.28
+2026-11-20,Email,desktop,(not set),114,93,3,1041.52
+2026-11-20,Email,tablet,(not set),6,4,0,0.00
+2026-11-20,Referral,mobile,(not set),157,93,5,888.92
+2026-11-20,Referral,desktop,(not set),107,74,2,367.59
+2026-11-20,Referral,tablet,(not set),6,3,0,0.00
+2026-11-20,Cross-network,mobile,PMax_Bio,277,154,4,620.13
+2026-11-20,Cross-network,desktop,PMax_Bio,122,75,1,236.34
+2026-11-20,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-11-20,Organic Social,mobile,(not set),168,88,3,457.69
+2026-11-20,Organic Social,desktop,(not set),55,31,0,0.00
+2026-11-20,Organic Social,tablet,(not set),4,2,1,244.24
+2026-11-21,Organic Search,mobile,(not set),1011,598,14,2409.13
+2026-11-21,Organic Search,desktop,(not set),426,287,11,1914.89
+2026-11-21,Organic Search,tablet,(not set),26,15,0,0.00
+2026-11-21,Direct,mobile,(not set),381,234,14,2461.28
+2026-11-21,Direct,desktop,(not set),215,157,3,642.92
+2026-11-21,Direct,tablet,(not set),12,7,2,395.98
+2026-11-21,Paid Search,mobile,BioGusturi_Brand_Search,159,86,8,1421.61
+2026-11-21,Paid Search,desktop,BioGusturi_Brand_Search,82,55,0,0.00
+2026-11-21,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-21,Paid Search,mobile,Search_Bio_Generic,283,166,1,108.08
+2026-11-21,Paid Search,desktop,Search_Bio_Generic,150,103,1,179.09
+2026-11-21,Paid Search,tablet,Search_Bio_Generic,9,5,1,189.56
+2026-11-21,Paid Social,mobile,Meta_Prospecting_Bio,257,116,1,141.61
+2026-11-21,Paid Social,desktop,Meta_Prospecting_Bio,86,45,2,402.53
+2026-11-21,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-21,Paid Social,mobile,BioGusturi_Retargeting,195,93,4,661.70
+2026-11-21,Paid Social,desktop,BioGusturi_Retargeting,55,31,3,598.46
+2026-11-21,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,152.23
+2026-11-21,Email,mobile,(not set),159,112,3,480.85
+2026-11-21,Email,desktop,(not set),101,85,6,1712.63
+2026-11-21,Email,tablet,(not set),6,4,1,226.27
+2026-11-21,Referral,mobile,(not set),154,85,1,220.70
+2026-11-21,Referral,desktop,(not set),75,55,0,0.00
+2026-11-21,Referral,tablet,(not set),5,3,0,0.00
+2026-11-21,Cross-network,mobile,PMax_Bio,257,142,4,658.03
+2026-11-21,Cross-network,desktop,PMax_Bio,116,73,2,363.32
+2026-11-21,Cross-network,tablet,PMax_Bio,8,4,1,175.32
+2026-11-21,Organic Social,mobile,(not set),146,72,3,661.03
+2026-11-21,Organic Social,desktop,(not set),59,33,2,325.81
+2026-11-21,Organic Social,tablet,(not set),4,2,1,176.54
+2026-11-22,Organic Search,mobile,(not set),1150,718,23,3234.88
+2026-11-22,Organic Search,desktop,(not set),625,431,18,3524.16
+2026-11-22,Organic Search,tablet,(not set),37,22,0,0.00
+2026-11-22,Direct,mobile,(not set),402,240,9,1482.85
+2026-11-22,Direct,desktop,(not set),285,209,9,2053.38
+2026-11-22,Direct,tablet,(not set),15,9,0,0.00
+2026-11-22,Paid Search,mobile,BioGusturi_Brand_Search,164,96,7,1132.38
+2026-11-22,Paid Search,desktop,BioGusturi_Brand_Search,89,59,5,1018.77
+2026-11-22,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-11-22,Paid Search,mobile,Search_Bio_Generic,353,198,7,1175.90
+2026-11-22,Paid Search,desktop,Search_Bio_Generic,184,125,7,1449.74
+2026-11-22,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-11-22,Paid Social,mobile,Meta_Prospecting_Bio,308,142,5,816.41
+2026-11-22,Paid Social,desktop,Meta_Prospecting_Bio,116,64,0,0.00
+2026-11-22,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-22,Paid Social,mobile,BioGusturi_Retargeting,215,101,4,677.17
+2026-11-22,Paid Social,desktop,BioGusturi_Retargeting,68,37,0,0.00
+2026-11-22,Paid Social,tablet,BioGusturi_Retargeting,6,3,0,0.00
+2026-11-22,Email,mobile,(not set),204,145,4,798.30
+2026-11-22,Email,desktop,(not set),142,125,8,1516.93
+2026-11-22,Email,tablet,(not set),8,6,1,123.72
+2026-11-22,Referral,mobile,(not set),183,114,4,677.13
+2026-11-22,Referral,desktop,(not set),99,69,0,0.00
+2026-11-22,Referral,tablet,(not set),6,4,0,0.00
+2026-11-22,Cross-network,mobile,PMax_Bio,306,164,3,576.28
+2026-11-22,Cross-network,desktop,PMax_Bio,144,95,1,91.71
+2026-11-22,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-22,Organic Social,mobile,(not set),179,93,4,716.22
+2026-11-22,Organic Social,desktop,(not set),66,41,0,0.00
+2026-11-22,Organic Social,tablet,(not set),5,2,0,0.00
+2026-11-23,Organic Search,mobile,(not set),1146,648,0,0.00
+2026-11-23,Organic Search,desktop,(not set),505,349,0,0.00
+2026-11-23,Organic Search,tablet,(not set),32,19,0,0.00
+2026-11-23,Direct,mobile,(not set),415,259,0,0.00
+2026-11-23,Direct,desktop,(not set),254,187,0,0.00
+2026-11-23,Direct,tablet,(not set),13,8,0,0.00
+2026-11-23,Paid Search,mobile,BioGusturi_Brand_Search,157,93,0,0.00
+2026-11-23,Paid Search,desktop,BioGusturi_Brand_Search,89,60,0,0.00
+2026-11-23,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-23,Paid Search,mobile,Search_Bio_Generic,357,210,0,0.00
+2026-11-23,Paid Search,desktop,Search_Bio_Generic,175,116,0,0.00
+2026-11-23,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-23,Paid Social,mobile,Meta_Prospecting_Bio,307,143,0,0.00
+2026-11-23,Paid Social,desktop,Meta_Prospecting_Bio,121,66,0,0.00
+2026-11-23,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-23,Paid Social,mobile,BioGusturi_Retargeting,238,105,0,0.00
+2026-11-23,Paid Social,desktop,BioGusturi_Retargeting,75,42,0,0.00
+2026-11-23,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-23,Email,mobile,(not set),199,145,0,0.00
+2026-11-23,Email,desktop,(not set),107,90,0,0.00
+2026-11-23,Email,tablet,(not set),7,5,0,0.00
+2026-11-23,Referral,mobile,(not set),155,93,0,0.00
+2026-11-23,Referral,desktop,(not set),108,73,0,0.00
+2026-11-23,Referral,tablet,(not set),6,4,0,0.00
+2026-11-23,Cross-network,mobile,PMax_Bio,288,155,0,0.00
+2026-11-23,Cross-network,desktop,PMax_Bio,126,79,0,0.00
+2026-11-23,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-23,Organic Social,mobile,(not set),175,90,0,0.00
+2026-11-23,Organic Social,desktop,(not set),60,34,0,0.00
+2026-11-23,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-24,Organic Search,mobile,(not set),1084,634,20,3075.46
+2026-11-24,Organic Search,desktop,(not set),530,354,14,2846.71
+2026-11-24,Organic Search,tablet,(not set),36,23,2,341.75
+2026-11-24,Direct,mobile,(not set),408,246,9,1622.48
+2026-11-24,Direct,desktop,(not set),223,161,5,897.52
+2026-11-24,Direct,tablet,(not set),13,8,0,0.00
+2026-11-24,Paid Search,mobile,BioGusturi_Brand_Search,180,106,10,1558.68
+2026-11-24,Paid Search,desktop,BioGusturi_Brand_Search,85,58,2,529.80
+2026-11-24,Paid Search,tablet,BioGusturi_Brand_Search,6,3,0,0.00
+2026-11-24,Paid Search,mobile,Search_Bio_Generic,349,194,5,782.66
+2026-11-24,Paid Search,desktop,Search_Bio_Generic,140,90,2,491.64
+2026-11-24,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-11-24,Paid Social,mobile,Meta_Prospecting_Bio,310,152,3,405.62
+2026-11-24,Paid Social,desktop,Meta_Prospecting_Bio,100,55,0,0.00
+2026-11-24,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-24,Paid Social,mobile,BioGusturi_Retargeting,216,97,4,486.45
+2026-11-24,Paid Social,desktop,BioGusturi_Retargeting,69,38,0,0.00
+2026-11-24,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-24,Email,mobile,(not set),183,128,8,1682.99
+2026-11-24,Email,desktop,(not set),143,120,4,621.23
+2026-11-24,Email,tablet,(not set),6,4,0,0.00
+2026-11-24,Referral,mobile,(not set),174,103,4,553.21
+2026-11-24,Referral,desktop,(not set),104,69,2,428.64
+2026-11-24,Referral,tablet,(not set),6,4,0,0.00
+2026-11-24,Cross-network,mobile,PMax_Bio,264,139,5,748.58
+2026-11-24,Cross-network,desktop,PMax_Bio,130,80,1,176.16
+2026-11-24,Cross-network,tablet,PMax_Bio,7,4,0,0.00
+2026-11-24,Organic Social,mobile,(not set),172,94,0,0.00
+2026-11-24,Organic Social,desktop,(not set),62,37,0,0.00
+2026-11-24,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-25,Organic Search,mobile,(not set),1035,588,19,3403.87
+2026-11-25,Organic Search,desktop,(not set),539,381,11,1996.95
+2026-11-25,Organic Search,tablet,(not set),30,18,1,187.66
+2026-11-25,Direct,mobile,(not set),389,244,10,1821.87
+2026-11-25,Direct,desktop,(not set),236,169,5,1152.10
+2026-11-25,Direct,tablet,(not set),12,8,2,250.05
+2026-11-25,Paid Search,mobile,BioGusturi_Brand_Search,178,105,9,1442.53
+2026-11-25,Paid Search,desktop,BioGusturi_Brand_Search,82,55,1,170.12
+2026-11-25,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,267.39
+2026-11-25,Paid Search,mobile,Search_Bio_Generic,296,172,6,1070.81
+2026-11-25,Paid Search,desktop,Search_Bio_Generic,154,107,6,977.61
+2026-11-25,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-25,Paid Social,mobile,Meta_Prospecting_Bio,283,133,4,524.58
+2026-11-25,Paid Social,desktop,Meta_Prospecting_Bio,104,57,1,152.06
+2026-11-25,Paid Social,tablet,Meta_Prospecting_Bio,7,4,0,0.00
+2026-11-25,Paid Social,mobile,BioGusturi_Retargeting,215,98,2,229.97
+2026-11-25,Paid Social,desktop,BioGusturi_Retargeting,72,40,3,350.05
+2026-11-25,Paid Social,tablet,BioGusturi_Retargeting,5,3,0,0.00
+2026-11-25,Email,mobile,(not set),193,137,4,728.25
+2026-11-25,Email,desktop,(not set),129,111,5,936.28
+2026-11-25,Email,tablet,(not set),6,5,0,0.00
+2026-11-25,Referral,mobile,(not set),160,94,3,599.30
+2026-11-25,Referral,desktop,(not set),105,68,4,784.14
+2026-11-25,Referral,tablet,(not set),5,3,1,182.21
+2026-11-25,Cross-network,mobile,PMax_Bio,282,153,4,716.04
+2026-11-25,Cross-network,desktop,PMax_Bio,133,77,1,159.39
+2026-11-25,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-11-25,Organic Social,mobile,(not set),182,94,4,619.74
+2026-11-25,Organic Social,desktop,(not set),56,34,1,165.25
+2026-11-25,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-26,Organic Search,mobile,(not set),990,618,23,4099.51
+2026-11-26,Organic Search,desktop,(not set),594,402,15,2922.25
+2026-11-26,Organic Search,tablet,(not set),36,20,1,168.52
+2026-11-26,Direct,mobile,(not set),379,225,10,1552.44
+2026-11-26,Direct,desktop,(not set),225,156,10,2391.59
+2026-11-26,Direct,tablet,(not set),13,8,1,197.05
+2026-11-26,Paid Search,mobile,BioGusturi_Brand_Search,167,94,6,870.53
+2026-11-26,Paid Search,desktop,BioGusturi_Brand_Search,86,55,3,590.49
+2026-11-26,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-26,Paid Search,mobile,Search_Bio_Generic,330,184,10,1982.75
+2026-11-26,Paid Search,desktop,Search_Bio_Generic,173,117,3,498.09
+2026-11-26,Paid Search,tablet,Search_Bio_Generic,11,7,0,0.00
+2026-11-26,Paid Social,mobile,Meta_Prospecting_Bio,301,140,1,181.12
+2026-11-26,Paid Social,desktop,Meta_Prospecting_Bio,90,49,1,213.61
+2026-11-26,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-26,Paid Social,mobile,BioGusturi_Retargeting,222,104,7,1216.69
+2026-11-26,Paid Social,desktop,BioGusturi_Retargeting,71,40,0,0.00
+2026-11-26,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-26,Email,mobile,(not set),182,122,3,821.48
+2026-11-26,Email,desktop,(not set),139,112,4,769.21
+2026-11-26,Email,tablet,(not set),6,4,0,0.00
+2026-11-26,Referral,mobile,(not set),170,96,3,420.85
+2026-11-26,Referral,desktop,(not set),107,76,3,539.25
+2026-11-26,Referral,tablet,(not set),6,3,0,0.00
+2026-11-26,Cross-network,mobile,PMax_Bio,346,177,9,1663.94
+2026-11-26,Cross-network,desktop,PMax_Bio,148,97,5,1179.28
+2026-11-26,Cross-network,tablet,PMax_Bio,8,5,0,0.00
+2026-11-26,Organic Social,mobile,(not set),187,92,3,460.78
+2026-11-26,Organic Social,desktop,(not set),60,36,1,187.00
+2026-11-26,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-27,Organic Search,mobile,(not set),991,556,29,4460.25
+2026-11-27,Organic Search,desktop,(not set),603,451,19,3937.06
+2026-11-27,Organic Search,tablet,(not set),32,20,1,150.24
+2026-11-27,Direct,mobile,(not set),387,237,8,1461.08
+2026-11-27,Direct,desktop,(not set),194,143,6,1202.99
+2026-11-27,Direct,tablet,(not set),13,8,0,0.00
+2026-11-27,Paid Search,mobile,BioGusturi_Brand_Search,167,98,5,814.91
+2026-11-27,Paid Search,desktop,BioGusturi_Brand_Search,89,61,4,792.54
+2026-11-27,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-27,Paid Search,mobile,Search_Bio_Generic,374,210,9,1537.22
+2026-11-27,Paid Search,desktop,Search_Bio_Generic,165,112,0,0.00
+2026-11-27,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-27,Paid Social,mobile,Meta_Prospecting_Bio,254,115,4,588.76
+2026-11-27,Paid Social,desktop,Meta_Prospecting_Bio,95,51,2,320.84
+2026-11-27,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-27,Paid Social,mobile,BioGusturi_Retargeting,195,88,3,371.81
+2026-11-27,Paid Social,desktop,BioGusturi_Retargeting,72,40,0,0.00
+2026-11-27,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,217.41
+2026-11-27,Email,mobile,(not set),190,138,10,1762.60
+2026-11-27,Email,desktop,(not set),130,100,2,433.66
+2026-11-27,Email,tablet,(not set),6,4,0,0.00
+2026-11-27,Referral,mobile,(not set),188,115,2,298.56
+2026-11-27,Referral,desktop,(not set),100,69,0,0.00
+2026-11-27,Referral,tablet,(not set),5,3,0,0.00
+2026-11-27,Cross-network,mobile,PMax_Bio,274,145,4,658.06
+2026-11-27,Cross-network,desktop,PMax_Bio,121,81,2,512.85
+2026-11-27,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-11-27,Organic Social,mobile,(not set),165,81,1,105.78
+2026-11-27,Organic Social,desktop,(not set),54,32,0,0.00
+2026-11-27,Organic Social,tablet,(not set),5,3,0,0.00
+2026-11-28,Organic Search,mobile,(not set),975,564,23,3645.25
+2026-11-28,Organic Search,desktop,(not set),485,335,8,1450.83
+2026-11-28,Organic Search,tablet,(not set),28,16,0,0.00
+2026-11-28,Direct,mobile,(not set),429,273,12,1735.44
+2026-11-28,Direct,desktop,(not set),215,160,7,1352.99
+2026-11-28,Direct,tablet,(not set),12,7,1,197.42
+2026-11-28,Paid Search,mobile,BioGusturi_Brand_Search,169,97,10,1655.60
+2026-11-28,Paid Search,desktop,BioGusturi_Brand_Search,80,53,1,147.29
+2026-11-28,Paid Search,tablet,BioGusturi_Brand_Search,5,3,0,0.00
+2026-11-28,Paid Search,mobile,Search_Bio_Generic,289,162,8,1126.16
+2026-11-28,Paid Search,desktop,Search_Bio_Generic,133,93,5,986.25
+2026-11-28,Paid Search,tablet,Search_Bio_Generic,9,5,0,0.00
+2026-11-28,Paid Social,mobile,Meta_Prospecting_Bio,271,130,3,386.72
+2026-11-28,Paid Social,desktop,Meta_Prospecting_Bio,92,51,0,0.00
+2026-11-28,Paid Social,tablet,Meta_Prospecting_Bio,7,3,0,0.00
+2026-11-28,Paid Social,mobile,BioGusturi_Retargeting,188,91,5,744.74
+2026-11-28,Paid Social,desktop,BioGusturi_Retargeting,62,34,1,157.15
+2026-11-28,Paid Social,tablet,BioGusturi_Retargeting,5,3,0,0.00
+2026-11-28,Email,mobile,(not set),148,105,2,275.66
+2026-11-28,Email,desktop,(not set),102,86,3,652.55
+2026-11-28,Email,tablet,(not set),6,4,0,0.00
+2026-11-28,Referral,mobile,(not set),152,89,3,494.90
+2026-11-28,Referral,desktop,(not set),86,58,0,0.00
+2026-11-28,Referral,tablet,(not set),5,3,0,0.00
+2026-11-28,Cross-network,mobile,PMax_Bio,252,132,4,606.18
+2026-11-28,Cross-network,desktop,PMax_Bio,122,78,3,667.36
+2026-11-28,Cross-network,tablet,PMax_Bio,8,4,0,0.00
+2026-11-28,Organic Social,mobile,(not set),142,69,2,329.78
+2026-11-28,Organic Social,desktop,(not set),55,34,0,0.00
+2026-11-28,Organic Social,tablet,(not set),4,2,0,0.00
+2026-11-29,Organic Search,mobile,(not set),1137,708,33,5563.23
+2026-11-29,Organic Search,desktop,(not set),585,389,10,2084.62
+2026-11-29,Organic Search,tablet,(not set),34,20,1,193.93
+2026-11-29,Direct,mobile,(not set),435,267,9,1510.08
+2026-11-29,Direct,desktop,(not set),245,181,9,1859.09
+2026-11-29,Direct,tablet,(not set),15,10,0,0.00
+2026-11-29,Paid Search,mobile,BioGusturi_Brand_Search,194,110,12,1681.45
+2026-11-29,Paid Search,desktop,BioGusturi_Brand_Search,96,62,4,577.84
+2026-11-29,Paid Search,tablet,BioGusturi_Brand_Search,6,3,1,141.79
+2026-11-29,Paid Search,mobile,Search_Bio_Generic,343,206,8,1216.47
+2026-11-29,Paid Search,desktop,Search_Bio_Generic,196,132,4,817.59
+2026-11-29,Paid Search,tablet,Search_Bio_Generic,10,6,0,0.00
+2026-11-29,Paid Social,mobile,Meta_Prospecting_Bio,363,172,4,556.45
+2026-11-29,Paid Social,desktop,Meta_Prospecting_Bio,117,65,1,190.99
+2026-11-29,Paid Social,tablet,Meta_Prospecting_Bio,8,4,0,0.00
+2026-11-29,Paid Social,mobile,BioGusturi_Retargeting,222,102,3,391.54
+2026-11-29,Paid Social,desktop,BioGusturi_Retargeting,75,41,2,375.57
+2026-11-29,Paid Social,tablet,BioGusturi_Retargeting,5,2,1,210.55
+2026-11-29,Email,mobile,(not set),204,146,2,284.31
+2026-11-29,Email,desktop,(not set),144,125,11,1769.76
+2026-11-29,Email,tablet,(not set),8,6,1,197.43
+2026-11-29,Referral,mobile,(not set),204,125,6,1012.49
+2026-11-29,Referral,desktop,(not set),108,77,1,184.59
+2026-11-29,Referral,tablet,(not set),6,4,0,0.00
+2026-11-29,Cross-network,mobile,PMax_Bio,350,200,2,237.91
+2026-11-29,Cross-network,desktop,PMax_Bio,130,82,3,413.86
+2026-11-29,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-29,Organic Social,mobile,(not set),238,121,2,449.64
+2026-11-29,Organic Social,desktop,(not set),58,34,0,0.00
+2026-11-29,Organic Social,tablet,(not set),5,2,0,0.00
+2026-11-30,Organic Search,mobile,(not set),1010,620,36,5351.30
+2026-11-30,Organic Search,desktop,(not set),545,385,13,2136.54
+2026-11-30,Organic Search,tablet,(not set),34,21,0,0.00
+2026-11-30,Direct,mobile,(not set),449,289,10,1737.05
+2026-11-30,Direct,desktop,(not set),228,167,5,920.67
+2026-11-30,Direct,tablet,(not set),15,10,0,0.00
+2026-11-30,Paid Search,mobile,BioGusturi_Brand_Search,177,102,4,561.17
+2026-11-30,Paid Search,desktop,BioGusturi_Brand_Search,84,56,4,832.75
+2026-11-30,Paid Search,tablet,BioGusturi_Brand_Search,5,3,1,109.09
+2026-11-30,Paid Search,mobile,Search_Bio_Generic,343,185,5,883.43
+2026-11-30,Paid Search,desktop,Search_Bio_Generic,152,103,7,1246.38
+2026-11-30,Paid Search,tablet,Search_Bio_Generic,11,6,0,0.00
+2026-11-30,Paid Social,mobile,Meta_Prospecting_Bio,333,163,3,297.72
+2026-11-30,Paid Social,desktop,Meta_Prospecting_Bio,103,57,2,277.55
+2026-11-30,Paid Social,tablet,Meta_Prospecting_Bio,8,4,1,120.53
+2026-11-30,Paid Social,mobile,BioGusturi_Retargeting,218,96,7,1098.06
+2026-11-30,Paid Social,desktop,BioGusturi_Retargeting,72,40,3,561.98
+2026-11-30,Paid Social,tablet,BioGusturi_Retargeting,5,2,0,0.00
+2026-11-30,Email,mobile,(not set),174,120,3,458.28
+2026-11-30,Email,desktop,(not set),135,109,2,369.03
+2026-11-30,Email,tablet,(not set),8,6,0,0.00
+2026-11-30,Referral,mobile,(not set),181,105,3,520.77
+2026-11-30,Referral,desktop,(not set),106,70,2,408.36
+2026-11-30,Referral,tablet,(not set),6,4,0,0.00
+2026-11-30,Cross-network,mobile,PMax_Bio,304,164,6,784.52
+2026-11-30,Cross-network,desktop,PMax_Bio,142,93,3,586.47
+2026-11-30,Cross-network,tablet,PMax_Bio,9,5,0,0.00
+2026-11-30,Organic Social,mobile,(not set),190,94,2,310.50
+2026-11-30,Organic Social,desktop,(not set),67,39,0,0.00
+2026-11-30,Organic Social,tablet,(not set),5,3,0,0.00

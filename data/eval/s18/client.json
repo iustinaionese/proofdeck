@@ -1,0 +1,22 @@
+{
+  "id": "s18",
+  "name": "Roata Urbana",
+  "pseudonym": "Clientul S",
+  "brandVariants": [
+    "RoataUrbana",
+    "roataurbana.ro"
+  ],
+  "industry": "Magazin online de biciclete și accesorii",
+  "audience": "Directorul de marketing al clientului",
+  "goal": "Mai multe comenzi, la un cost de achiziție stabil.",
+  "current": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "previous": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "windows": [],
+  "seed": 2026121117
+}
